@@ -25,3 +25,31 @@ exports/
 
 # Pacotes compactados ficam fora do histórico
 *.zip
+
+# segredos e credenciais
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*token*.json
+.claude/settings.local.json
+
+# perfis de navegador, capturas e rascunhos
+browser-profile/
+playwright-report/
+test-results/
+screenshots/
+scratch/
+scratchpad/
+tmp/
+
+# perfis brutos, caches de GPU e dados gerados grandes
+*.prof
+*.pstats
+.cupy/
+*.npy
+*.npz
+*.parquet
+reports/**/raw/
+reports/**/checkpoints/

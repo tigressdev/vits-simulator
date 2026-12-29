@@ -1,33 +1,34 @@
-# PROJECT_STATE — VITS Simulation Lab 0.2
+# Estado do projeto
 
-Arquivo de continuidade. Leia primeiro ao retomar o trabalho.
+Atualizado em 29 de dezembro de 2026. Leia primeiro ao retomar o trabalho.
 
-## Fase atual
-P6 — API local e interface (P0 a P5 concluídas).
+## Pronto na 0.2.0
 
-## Concluído
-- P0 Auditoria: originais em `legacy/v0.1` (hashes em `legacy/SHA256SUMS_v0.1.txt`), baseline em `reports/baseline_v01.json` (`scripts/audit_v01.py`).
-- Pesquisa: `data/research/*.toml`, conferida por `scripts/verify_references.py`.
-- P1 Núcleo: RNG por contador, distribuições, riscos de Weibull, agenda de eventos, relógio, snapshot, comandos e replay.
-- P2 Personalidade, motivações, necessidades, decisão explicável.
-- P3 30 Vits, vínculos dirigidos, memórias, conhecimento, 22 sementes narrativas (14 jogáveis).
-- P4 Objetos com desgaste, livro-razão de partidas dobradas, dívidas, instituições solventes.
-- P5 Comunidades, política, assembleias, votação, obra da ala norte, jogo do telhado.
+- Núcleo reproduzível, 30 Vits, economia, política, comunidades, cenas e memória.
+- Servidor local e interface React.
+- EXP-01 a EXP-10 e EXP-S completos, com resultados em `reports/`.
 
-## Decisões de arquitetura
-- D1 Núcleo só com biblioteca padrão (Python >= 3.11). numpy, scipy, hypothesis e pytest só em desenvolvimento.
-- D2 Eventos discretos em minutos inteiros; estado contínuo integrado em forma fechada; ler o estado nunca avança a física.
-- D3 RNG por contador (SplitMix64) com fluxo por (semente, subsistema, entidade, dia).
-- D4 Conteúdo autoral em TOML (`data/`); snapshots em JSON com soma de verificação.
-- D5 Lite e Deep usam o mesmo estado; cada efeito do Deep é uma chave em `FEATURES`.
-- D6 Servidor local com `http.server` (sem instalação); interface React/TS/Vite com `dist` incluído.
-- D7 IDs imutáveis (`vit.ines`, `casa.valenca`); nome é só rótulo.
+## 0.3, em `feature/v03-romance-story-lab`
 
-## Defeitos encontrados e corrigidos no caminho
-- Obra da ala norte custava centavos em vez de coroas; Fundo do Mutirão agora é gasto em material.
-- Impulsos guardados do Deep influenciavam escolhas no Lite.
-- Necessidades lidas sem atualização em quatro pontos (impulsos, comparecimento, ajuda, fome em casa).
-- Quem chegava cedo à assembleia ia embora antes do fim.
+| Parte | Estado |
+|---|---|
+| Linha de base e camadas de cânone | Pronto |
+| Relações, memória, segredos e narrador | Funcionando; calibração inicial feita |
+| 59 ramos experimentais | Escritos; todos carregam sem erro |
+| Cenas | Histórias A a K escritas; faltam L, M e boatos, e a calibração |
+| Testes próprios da camada | Falta escrever |
+| Experimentos EXP-R01 a EXP-R15 | Não executados; só pilotos de calibração |
+| Crônicas, relatório e revisão autoral | Falta fazer |
+| Interface, documentação da 0.3 e pacote | Falta fazer |
 
-## Próximos passos
-API e CLI; interface; experimentos EXP-01 a EXP-10; benchmarks; documentação; validação no navegador; ZIP.
+Na branch, 334 testes passaram e as 10 assinaturas do motor conferiram em 29 de dezembro de 2026.
+
+## Limitações conhecidas
+
+- Não há validação psicológica ou clínica.
+- Inês, Yara e Vera ficam com pouca diversão; o ciúme quase não aparece na 0.2.
+- Os lucros da Varela não são distribuídos.
+- Das 26 cenas da 0.2, 12 estão escritas e ainda não são jogáveis.
+- A correlação de 0,01 no EXP-08 continua sem explicação.
+- EXP-11 a EXP-16 só rodaram na versão curta.
+- O teste de navegador não foi repetido depois das últimas mudanças.
