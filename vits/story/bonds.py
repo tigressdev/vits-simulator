@@ -55,7 +55,7 @@ def daily(w) -> None:
         # attachment: fed by living together, eroded by absence down to what the shared past sustains
         root = 0.75 * shared_years(w, a, b)
         if near and t is not None and t["kind"] in T.COUPLE:
-            goal = min(1.0, 0.55 + 0.40 * root + 0.30 * (satisfaction(w, a, b) - 0.40))
+            goal = min(1.0, max(0.0, t["hold"] * (0.55 + 0.40 * root + 0.30 * (satisfaction(w, a, b) - 0.40))))
             x[T.ATTACHMENT] += 0.010 * (goal - x[T.ATTACHMENT])
         elif gap > 3 and x[T.ATTACHMENT] > root:
             x[T.ATTACHMENT] = root + (x[T.ATTACHMENT] - root) * keep_attachment

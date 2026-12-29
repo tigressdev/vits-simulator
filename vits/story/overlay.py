@@ -170,7 +170,10 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
                     x.setdefault("branch", b["id"])
                     x.setdefault("status", "provisional")
                 _apply(c, s, group, x, pool)
+    gone = {x["id"] for b in chosen for x in b.get("drop_memory", ())}
     for x in gather(raw, "reading", "interpretations"):
+        if any(m in x.get("basis", "") for m in gone):
+            continue  # without the memory there is no personal reading, only the common one
         s.readings.setdefault(x["who"], {})[x["theme"]] = x
     s.themes = {x["id"]: x for x in gather(raw, "theme", "interpretations")}
     s.gossip = {x["who"]: x for x in gather(raw, "voice", "secrets")}
@@ -190,8 +193,7 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
     for x in gather(raw, "scene", "narrative_templates"):
         if not x.get("branches") or set(x["branches"]) & set(branches):
             if not set(x.get("unless", ())) & set(branches):
-                s.scenes[x["id"]] = x
-                c.seeds[x["id"]] = _seed(x)
+                s.scenes[x["id"]] = c.seeds[x["id"]] = _seed(x)
     if s.externals:
         _lodge(c, s, raw)
     if check:
@@ -288,7 +290,7 @@ def _person(c: Content, s: Story, x: dict) -> None:
 
 def _seed(x: dict) -> dict:
     """A story scene in the shape the director already understands."""
-    return {"status": "implementada", "guests": [], "houses": [], "weekdays": [], "lead_h": 3, "opening": "", "absence": "", "retry_days": 2, **x}
+    return {"status": "implementada", "guests": [], "houses": [], "when": [], "lead_h": 3, "opening": "", "absence": "", "retry_days": 2, **x}
 
 
 def _lodge(c: Content, s: Story, raw: dict) -> None:
@@ -420,6 +422,6 @@ def inspect(c: Content) -> list[str]:
             if x not in s.catalogue:
                 bad.append(f"ramo {b['id']}: referência a '{x}', que não existe")
         for k in b:
-            if k not in ("id", "line", "title", "kind", "question", "changes", "excludes", "requires", "risk", "_file", "note", *PATCHES):
+            if k not in ("id", "line", "title", "kind", "question", "changes", "excludes", "requires", "risk", "_file", "note", "drivers", "clash", "chance", "sameness", *PATCHES):
                 bad.append(f"ramo {b['id']}: campo desconhecido '{k}'")
     return bad

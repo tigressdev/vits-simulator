@@ -120,7 +120,7 @@ def years(w, t: dict | None) -> float:
 def make_tie(w, a: str, b: str, kind: str, cause: str, rung: int = 0, since: int | None = None, **more) -> dict:
     t = {"a": min(a, b), "b": max(a, b), "kind": kind, "climate": T.STABLE, "rung": rung, "since": w.time if since is None else since, "public": kind in (T.MARRIAGE, T.DATING),
          "entered": w.time, "last": -10 ** 9, "issues": [], "preserved": False, "tension": 0.0, "warmth": 0.0, "history": [], "repairs": 0, "apart": 0, "fact": "", "gap": 0.0, "thread": 0.0,
-         "stepped": w.time, "thaw": 0.0, "rough": 1.0}
+         "stepped": w.time, "thaw": 0.0, "rough": 1.0, "hold": 1.0}
     t.update(more)
     w.story["tie"][T.pair(a, b)] = t
     w.ties_by = None
@@ -222,7 +222,7 @@ def open_story(w) -> None:
         t = make_tie(w, x["a"], x["b"], x["kind"], x.get("basis", "história anterior"), x.get("rung", T.OPEN if x["kind"] == T.MARRIAGE else T.PERSONAL), since,
                      climate=x.get("climate", T.ENDED if ended else T.STABLE), public=x.get("public", x["kind"] in (T.MARRIAGE, T.DATING)),
                      issues=[dict(i, root=round(0.85 * i["load"], 3)) for i in x.get("issues", ())], preserved=bool(x.get("preserved")), fact=x.get("fact", ""), haunt=x.get("haunt", ""), thread=x.get("thread", 0.0), thaw=x.get("thaw", 0.0),
-                     stepped=START - round(x.get("stepped_days", 14) * DAY), rough=x.get("rough", 1.0))
+                     stepped=START - round(x.get("stepped_days", 14) * DAY), rough=x.get("rough", 1.0), hold=x.get("hold", 1.0))
         t["entered"] = START - round(x.get("ended_years", x.get("climate_days", 30) / 365.25) * 365.25) * DAY
         t["last"] = t["entered"] if ended or x["kind"] == T.PAST else START - round(x.get("last_days", 1) * DAY)
         for one, two in ((t["a"], t["b"]), (t["b"], t["a"])):
