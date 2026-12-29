@@ -147,6 +147,19 @@ objects = [
 phones = ["vit.gael", "vit.iris", "vit.luca"]
 
 # Dívidas entre pessoas que já existem quando a história começa.
+# Uniões que já existiam quando a história abre. years = tempo de casamento: é história e não muda.
+# O acordo em vigor (exclusivo, aberto, sem rótulo) é outra coisa: pode acabar, ser refeito e recomeçar a contar.
+[[union]]
+a = "vit.raul"
+b = "vit.yara"
+kind = "casamento"
+years = 34
+[[union]]
+a = "vit.ivo"
+b = "vit.marta"
+kind = "casamento"
+years = 23
+
 [[personal_debt]]
 debtor = "vit.tomas"
 creditor = "vit.noa"

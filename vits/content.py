@@ -125,6 +125,7 @@ class Content:
         fam = raw["families/families.toml"]
         self.houses = {h["id"]: h for h in sorted(fam["house"], key=lambda h: h["order"])}
         self.personal_debts = fam["personal_debt"]
+        self.unions = {tuple(sorted((u["a"], u["b"]))): u for u in fam.get("union", ())}  # marriages as history, not as rules
         self.vits: dict[str, dict] = {}
         for house in self.houses:
             for v in raw[f"characters/{house.split('.')[1]}.toml"]["vit"]:
@@ -274,6 +275,12 @@ def validate(c: Content) -> list[str]:
             known(h["id"], "pessoa", a, c.vits)
             known(h["id"], "pessoa", b, c.vits)
         known(h["id"], "lugar", h["id"], c.places)
+
+    for (a, b), u in c.unions.items():
+        known("união", "pessoa", a, c.vits)
+        known("união", "pessoa", b, c.vits)
+        if a in c.vits and b in c.vits and min(c.vits[a]["age"], c.vits[b]["age"]) - u["years"] < 18:
+            bad.append(f"união {a} e {b}: alguém teria casado antes dos 18 anos")
 
     # facts
     for f in c.facts.values():

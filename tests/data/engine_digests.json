@@ -5,7 +5,13 @@
   "python": "3.14",
   "compiler": "MSC v.1944 64 bit (AMD64)"
  },
- "content": "0b55082df7fb86a8",
+ "content": "252127387ab63dd6",
+ "changes": [
+  {
+   "content": "252127387ab63dd6",
+   "why": "Casamentos com a duração real (34 e 23 anos) no lugar dos dez anos genéricos. Com a data antiga reposta, as 10 assinaturas anteriores se repetem: nenhuma decisão mudou."
+  }
+ ],
  "runs": [
   {
    "seed": 0,
@@ -13,7 +19,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 0,
-   "digest": "39bcc2c8deea6648"
+   "digest": "e690c398727cbd73"
   },
   {
    "seed": 1,
@@ -21,7 +27,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 0,
-   "digest": "afc30f1bd06275f9"
+   "digest": "1ac38e669a893b64"
   },
   {
    "seed": 2,
@@ -29,7 +35,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 0,
-   "digest": "9f6ceaa0fa202954"
+   "digest": "93e8274a6f7f6803"
   },
   {
    "seed": 3,
@@ -37,7 +43,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 2,
-   "digest": "bdf0f939f71ac7a7"
+   "digest": "5c425e3aebd3c1b7"
   },
   {
    "seed": 4,
@@ -45,7 +51,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 1,
-   "digest": "43604c1cd3bc3a2d"
+   "digest": "b04b94854f6cdbfb"
   },
   {
    "seed": 0,
@@ -53,7 +59,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 0,
-   "digest": "cfacac52e79a99af"
+   "digest": "7784c887bdf58422"
   },
   {
    "seed": 5,
@@ -61,7 +67,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 2,
-   "digest": "f81d84f73fb4bc2d"
+   "digest": "ebed6d939c48f229"
   },
   {
    "seed": 6,
@@ -85,7 +91,7 @@
    "scenario": "porto_da_lua",
    "days": 30,
    "trace": 0,
-   "digest": "1928dfdb27e041b3"
+   "digest": "7702204633a7b468"
   }
  ]
 }

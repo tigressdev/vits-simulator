@@ -1,7 +1,8 @@
 """Signatures of whole simulations, recorded before the engine was optimised for speed.
 
-``python tests/golden.py`` compares the current engine with the stored ones and ``--write``
-stores new ones. Exponentials may differ in the last bit between C libraries, so signatures only
+``python tests/golden.py`` compares the current engine with the stored ones and
+``--write "reason"`` stores new ones; the reason is kept in the file, because a signature only
+changes when somebody decided to change what the simulation does. Exponentials may differ in the last bit between C libraries, so signatures only
 hold for the platform that recorded them; elsewhere the comparison is skipped.
 """
 from __future__ import annotations
@@ -36,8 +37,14 @@ def main() -> int:
     with ProcessPoolExecutor(4) as pool:
         got = list(pool.map(signature, RUNS))
     if "--write" in sys.argv:
+        why = " ".join(sys.argv[sys.argv.index("--write") + 1:]).strip()
+        if not why:
+            print("Diga o motivo: python tests/golden.py --write \"o que mudou\"")
+            return 2
+        past = json.loads(FILE.read_text(encoding="utf8")).get("changes", []) if FILE.exists() else []
         FILE.parent.mkdir(exist_ok=True)
-        FILE.write_text(json.dumps({"platform": where(), "content": load().hash, "runs": [r | {"digest": d} for r, d in zip(RUNS, got)]}, indent=1) + "\n", encoding="utf8")
+        FILE.write_text(json.dumps({"platform": where(), "content": load().hash, "changes": past + [{"content": load().hash, "why": why}],
+                                    "runs": [r | {"digest": d} for r, d in zip(RUNS, got)]}, indent=1, ensure_ascii=False) + "\n", encoding="utf8", newline="\n")
         print(f"{len(got)} assinaturas gravadas")
         return 0
     old = json.loads(FILE.read_text(encoding="utf8"))
