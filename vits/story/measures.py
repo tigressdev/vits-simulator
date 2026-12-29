@@ -82,7 +82,7 @@ def account(w) -> dict:
             turns.append([day(e["t"]), k, *who, e.get("to", e.get("rung", e.get("fid", ""))), e["cause"]])
         else:
             solo[k, who[0]] += 1
-    count = {k: n for k, n in S["count"].items() if not k.startswith(("vez:", "nao:", "sossego:", "so:"))}
+    count = {k: n for k, n in S["count"].items() if not k.startswith(("vez:", "nao:", "sossego:", "so:", "firme"))}
     courts = [[day(e["t"]), *e["who"]] for e in S["log"] if e["kind"] == "impulso" and e["clock"] == T.COURT]
     return {"deeds": [[*k, n] for k, n in sorted(deeds.items())], "solo": [[*k, n] for k, n in sorted(solo.items())], "known": known, "turns": turns, "courts": courts, "count": count, "log": len(S["log"]), "path": len(S["path"]),
             "ties": {k: {"kind": t["kind"], "history": [[day(h[0]), *h[1:]] for h in t["history"]]} for k, t in sorted(S["tie"].items())}}

@@ -238,11 +238,11 @@ def full(w, a: str, b: str) -> dict[str, float]:
 
 
 # -- events that touch the extra dimensions -------------------------------------------------------------------
-def surprise(w, a: str, b: str, signal: float) -> float:
-    """A sign about the future of the tie, 0 (terrible) to 1 (excellent). What moves hope is the difference."""
+def surprise(w, a: str, b: str, signal: float, weight: float = 1.0) -> float:
+    """A sign about the future of the tie, 0 (terrible) to 1 (excellent). What moves hope is the difference. Small gestures weigh less."""
     x = ensure(w, a, b)
     error = signal - x[T.HOPE]
-    x[T.HOPE] = min(1.0, max(0.0, x[T.HOPE] + w.p.hope_rate * error))
+    x[T.HOPE] = min(1.0, max(0.0, x[T.HOPE] + weight * w.p.hope_rate * error))
     return error
 
 

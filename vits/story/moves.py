@@ -100,9 +100,14 @@ WHEN = {
     "terminar": lambda w, v, x, m, t, near, u: near and T.DECIDE in u and bonds.satisfaction(w, v.id, x.id) < 0.42,
     "separar_se": lambda w, v, x, m, t, near, u: near and T.DECIDE in u and t["climate"] in (T.CONFLICT, T.DISTANT, T.SUSPICIOUS) and bonds.strain(w, v.id, x.id) > 0.45,
     "encerrar_uniao": lambda w, v, x, m, t, near, u: near and T.DECIDE in u and (w.time - t["entered"]) > 6 * DAY and bonds.satisfaction(w, v.id, x.id) < 0.36,
-    "tentar_reconciliacao": lambda w, v, x, m, t, near, u: near and (bool({T.LONGING, T.CARE, T.DECIDE} & u)) and bonds.wish_to_reconcile(w, v.id, x.id) > 0.22 and _alone(w, v, x),
+    "tentar_reconciliacao": lambda w, v, x, m, t, near, u: near and (bool({T.LONGING, T.CARE, T.DECIDE} & u)) and bonds.wish_to_reconcile(w, v.id, x.id) > 0.22 and _alone(w, v, x) and _near_again(t),
     "perdoar": lambda w, v, x, m, t, near, u: near and feel(w, v.id, x.id, T.SCAR) > 0.18 and v.rel_to(x.id)[V.RESENTMENT] < 0.5 and bool(u) and knows_harm(w, v.id, x.id),
 }
+
+
+def _near_again(t: dict) -> bool:
+    """Nobody asks somebody to try again out of nowhere: people who parted first need some days of being at ease."""
+    return not over(t) or t["thaw"] >= 0.35
 
 
 def _alone(w, v, x) -> bool:
@@ -207,7 +212,7 @@ def _visit(w, v, x, m, t, kinds, rung, urges, romance) -> list[Option]:
         return []
     a, s = w.content.actions[aid], w.content.story.moves[aid]
     last = v.last.get(f"{aid}>{x.id}")
-    if last is not None and m.t - last < a.cooldown or aid == "tentar_reconciliacao" and bonds.wish_to_reconcile(w, v.id, x.id) <= 0.22:
+    if last is not None and m.t - last < a.cooldown or aid == "tentar_reconciliacao" and (bonds.wish_to_reconcile(w, v.id, x.id) <= 0.22 or not _near_again(t)):
         return []
     from ..behavior.options import PUBLIC_WORK
     s_ = schedule.shift_on(x, m.t)
@@ -295,12 +300,17 @@ def build(w, v, x, a, s: dict, m, t: dict | None, urges: set[str], place: str, i
         z = said_at_home(w, v, x)
         if z and a.id in NAMING:
             extra.append(("fear", "O que vão dizer em casa", z))
+    elif t is not None and a.adult and a.group == "romance" and over(t) and own_reason(t, v.id):
+        extra.append(("relation", "O motivo do fim", -1.8 * own_reason(t, v.id)))
     if a.adult and s.get("breach", 0) > 0:
         extra += scruples(w, v, x, s["breach"], near=v.place == x.place)
-    if a.adult:
+    if a.adult or a.id == "tentar_reconciliacao" and over(t):
         why, z = haste(w, v, x, a.id, s)
         if z:
             extra.append(("fear", why, z))
+    z = firmness(w, x.id, v.id, a)
+    if z:
+        extra.append(("fear", f"{name} já respondeu a essa pergunta", 0.8 * z))
     if a.id in ("contar_boato", "confidenciar") and info:
         extra.append(("context", "Uma história que pede para ser contada", 1.1 * (secrets.urge_to_tell(w, v, x, info["fato"]) if a.id == "contar_boato" else 0.6)))
     if a.id == "contar_a_verdade":
@@ -331,6 +341,14 @@ def own_reason(t: dict, who: str) -> float:
     return max((i["load"] for i in t["issues"] if i["who"] == who and (i["topic"] == "liberdade" or over(t))), default=0.0)
 
 
+def firmness(w, who: str, to: str, a) -> float:
+    """What an earlier no still weighs, in utils. Asking the same big question again is not another draw of the same lot."""
+    if a.id not in BIG:
+        return 0.0
+    n = w.story["count"].get(f"firme:{who}>{to}:{a.id}", 0.0)
+    return -1.6 * n * math.exp(-(w.time - w.story["count"][f"firme.t:{who}>{to}:{a.id}"]) / DAY / 60) if n else 0.0
+
+
 def caution(v) -> float:
     """How slowly somebody lets things happen, 0..1."""
     return min(1.0, max(0.0, 0.55 * (1 - v.traits[6]) + 0.30 * (1 - v.traits[7]) + 0.25 * v.traits[4] - 0.05))
@@ -357,6 +375,7 @@ def haste(w, v, x, aid: str, s: dict) -> tuple[str, float]:
 
 
 NAMING = frozenset(("combinar_exclusividade", "assumir_em_publico"))
+BIG = NAMING | {"tentar_reconciliacao", "declarar_se"}
 AIMS = {"convidar_cafe": T.DATE, "convidar_jantar": T.DATE, "combinar_exclusividade": T.OPEN, "assumir_em_publico": T.OPEN, "noite_juntos": T.INTIMATE, "tentar_reconciliacao": T.DATE}
 
 
@@ -434,7 +453,16 @@ def answer(w, x, v, a, s: dict) -> list[tuple[str, float]]:
             out.append(("o motivo do fim" if over(t) else "quanto de si quer entregar", -3.8 * why))
         if a.id in NAMING:
             out.append(("o que vão dizer em casa", said_at_home(w, x, v)))
+    z = firmness(w, x.id, v.id, a)
+    if z:
+        out.append(("já respondi a essa pergunta", z))
+    if t is not None and a.adult and a.id not in NAMING and a.group == "romance" and over(t) and own_reason(t, x.id):
+        out.append(("o motivo do fim", -2.0 * own_reason(t, x.id)))
     if a.id == "tentar_reconciliacao":
+        if over(t):
+            why, z = haste(w, x, v, a.id, s)
+            if z:
+                out.append((why.lower(), 0.8 * z))
         out.append(("vontade de reatar", 3.0 * bonds.wish_to_reconcile(w, x.id, v.id) - 0.6))
         out.append(("medo de perder", 0.6 * p.loss_weight * bonds.fear_of_loss(w, x.id, v.id)))
     return out
@@ -454,6 +482,10 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
         clear = 1.0 - reply["p"]
         days = min(45.0, (0.8 + 1.1 * (n - 1)) * (0.6 + 2.2 * clear))
         w.story["wait"][key] = w.time + round(days * DAY)
+    if a.id in BIG:
+        k = f"{x.id}>{v.id}:{a.id}"
+        w.story["count"][f"firme:{k}"] = min(4.0, 1.0 - firmness(w, x.id, v.id, a) / 1.6)
+        w.story["count"][f"firme.t:{k}"] = w.time
     why = min((z for z in reply["terms"]), key=lambda z: z[1])[0]
     log(w, "recusa", [v.id, x.id], why, act=a.id, p=reply["p"], place=v.place or v.home, far=v.place != x.place)
     count(w, f"recusa_{a.id}")
@@ -500,12 +532,12 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     for me, o in ((v, x), (x, v)):
         bonds.meet(w, me.id, o.id, q[me.id], done, warm)
     if warm < 0.05:
-        bonds.surprise(w, x.id, v.id, s.get("signal", 0.5))
+        bonds.surprise(w, x.id, v.id, s.get("signal", 0.5), 1.0 if a.major or s.get("reach", 0) >= T.DATE else 0.3)
     both = q[v.id] > 0 and q[x.id] > 0
     if before is not None and over(before):
         before["thaw"] = min(1.0, before["thaw"] + (w.p.thaw_rate * (1 - before["thaw"]) if both else -0.05)) if before["thaw"] or both else 0.0
     if a.adult and both:
-        reach(w, v, x, s.get("reach", 0), f"{v.name} {a.past.format(alvo=x.name)}", warm)
+        reach(w, v, x, min(s.get("reach", 0), T.FLIRT) if a.id == "convidar_jantar" else s.get("reach", 0), f"{v.name} {a.past.format(alvo=x.name)}", warm)
     if a.adult and warm >= 0.3 and "remoto" not in act.info:
         expose(w, v, x, others, warm, e, act.place)
     if a.id in EFFECT:
@@ -550,7 +582,9 @@ def reach(w, v, x, rung: int, cause: str, warm: float) -> None:
     t = tie(w, v.id, x.id)
     now = t["rung"] if t else 0
     if t is not None and over(t) and rung >= T.DATE:
-        reopen(w, v, x, cause, rung)
+        t["thaw"] = min(1.0, t["thaw"] + 0.15 * (1 - t["thaw"]))
+        if t["thaw"] >= 0.55:      # one evening is an evening; several may be a beginning
+            reopen(w, v, x, cause, rung)
         return
     if rung <= now or rung >= T.OPEN:
         return

@@ -116,6 +116,23 @@ def test_a_refusal_closes_the_door_and_each_one_for_longer(town):
     assert x.id not in clocks.prospects(town, v)
 
 
+def test_insisting_on_a_big_question_makes_the_answer_firmer(town):
+    """Asking again is not another draw of the same lot: with every no, the next yes is less likely."""
+    v, x, a = town.vits["vit.luca"], town.vits["vit.nina"], town.content.actions["tentar_reconciliacao"]
+    chance = []
+    for _ in range(4):
+        r = encounters.respond(town, x, v, a)
+        chance.append(sum(z for _, z in r["terms"]))
+        moves.declined(town, v, x, a, town.content.story.moves[a.id], {"yes": False, "p": 0.1, "terms": [("o motivo do fim", -3.0)]})
+    assert all(p > q + 1 for p, q in zip(chance, chance[1:3])) and chance[3] < chance[2]
+
+
+def test_one_accepted_dinner_does_not_restore_a_couple(town):
+    t = state.tie(town, "vit.luca", "vit.nina")
+    moves.reach(town, town.vits["vit.luca"], town.vits["vit.nina"], T.DATE, "um jantar", 1.0)
+    assert t["kind"] == T.PAST and 0 < t["thaw"] < 0.5
+
+
 def test_money_does_not_buy_an_answer(town):
     """The gift changes the wallet and maybe the opinion, but no term of the answer reads the amount."""
     v, x, a = town.vits["vit.gael"], town.vits["vit.nina"], town.content.actions["convidar_jantar"]
