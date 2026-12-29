@@ -27,7 +27,7 @@ FOLDERS = ("canon", "approved", "scenarios", "relationships", "memories", "secre
 KINDS = {"ramo": "Ramo experimental", "contrafactual": "Contrafactual", "controle": "Condição de controle"}
 FACT_FIELDS = ("canon_status", "authorial_source", "involved_characters", "actual_truth", "publicly_known", "known_by", "suspected_by", "believed_by",
                "evidence", "discovery_conditions", "historical_timestamp", "possible_consequences")
-PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "orientation", "drop_memory", "drop_tie", "drop_debt", "drop_clue", "rhythm", "drop_rhythm", "awakening", "drop_awakening")
+PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "orientation", "drop_memory", "drop_tie", "drop_debt", "drop_clue", "rhythm", "drop_rhythm", "awakening", "drop_awakening", "phase")
 
 
 class Story:
@@ -268,6 +268,9 @@ def _apply(c: Content, s: Story, group: str, x, pool: dict | None = None) -> Non
     elif group == "rhythm":
         old = s.rhythms.get(x["who"], {})
         s.rhythms[x["who"]] = {**old, **x, "to": {k: {**old.get("to", {}).get(k, {}), **x.get("to", {}).get(k, {})} for k in {**old.get("to", {}), **x.get("to", {})}}}
+    elif group == "phase":
+        old = s.phases.get(x["id"], {})
+        s.phases[x["id"]] = {**old, **{k: {**old[k], **z} if isinstance(z, dict) and isinstance(old.get(k), dict) else z for k, z in x.items()}}
     elif group == "drop_rhythm":
         s.rhythms.pop(x["who"], None)
     elif group == "awakening":
