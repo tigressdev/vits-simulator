@@ -5,6 +5,7 @@ from functools import lru_cache
 import pytest
 
 from vits import vocab as V
+from vits.experiments import mirror
 from vits.simulation import control, engine, snapshot
 from vits.simulation.scenario import build
 from vits.society import encounters, relations
@@ -253,21 +254,10 @@ def test_a_month_leaves_no_broken_rule():
 
 
 # -- identity is not character -----------------------------------------------------------------------------------------------------
-def mirrored(w):
-    """The same city with every gender and every orientation exchanged: who may love whom stays as it was."""
-    swap = {"f": "m", "m": "f"}
-    w.content = copy.copy(w.content)
-    w.content.story = copy.copy(w.content.story)
-    w.content.story.drawn = {k: {**v, "to": tuple(swap[g] for g in v["to"])} for k, v in w.content.story.drawn.items()}
-    for v in w.vits.values():
-        v.card = {**v.card, "gender": swap[v.card["gender"]]}
-    return w
-
-
 def test_gender_and_orientation_are_only_about_attraction():
     """In the mirrored city everybody lives exactly the same ten days. Any difference would be a prejudice of the engine."""
     a, b = (build(3, "deep", "v03:IR-D", trace=0) for _ in range(2))
-    mirrored(b)
+    mirror.mirrored(b)
     for w in (a, b):
         engine.run_days(w, 10)
     log = [[(e["t"], e["kind"], e["who"], e.get("act"), e.get("q")) for e in w.story["log"]] for w in (a, b)]
