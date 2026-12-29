@@ -314,6 +314,49 @@ memory = [
   { id = "irf.luca", who = "vit.iris", text = "Contei a Luca que tenho dias ruins. Ele não perguntou por quê. Trouxe o violão e tocou mal de propósito até eu reclamar.", days = 14, pos = 0.88, neg = 0.06, importance = 0.76, about = ["vit.luca"], tags = ["apoio", "familia", "riso"], cat = "apoio", object = "o violão", basis = "Ramo IR-F", invented = true },
 ]
 
+[[branch]]
+id = "IR-H"
+line = "D"
+title = "Quando a lembrança acorda a pressa"
+kind = "ramo"
+question = "E se, só para esta pessoa, lembrar aumentasse a vontade de novidade e de ser olhada?"
+changes = "Hipótese da autora para Íris, sem valor de regra: com as lembranças pesando, ela passa mais vezes pela vontade de novidade e pela vontade de ser vista, e um arrependimento não a afasta delas. Fora deste ramo, as lembranças não têm esse efeito."
+drivers = "Lembranças, arrependimento, vontade de escolher o próprio ritmo."
+clash = "Nenhuma com o cânone. O risco é de leitura: o ramo não diz que uma violência causa desejo."
+chance = "baixo"
+sameness = "médio"
+excludes = ["IR-F"]
+rhythm = [ { who = "vit.iris", to = { busca = { shadow = 0.8, regret = 0.6 }, vitrine = { shadow = 0.8, regret = 0.3 } } } ]
+[[branch]]
+id = "CF-IR0"
+line = "D"
+title = "Íris antes da correção"
+kind = "controle"
+question = "O que mudou, em números, quando a autora corrigiu a personagem?"
+changes = "A ficha volta aos valores anteriores, sem estados, sem a lembrança da noite e sem atração que cresce. Serve para comparar e para repetir os experimentos feitos antes."
+excludes = ["IR-H", "CT-IR1", "CT-IR2"]
+person = [ { who = "vit.iris", drives = { autonomy = 0.46, recognition = 0.26, romance = 0.32, adventure = 0.12, affection = 0.44, security = 0.92 }, traits = { assertiveness = 0.54, risk_tolerance = 0.10, impulsivity = 0.10 }, why = "Ficha de Íris antes da atualização autoral.", basis = "Valores da versão 0.1 e da diretriz V0.3" } ]
+drop_rhythm = [ { who = "vit.iris" } ]
+drop_awakening = [ { who = "vit.iris", to = "vit.raul" } ]
+drop_memory = [ { id = "iris.jantar" } ]
+[[branch]]
+id = "CT-IR1"
+line = "D"
+title = "A mesma Íris, sem estados"
+kind = "controle"
+question = "A ficha nova sozinha basta, ou são os dias que fazem a diferença?"
+changes = "Fica a ficha corrigida. Some a passagem de um estado a outro."
+excludes = ["IR-H", "CT-IR2"]
+drop_rhythm = [ { who = "vit.iris" } ]
+[[branch]]
+id = "CT-IR2"
+line = "D"
+title = "A mesma Íris, sem aquelas lembranças"
+kind = "controle"
+question = "Quanto do que ela faz depende do que ela lembra?"
+changes = "Some o peso do atendimento, da noite e do hábito da cadeira perto da porta. Ficha, orientação e estados continuam iguais."
+drop_memory = [ { id = "iris.atendimento" }, { id = "iris.jantar" }, { id = "iris.depois" } ]
+
 # ================================================================ F. A OITAVA PONTA
 [[branch]]
 id = "NG-A"

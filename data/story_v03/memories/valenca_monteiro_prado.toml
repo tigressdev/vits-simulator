@@ -335,8 +335,23 @@ neg = 0.60
 importance = 0.74
 about = []
 tags = ["medo", "silencio"]
-basis = "Diretriz V0.3, seção 07: medo de perder o controle. O episódio em si fica em aberto."
+basis = "Diretriz V0.3, seção 07: medo de perder o controle"
 invented = true
+[[memory]]
+id = "iris.jantar"
+who = "vit.iris"
+text = "Lembro do convite. Lembro de ter bebido para a ansiedade baixar. Lembro de acordar. No meio há pedaços, e eu não os colo para ninguém."
+years = 2.45
+pos = 0.0
+neg = 0.92
+importance = 0.94
+confidence = 0.45
+about = []
+tags = ["limiar"]
+fragment = true
+reserved = true
+basis = "Atualização autoral de Íris, seção 02"
+invented = false
 [[memory]]
 id = "iris.sino"
 who = "vit.iris"

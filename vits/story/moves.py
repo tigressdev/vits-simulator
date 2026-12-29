@@ -15,7 +15,7 @@ from ..psychology import emotions
 from ..society import relations, schedule
 from ..simulation.clock import DAY
 from ..simulation.scheduler import P_IMPULSE
-from . import bonds, clocks, couples, echo, secrets, terms as T
+from . import bonds, clocks, couples, echo, phases, secrets, terms as T
 from .state import climate, climb, count, ensure, feel, log, mate, other, over, shift, tie, ties_of, years
 
 PRIVATE = frozenset(("beijar", "noite_juntos"))
@@ -265,7 +265,7 @@ def guess(w, v, x, a) -> float:
     """How likely v believes a yes to be. A belief, not the true probability."""
     r = v.rel_to(x.id)
     n = w.story["count"].get(f"nao:{v.id}>{x.id}", 0)
-    z = 0.45 + 0.35 * feel(w, v.id, x.id, T.HOPE) + 0.20 * r[V.AFFECTION] + 0.15 * r[V.FAMILIARITY] - 0.30 * r[V.RESENTMENT] - 0.06 * min(5, n) + 0.10 * (v.traits[8] - 0.5)
+    z = 0.45 + 0.35 * feel(w, v.id, x.id, T.HOPE) + 0.20 * r[V.AFFECTION] + 0.15 * r[V.FAMILIARITY] - 0.30 * r[V.RESENTMENT] - 0.06 * min(5, n) + 0.10 * (phases.mind(w, v)[0][8] - 0.5)
     return max(0.12, min(1.0, z))
 
 
@@ -308,6 +308,9 @@ def build(w, v, x, a, s: dict, m, t: dict | None, urges: set[str], place: str, i
         why, z = haste(w, v, x, a.id, s)
         if z:
             extra.append(("fear", why, z))
+    z = phases.lean(w, v, a) + 0.7 * phases.warmth(w, v, x, a)
+    if z:
+        extra.append(("emotion", f"Como está nestes dias: {phases.label(w, v.id).lower()}", z))
     z = firmness(w, x.id, v.id, a)
     if z:
         extra.append(("fear", f"{name} já respondeu a essa pergunta", 0.8 * z))
@@ -349,9 +352,10 @@ def firmness(w, who: str, to: str, a) -> float:
     return -1.6 * n * math.exp(-(w.time - w.story["count"][f"firme.t:{who}>{to}:{a.id}"]) / DAY / 60) if n else 0.0
 
 
-def caution(v) -> float:
+def caution(w, v) -> float:
     """How slowly somebody lets things happen, 0..1."""
-    return min(1.0, max(0.0, 0.55 * (1 - v.traits[6]) + 0.30 * (1 - v.traits[7]) + 0.25 * v.traits[4] - 0.05))
+    tr = phases.mind(w, v)[0]
+    return min(1.0, max(0.0, 0.55 * (1 - tr[6]) + 0.30 * (1 - tr[7]) + 0.25 * tr[4] - 0.05))
 
 
 def haste(w, v, x, aid: str, s: dict) -> tuple[str, float]:
@@ -371,7 +375,7 @@ def haste(w, v, x, aid: str, s: dict) -> tuple[str, float]:
         return "", 0.0
     days = (w.time - t["stepped"]) / DAY
     jump = 1.0 + 0.35 * max(0, goal - t["rung"] - 1)
-    return "Ainda é cedo", -w.p.pace_weight * jump * math.exp(-days / (4.0 + 17.0 * caution(v)))
+    return "Ainda é cedo", -w.p.pace_weight * jump * math.exp(-days / (4.0 + 17.0 * caution(w, v)))
 
 
 NAMING = frozenset(("combinar_exclusividade", "assumir_em_publico"))
@@ -408,7 +412,8 @@ def fidelity(w, v, to: str, breach: float) -> float:
     if t is not None and t["climate"] == T.ENDED:
         return 0.0
     r = v.rel_to(m)
-    excuse = (1 - v.traits[5]) * (0.4 + 0.6 * v.drives[2]) + 0.25 * v.traits[6]
+    tr, dr = phases.mind(w, v)
+    excuse = (1 - tr[5]) * (0.4 + 0.6 * dr[2]) + 0.25 * tr[6]
     k = 0.55 + 1.2 * v.traits[5] + 1.5 * feel(w, v.id, m, T.COMMITMENT) + 0.5 * max(0.0, r[V.AFFECTION]) - 1.0 * r[V.RESENTMENT] - 1.1 * clocks.retaliation(w, v, m) - 0.8 * excuse
     return -w.p.fidelity_weight * breach * max(0.15, k) * (0.5 if t is not None and t["climate"] == T.APART else 1.0)
 
@@ -453,6 +458,9 @@ def answer(w, x, v, a, s: dict) -> list[tuple[str, float]]:
             out.append(("o motivo do fim" if over(t) else "quanto de si quer entregar", -3.8 * why))
         if a.id in NAMING:
             out.append(("o que vão dizer em casa", said_at_home(w, x, v)))
+    z = phases.warmth(w, x, v, a)
+    if z:
+        out.append((f"como está nestes dias: {phases.label(w, x.id).lower()}", z))
     z = firmness(w, x.id, v.id, a)
     if z:
         out.append(("já respondi a essa pergunta", z))
@@ -479,9 +487,10 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
         return
     if a.adult:
         n = w.story["count"][f"nao:{key}"] = w.story["count"].get(f"nao:{key}", 0) + 1
+        phases.refused(w, v, x, a, n)
         clear = 1.0 - reply["p"]
         days = min(45.0, (0.8 + 1.1 * (n - 1)) * (0.6 + 2.2 * clear))
-        w.story["wait"][key] = w.time + round(days * DAY)
+        w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(days * DAY))  # never shortens a limit already set
     if a.id in BIG:
         k = f"{x.id}>{v.id}:{a.id}"
         w.story["count"][f"firme:{k}"] = min(4.0, 1.0 - firmness(w, x.id, v.id, a) / 1.6)
@@ -507,6 +516,7 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     warm = (s or {}).get("heat", 0.0)
     known = tie(w, v.id, x.id) is not None or f"{v.id}>{x.id}" in w.story["bond"] or f"{x.id}>{v.id}" in w.story["bond"]
     if s is None:
+        phases.befriended(w, v, x, a, q, done)
         if known:
             for me, o in ((v, x), (x, v)):
                 bonds.meet(w, me.id, o.id, q[me.id], done, 0.0)
@@ -542,6 +552,9 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
         expose(w, v, x, others, warm, e, act.place)
     if a.id in EFFECT:
         EFFECT[a.id](w, v, x, act, q, both, others, e)
+    burden = s.get("breach", 0.0) * (0.15 + 0.55 * v.traits[5]) if a.adult and s.get("breach", 0) >= 0.4 and relations.breaches(w, v, x.id) else 0.0
+    phases.lived(w, v, x, a, s, q, done, burden)
+    phases.awaken(w, v, x, a, s, q, done)
     remember_contact(w, v, x, a, s, q, e, act)
     couples.after_contact(w, v.id, x.id, a.id, q[x.id], act.id)
     return e
@@ -855,6 +868,8 @@ def boundary(w, who: str, toward: str, days: float, cause: str) -> None:
     key = f"{who}>{toward}"
     w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(days * DAY))
     log(w, "limite", [toward, who], cause, days=round(days, 1))
+    from . import dates
+    dates.call_off(w, toward, who)
 
 
 def _finish(w, v, x, act, q, both, others, e):
@@ -1032,8 +1047,9 @@ WORD_STEP = 35
 
 def leave_word(w, v, x, a) -> None:
     """The other person is busy or asleep. A message is not a visit: it stays there until they look."""
-    until = w.time + WORD_WAITS
-    w.story["wait"][f"{v.id}>{x.id}"] = until
+    until, key = w.time + WORD_WAITS, f"{v.id}>{x.id}"
+    if w.story["wait"].get(key, 0) < until:
+        w.story["wait"][key] = until
     count(w, "recados")
     w.agenda.at(w.time + WORD_STEP, "story_word", {"v": v.id, "x": x.id, "a": a.id, "until": until}, P_IMPULSE, w.rng.tiebreak(w.time, x.id))
     w.agenda.at(w.time + 3, "free", {"v": v.id}, 4, w.rng.tiebreak(w.time + 3, v.id))
@@ -1046,6 +1062,8 @@ def word_read(w, data: dict) -> None:
     key, s = f"{v.id}>{x.id}", w.content.story.moves[data["a"]]
     if {v.id, x.id} & set(w.story["away"]) or a.adult and not clocks.may(w, v, x):
         return
+    if a.adult and w.story["wait"].get(key, 0) > data["until"]:
+        return  # a limit was set after the message was sent
     if w.time >= data["until"]:
         declined(w, v, x, a, s, None)
         return

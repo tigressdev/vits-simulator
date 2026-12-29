@@ -32,7 +32,7 @@ priority = 1
 section = "06"
 motif = "o guarda-chuva da mãe de Raul"
 premise = "Ele procura uma vingança e encontra uma pessoa."
-approved = "Raul pode se aproximar de Íris, no começo como revide. A atração por ela é maior no início; o apego, a história e o compromisso continuam com Yara."
+approved = "Raul pode se aproximar de Íris, no começo como revide. A atração dele é maior no início, e a dela é pequena e pode crescer; o apego, a história e o compromisso continuam com Yara."
 open = "Como termina, para os três."
 [[storyline]]
 id = "D"
@@ -43,8 +43,8 @@ priority = 1
 section = "07"
 motif = "a página arrancada do livro de plantão"
 premise = "A pessoa mais calma da cidade conta as portas de cada sala."
-approved = "O pai que Íris julgava morto está vivo e ela o reconheceu num atendimento. Há um episódio grave, ainda sem resolução, ligado a esse encontro. A vida pública e a privada não combinam."
-open = "O que aconteceu no plantão. Se haverá investigação, conversa com a mãe ou distância definitiva. Quem mais tem direito de saber."
+approved = "O pai que Íris julgava morto está vivo e ela o reconheceu num atendimento. Ele a convidou para jantar e, naquela noite, a violentou; ela guarda lembranças em pedaços e não contou a ninguém. A competência dela é a mesma de sempre. A vida privada passa por estados: comando, inquietação, desejo de novidade, vontade de ser vista, recolhimento, proximidade, limite, amparo."
+open = "Se um dia ela conta, a quem e quanto. Se haverá investigação, conversa com a mãe ou distância definitiva. Quem mais tem direito de saber."
 [[storyline]]
 id = "E"
 title = "Duas da manhã"

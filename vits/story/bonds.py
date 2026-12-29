@@ -20,7 +20,7 @@ import math
 
 from .. import vocab as V
 from ..simulation.clock import DAY
-from . import terms as T
+from . import phases, terms as T
 from .state import PEAK, ensure, feel, mate, other, row, shared_years, tie, ties_of, years
 
 AFF, TRU, ATT, ADM, RES, RST, FAM = range(7)
@@ -72,7 +72,7 @@ def daily(w) -> None:
         elif gap > 2 and x[T.NOVELTY] < roof:
             x[T.NOVELTY] += p.novelty_return * (roof - x[T.NOVELTY])
         # desire: builds up while something pulls, leaks away by itself
-        pull = r[ATT] * (0.40 + 0.60 * x[T.NOVELTY]) * (0.55 + 0.45 * va.drives[7]) * max(0.0, 1 - 0.7 * r[RST])
+        pull = r[ATT] * (0.40 + 0.60 * x[T.NOVELTY]) * (0.55 + 0.45 * phases.mind(w, va)[1][7]) * max(0.0, 1 - 0.7 * r[RST])
         x[T.DESIRE] = x[T.DESIRE] * keep_desire + p.desire_rate * pull * (1 - x[T.DESIRE])
         base = grounds(w, a, b, t)
         x[T.HOPE] = base + (x[T.HOPE] - base) * keep_hope
@@ -274,7 +274,7 @@ def meet(w, a: str, b: str, q: float, done: float, romantic: float) -> None:
     """What one encounter leaves in a. ``romantic``: 0 for friendly contact, 1 for a date."""
     x, p = ensure(w, a, b), w.p
     from .hooks import fresh
-    step = p.tie_step * done * fresh(w, a, b)
+    step = p.tie_step * done * fresh(w, a, b) * phases.closeness(w, a)
     if q > 0:
         x[T.ATTACHMENT] += step * (0.25 + 0.75 * romantic) * q * (1 - x[T.ATTACHMENT])
         x[T.DISCLOSURE] += step * 0.6 * q * (1 - x[T.DISCLOSURE])

@@ -8,7 +8,7 @@ from collections import Counter
 
 from ..psychology import emotions
 from ..simulation.clock import DAY, START, day_of
-from . import bonds, terms as T
+from . import bonds, phases, terms as T
 from .state import tie
 
 FOCUS = (("vit.raul", "vit.yara"), ("vit.iris", "vit.raul"), ("vit.ivo", "vit.yara"), ("vit.ada", "vit.iris"), ("vit.noa", "vit.tomas"), ("vit.eva", "vit.tomas"), ("vit.gael", "vit.noa"),
@@ -85,4 +85,5 @@ def account(w) -> dict:
     count = {k: n for k, n in S["count"].items() if not k.startswith(("vez:", "nao:", "sossego:", "so:", "firme"))}
     courts = [[day(e["t"]), *e["who"]] for e in S["log"] if e["kind"] == "impulso" and e["clock"] == T.COURT]
     return {"deeds": [[*k, n] for k, n in sorted(deeds.items())], "solo": [[*k, n] for k, n in sorted(solo.items())], "known": known, "turns": turns, "courts": courts, "count": count, "log": len(S["log"]), "path": len(S["path"]),
+            "phases": {v: {"spent": phases.spent(w, v), "pattern": phases.pattern(w, v), "walk": [[day(e["t"]), e["frm"], e["to"], e["cause"]] for e in S["log"] if e["kind"] == "fase" and e["who"][0] == v]} for v in S.get("phase", ())},
             "ties": {k: {"kind": t["kind"], "history": [[day(h[0]), *h[1:]] for h in t["history"]]} for k, t in sorted(S["tie"].items())}}

@@ -239,6 +239,8 @@ def _key(e: dict) -> str:
         return f"encontro.{e['what']}"
     if kind == "passo":
         return f"passo.{e['rung']}"
+    if kind == "fase":
+        return f"fase.{e['to']}"
     if kind == "carta":
         return "carta.enviada" if e["sent"] else "carta.recebida"
     if kind == "soube":

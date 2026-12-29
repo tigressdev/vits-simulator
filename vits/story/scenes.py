@@ -8,7 +8,7 @@ from __future__ import annotations
 from ..content import cents
 from ..narrative import rules
 from ..simulation.clock import DAY, at, day_of
-from . import bonds, couples, echo, secrets, terms as T
+from . import bonds, couples, echo, phases, secrets, terms as T
 from .state import climate, climb, feel, log, mate, shift, tie
 
 
@@ -40,6 +40,7 @@ rules.PREDICATES.update({
     "tie": _tie,
     "feels": _feels,
     "single": lambda w, x: not mate(w, x),
+    "phase": lambda w, x: phases.name(w, x["who"]) in x["in"],
     "in_town": lambda w, x: w.story is not None and x not in w.story["away"],
     "story_public": lambda w, x: secrets.is_public(w, x),
 })
@@ -113,9 +114,10 @@ def _date(w, s, x):
 
 
 def _boundary(w, s, x):
+    """In a scene, ``who`` sets the limit and ``toward`` is the one who has to keep it."""
     from .moves import boundary
     if _both(s, x, "who", "toward"):
-        boundary(w, x["who"], x["toward"], x["days"], x["cause"])
+        boundary(w, x["toward"], x["who"], x["days"], x["cause"])
 
 
 def _publish(w, s, x):

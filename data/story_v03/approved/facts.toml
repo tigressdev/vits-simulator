@@ -137,19 +137,20 @@ secrecy = 1.0
 fact_id = "plantao.iris"
 line = "D"
 title = "O que ficou daquela noite"
-canon_status = "unresolved"
-authorial_source = "Diretriz V0.3, seção 07: o episódio existe e é grave; o conteúdo não foi definido"
+canon_status = "approved"
+authorial_source = "Atualização autoral de Íris, seção 02"
 involved_characters = ["vit.iris"]
-actual_truth = "Existe um episódio grave, ligado à história do pai, que Íris não resolveu. O conteúdo não está escrito em nenhum lugar deste projeto e aguarda decisão da autora."
+actual_truth = "Depois do atendimento, o pai biológico convidou Íris para jantar. Ela bebeu para tentar controlar a ansiedade. Naquela noite ele a violentou. Ela era adulta, não consentiu e não tinha como consentir. Acordou com lembranças em pedaços."
 publicly_known = false
 known_by = [{ vit = "vit.iris", how = "viveu" }]
 suspected_by = []
 believed_by = []
-evidence = "Deixada em aberto de propósito."
-discovery_conditions = "Só a autora pode definir. O motor simula apenas as consequências: vigilância, vergonha, limite, apoio."
-historical_timestamp = "ligado ao plantão de dois anos e meio atrás"
-possible_consequences = "Nenhuma consequência é automática. Cada ramo IR testa um caminho possível."
+evidence = "Nenhuma fora da memória dela. Ninguém confirmou nem investigou."
+discovery_conditions = "Só Íris pode contar, a quem quiser, se quiser. Pode nunca contar. O motor não passa este fato adiante, não o comenta e não deixa rastro dele."
+historical_timestamp = "pouco depois do plantão de dois anos e meio atrás"
+possible_consequences = "Nenhuma é automática. Pesa como lembrança, e pode pesar menos com apoio. Não explica a orientação, o desejo nem os amores dela."
 silent = true
+reserved = true
 secrecy = 1.0
 
 # ---------------------------------------------------------------- E. Duas da manhã

@@ -27,7 +27,7 @@ from ..simulation.clock import DAY
 from ..simulation.hazard import HazardClock
 from ..simulation.scheduler import P_IMPULSE
 from ..society import relations
-from . import bonds, echo, secrets, terms as T
+from . import bonds, echo, phases, secrets, terms as T
 from .state import count, feel, log, mate, other, tie, ties_of
 
 SHAPE = {T.CARE: 1.2, T.CHECK: 1.0, T.CONFESS: 0.8, T.DECIDE: 2.2}
@@ -116,7 +116,8 @@ def ambiguous(w, v) -> list[str]:
 def covariates(w, v) -> dict[str, dict[str, float]]:
     """Named terms of every log-multiplier. A mechanism that does not apply now is left out."""
     e, base = emotions.at(v, w.time), v._cache.baseline
-    tr, dr, me = v.traits, v.drives, facets(v.traits)
+    tr, dr = phases.mind(w, v)
+    me = facets(tr)
     m = mate(w, v.id)
     out: dict[str, dict[str, float]] = {}
     pool = prospects(w, v)
@@ -125,7 +126,7 @@ def covariates(w, v) -> dict[str, dict[str, float]]:
         out[T.COURT] = {
             "busca de novidade": 1.9 * (me["novelty_seeking"] - 0.5), "vontade de ser admirado": 1.0 * (dr[2] - 0.45) + 0.8 * (dr[7] - 0.4), "tédio": 1.5 * (e[7] - base[7]),
             "atração disponível": 2.2 * (pull - 0.35), "recusa recente": -1.9 * max(0.0, e[8] - base[8]), "orgulho ferido": 1.3 * max(0.0, base[4] - e[4]),
-            "autocontrole": -1.2 * (v._cache.control - 0.5), "medo do que vão dizer": -0.6 * (secrets.voice(w, v.id)["fear"] - 0.35), "consequências que já sofreu": -0.8 * echo.recall(w, v, "", "segredo").neg,
+            "autocontrole": -1.2 * ((v._cache.control if tr is v.traits else me["self_control"]) - 0.5), "medo do que vão dizer": -0.6 * (secrets.voice(w, v.id)["fear"] - 0.35), "consequências que já sofreu": -0.8 * echo.recall(w, v, "", "segredo").neg,
             "sossego": -1.6 * quiet(w, v.id)}
         if m:
             out[T.COURT] |= {"compromisso": -1.1 * feel(w, v.id, m, T.COMMITMENT), "apego a quem já está": -0.4 * feel(w, v.id, m, T.ATTACHMENT), "insatisfação em casa": 1.7 * (0.5 - bonds.satisfaction(w, v.id, m)),
@@ -206,6 +207,7 @@ def start(w) -> None:
 def refresh(w) -> None:
     """Adopt the present state of mind of every adult and schedule what will ring before the next look."""
     S = w.story
+    phases.step(w)
     for vid in sorted(w.vits):
         v = w.vits[vid]
         if not v.adult or vid in S["away"]:

@@ -110,13 +110,14 @@ def appraise(w, x, giver: str, theme: str) -> tuple[float, float, dict]:
     Starts from the personal reading of the theme, moves with trust and scars, and then with
     what x has actually lived about this theme with this person and with anyone.
     """
+    from .phases import mind
     k = sense(w, x.id, theme, giver)
     trust = 0.5 * (x.rel_to(giver)[1] + 1.0)
     echo = recall(w, x, giver, theme)
     pos = k["pos"] * (0.55 + 0.65 * trust) + 0.25 * echo.pos
     neg = k["neg"] * (1.30 - 0.80 * trust) + 0.30 * feel(w, x.id, giver, T.SCAR) + 0.25 * echo.neg
     if theme == "dinheiro":  # whoever values autonomy hears a price in every banknote
-        neg += w.p.gift_suspicion * 0.16 * max(0.0, x.drives[4] - 0.35)
+        neg += w.p.gift_suspicion * 0.16 * max(0.0, mind(w, x)[1][4] - 0.35)
     return min(1.0, pos), min(1.0, neg), k
 
 

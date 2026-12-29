@@ -30,7 +30,7 @@ LINES = {
     "L": ((("vit.otavio", "vit.vera"),), ("v03:L1", "v03:L3")),
     "M": ((("vit.cecilia", "vit.otavio"), ("vit.otavio", "vit.vera")), ("v03:O-C", "v03:O-D")),
 }
-WEIGHT = {"vinculo": 9, "publico": 8, "achou": 7, "limite": 6.5, "acusacao_falsa": 7, "soube": 5.5, "passo": 6, "clima": 5.5, "carta": 6, "bolo": 5, "chegada": 5, "partida": 5, "preservado": 8, "boato": 4, "sozinho": 5,
+WEIGHT = {"vinculo": 9, "publico": 8, "achou": 7, "limite": 6.5, "acusacao_falsa": 7, "soube": 5.5, "passo": 6, "clima": 5.5, "carta": 6, "bolo": 5, "chegada": 5, "partida": 5, "preservado": 8, "boato": 4, "sozinho": 5, "fase": 4.2,
           "promessa": 5, "encontro": 3, "atrito": 2.2, "quase": 1.8, "espera": 2, "recusa": 1.6, "lembranca": 1.2, "contato": 1.0}
 ACTS = {"tentar_reconciliacao": 6, "terminar": 8, "separar_se": 9, "encerrar_uniao": 9, "beijar": 4, "declarar_se": 6, "interrogar": 6, "contar_a_verdade": 8, "perdoar": 6, "falar_do_que_somos": 5, "combinar_exclusividade": 7,
         "assumir_em_publico": 7, "dar_dinheiro": 5, "conversa_franca": 2.5, "pedir_espaco": 6, "convidar_cafe": 2.4, "confidenciar": 4.5, "contar_boato": 2.0, "oferecer_presente": 1.8, "perguntar_passado": 1.8}

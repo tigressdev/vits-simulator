@@ -57,6 +57,20 @@ def book(w, v, x, kind: str, place: str, start: int, end: int, label: str = "") 
     return did
 
 
+def call_off(w, a: str, b: str) -> None:
+    """A limit undoes what was arranged before it. Going back on it takes a new invitation."""
+    for g in w.gatherings.values():
+        d = w.story["date"].get(g["ref"]) if g["kind"] == "encontro" else None
+        if d is None or {d["v"], d["x"]} != {a, b} or g["state"] != "marcado":
+            continue
+        g["state"] = "cancelado"
+        del w.story["date"][g["ref"]]
+        for vid in (a, b):
+            v = w.vits[vid]
+            v.appointments = [p for p in v.appointments if p["ref"] != g["id"]]
+        log(w, "desmarcou", [a, b], "o limite", what=d["kind"], place=d["place"])
+
+
 def pull(w, me, o) -> float:
     """How much going matters on the day of the promise, in utils."""
     r = me.rel_to(o.id)

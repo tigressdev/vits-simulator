@@ -637,6 +637,9 @@ on = "bolo"
 to = "vit.teo"
 text = ["Téo esperou no banco. Anunciou para si mesmo um atraso de cinquenta minutos, sem previsão."]
 [[line]]
+on = "desmarcou"
+text = ["{a} desmarcou com {b}. O limite chegou antes do dia marcado.", "O que {a} e {b} tinham combinado deixou de estar combinado. A mesa voltou a ser só uma mesa."]
+[[line]]
 on = "desistiram"
 text = ["Às vezes {p:dois/duas} covardes combinam. {a} e {b} não foram, {p:cada um convencido/cada uma convencida} de que tinha deixado {p:o outro/a outra} esperando.", "A mesa ficou reservada para {a} e {b}. Sentaram-se nela dois guarda-chuvas de outra pessoa."]
 [[line]]
