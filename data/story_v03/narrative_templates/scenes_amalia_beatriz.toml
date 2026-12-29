@@ -1,0 +1,521 @@
+# Cenas das histórias J (Amália e Téo) e K (Beatriz).
+# O que houve na noite em que a Coroa caiu continua em aberto. Só o ramo AT-D responde pela chave, e só dentro dele.
+
+# ================================================================ J
+[[scene]]
+id = "bilhete_de_volta"
+line = "J"
+title = "A metade que falta usar"
+proposes = "A frase 'ida e volta', dita entre os dois no inverno do conservatório."
+place = "lugar.estacao"
+hour = 17.0
+minutes = 60
+days = [6, 120]
+when = [ { tie = { a = "vit.amalia", b = "vit.teo", max_rung = 6 } }, { in_town = "vit.teo" } ]
+required = ["vit.teo", "vit.amalia"]
+opening = "Amália veio à estação perguntar o horário de um trem que não circula há anos. Téo respondeu o horário certo."
+absence = "O trem que não circula atrasou. {ausente} também."
+[[scene.stage]]
+id = "plataforma"
+actor = "vit.teo"
+prompt = "No bolso há um bilhete de ida e volta. A ida ele usou sozinho, há cinquenta e tantos anos."
+[[scene.stage.choice]]
+id = "mostrar"
+label = "Mostrar o bilhete"
+cost = "Fica provado que guardou."
+base = -0.2
+drives = { affection = 0.6, romance = 0.4 }
+traits = { honesty = 0.4 }
+ties = { "vit.amalia" = { attachment = 0.6, hope = 0.6 } }
+fears = ["rejeicao", "pena"]
+image = { courage = 0.4 }
+next = "amalia_bilhete"
+outcome = "Téo abriu a carteira e pôs o bilhete na palma da mão dela. O papel estava mole de tanto bolso. Ainda se lia: volta."
+effects = [
+  { sign = { who = "vit.amalia", about = "vit.teo", signal = 0.5 } },
+  { feels = { from = "vit.amalia", to = "vit.teo", hope = 0.08 } },
+]
+[[scene.stage.choice]]
+id = "varrer"
+label = "Perguntar se ela quer sentar, e varrer o banco"
+cost = "O banco estava limpo."
+drives = { comfort = 0.3, tradition = 0.3, affection = 0.3 }
+traits = { assertiveness = -0.4, agreeableness = 0.3 }
+next = "amalia_bilhete"
+outcome = "Téo varreu um banco limpo com muito cuidado. Amália esperou a vassoura terminar e sentou exatamente onde ele tinha varrido mais."
+effects = [
+  { rel = { from = "vit.amalia", to = "vit.teo", affection = 0.05 } },
+  { emotion = { who = "vit.teo", satisfaction = 0.08 } },
+]
+[[scene.stage]]
+id = "amalia_bilhete"
+actor = "vit.amalia"
+prompt = "Uma senhora da posição dela vai à estação para viajar. Ela não trouxe mala."
+[[scene.stage.choice]]
+id = "ainda_vale"
+label = "Perguntar se a volta ainda vale"
+cost = "Aos setenta e seis a gente pergunta uma vez."
+base = -0.2
+drives = { romance = 0.5, affection = 0.5, tradition = -0.3 }
+traits = { openness = 0.4, assertiveness = 0.3 }
+ties = { "vit.teo" = { attachment = 0.6, hope = 0.7 } }
+fears = ["exposicao", "pena"]
+image = { courage = 0.5 }
+outcome = "'E a volta, ainda vale?', perguntou Amália. Téo consultou o relógio da estação, o de bolso e o céu. 'A segunda metade continua valendo.'"
+effects = [
+  { tie = { a = "vit.amalia", b = "vit.teo", cause = "Amália perguntou se a volta ainda vale", rung = 4 } },
+  { feels = { from = "vit.teo", to = "vit.amalia", hope = 0.16, desire = 0.05 } },
+  { feels = { from = "vit.amalia", to = "vit.teo", hope = 0.14, desire = 0.05 } },
+  { mend = { who = "vit.teo", by = "vit.amalia", amount = 0.14 } },
+  { rel = { from = "vit.teo", to = "vit.amalia", affection = 0.10 } },
+  { date = { from = "vit.teo", to = "vit.amalia", after_days = 3, hour = 16.5, place = "lugar.orla", kind = "passeio", minutes = 75, label = "a segunda metade do bilhete" } },
+  { keep = { who = "vit.teo", text = "Amália perguntou se a volta ainda vale. Conferi três relógios. Nunca um trem saiu tão no horário.", pos = 0.98, neg = 0.10, importance = 0.96, about = ["vit.amalia"], tags = ["amor", "trem", "passado"], cat = "reconciliacao", object = "um bilhete de ida e volta" } },
+  { keep = { who = "vit.amalia", text = "Fiz a pergunta mais imprópria da minha vida numa plataforma vazia. Ele respondeu com o regulamento.", pos = 0.94, neg = 0.10, importance = 0.94, about = ["vit.teo"], tags = ["amor", "passado", "coragem"], cat = "reconciliacao", object = "um bilhete de ida e volta" } },
+]
+[[scene.stage.choice]]
+id = "a_casa"
+label = "Falar da casa, da goteira e de Otávio"
+cost = "Os dois sabem que Otávio não mora naquele banco."
+drives = { tradition = 0.5, family = 0.4, security = 0.2 }
+traits = { conscientiousness = 0.3, openness = -0.3 }
+fears = ["exposicao"]
+outcome = "Amália falou da goteira. Téo perguntou se a goteira andava bem. Despediram-se com um aperto de mão que demorou o tempo de um trem curto."
+effects = [
+  { feels = { from = "vit.teo", to = "vit.amalia", hope = -0.03, attachment = 0.01 } },
+  { rel = { from = "vit.amalia", to = "vit.teo", affection = 0.03 } },
+  { keep = { who = "vit.amalia", text = "Fui à estação dizer uma coisa e falei da goteira. Ele perguntou por ela pelo nome.", pos = 0.50, neg = 0.40, importance = 0.74, about = ["vit.teo"], tags = ["amor", "silencio", "passado"], object = "um aperto de mão" } },
+]
+[[scene.stage.choice]]
+id = "por_que_sozinho"
+label = "Perguntar por que ele foi sozinho"
+cost = "É a pergunta de cinquenta e tantos invernos."
+base = -0.1
+drives = { justice = 0.3, knowledge = 0.4, affection = 0.3 }
+traits = { honesty = 0.4, assertiveness = 0.4 }
+ties = { "vit.teo" = { scar = 0.7, disclosure = 0.4 } }
+outcome = "'Por que foi sozinho?', perguntou Amália. 'O trem ia sair', disse Téo. 'E eu achei que a senhora vinha na próxima.' Nunca lhe tinham dito que houve uma próxima."
+effects = [
+  { mend = { who = "vit.amalia", by = "vit.teo", amount = 0.20 } },
+  { tie = { a = "vit.amalia", b = "vit.teo", cause = "Amália perguntou e Téo respondeu", relief = 0.30 } },
+  { feels = { from = "vit.amalia", to = "vit.teo", hope = 0.08, disclosure = 0.02 } },
+  { keep = { who = "vit.amalia", text = "Ele achou que eu vinha no próximo. Passei a vida com raiva de um homem que ficou esperando na outra ponta.", pos = 0.66, neg = 0.60, importance = 0.94, about = ["vit.teo"], tags = ["amor", "passado", "verdade"], cat = "perdao", object = "um trem seguinte" } },
+]
+
+[[scene]]
+id = "tampa_do_banco"
+line = "J"
+title = "A tampa do banco do piano"
+branches = ["AT-B", "CF-AT0"]
+place = "casa.valenca"
+hour = 16.25
+minutes = 45
+days = [6, 120]
+when = [ { in_town = "vit.teo" } ]
+required = ["vit.teo", "vit.amalia"]
+opening = "Téo veio ver se a dobradiça do banco do piano tinha firmado. Firmou. Ele continua com a mão na tampa."
+absence = "A dobradiça continuou firme. {ausente} não veio conferir."
+[[scene.stage]]
+id = "dobradica"
+actor = "vit.teo"
+prompt = "Embaixo da tampa há papel com o nome dele. Os dois sabem, e nenhum sabe que o outro sabe."
+[[scene.stage.choice]]
+id = "contar_que_leu"
+label = "Dizer que leu"
+cost = "Consertou sem pedir licença ao que estava dentro."
+base = -0.2
+drives = { justice = 0.4, affection = 0.5 }
+traits = { honesty = 0.7 }
+ties = { "vit.amalia" = { disclosure = 0.4, attachment = 0.4 } }
+fears = ["exposicao"]
+image = { honesty = 0.5 }
+next = "amalia_tampa"
+outcome = "'A dobradiça ficou boa', disse Téo. 'O que estava embaixo também.' Amália fechou a janela que dá para a sala de Otávio."
+effects = [
+  { emotion = { who = "vit.amalia", stress = 0.16 } },
+  { feels = { from = "vit.amalia", to = "vit.teo", disclosure = 0.03 } },
+]
+[[scene.stage.choice]]
+id = "oleo"
+label = "Pôr óleo e não dizer nada"
+cost = "Vai para casa com as palavras dela no bolso."
+drives = { tradition = 0.4, security = 0.2 }
+traits = { agreeableness = 0.3, assertiveness = -0.4 }
+next = "amalia_tampa"
+outcome = "Téo pôs duas gotas de óleo na dobradiça e abriu e fechou a tampa seis vezes. A cada vez abriu um pouco menos."
+effects = [
+  { emotion = { who = "vit.teo", stress = 0.06 } },
+]
+[[scene.stage]]
+id = "amalia_tampa"
+actor = "vit.amalia"
+prompt = "Uma dama não pergunta. Uma dama de setenta e seis anos talvez pergunte."
+[[scene.stage.choice]]
+id = "pedir_que_leia"
+label = "Pedir que leia uma em voz alta"
+cost = "Com Otávio em casa."
+base = -0.4
+drives = { romance = 0.5, affection = 0.5 }
+traits = { openness = 0.4 }
+ties = { "vit.teo" = { hope = 0.7, attachment = 0.5 } }
+fears = ["exposicao"]
+image = { courage = 0.5 }
+outcome = "'Leia a do outono', disse Amália. Téo leu devagar, com voz de quem anuncia chegada. No fim ela corrigiu uma vírgula que tinha esperado décadas."
+effects = [
+  { tie = { a = "vit.amalia", b = "vit.teo", cause = "uma carta lida em voz alta", rung = 4, relief = 0.20 } },
+  { feels = { from = "vit.amalia", to = "vit.teo", hope = 0.16, disclosure = 0.06 } },
+  { feels = { from = "vit.teo", to = "vit.amalia", hope = 0.16, disclosure = 0.04 } },
+  { rel = { from = "vit.teo", to = "vit.amalia", affection = 0.10 } },
+  { keep = { who = "vit.amalia", text = "Téo leu a minha carta em voz alta na sala do piano. Corrigi uma vírgula para não chorar. Ele aceitou a correção.", pos = 0.96, neg = 0.14, importance = 0.96, about = ["vit.teo"], tags = ["amor", "verdade", "passado"], cat = "segredo_a_dois", object = "a carta do outono" } },
+]
+[[scene.stage.choice]]
+id = "eram_rascunhos"
+label = "Dizer que eram rascunhos"
+cost = "De quê, ele não vai perguntar."
+drives = { tradition = 0.4, recognition = 0.3 }
+traits = { honesty = -0.3 }
+fears = ["pena", "exposicao"]
+outcome = "'Rascunhos', disse Amália. 'De boa qualidade', disse Téo. Ela mandou servir água. O copo voltou lavado, como sempre."
+effects = [
+  { rel = { from = "vit.teo", to = "vit.amalia", affection = 0.04 } },
+  { feels = { from = "vit.teo", to = "vit.amalia", hope = -0.04 } },
+  { keep = { who = "vit.teo", text = "Ela disse que eram rascunhos. Setenta e quatro anos e eu nunca recebi nada passado a limpo que valesse aquilo.", pos = 0.66, neg = 0.34, importance = 0.82, about = ["vit.amalia"], tags = ["amor", "segredo", "passado"], object = "um copo lavado" } },
+]
+
+[[scene]]
+id = "chave_no_piano"
+line = "J"
+title = "O que o piano guardou"
+branches = ["AT-D"]
+place = "casa.valenca"
+hour = 16.5
+minutes = 50
+days = [12, 160]
+when = [ { in_town = "vit.teo" }, { belief = { vit = "vit.teo", story_fact = "chave.amalia", max = 0.6 } } ]
+required = ["vit.amalia", "vit.teo"]
+opening = "Amália mandou chamar o homem da estação para ver uma nota que não soa. A nota não soa porque ela pôs a mão embaixo do martelo."
+absence = "A nota continuou muda. {ausente} não pôde vir."
+[[scene.stage]]
+id = "nota_muda"
+actor = "vit.amalia"
+prompt = "Há quarenta e um anos ele se acusa de um descuido que foi dela."
+[[scene.stage.choice]]
+id = "contar"
+label = "Contar que tirou a chave do bolso dele"
+cost = "Protegeu os papéis de todos e deixou a culpa com um."
+base = -0.3
+drives = { justice = 0.5, affection = 0.5, tradition = -0.2 }
+traits = { honesty = 0.6 }
+ties = { "vit.teo" = { attachment = 0.5, disclosure = 0.4 } }
+fears = ["exposicao", "rejeicao"]
+image = { honesty = 0.5, courage = 0.6 }
+next = "teo_chave"
+outcome = "'O senhor não perdeu a chave', disse Amália. 'Eu tirei.' Téo olhou para o chão, por hábito. Depois lembrou que já não precisava."
+effects = [
+  { believe = { vit = "vit.teo", story_fact = "chave.amalia", push = 5.0, how = "confissao", from = "vit.amalia", cause = "Amália contou que guardou a chave" } },
+  { emotion = { who = "vit.amalia", stress = -0.10, rejection = 0.05 } },
+]
+[[scene.stage.choice]]
+id = "devolver_sem_explicar"
+label = "Devolver a chave e dizer que Lia achou"
+cost = "Metade da verdade. A outra metade continua afinada com ela."
+base = 0.1
+drives = { security = 0.4, affection = 0.3 }
+traits = { honesty = -0.3, agreeableness = 0.3 }
+fears = ["exposicao"]
+next = "teo_chave"
+outcome = "'Apareceu dentro do piano', disse Amália, e pôs a chave na mão dele. Téo perguntou como uma chave entra num piano. Ela disse que as coisas entram."
+effects = [
+  { believe = { vit = "vit.teo", story_fact = "chave.amalia", push = 0.8, how = "indicio", from = "vit.amalia", cause = "a chave apareceu dentro do piano" } },
+  { emotion = { who = "vit.teo", stress = -0.05 } },
+]
+[[scene.stage.choice]]
+id = "a_nota"
+label = "Tirar a mão do martelo e deixar a nota soar"
+cost = "Fica para outra terça."
+drives = { tradition = 0.4, comfort = 0.2 }
+traits = { assertiveness = -0.4 }
+fears = ["rejeicao"]
+outcome = "Amália tirou a mão e a nota soou. 'Era poeira', disse Téo. Ela concordou que era poeira. Quarenta e um anos, mais uma tarde."
+effects = [
+  { emotion = { who = "vit.amalia", stress = 0.10 } },
+  { keep = { who = "vit.amalia", text = "Chamei Téo para contar e falei de poeira. Ele limpou a tecla com o lenço. A chave estava a um palmo.", pos = 0.20, neg = 0.66, importance = 0.84, about = ["vit.teo"], tags = ["culpa", "segredo", "chave"], object = "uma nota muda" } },
+]
+[[scene.stage]]
+id = "teo_chave"
+actor = "vit.teo"
+prompt = "A chave está fria. Pesa menos do que ele se lembrava, e mais."
+[[scene.stage.choice]]
+id = "rir"
+label = "Rir"
+cost = "Não sabe se é de alegria."
+drives = { affection = 0.6, belonging = 0.2 }
+traits = { agreeableness = 0.5, emotionality = 0.2 }
+ties = { "vit.amalia" = { attachment = 0.6 } }
+outcome = "Téo riu até precisar do lenço. 'Então eu nunca fui descuidado', disse. Era isso que ele queria saber desde os trinta e três anos."
+effects = [
+  { mend = { who = "vit.teo", by = "vit.amalia", amount = 0.20 } },
+  { rel = { from = "vit.teo", to = "vit.amalia", affection = 0.08, trust = 0.06 } },
+  { rel = { from = "vit.amalia", to = "vit.teo", affection = 0.10 } },
+  { emotion = { who = "vit.teo", satisfaction = 0.20, stress = -0.14 } },
+  { keep = { who = "vit.teo", text = "Eu não perdi a chave. Quarenta e um anos olhando para o chão e a chave estava dentro da música.", pos = 0.86, neg = 0.44, importance = 0.98, about = ["vit.amalia"], tags = ["chave", "verdade", "perdao"], cat = "descoberta", object = "a chave" } },
+]
+[[scene.stage.choice]]
+id = "magoa"
+label = "Perguntar por que ela deixou que ele se culpasse"
+cost = "Não há resposta que caiba no salão."
+drives = { justice = 0.6, recognition = 0.2 }
+traits = { honesty = 0.4, assertiveness = 0.3 }
+fears = ["traicao"]
+outcome = "'Eu vim varrer a sua calçada todas as terças', disse Téo. 'A senhora me via procurar.' Amália disse que sim. Não acrescentou nada, e foi a única coisa decente a fazer."
+effects = [
+  { wound = { who = "vit.teo", by = "vit.amalia", depth = 0.18 } },
+  { rel = { from = "vit.teo", to = "vit.amalia", trust = -0.14, resentment = 0.20 } },
+  { feels = { from = "vit.teo", to = "vit.amalia", hope = -0.12 } },
+  { emotion = { who = "vit.amalia", rejection = 0.18, stress = 0.10 } },
+  { keep = { who = "vit.teo", text = "Ela me viu procurar por quarenta e um anos. Da janela. Com a chave a dez passos.", pos = 0.10, neg = 0.86, importance = 0.98, about = ["vit.amalia"], tags = ["chave", "traicao", "verdade"], cat = "decepcao_familiar", object = "a chave" } },
+]
+
+# ================================================================ K
+[[scene]]
+id = "terceira_gaveta"
+line = "K"
+title = "Terceira gaveta"
+branches = ["K1"]
+place = "casa.valenca"
+hour = 20.25
+minutes = 45
+days = [6, 150]
+when = [ { obligation = { debtor = "casa.valenca", min = 1 } } ]
+required = ["vit.beatriz"]
+guests = ["vit.otavio", "vit.amalia"]
+opening = "Chegou o orçamento da segunda parte do telhado. Beatriz sabe de cabeça quanto falta e sabe de cor onde está."
+absence = "O orçamento passou a noite embaixo do balde."
+[[scene.stage]]
+id = "orcamento"
+actor = "vit.beatriz"
+prompt = "A terceira gaveta tem luvas de leilão. Embaixo das luvas há uma porta de saída, em notas."
+[[scene.stage.choice]]
+id = "pagar_calada"
+label = "Pagar uma parte e dizer que vendeu um lustre"
+cost = "Vai ter de fazer um lustre sumir."
+drives = { family = 0.6, security = 0.2 }
+traits = { conscientiousness = 0.4, honesty = -0.4 }
+fears = ["exposicao"]
+outcome = "Beatriz tirou da gaveta o valor exato e disse que tinha vendido um lustre. À noite subiu numa cadeira e desatarraxou um lustre."
+effects = [
+  { pay = { from = "vit.beatriz", household_debt = "casa.valenca", limit = 120 } },
+  { emotion = { who = "vit.beatriz", stress = 0.12, satisfaction = 0.04 } },
+  { keep = { who = "vit.beatriz", text = "Paguei o telhado com a minha porta de saída e desmontei um lustre para ter uma história. O lustre pesa. A história também.", pos = 0.36, neg = 0.56, importance = 0.84, about = ["vit.otavio", "vit.amalia"], tags = ["dinheiro", "segredo", "familia"], cat = "sacrificio", object = "um lustre" } },
+]
+[[scene.stage.choice]]
+id = "contar"
+label = "Pôr a caderneta em cima da mesa"
+cost = "Uma porta que todos conhecem já não é saída."
+base = -0.6
+drives = { family = 0.5, justice = 0.4, autonomy = -0.5 }
+traits = { honesty = 0.6, assertiveness = 0.3 }
+fears = ["dependencia", "exposicao"]
+image = { honesty = 0.5, courage = 0.6 }
+outcome = "Beatriz pôs a caderneta na mesa e ficou de pé atrás da cadeira. 'É meu', disse, antes de qualquer coisa. 'E eu escolho a parte que vira telhado.'"
+effects = [
+  { believe = { vit = "presentes", story_fact = "reserva.beatriz", push = 5.0, how = "confissao", from = "vit.beatriz", cause = "Beatriz pôs a caderneta na mesa" } },
+  { pay = { from = "vit.beatriz", household_debt = "casa.valenca", limit = 160 } },
+  { emotion = { who = "vit.beatriz", confidence = 0.16, stress = 0.08 } },
+  { keep = { who = "vit.beatriz", text = "Mostrei a caderneta e disse primeiro que era minha. Nunca tinha começado uma frase por aí naquela mesa.", pos = 0.70, neg = 0.36, importance = 0.92, about = ["vit.otavio", "vit.amalia"], tags = ["dinheiro", "autonomia", "verdade", "familia"], cat = "", object = "uma caderneta" } },
+]
+[[scene.stage.choice]]
+id = "balde"
+label = "Trocar o balde por um maior"
+cost = "Ela ouve a goteira e a gaveta na mesma noite."
+drives = { autonomy = 0.8, security = 0.4 }
+traits = { assertiveness = -0.2 }
+fears = ["dependencia"]
+outcome = "Beatriz trocou o balde por uma bacia e ajeitou a bacia com o pé. A gota mudou de nota. A gaveta não fez barulho nenhum."
+effects = [
+  { emotion = { who = "vit.beatriz", stress = 0.14 } },
+  { keep = { who = "vit.beatriz", text = "Pus uma bacia maior e fui dormir em cima do dinheiro do telhado. Chove dentro de casa e em mim não.", pos = 0.24, neg = 0.62, importance = 0.80, about = [], tags = ["dinheiro", "segredo", "culpa", "autonomia"], object = "uma bacia" } },
+]
+
+[[scene]]
+id = "afinador"
+line = "K"
+title = "O afinador"
+branches = ["K2"]
+place = "casa.valenca"
+hour = 16.75
+minutes = 60
+days = [6, 100]
+when = [ { in_town = "vit.jonas" } ]
+required = ["vit.beatriz", "vit.jonas"]
+guests = ["vit.amalia"]
+opening = "Jonas veio afinar o piano dos Valença. Entrou pela porta da frente. Beatriz ouviu a primeira nota do corredor, com uma pasta de contas na mão."
+absence = "O piano continuou meio tom abaixo. {ausente} não estava."
+[[scene.stage]]
+id = "corredor"
+actor = "vit.beatriz"
+prompt = "Há dezessete anos ele perguntava como tinha sido o dia dela. Hoje usa aliança."
+[[scene.stage.choice]]
+id = "sentar_no_degrau"
+label = "Sentar no degrau de sempre e abrir a pasta"
+cost = "O degrau fica à vista de todos."
+drives = { affection = 0.5, comfort = 0.3 }
+traits = { openness = 0.3 }
+ties = { "vit.jonas" = { attachment = 0.7, disclosure = 0.3 } }
+fears = ["exposicao"]
+next = "jonas_tecla"
+outcome = "Beatriz sentou no degrau da biblioteca azul e abriu a pasta. As contas estavam de cabeça para baixo. Jonas só tocava o lá."
+effects = [
+  { emotion = { who = "vit.beatriz", loneliness = -0.08, stress = 0.04 } },
+  { feels = { from = "vit.jonas", to = "vit.beatriz", hope = 0.02 } },
+]
+[[scene.stage.choice]]
+id = "perguntar_se_e_feliz"
+label = "Perguntar se ele é feliz"
+cost = "Só aceita uma resposta, e não sabe qual."
+base = -0.3
+drives = { affection = 0.5, knowledge = 0.3 }
+traits = { honesty = 0.5, assertiveness = 0.4 }
+ties = { "vit.jonas" = { attachment = 0.5, scar = 0.3 } }
+fears = ["rejeicao"]
+image = { courage = 0.4 }
+next = "jonas_tecla"
+outcome = "'Você é feliz?', perguntou Beatriz, no mesmo tom em que pergunta o lance inicial. Jonas ficou com a mão parada na tecla até ela terminar de ouvir a própria pergunta."
+effects = [
+  { emotion = { who = "vit.beatriz", stress = 0.12 } },
+]
+[[scene.stage.choice]]
+id = "recibo"
+label = "Pagar adiantado e pedir recibo"
+cost = "É uma forma de não perguntar nada."
+drives = { security = 0.4, competence = 0.3, autonomy = 0.3 }
+traits = { conscientiousness = 0.4, emotionality = -0.3 }
+outcome = "Beatriz pagou adiantado e pediu recibo. Jonas escreveu: 'um piano, um corredor'. Ela arquivou sem comentar a segunda parte."
+effects = [
+  { transfer = { from = "vit.beatriz", to = "vit.jonas", amount = 6, memo = "afinação do piano" } },
+  { keep = { who = "vit.beatriz", text = "Jonas escreveu corredor num recibo de piano. Arquivei em despesas da casa.", pos = 0.44, neg = 0.44, importance = 0.76, about = ["vit.jonas"], tags = ["amor", "passado", "recibo"], object = "um recibo" } },
+]
+[[scene.stage]]
+id = "jonas_tecla"
+actor = "vit.jonas"
+prompt = "Jonas gosta da vida que tem. Também gosta de ter sido feliz naquele corredor."
+[[scene.stage.choice]]
+id = "a_verdade"
+label = "Dizer que sim, e que demorou"
+cost = "É a resposta boa para ele."
+base = 0.4
+drives = { justice = 0.3, family = 0.4 }
+traits = { honesty = 0.7 }
+image = { honesty = 0.4 }
+outcome = "'Sou', disse Jonas. 'Demorou.' Beatriz fez que sim com a cabeça duas vezes: uma por ele e outra, atrasada, por ela."
+effects = [
+  { mend = { who = "vit.beatriz", by = "vit.jonas", amount = 0.12 } },
+  { tie = { a = "vit.beatriz", b = "vit.jonas", cause = "Jonas respondeu", relief = 0.36 } },
+  { feels = { from = "vit.beatriz", to = "vit.jonas", hope = -0.06, attachment = -0.04 } },
+  { keep = { who = "vit.beatriz", text = "Jonas é feliz. Eu queria que ele fosse e doeu que fosse. Coube tudo na mesma tarde, e ainda sobrou para fechar o caixa.", pos = 0.60, neg = 0.56, importance = 0.90, about = ["vit.jonas"], tags = ["amor", "passado", "perda", "verdade"], cat = "aspiracao", object = "um diapasão" } },
+]
+[[scene.stage.choice]]
+id = "como_foi_o_dia"
+label = "Perguntar como foi o dia dela"
+cost = "Era assim que começava."
+drives = { affection = 0.5, belonging = 0.2 }
+traits = { agreeableness = 0.5 }
+ties = { "vit.beatriz" = { attachment = 0.7, disclosure = 0.3 } }
+outcome = "'Como foi o seu dia?', perguntou Jonas. Beatriz contou o dia inteiro. Contou também alguns dos últimos dezessete anos. Ele afinou mais devagar."
+effects = [
+  { feels = { from = "vit.beatriz", to = "vit.jonas", disclosure = 0.05, attachment = 0.02 } },
+  { emotion = { who = "vit.beatriz", loneliness = -0.20, satisfaction = 0.16 } },
+  { rel = { from = "vit.jonas", to = "vit.beatriz", affection = 0.05, resentment = -0.04 } },
+  { keep = { who = "vit.beatriz", text = "Ele perguntou como tinha sido o meu dia. Respondi. Fazia dezessete anos que o meu dia não tinha quem perguntasse.", pos = 0.86, neg = 0.40, importance = 0.90, about = ["vit.jonas"], tags = ["amor", "passado", "apoio"], cat = "apoio", object = "um corredor" } },
+]
+
+[[scene]]
+id = "autorizacao"
+line = "K"
+title = "Autorização de passeio"
+branches = ["K3"]
+place = "casa.valenca"
+hour = 18.75
+minutes = 40
+days = [5, 120]
+when = []
+required = ["vit.beatriz", "vit.lia"]
+opening = "A escola vai levar a turma de trem até a primeira parada. Lia pôs a autorização ao lado do prato da mãe, com a caneta em cima."
+absence = "A autorização ficou embaixo do prato. {ausente} chegou tarde."
+[[scene.stage]]
+id = "caneta"
+actor = "vit.beatriz"
+prompt = "Aos onze anos Beatriz também quis ir. Havia uma prova de vestido."
+[[scene.stage.choice]]
+id = "assinar"
+label = "Assinar sem reler"
+cost = "A mão assina. O resto do corpo espera na plataforma."
+base = -0.1
+drives = { family = 0.4, affection = 0.5, autonomy = 0.3 }
+traits = { openness = 0.4, agreeableness = 0.3 }
+bonds = { "vit.lia" = { trust = 0.7 } }
+fears = ["abandono"]
+image = { generosity = 0.4, courage = 0.3 }
+next = "lia_responde"
+outcome = "Beatriz assinou, tampou a caneta e perguntou se tinha janela. 'Tem', disse Lia. 'Dos dois lados.' Beatriz disse que então estava bem."
+effects = [
+  { rel = { from = "vit.lia", to = "vit.beatriz", affection = 0.10, trust = 0.10 } },
+  { emotion = { who = "vit.beatriz", stress = 0.06, satisfaction = 0.10 } },
+  { keep = { who = "vit.beatriz", text = "Assinei sem conferir. Fiquei com inveja de uma janela de trem e com orgulho de quem ia sentar nela.", pos = 0.76, neg = 0.30, importance = 0.82, about = ["vit.lia"], tags = ["familia", "autonomia", "orgulho"], cat = "", object = "uma autorização" } },
+]
+[[scene.stage.choice]]
+id = "condicoes"
+label = "Assinar com quatro condições"
+cost = "Três são razoáveis."
+base = 0.2
+drives = { security = 0.5, family = 0.4 }
+traits = { conscientiousness = 0.5, assertiveness = 0.3 }
+fears = ["abandono"]
+next = "lia_responde"
+outcome = "Beatriz escreveu quatro condições no verso: casaco, lanche, telefone da estação e não olhar para fora. Lia pediu para discutir a quarta."
+effects = [
+  { rel = { from = "vit.lia", to = "vit.beatriz", trust = 0.04 } },
+  { keep = { who = "vit.lia", text = "Mamãe assinou com quatro regras. Perguntei como é que se anda de trem sem olhar para fora. Ela riscou a quarta e ficou olhando o risco.", pos = 0.66, neg = 0.18, importance = 0.70, about = ["vit.beatriz"], tags = ["familia", "autonomia"], object = "uma autorização" } },
+]
+[[scene.stage.choice]]
+id = "nao_desta_vez"
+label = "Dizer que desta vez não"
+cost = "Conhece a frase. Era do pai dela."
+drives = { security = 0.5, tradition = 0.3 }
+traits = { openness = -0.4 }
+fears = ["abandono"]
+next = "lia_responde"
+outcome = "'Desta vez não', disse Beatriz. A frase saiu com a voz do pai dela. As duas olharam para a porta, como se ele tivesse entrado."
+effects = [
+  { rel = { from = "vit.lia", to = "vit.beatriz", trust = -0.10, resentment = 0.08 } },
+  { emotion = { who = "vit.lia", frustration = 0.20 } },
+  { emotion = { who = "vit.beatriz", stress = 0.16 } },
+  { keep = { who = "vit.beatriz", text = "Eu disse desta vez não e ouvi o meu pai. Fiquei com a caneta na mão e a voz dele na boca.", pos = 0.06, neg = 0.76, importance = 0.86, about = ["vit.lia"], tags = ["familia", "culpa", "tradicao"], cat = "decepcao_familiar", object = "uma caneta" } },
+]
+[[scene.stage]]
+id = "lia_responde"
+actor = "vit.lia"
+prompt = "Lia tem onze anos e uma chave costurada na barra do casaco."
+[[scene.stage.choice]]
+id = "perguntar_o_passeio_dela"
+label = "Perguntar aonde a mãe quis ir com onze anos"
+cost = "Só uma pergunta."
+base = 0.2
+drives = { knowledge = 0.5, affection = 0.4 }
+traits = { openness = 0.4, agreeableness = 0.3 }
+outcome = "'E você, aonde queria ir?', perguntou Lia. Beatriz disse que à primeira parada. 'É esse mesmo', disse Lia. 'Eu olho para você.'"
+effects = [
+  { rel = { from = "vit.beatriz", to = "vit.lia", affection = 0.06, trust = 0.10, resentment = -0.08 } },
+  { emotion = { who = "vit.beatriz", stress = -0.12, satisfaction = 0.16 } },
+  { keep = { who = "vit.beatriz", text = "Lia disse que vai olhar a primeira parada por mim. Ninguém pediu isso a ela, e foi ela que me deu licença.", pos = 0.92, neg = 0.20, importance = 0.90, about = ["vit.lia"], tags = ["familia", "amor", "autonomia"], cat = "reconciliacao", object = "uma janela de trem" } },
+]
+[[scene.stage.choice]]
+id = "arquivar"
+label = "Guardar o papel na caixa das coisas assinadas"
+cost = "Também guarda as não assinadas. São outra caixa."
+drives = { autonomy = 0.4, security = 0.2 }
+traits = { conscientiousness = 0.4, assertiveness = 0.3 }
+outcome = "Lia guardou o papel numa caixa com etiqueta e foi ao quarto. Tem uma caixa para sins e outra para nãos. Beatriz ouviu de que lado do corredor veio o barulho da tampa."
+effects = [
+  { emotion = { who = "vit.lia", confidence = 0.05 } },
+  { keep = { who = "vit.lia", text = "Arquivei a resposta da mamãe. A caixa dela está quase empatada.", pos = 0.40, neg = 0.30, importance = 0.58, about = ["vit.beatriz"], tags = ["familia"], object = "duas caixas" } },
+]

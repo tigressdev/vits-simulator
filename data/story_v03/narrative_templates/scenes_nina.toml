@@ -1,0 +1,461 @@
+# Cenas da história I (Nina, Luca, Cauê, Gael e, por hipótese, Íris).
+# Oferta de dinheiro ou de alvará nunca vale como convite aceito. Nina pode separar as duas coisas, e recusar uma, outra ou ambas.
+
+[[scene]]
+id = "duas_mesas"
+line = "I"
+title = "Duas mesas"
+place = "lugar.cafe"
+hour = 18.75
+minutes = 60
+days = [8, 120]
+when = [ { feels = { from = "vit.gael", to = "vit.nina", dim = "hope", min = 0.05 } } ]
+required = ["vit.gael", "vit.nina"]
+opening = "Gael marcou um jantar para falar do ponto na feira. Reservou a mesa do fundo e pediu que apagassem uma das velas, para parecer reunião."
+absence = "A vela ficou acesa sozinha. {ausente} desmarcou."
+[[scene.stage]]
+id = "vela"
+actor = "vit.nina"
+prompt = "O ponto é bom. A vela é outro assunto. Ele pôs os dois na mesma toalha."
+[[scene.stage.choice]]
+id = "separar"
+label = "Pedir que o ponto fique numa mesa e o jantar em outra"
+cost = "Ele pode retirar os dois."
+base = 0.3
+drives = { autonomy = 0.6, justice = 0.4, competence = 0.3 }
+traits = { assertiveness = 0.6, honesty = 0.3 }
+fears = ["dependencia"]
+image = { honesty = 0.4, courage = 0.4 }
+next = "gael_escolhe"
+outcome = "'O ponto a gente trata na Câmara, às dez', disse Nina. 'O jantar a gente vê se eu quero.' Trocou de mesa para mostrar que eram duas. Gael foi atrás com a pasta e sem a vela."
+effects = [
+  { rel = { from = "vit.gael", to = "vit.nina", respect = 0.12, admiration = 0.10 } },
+  { emotion = { who = "vit.nina", confidence = 0.12, stress = -0.04 } },
+  { keep = { who = "vit.nina", text = "Mudei de mesa no meio da conversa. Agora o ponto está numa e o jantar está noutra. O garçom entendeu antes do candidato.", pos = 0.76, neg = 0.14, importance = 0.78, about = ["vit.gael"], tags = ["trabalho", "autonomia", "limite"], cat = "", object = "duas mesas" } },
+]
+[[scene.stage.choice]]
+id = "so_o_jantar"
+label = "Aceitar o jantar e recusar o ponto"
+cost = "Vai precisar de outro ponto."
+base = -0.4
+drives = { romance = 0.6, adventure = 0.4, autonomy = 0.3 }
+traits = { openness = 0.4, risk_tolerance = 0.4 }
+ties = { "vit.gael" = { desire = 0.8, novelty = 0.4, hope = 0.4 } }
+bonds = { "vit.gael" = { attraction = 0.8 } }
+next = "gael_escolhe"
+outcome = "'Do ponto eu cuido', disse Nina. 'O jantar eu aceito, porque estou com fome e você é engraçado quando não está pedindo voto.' Gael não soube em qual das duas frases agradecer."
+effects = [
+  { tie = { a = "vit.gael", b = "vit.nina", cause = "um jantar sem o ponto no meio", rung = 3 } },
+  { feels = { from = "vit.gael", to = "vit.nina", hope = 0.12 } },
+  { rel = { from = "vit.gael", to = "vit.nina", admiration = 0.10, respect = 0.08 } },
+  { keep = { who = "vit.nina", text = "Jantei com Gael e não aceitei o ponto. Queria saber se ele tinha conversa sem a pasta. Tem meia hora.", pos = 0.56, neg = 0.22, importance = 0.70, about = ["vit.gael"], tags = ["convite", "autonomia"], object = "uma pasta fechada" } },
+]
+[[scene.stage.choice]]
+id = "nenhum"
+label = "Recusar os dois e pedir a conta do pão"
+cost = "Fica sem ponto e sem o contato."
+drives = { autonomy = 0.5, security = 0.2 }
+traits = { assertiveness = 0.4, agreeableness = -0.3 }
+bonds = { "vit.gael" = { trust = -1.0 } }
+fears = ["dependencia", "exposicao"]
+outcome = "Nina pagou o pão, que nem era bom, e disse que preferia continuar na esquina onde chove. 'Na esquina eu sei quem é o dono: ninguém.'"
+effects = [
+  { boundary = { who = "vit.nina", toward = "vit.gael", days = 30, cause = "Nina recusou o ponto e o jantar" } },
+  { feels = { from = "vit.gael", to = "vit.nina", hope = -0.20 } },
+  { rel = { from = "vit.gael", to = "vit.nina", respect = 0.08 } },
+  { emotion = { who = "vit.nina", confidence = 0.10, stress = 0.04 } },
+  { keep = { who = "vit.nina", text = "Recusei o ponto e o jantar do Gael e paguei o pão. Era farinha demais. Dormi oito horas.", pos = 0.66, neg = 0.20, importance = 0.76, about = ["vit.gael"], tags = ["trabalho", "autonomia", "recusa"], object = "uma esquina onde chove" } },
+]
+[[scene.stage]]
+id = "gael_escolhe"
+actor = "vit.gael"
+prompt = "Gael nunca prometeu. Agora pedem que ele não sinalize."
+[[scene.stage.choice]]
+id = "manter_ponto"
+label = "Manter o ponto, sem condição e por escrito"
+cost = "Um favor que não rende."
+drives = { justice = 0.4, recognition = 0.2 }
+traits = { honesty = 0.5, agreeableness = 0.3 }
+bonds = { "vit.nina" = { respect = 0.8 } }
+image = { honesty = 0.4, generosity = 0.4 }
+outcome = "Gael escreveu no guardanapo: 'ponto da esquina coberta, sem contrapartida'. Assinou. Nina pediu que ele pusesse a data e o número do documento."
+effects = [
+  { rel = { from = "vit.nina", to = "vit.gael", trust = 0.16, respect = 0.12, affection = 0.04 } },
+  { project = { vit = "vit.nina", delta = 0.08 } },
+  { keep = { who = "vit.nina", text = "Tenho um guardanapo assinado por Gael Prado dizendo sem contrapartida. Vou emoldurar ou vou usar num processo.", pos = 0.72, neg = 0.10, importance = 0.76, about = ["vit.gael"], tags = ["trabalho", "promessa"], object = "um guardanapo assinado" } },
+]
+[[scene.stage.choice]]
+id = "condicao"
+label = "Dizer que o ponto depende de quem ganhar"
+cost = "Ela vai ouvir a condição inteira, inclusive a que ele não disse."
+drives = { power = 0.6, security = 0.2 }
+traits = { honesty = -0.5, agreeableness = -0.3 }
+outcome = "'Tudo depende de quem ganhar', disse Gael. 'Então boa sorte na esquina de lá', disse Nina, e apontou a rua onde venta."
+effects = [
+  { sign = { who = "vit.nina", about = "vit.gael", signal = -0.6 } },
+  { rel = { from = "vit.nina", to = "vit.gael", trust = -0.18, respect = -0.12, resentment = 0.12 } },
+  { feels = { from = "vit.nina", to = "vit.gael", hope = -0.20, desire = -0.10 } },
+  { keep = { who = "vit.nina", text = "Gael pôs uma condição no meu forno. Um padrinho sempre começa com 'tudo depende'.", pos = 0.02, neg = 0.70, importance = 0.80, about = ["vit.gael"], tags = ["trabalho", "dinheiro", "injustica"], cat = "exploracao" } },
+]
+
+[[scene]]
+id = "forma_para_lavar"
+line = "I"
+title = "Forma para lavar"
+place = "lugar.cozinha"
+hour = 16.0
+minutes = 60
+days = [5, 120]
+weekdays = [0, 1, 2, 3, 4, 5]
+when = [ { tie = { a = "vit.caue", b = "vit.nina", max_rung = 5 } } ]
+required = ["vit.caue", "vit.nina"]
+opening = "Nina assou quarenta pães no forno da cozinha comunitária. Cauê lava as formas sem que ninguém peça. Os dois sabem quanto custa uma forma."
+absence = "As formas secaram empilhadas. {ausente} ficou presa na feira."
+[[scene.stage]]
+id = "pia"
+actor = "vit.caue"
+prompt = "Ela faz contas em voz alta. Ele completa o caixa do próprio bolso e nunca disse em voz alta."
+[[scene.stage.choice]]
+id = "sociedade"
+label = "Propor sociedade, meio a meio"
+cost = "Se der errado, perde a amiga e o forno."
+drives = { competence = 0.4, belonging = 0.4, creativity = 0.2 }
+traits = { conscientiousness = 0.4, assertiveness = 0.3 }
+bonds = { "vit.nina" = { admiration = 0.7 } }
+next = "nina_conta"
+outcome = "'Meio a meio', disse Cauê, com a forma ainda pingando. Nina perguntou meio do quê. 'De tudo que der errado', disse ele, 'e do resto também.'"
+effects = [
+  { rel = { from = "vit.nina", to = "vit.caue", admiration = 0.06, respect = 0.06 } },
+]
+[[scene.stage.choice]]
+id = "convidar"
+label = "Convidar para jantar, sem forma no meio"
+cost = "Vai ter de sentar. Ele nunca senta."
+base = -0.3
+drives = { romance = 0.6, affection = 0.4 }
+traits = { extraversion = 0.3, assertiveness = 0.3 }
+ties = { "vit.nina" = { hope = 0.8, desire = 0.6 } }
+fears = ["rejeicao"]
+image = { courage = 0.3 }
+next = "nina_conta"
+outcome = "'Queria jantar com você sentado', disse Cauê. 'Eu, sentado. Você, como quiser.' Ficou vermelho até a orelha, que nele é longe."
+effects = [
+  { feels = { from = "vit.nina", to = "vit.caue", hope = 0.08 } },
+  { tie = { a = "vit.caue", b = "vit.nina", cause = "Cauê convidou Nina para jantar sentado", rung = 3 } },
+]
+[[scene.stage.choice]]
+id = "lavar"
+label = "Lavar as formas e perguntar do fermento"
+cost = "Não arrisca nada. Também não acontece nada."
+drives = { comfort = 0.3, belonging = 0.3 }
+traits = { assertiveness = -0.4, agreeableness = 0.3 }
+outcome = "Cauê perguntou como ia o Conselho Fiscal. Nina disse que o Conselho estava ácido, mas crescendo. Falaram do fermento como se fala de um parente difícil."
+effects = [
+  { rel = { from = "vit.nina", to = "vit.caue", affection = 0.04, trust = 0.03 } },
+  { rel = { from = "vit.caue", to = "vit.nina", affection = 0.04 } },
+]
+[[scene.stage]]
+id = "nina_conta"
+actor = "vit.nina"
+prompt = "Nina tem uma trena no bolso e o hábito de medir tudo duas vezes."
+[[scene.stage.choice]]
+id = "por_escrito"
+label = "Aceitar a parceria no forno, por escrito, e deixar o resto sem pressa"
+cost = "Contrato é uma forma de confiança com letra pequena."
+base = 0.2
+drives = { competence = 0.5, autonomy = 0.3, wealth = 0.2 }
+traits = { conscientiousness = 0.5 }
+bonds = { "vit.caue" = { trust = 0.8 } }
+outcome = "Nina escreveu o acordo no verso de um saco de farinha. Cláusula um: cada um lava a própria forma. Cauê assinou e lavou a dela."
+effects = [
+  { project = { vit = "vit.nina", delta = 0.10 } },
+  { rel = { from = "vit.nina", to = "vit.caue", trust = 0.10, respect = 0.08 } },
+  { rel = { from = "vit.caue", to = "vit.nina", trust = 0.08, admiration = 0.06 } },
+  { keep = { who = "vit.caue", text = "Assinei uma sociedade num saco de farinha. Já descumpri a cláusula um. Ela viu e não multou.", pos = 0.88, neg = 0.03, importance = 0.76, about = ["vit.nina"], tags = ["trabalho", "amizade"], cat = "aspiracao", object = "um saco de farinha" } },
+]
+[[scene.stage.choice]]
+id = "sentar"
+label = "Dizer que sim, e escolher a cadeira"
+cost = "Luca vai saber. A feira inteira vai saber."
+base = -0.2
+drives = { romance = 0.5, affection = 0.4, comfort = 0.2 }
+traits = { openness = 0.3 }
+ties = { "vit.caue" = { hope = 0.9, desire = 0.7 }, "vit.luca" = { hope = -0.6 } }
+outcome = "'Eu sento aqui', disse Nina, e puxou um caixote. Cauê desligou a torneira. Fazia anos que ninguém ouvia aquela cozinha em silêncio."
+effects = [
+  { tie = { a = "vit.caue", b = "vit.nina", cause = "sentaram para jantar na cozinha vazia", rung = 4 } },
+  { rel = { from = "vit.caue", to = "vit.nina", affection = 0.10, attraction = 0.05 } },
+  { rel = { from = "vit.nina", to = "vit.caue", affection = 0.10, attraction = 0.06 } },
+  { feels = { from = "vit.caue", to = "vit.nina", hope = 0.12, attachment = 0.03 } },
+  { feels = { from = "vit.nina", to = "vit.caue", hope = 0.10, attachment = 0.02 } },
+  { keep = { who = "vit.nina", text = "Jantei num caixote. Cauê sentou, comeu e não levantou nenhuma vez para mexer a panela. Acho que foi uma declaração.", pos = 0.94, neg = 0.05, importance = 0.82, about = ["vit.caue"], tags = ["amor", "convite", "riso"], object = "um caixote" } },
+]
+[[scene.stage.choice]]
+id = "agora_nao"
+label = "Agradecer e dizer que agora não"
+cost = "Agora não é uma data que não existe em calendário nenhum."
+drives = { autonomy = 0.5, security = 0.2 }
+traits = { honesty = 0.3, assertiveness = 0.3 }
+ties = { "vit.luca" = { attachment = 0.4 }, "vit.caue" = { hope = -0.6 } }
+outcome = "'Agora não', disse Nina. 'Não é um não educado. É agora não mesmo.' Cauê respondeu que pão também tem hora, e devolveu as formas limpas."
+effects = [
+  { feels = { from = "vit.caue", to = "vit.nina", hope = -0.08 } },
+  { rel = { from = "vit.nina", to = "vit.caue", respect = 0.08, trust = 0.06 } },
+  { keep = { who = "vit.caue", text = "Nina disse agora não e explicou o agora. Levei as formas secas. Se estão brigando é porque não comeram, e a gente nem brigou.", pos = 0.46, neg = 0.34, importance = 0.68, about = ["vit.nina"], tags = ["amor", "recusa", "respeito"], cat = "rejeicao", object = "uma pilha de formas" } },
+]
+
+[[scene]]
+id = "caixa_do_violao"
+line = "I"
+title = "Caixa do violão"
+place = "lugar.salao"
+hour = 18.75
+minutes = 50
+days = [6, 150]
+weekdays = [0, 1, 3]
+when = [ { tie = { a = "vit.luca", b = "vit.nina", min_rung = 6, kinds = ["passado", "aproximacao"] } } ]
+required = ["vit.luca", "vit.nina"]
+opening = "Nina ainda vai aos ensaios. Hoje a aliança caiu da caixa do violão e rolou até o pé dela, fazendo um barulho muito menor do que devia."
+absence = "A aliança voltou para o forro da caixa. {ausente} faltou ao ensaio."
+[[scene.stage]]
+id = "alianca"
+actor = "vit.luca"
+prompt = "Ela apanhou a aliança do chão. Da última vez havia uma feira inteira olhando."
+[[scene.stage.choice]]
+id = "perguntar_baixo"
+label = "Perguntar, em particular, o que ela queria que ele tivesse perguntado"
+cost = "Vai ouvir a resposta de quatro anos."
+base = -0.1
+drives = { affection = 0.6, knowledge = 0.2 }
+traits = { openness = 0.4, honesty = 0.3, agreeableness = 0.3 }
+ties = { "vit.nina" = { attachment = 0.5 } }
+fears = ["rejeicao"]
+image = { courage = 0.3 }
+next = "nina_alianca"
+outcome = "'O que era para eu ter perguntado?', disse Luca. Falou baixo. Não havia mais ninguém no salão, e mesmo assim falou baixo, para treinar."
+effects = [
+  { mend = { who = "vit.nina", by = "vit.luca", amount = 0.10 } },
+  { rel = { from = "vit.nina", to = "vit.luca", respect = 0.10, affection = 0.05 } },
+  { tie = { a = "vit.luca", b = "vit.nina", cause = "Luca perguntou sem plateia", relief = 0.22 } },
+]
+[[scene.stage.choice]]
+id = "tocar"
+label = "Pegar a aliança, guardar e tocar"
+cost = "A música chama Nina. Ela sabe."
+drives = { creativity = 0.5, comfort = 0.3, romance = 0.2 }
+traits = { assertiveness = -0.4 }
+next = "nina_alianca"
+outcome = "Luca guardou a aliança e começou a valsa. No segundo tempo faltou uma nota, e os dois olharam para o lugar onde ela devia estar."
+effects = [
+  { feels = { from = "vit.luca", to = "vit.nina", attachment = 0.01 } },
+  { emotion = { who = "vit.nina", loneliness = 0.05, satisfaction = 0.05 } },
+]
+[[scene.stage.choice]]
+id = "vender"
+label = "Dizer que vai vender e consertar o violão"
+cost = "É um bom motivo. É também uma despedida."
+base = -0.4
+drives = { autonomy = 0.5, competence = 0.2 }
+traits = { conscientiousness = 0.4, assertiveness = 0.3 }
+ties = { "vit.nina" = { hope = -0.8, scar = 0.4 } }
+image = { courage = 0.3 }
+outcome = "'Vou vender', disse Luca. 'O braço do violão empenou.' Nina pesou a aliança na mão, como pesa farinha, e disse que não aceitasse menos de quarenta."
+effects = [
+  { feels = { from = "vit.luca", to = "vit.nina", hope = -0.12, attachment = -0.03 } },
+  { rel = { from = "vit.nina", to = "vit.luca", respect = 0.10 } },
+  { emotion = { who = "vit.luca", stress = -0.06, confidence = 0.08 } },
+  { keep = { who = "vit.luca", text = "Nina avaliou a aliança em quarenta coroas. Ela cobra justo. Vou consertar o violão com um não.", pos = 0.44, neg = 0.46, importance = 0.82, about = ["vit.nina"], tags = ["amor", "perda", "musica"], cat = "separacao", object = "uma aliança" } },
+]
+[[scene.stage]]
+id = "nina_alianca"
+actor = "vit.nina"
+prompt = "Nina disse não a um pedido. Nunca disse não ao dó maior."
+[[scene.stage.choice]]
+id = "queria_ser_perguntada"
+label = "Dizer que queria ter sido perguntada em casa"
+cost = "Ele vai entender que não era sobre a aliança."
+base = 0.1
+drives = { justice = 0.3, affection = 0.4 }
+traits = { honesty = 0.6 }
+ties = { "vit.luca" = { attachment = 0.5, disclosure = 0.4 } }
+image = { honesty = 0.4 }
+outcome = "'Queria que você perguntasse em casa, com a louça na pia', disse Nina. 'Aí eu ia poder pensar.' Luca perguntou se ainda havia louça. Ela riu e não respondeu, que é uma resposta com prazo."
+effects = [
+  { tie = { a = "vit.luca", b = "vit.nina", cause = "Nina explicou o não", relief = 0.24 } },
+  { rel = { from = "vit.luca", to = "vit.nina", respect = 0.10, trust = 0.06 } },
+  { feels = { from = "vit.nina", to = "vit.luca", hope = 0.10, disclosure = 0.03 } },
+  { feels = { from = "vit.luca", to = "vit.nina", hope = 0.08 } },
+  { mend = { who = "vit.luca", by = "vit.nina", amount = 0.12 } },
+  { keep = { who = "vit.luca", text = "Nina me explicou o não. Cabia numa cozinha e eu levei para uma feira.", pos = 0.62, neg = 0.36, importance = 0.88, about = ["vit.nina"], tags = ["amor", "verdade", "perdao"], cat = "perdao", object = "uma aliança" } },
+]
+[[scene.stage.choice]]
+id = "cantar_junto"
+label = "Cantar a parte que falta"
+cost = "Depois ela vai para casa e ele também."
+drives = { creativity = 0.4, affection = 0.3, comfort = 0.2 }
+traits = { openness = 0.3, assertiveness = -0.2 }
+bonds = { "vit.luca" = { admiration = 0.8 } }
+outcome = "Nina cantou a nota que faltava. Terminaram juntos, no mesmo compasso, e guardaram cada um as suas coisas. A aliança foi com ele. A nota, não se sabe."
+effects = [
+  { rel = { from = "vit.nina", to = "vit.luca", affection = 0.06, attraction = 0.03 } },
+  { rel = { from = "vit.luca", to = "vit.nina", affection = 0.05 } },
+  { emotion = { who = "presentes", satisfaction = 0.08, loneliness = -0.06 } },
+  { keep = { who = "vit.nina", text = "Cantei a nota que faltava na valsa que tem o meu nome. Na música a gente sempre soube terminar.", pos = 0.76, neg = 0.30, importance = 0.76, about = ["vit.luca"], tags = ["musica", "amor", "passado"], object = "uma valsa" } },
+]
+[[scene.stage.choice]]
+id = "ultimo_ensaio"
+label = "Dizer que este é o último ensaio"
+cost = "Vai sentir falta às quintas."
+base = -0.7
+drives = { autonomy = 0.6, competence = 0.2 }
+traits = { assertiveness = 0.4, honesty = 0.3 }
+ties = { "vit.luca" = { hope = -0.8, attachment = -0.5 } }
+fears = ["abandono"]
+outcome = "'Eu não venho mais', disse Nina. 'Não é castigo. É que eu fico vindo.' Luca concordou com a cabeça durante muito tempo, até ela fechar a porta."
+effects = [
+  { boundary = { who = "vit.nina", toward = "vit.luca", days = 30, cause = "Nina deixou os ensaios" } },
+  { feels = { from = "vit.luca", to = "vit.nina", hope = -0.25 } },
+  { emotion = { who = "vit.luca", rejection = 0.18, loneliness = 0.14 } },
+  { keep = { who = "vit.nina", text = "Parei de ir aos ensaios. Na primeira quinta livre fiz pão e não soube a quem perguntar se tinha swing.", pos = 0.34, neg = 0.54, importance = 0.84, about = ["vit.luca"], tags = ["amor", "perda", "autonomia"], cat = "separacao" } },
+]
+
+[[scene]]
+id = "porta_de_vidro"
+line = "I"
+title = "Porta de vidro"
+place = "lugar.banco"
+hour = 16.25
+minutes = 40
+days = [14, 170]
+weekdays = [0, 1, 2, 3, 4]
+when = [ { any = [ { branch = "N-E" }, { branch = "N-F" }, { branch = "CF-N0" }, { project = { vit = "vit.nina", min = 0.55 } } ] } ]
+required = ["vit.nina"]
+opening = "A loja ao lado do banco tem porta de vidro, chão de ladrilho e um contrato de doze meses. Nina já mediu tudo. Falta o nome de quem assina."
+absence = "O contrato da loja ficou mais um dia sem nome."
+[[scene.stage]]
+id = "contrato"
+actor = "vit.nina"
+prompt = "Três homens já lhe ofereceram ajuda. O contrato tem uma linha só."
+[[scene.stage.choice]]
+id = "assinar_sozinha"
+label = "Assinar sozinha"
+cost = "Doze meses em que a culpa também será só dela."
+drives = { autonomy = 0.8, competence = 0.5, adventure = 0.2 }
+traits = { assertiveness = 0.4, risk_tolerance = 0.5 }
+fears = ["fracasso", "ruina"]
+image = { courage = 0.6, diligence = 0.4 }
+outcome = "Nina assinou, conferiu a assinatura e pediu a chave. Entrou, trancou a porta por dentro e ficou uns minutos do lado certo do vidro."
+effects = [
+  { flag = "loja_da_nina" },
+  { project = { vit = "vit.nina", delta = 0.30 } },
+  { emotion = { who = "vit.nina", satisfaction = 0.24, confidence = 0.20, stress = 0.06 } },
+  { keep = { who = "vit.nina", text = "A loja está no meu nome. Fiquei do lado de dentro do vidro vendo a rua passar e ninguém me perguntou com quem eu estava.", pos = 0.96, neg = 0.04, importance = 0.94, about = [], tags = ["trabalho", "orgulho", "autonomia"], cat = "aspiracao", object = "uma porta de vidro" } },
+]
+[[scene.stage.choice]]
+id = "com_fiador"
+label = "Pedir que Rosa assine como fiadora"
+cost = "A mãe vai dizer sim antes de ler."
+base = 0.1
+drives = { family = 0.5, security = 0.4 }
+traits = { agreeableness = 0.3, conscientiousness = 0.3 }
+fears = ["divida"]
+outcome = "Nina levou o contrato para a mãe. Pôs ao lado uma folha com tudo o que podia dar errado, para que o sim tivesse trabalho."
+effects = [
+  { flag = "loja_da_nina" },
+  { project = { vit = "vit.nina", delta = 0.24 } },
+  { rel = { from = "vit.nina", to = "vit.rosa", affection = 0.06, trust = 0.06 } },
+  { emotion = { who = "vit.nina", satisfaction = 0.16, safety = 0.05 } },
+  { keep = { who = "vit.nina", text = "Pedi à minha mãe que assinasse comigo e dei a ela a lista dos perigos. Ela corrigiu a lista e pôs mais dois.", pos = 0.88, neg = 0.10, importance = 0.88, about = ["vit.rosa"], tags = ["trabalho", "familia"], cat = "aspiracao", object = "uma lista de perigos" } },
+]
+[[scene.stage.choice]]
+id = "esperar"
+label = "Pedir mais um mês"
+cost = "A vitrine não vai esperar com educação."
+drives = { security = 0.5, comfort = 0.2 }
+traits = { risk_tolerance = -0.5 }
+fears = ["fracasso"]
+outcome = "Nina pediu mais um mês. O corretor escreveu 'interessada' ao lado do nome dela. Ela olhou a palavra e achou pouca."
+effects = [
+  { emotion = { who = "vit.nina", frustration = 0.12, stress = 0.04 } },
+  { again = { seed = "porta_de_vidro", after_days = 24 } },
+  { keep = { who = "vit.nina", text = "Pedi mais um mês e saí de lá interessada. Interessada é o que se diz de quem está do lado de fora.", pos = 0.12, neg = 0.44, importance = 0.66, about = [], tags = ["trabalho", "medo"], cat = "aspiracao", object = "uma porta de vidro" } },
+]
+
+[[scene]]
+id = "segunda_fatia"
+line = "I"
+title = "Segunda fatia"
+branches = ["N-G"]
+place = "lugar.ambulatorio"
+hour = 17.0
+minutes = 40
+days = [5, 120]
+weekdays = [0, 1, 2, 3, 4]
+when = [ { tie = { a = "vit.iris", b = "vit.nina", min_rung = 1, max_rung = 5 } } ]
+required = ["vit.nina", "vit.iris"]
+romance = true
+opening = "Nina trouxe pão no fim do expediente, pela quarta vez. Desta vez trouxe também uma faca e duas cadeiras de armar."
+absence = "O pão foi para o plantonista. {ausente} não estava."
+[[scene.stage]]
+id = "faca"
+actor = "vit.nina"
+prompt = "Quatro anos com Luca, dois homens na lista e uma médica que come em pé."
+[[scene.stage.choice]]
+id = "dizer"
+label = "Dizer que não veio só pelo pão"
+cost = "Depois o pão vai ter de ser ainda melhor."
+base = -0.2
+drives = { romance = 0.5, affection = 0.3, adventure = 0.3 }
+traits = { honesty = 0.5, assertiveness = 0.4 }
+ties = { "vit.iris" = { hope = 0.6, desire = 0.5 } }
+fears = ["rejeicao"]
+image = { courage = 0.4 }
+next = "iris_senta"
+outcome = "'Eu não venho só pelo pão', disse Nina, cortando o pão. Íris perguntou se era grave. 'Ainda não sei. Vim para a senhora examinar.'"
+effects = [
+  { tie = { a = "vit.iris", b = "vit.nina", cause = "Nina disse que não vinha só pelo pão", rung = 3 } },
+  { feels = { from = "vit.iris", to = "vit.nina", hope = 0.06 } },
+]
+[[scene.stage.choice]]
+id = "servir"
+label = "Abrir as cadeiras e servir"
+cost = "Pode ser só jantar."
+drives = { affection = 0.4, comfort = 0.3 }
+traits = { agreeableness = 0.4 }
+next = "iris_senta"
+outcome = "Nina abriu as duas cadeiras na sala de espera e serviu. Íris disse que nunca tinha esperado por nada naquela sala."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.nina", affection = 0.05, trust = 0.04 } },
+]
+[[scene.stage]]
+id = "iris_senta"
+actor = "vit.iris"
+prompt = "Íris gosta de Ada, e isso não diminuiu. Gosta também de estar sentada ali."
+[[scene.stage.choice]]
+id = "falar_de_ada"
+label = "Contar que há alguém, e que gosta das duas conversas"
+cost = "É a verdade e não tem formulário."
+drives = { justice = 0.4, affection = 0.3 }
+traits = { honesty = 0.7 }
+ties = { "vit.ada" = { hope = 0.6, attachment = 0.5 } }
+image = { honesty = 0.4 }
+outcome = "'Tem uma pessoa', disse Íris. 'E tem este pão. Não estou dizendo que é um problema. Estou dizendo onde eu fico.' Nina respondeu que preferia saber antes da segunda fatia."
+effects = [
+  { rel = { from = "vit.nina", to = "vit.iris", trust = 0.12, respect = 0.10 } },
+  { feels = { from = "vit.nina", to = "vit.iris", hope = -0.05, disclosure = 0.03 } },
+  { keep = { who = "vit.nina", text = "Íris me contou que existe alguém antes que eu perguntasse. Comi a segunda fatia do mesmo jeito. Verdade não estraga pão.", pos = 0.66, neg = 0.24, importance = 0.72, about = ["vit.iris"], tags = ["verdade", "amor", "amizade"], object = "uma segunda fatia" } },
+]
+[[scene.stage.choice]]
+id = "segunda_fatia"
+label = "Pedir a segunda fatia"
+cost = "Ficou sentada. Isso é um dado."
+drives = { comfort = 0.4, romance = 0.3 }
+traits = { openness = 0.3 }
+ties = { "vit.nina" = { hope = 0.7, desire = 0.5 } }
+outcome = "Íris pediu a segunda fatia e comeu sentada. Nina contou vinte e dois minutos. A médica não olhou a porta nenhuma vez."
+effects = [
+  { tie = { a = "vit.iris", b = "vit.nina", cause = "Íris ficou para a segunda fatia", rung = 3 } },
+  { rel = { from = "vit.iris", to = "vit.nina", affection = 0.08, attraction = 0.04 } },
+  { feels = { from = "vit.nina", to = "vit.iris", hope = 0.10 } },
+  { keep = { who = "vit.iris", text = "Comi duas fatias sentada. A sala de espera serve para isso também.", pos = 0.86, neg = 0.06, importance = 0.70, about = ["vit.nina"], tags = ["cuidado", "convite"], object = "duas cadeiras de armar" } },
+]
