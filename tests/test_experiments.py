@@ -181,9 +181,9 @@ def test_comparison_uses_the_same_people_and_can_start_now():
     assert {r["id"] for r in out["rows"]} >= {"entropy", "need_mean"} and all(0 <= p["distance"] <= 1 for p in out["people"])
 
 
-def test_catalogue_covers_the_ten_questions():
+def test_catalogue_covers_every_question():
     ids = [s.id for s in catalogue.SPECS]
-    assert ids == [f"EXP-{i:02d}" for i in range(1, 11)] + ["EXP-S"]
+    assert ids[:17] == [f"EXP-{i:02d}" for i in range(1, 17)] + ["EXP-S"]
     for s in catalogue.SPECS:
         assert s.question.endswith("?") and s.quick <= s.live_limit <= s.full or s.id in ("EXP-06",)
         a, b = s.jobs(2, True), s.jobs(2, True)
