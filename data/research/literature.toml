@@ -653,3 +653,29 @@ limites = "Aproximado."
 uso = "Intervalos de confiança de resultados eleitorais."
 base = "forma"
 quando = "agora"
+
+[[ref]]
+id = "rutledge_2014"
+tema = "Emoção"
+autores = "Rutledge, R. B.; Skandali, N.; Dayan, P.; Dolan, R. J."
+ano = 2014
+titulo = "A computational and neural model of momentary subjective well-being"
+doi = "10.1073/pnas.1407535111"
+contribuicao = "Bem-estar momentâneo acompanha a diferença entre o recebido e o esperado, não o total recebido."
+limites = "Medido em apostas curtas de laboratório. Não fornece escala para uma vida simulada."
+uso = "Satisfação e esperança respondem à surpresa em relação ao habitual de cada Vit."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "diener_2006"
+tema = "Emoção"
+autores = "Diener, E.; Lucas, R. E.; Scollon, C. N."
+ano = 2006
+titulo = "Beyond the hedonic treadmill: Revising the adaptation theory of well-being"
+doi = "10.1037/0003-066X.61.4.305"
+contribuicao = "A adaptação ao bem e ao mal é parcial e varia entre pessoas."
+limites = "Evidência de anos, não de dias. O valor 0,8 usado aqui é hipótese de projeto."
+uso = "Adaptação incompleta: circunstâncias duradouras continuam pesando."
+base = "direção"
+quando = "agora"

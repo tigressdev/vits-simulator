@@ -546,6 +546,28 @@
       ],
       "venue": "Journal of the American Statistical Association",
       "doi": "10.1080/01621459.1927.10502953"
+    },
+    {
+      "id": "rutledge_2014",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "A computational and neural model of momentary subjective well-being",
+      "registered_years": [
+        2014
+      ],
+      "venue": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1407535111"
+    },
+    {
+      "id": "diener_2006",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Beyond the hedonic treadmill: Revising the adaptation theory of well-being.",
+      "registered_years": [
+        2006
+      ],
+      "venue": "American Psychologist",
+      "doi": "10.1037/0003-066X.61.4.305"
     }
   ],
   "software": [

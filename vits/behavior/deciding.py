@@ -75,6 +75,8 @@ def decide(w, v) -> None:
     v.stats["entropy"] += -math.fsum(q * math.log(q) for q in probs if q > 1e-12)
     v.stats["best"] += scores[i] >= max(scores) - 1e-12
     v.stats["surprise"] += best > 0.6 and probs[i] < 0.1
+    v.stats["same"] += options[i].a.id == v.stats["prev"]
+    v.stats["prev"] = options[i].a.id
     carry_out(w, v, m, options, scored, probs, i, blocked, "vit")
 
 

@@ -272,7 +272,7 @@ routine = true
 [[action]]
 id = "projeto"
 label = "Avançar no projeto pessoal"
-doing = "ocupado com {projeto}"
+doing = "às voltas com {projeto}"
 past = "avançou em {projeto}"
 group = "criação"
 where = "special"
@@ -572,8 +572,8 @@ lite = true
 [[action]]
 id = "ritual"
 label = "Ir: {compromisso}"
-doing = "em {compromisso}"
-past = "participou de {compromisso}"
+doing = "no encontro: {compromisso}"
+past = "foi ao encontro: {compromisso}"
 tags = ["fe", "comunidade"]
 group = "espírito"
 where = "special"
@@ -621,8 +621,8 @@ requires = ["appointment"]
 [[action]]
 id = "cena"
 label = "Comparecer: {compromisso}"
-doing = "em {compromisso}"
-past = "esteve em {compromisso}"
+doing = "em cena: {compromisso}"
+past = "esteve em cena: {compromisso}"
 group = "história"
 where = "special"
 minutes = 60

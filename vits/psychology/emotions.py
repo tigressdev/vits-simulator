@@ -2,6 +2,11 @@
 
 These are gameplay states, never diagnoses, and no state is tied to ideology, faith, wealth
 or law-breaking.
+
+Satisfaction and hope are felt against expectation: an event moves them by how far it differs
+from what usually happens to that person (after Rutledge et al., 2014). Adaptation is partial,
+because lasting circumstances do leave a mark on well-being (Diener, Lucas & Scollon, 2006).
+Without it everybody drifts to the same contentment, since pleasant moments outnumber bad ones.
 """
 from __future__ import annotations
 
@@ -12,6 +17,8 @@ from ..vocab import EMO_IX, EMOTIONS
 # Hours to lose about 63% of a deviation from the resting level (design hypothesis).
 TAU_H = (10.0, 9.0, 20.0, 18.0, 72.0, 48.0, 96.0, 6.0, 40.0, 72.0)
 _RATE = tuple(1.0 / (h * 60.0) for h in TAU_H)
+_ADAPTS = {EMO_IX["satisfaction"]: 0, EMO_IX["hope"]: 1}
+USUAL = (0.05, 0.03)  # expectation of an ordinary event when the story opens
 _NEGATIVE = frozenset(EMO_IX[k] for k in ("frustration", "loneliness", "stress", "jealousy", "rejection"))
 
 # How a deviation from rest tilts each family of actions (utils before emotion_weight).
@@ -46,12 +53,17 @@ def feel(w, v, deltas, scale: float = 1.0) -> None:
     """Apply an emotional event. Stress-prone bodies feel negative events more strongly."""
     if not w.on["emotions"]:
         return
-    now = at(v, w.time)
-    step = scale
+    now, expect = at(v, w.time), v.expect
     fragile = 0.7 + 0.6 * v.body[6]
     for k, x in (deltas.items() if isinstance(deltas, dict) else deltas):
         i = EMO_IX[k] if isinstance(k, str) else k
-        d = max(-1.0, min(1.0, x * step * (fragile if i in _NEGATIVE and x > 0 else 1.0)))
+        x *= scale
+        j = _ADAPTS.get(i)
+        if j is not None:
+            usual = expect[j]
+            expect[j] += w.p.hedonic_rate * (x - usual)
+            x -= w.p.hedonic_adaptation * usual
+        d = max(-1.0, min(1.0, x * fragile if i in _NEGATIVE and x > 0 else x))
         now[i] += d * ((1.0 - now[i]) if d > 0 else now[i])
     v.emotions = now
     v.emo_t = w.time

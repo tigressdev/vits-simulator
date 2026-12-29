@@ -113,7 +113,7 @@ def new_stats() -> dict:
     """Counters and integrals used by reports. No rule reads them to decide anything."""
     return {"need": [0.0] * 6, "low": [0.0] * 6, "clock": 0, "n": {}, "min": {}, "got": {}, "sleep": 0, "nights": [], "work": 0, "earned": 0,
             "lessons": [], "urges": {}, "met": 0, "refused": 0, "asked": 0, "accepted": 0, "closed_doors": 0, "accidents": 0, "collapses": 0,
-            "breaches": 0, "decisions": 0, "entropy": 0.0, "best": 0, "surprise": 0, "school": 0, "speeches": 0, "woken": 0, "projects": []}
+            "breaches": 0, "decisions": 0, "entropy": 0.0, "best": 0, "surprise": 0, "same": 0, "prev": "", "school": 0, "speeches": 0, "woken": 0, "projects": []}
 
 
 class Vit(_Plain):
@@ -122,7 +122,7 @@ class Vit(_Plain):
         "id", "name", "house", "home", "age", "parents", "card",
         "traits", "traits0", "drives", "drives0", "satiation", "sat_t", "body", "allergies", "diet",
         "needs", "needs_t", "gain", "effort", "asleep", "sleep_tau",
-        "emotions", "emo_t", "rel", "met", "memories", "knows", "habits", "last", "clocks", "urges",
+        "emotions", "emo_t", "expect", "rel", "met", "memories", "knows", "habits", "last", "clocks", "urges",
         "place", "act", "ready_at", "appointments", "queue",
         "self_image", "behaviour", "views", "fears", "wants", "milestones", "project",
         "faith", "politics", "stance", "voted", "job", "pension", "share", "vitcoin", "phone",
@@ -262,6 +262,8 @@ class World:
     def tell(self, kind: str, text: str, vits=(), place: str = "", weight: float = 0.3, scope: str = "city",
              tags=(), detail: dict | None = None) -> dict:
         """Append to the chronicle. ``scope``: city, house or private (never shown as public news)."""
+        if text.endswith("..") and not text.endswith("..."):  # a name that already ends in a full stop
+            text = text[:-1]
         e = {"id": self.new_id(), "t": self.time, "kind": kind, "text": text, "vits": list(vits), "place": place,
              "weight": round(weight, 3), "scope": scope, "tags": list(tags)}
         if detail:

@@ -13,6 +13,7 @@ from ..biology import genetics
 from ..content import Content, cents, load
 from ..economy import household
 from ..psychology import traits as T
+from ..psychology.emotions import USUAL
 from ..psychology.memory import learn, remember
 from ..society import relations
 from . import engine
@@ -96,7 +97,7 @@ def person(w, raw: dict) -> Vit:
     lo = {"hunger": 46, "energy": 78, "hygiene": 48, "bladder": 34, "social": 46, "fun": 44}
     v.needs = [lo[k] + 20.0 * draw("inicio", k) for k in V.NEEDS]
     v.needs_t, v.gain, v.effort, v.asleep, v.sleep_tau = START, None, 0.0, False, 1.0
-    v.emotions, v.emo_t = [0.5] * len(V.EMOTIONS), START
+    v.emotions, v.emo_t, v.expect = [0.5] * len(V.EMOTIONS), START, list(USUAL)
     v.rel, v.met, v.memories, v.knows, v.habits, v.last, v.clocks, v.urges = {}, {}, [], {}, {}, {}, {}, {}
     v.place, v.act, v.ready_at, v.appointments, v.queue = v.home, None, 0, [], []
     v.self_image = [float(raw["self_image"][k]) for k in V.IMAGE]
