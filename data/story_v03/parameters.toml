@@ -1,0 +1,317 @@
+# Coeficientes da camada de relações. Mesmo formato de data/parameters/model.toml.
+# Todos são hipóteses de desenho: nenhum foi medido em pessoas. range = faixa explorada nos experimentos.
+
+# ---------------------------------------------------------------- ritmo dos vínculos
+[[param]]
+id = "tie_step"
+name = "passo das dimensões novas"
+group = "relações"
+value = 0.055
+range = [0.02, 0.10]
+unit = "fração por encontro marcante"
+meaning = "Quanto um único encontro move apego, compromisso, esperança e intimidade."
+[[param]]
+id = "attachment_days"
+name = "memória do apego"
+group = "relações"
+value = 420.0
+range = [120.0, 900.0]
+unit = "dias"
+meaning = "Tempo para o apego perder cerca de dois terços quando duas pessoas deixam de se ver."
+[[param]]
+id = "attachment_weight"
+name = "peso do apego"
+group = "relações"
+value = 1.0
+range = [0.0, 2.0]
+unit = "multiplicador"
+meaning = "Quanto o apego pesa em ficar, voltar e temer a perda. Zero desliga o mecanismo."
+[[param]]
+id = "commitment_rate"
+name = "ritmo do compromisso"
+group = "relações"
+value = 0.045
+range = [0.01, 0.12]
+unit = "fração por dia"
+meaning = "Velocidade com que o compromisso se aproxima do que a relação sustenta (satisfação, história e alternativas)."
+[[param]]
+id = "novelty_loss"
+name = "gasto da novidade"
+group = "relações"
+value = 0.10
+range = [0.03, 0.25]
+unit = "fração por encontro"
+meaning = "Quanto da novidade se gasta em cada encontro a dois."
+[[param]]
+id = "novelty_return"
+name = "volta da novidade"
+group = "relações"
+value = 0.010
+range = [0.0, 0.03]
+unit = "fração por dia sem se ver"
+meaning = "Quanto da novidade volta em cada dia de ausência. Nunca volta por inteiro para quem já é conhecido."
+[[param]]
+id = "desire_rate"
+name = "acúmulo do desejo"
+group = "relações"
+value = 0.20
+range = [0.08, 0.40]
+unit = "fração por dia"
+meaning = "Velocidade com que o desejo se acumula quando há atração e novidade."
+[[param]]
+id = "desire_days"
+name = "memória do desejo"
+group = "relações"
+value = 5.0
+range = [2.0, 14.0]
+unit = "dias"
+meaning = "Tempo em que o desejo sem alimento se desfaz."
+[[param]]
+id = "hope_rate"
+name = "surpresa da esperança"
+group = "relações"
+value = 0.24
+range = [0.05, 0.50]
+unit = "fração do erro de previsão"
+meaning = "Quanto um sinal melhor (ou pior) que o esperado move a esperança de futuro. É daqui que sai o efeito de atenção intermitente."
+[[param]]
+id = "hope_days"
+name = "memória da esperança"
+group = "relações"
+value = 24.0
+range = [7.0, 60.0]
+unit = "dias"
+meaning = "Tempo em que a esperança volta ao nível que os fatos sustentam."
+[[param]]
+id = "jealousy_days"
+name = "memória do ciúme"
+group = "relações"
+value = 4.0
+range = [1.0, 12.0]
+unit = "dias"
+meaning = "Tempo em que o ciúme cede quando nada o alimenta."
+
+[[param]]
+id = "promise_days"
+name = "prazo de uma promessa"
+group = "relações"
+value = 21.0
+range = [7.0, 90.0]
+unit = "dias"
+meaning = "Tempo até que uma promessa sobre o futuro dos dois, não cumprida, passe a contar como quebrada."
+[[param]]
+id = "letter_days"
+name = "intervalo entre cartas"
+group = "relações"
+value = 12.0
+range = [2.0, 60.0]
+unit = "dias"
+meaning = "Menor intervalo entre duas cartas da mesma pessoa para a mesma pessoa."
+[[param]]
+id = "thaw_rate"
+name = "degelo por conversa"
+group = "relações"
+value = 0.05
+range = [0.01, 0.20]
+unit = "fração por contato bom"
+meaning = "Quanto cada bom contato diminui a estranheza entre duas pessoas que já tinham terminado."
+[[param]]
+id = "adapt_days"
+name = "volta ao costume"
+group = "relações"
+value = 14.0
+range = [8.0, 90.0]
+unit = "dias"
+meaning = "Tempo em que afeto, confiança, atração, admiração e respeito voltam ao nível de costume depois de uma fase melhor ou pior."
+[[param]]
+id = "level_days"
+name = "mudança do costume"
+group = "relações"
+value = 150.0
+range = [40.0, 400.0]
+unit = "dias"
+meaning = "Tempo em que o próprio nível de costume acompanha o que a relação virou."
+[[param]]
+id = "habit"
+name = "gasto da repetição"
+group = "relações"
+value = 0.45
+range = [0.0, 1.0]
+unit = "fração por gesto recente"
+meaning = "Quanto cada gesto bom dos últimos dias diminui o efeito do próximo. Zero faz o décimo valer o mesmo que o primeiro."
+
+# ---------------------------------------------------------------- histerese
+[[param]]
+id = "scar_days"
+name = "memória da cicatriz"
+group = "histerese"
+value = 900.0
+range = [200.0, 3000.0]
+unit = "dias"
+meaning = "Tempo em que a marca de uma quebra de confiança perde cerca de dois terços sozinha."
+[[param]]
+id = "scar_ceiling"
+name = "teto deixado pela cicatriz"
+group = "histerese"
+value = 0.65
+range = [0.0, 1.0]
+unit = "fração"
+meaning = "Quanto a cicatriz abaixa o máximo de confiança que ainda cabe. Zero desliga a histerese da confiança."
+[[param]]
+id = "scar_echo"
+name = "eco da cicatriz"
+group = "histerese"
+value = 0.9
+range = [0.0, 2.0]
+unit = "multiplicador"
+meaning = "Quanto uma ofensa nova dói a mais em quem já foi ferido pela mesma pessoa."
+[[param]]
+id = "repair_floor"
+name = "o que o reparo não apaga"
+group = "histerese"
+value = 0.45
+range = [0.0, 0.9]
+unit = "fração do pior momento"
+meaning = "Parte da maior cicatriz que nenhum pedido de desculpas remove."
+[[param]]
+id = "climate_gap"
+name = "folga entre entrar e sair"
+group = "histerese"
+value = 0.09
+range = [0.0, 0.2]
+unit = "tensão"
+meaning = "Diferença entre a tensão que inicia uma fase do casal e a que a encerra."
+
+# ---------------------------------------------------------------- escolhas
+[[param]]
+id = "tie_weight"
+name = "peso das dimensões novas nas escolhas"
+group = "escolhas"
+value = 1.7
+range = [0.8, 3.0]
+unit = "utils"
+meaning = "Escala com que apego, desejo, esperança, ciúme e cicatriz entram na utilidade de uma iniciativa e na resposta do outro."
+[[param]]
+id = "echo_weight"
+name = "peso das lembranças ambivalentes"
+group = "escolhas"
+value = 1.5
+range = [0.0, 3.0]
+unit = "utils"
+meaning = "Escala com que lembranças boas e ruins, em canais separados, puxam e seguram uma iniciativa amorosa."
+[[param]]
+id = "loss_weight"
+name = "peso da perda antecipada"
+group = "escolhas"
+value = 2.4
+range = [0.0, 5.0]
+unit = "utils"
+meaning = "Quanto a ideia de perder alguém segura a decisão de ir embora."
+[[param]]
+id = "fidelity_weight"
+name = "peso do compromisso com outra pessoa"
+group = "escolhas"
+value = 1.6
+range = [0.0, 4.0]
+unit = "utils"
+meaning = "Quanto o compromisso já assumido segura uma iniciativa com terceiros. Soma-se à regra de acordos da 0.2."
+[[param]]
+id = "gift_suspicion"
+name = "desconfiança de presente"
+group = "escolhas"
+value = 1.4
+range = [0.0, 3.0]
+unit = "utils"
+meaning = "Quanto um presente ou dinheiro pode ser lido como cobrança por quem teme depender."
+[[param]]
+id = "court_scale"
+name = "ritmo da iniciativa amorosa"
+group = "relógios"
+value = 1.0
+range = [0.4, 2.5]
+unit = "multiplicador da escala"
+meaning = "Multiplica a escala de tempo dos relógios de iniciativa. Menor que 1 acelera, maior que 1 desacelera."
+[[param]]
+id = "court_shape"
+name = "forma do relógio de novidade"
+group = "relógios"
+value = 1.7
+range = [0.7, 3.0]
+unit = "k de Weibull"
+meaning = "Acima de 1, a chance de procurar alguém novo cresce quanto mais tempo passa sem novidade. Igual a 1, é constante."
+[[param]]
+id = "relapse_shape"
+name = "forma do relógio de recaída"
+group = "relógios"
+value = 0.7
+range = [0.4, 1.5]
+unit = "k de Weibull"
+meaning = "Abaixo de 1, a vontade de voltar é mais provável logo depois da separação e vai rareando."
+[[param]]
+id = "pace_weight"
+name = "peso do cedo demais"
+group = "relógios"
+value = 2.2
+range = [0.0, 5.0]
+unit = "utils"
+meaning = "Quanto um passo novo de intimidade parece cedo logo depois do anterior, e quanto custa voltar a se aproximar de alguém do passado. Zero tira o freio."
+[[param]]
+id = "satisfied_days"
+name = "sossego depois de um encontro"
+group = "relógios"
+value = 3.5
+range = [0.5, 10.0]
+unit = "dias"
+meaning = "Tempo em que um encontro marcante reduz a busca por novidade (período refratário)."
+
+# ---------------------------------------------------------------- casais
+[[param]]
+id = "author_preserves"
+name = "preservação autoral do casamento"
+group = "casais"
+value = 0.0
+range = [0.0, 1.0]
+unit = "0 ou 1"
+meaning = "Com 1, os casais marcados pela autora não encerram a união: a separação definitiva fica fora do alcance. Com 0, só os mecanismos decidem."
+[[param]]
+id = "friction"
+name = "atrito do cotidiano"
+group = "casais"
+value = 1.0
+range = [0.4, 2.0]
+unit = "multiplicador"
+meaning = "Velocidade com que assuntos não resolvidos desgastam um casal."
+
+# ---------------------------------------------------------------- segredos e boatos
+[[param]]
+id = "rumour_ceiling"
+name = "teto de um boato"
+group = "segredos"
+value = 0.62
+range = [0.3, 0.9]
+unit = "probabilidade"
+meaning = "Certeza máxima que só ouvir dizer pode dar. Acima disso é preciso prova, testemunho ou confissão."
+[[param]]
+id = "distortion"
+name = "distorção por boca"
+group = "segredos"
+value = 0.22
+range = [0.0, 0.6]
+unit = "probabilidade"
+meaning = "Chance de a história mudar de detalhe a cada pessoa que a repete."
+[[param]]
+id = "trace_rate"
+name = "rastros deixados"
+group = "segredos"
+value = 0.16
+range = [0.0, 0.5]
+unit = "probabilidade por encontro"
+meaning = "Chance de um encontro escondido deixar um rastro que alguém possa achar."
+[[param]]
+id = "attention_rate"
+name = "atenção a rastros"
+group = "segredos"
+value = 0.09
+range = [0.0, 0.3]
+unit = "probabilidade por dia"
+meaning = "Chance diária de quem mora junto reparar num rastro que está à vista."

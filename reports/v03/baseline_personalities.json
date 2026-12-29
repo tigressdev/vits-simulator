@@ -1,0 +1,4209 @@
+{
+ "o_que_e": "Personalidades da 0.2: traços, motivações, corpo, autoimagem, medos, desejos e textos.",
+ "pessoas": {
+  "vit.amalia": {
+   "name": "Amália",
+   "age": 76,
+   "gender": "f",
+   "role": "matriarca Valença",
+   "education": "Preceptores e um inverno de conservatório",
+   "voice": "Nesta casa ninguém passa fome. Passa-se vergonha, que é mais discreta.",
+   "bio": "Foi dama de companhia na última coroação. Guarda o vestido, não a conta do costureiro. Há quarenta e um anos recebe as terças-feiras com o mesmo bule, hoje sem tampa. Conhece de cor o aniversário de cada feirante e manda recados sem assinatura quando alguém adoece.",
+   "public": "A última dama do Porto. Orgulhosa, educada, um pouco surda quando convém.",
+   "secret": "Vendeu a própria aliança para pagar o enterro de um antigo criado e disse à família que a perdeu no jardim.",
+   "contradiction": "Ajuda todo mundo às escondidas e se ofende quando alguém tenta ajudá-la.",
+   "hook": "Aceitou receber Raul para jantar, desde que a prataria volte antes da sopa.",
+   "humor": "Chama a goteira da biblioteca azul de fonte interna.",
+   "aspiration": "Ser lembrada pela casa cheia, não pelo que a casa perdeu.",
+   "casa": "casa.valenca",
+   "tracos": {
+    "openness": 0.42,
+    "conscientiousness": 0.74,
+    "extraversion": 0.52,
+    "agreeableness": 0.7,
+    "emotionality": 0.46,
+    "honesty": 0.44,
+    "impulsivity": 0.18,
+    "risk_tolerance": 0.2,
+    "assertiveness": 0.6
+   },
+   "facetas": {
+    "curiosity": 0.444,
+    "self_control": 0.776,
+    "empathy": 0.601,
+    "novelty_seeking": 0.306,
+    "adaptability": 0.518
+   },
+   "motivacoes": {
+    "security": 0.4,
+    "wealth": 0.12,
+    "recognition": 0.88,
+    "power": 0.12,
+    "autonomy": 0.34,
+    "affection": 0.46,
+    "belonging": 0.52,
+    "romance": 0.12,
+    "knowledge": 0.12,
+    "competence": 0.12,
+    "family": 0.8,
+    "justice": 0.24,
+    "tradition": 0.76,
+    "spirituality": 0.44,
+    "adventure": 0.12,
+    "comfort": 0.36,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.7,
+    "sleep_recovery": 0.38,
+    "appetite": 0.3,
+    "satiety": 0.7,
+    "metabolism": 0.32,
+    "activity": 0.3,
+    "stress_sensitivity": 0.44
+   },
+   "autoimagem": {
+    "generosity": 0.35,
+    "diligence": 0.55,
+    "courage": 0.6,
+    "sociability": 0.62,
+    "honesty": 0.8,
+    "civic": 0.45
+   },
+   "medos": [
+    {
+     "text": "ser alvo de pena",
+     "tags": [
+      "pena",
+      "dependencia"
+     ],
+     "weight": 0.85
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero devolver o favor sem que descubram que não tenho dinheiro.",
+     "match": {
+      "action": [
+       "presentear",
+       "ajudar"
+      ],
+      "target": "vit.lidia"
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero a mesa completa quando Raul se sentar.",
+     "match": {
+      "seed": "prata_jantar"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Agradecer Lídia de um jeito que ela perceba",
+    "Sentar a família inteira à mesa sem faltar talher"
+   ],
+   "politica": {
+    "property": -0.35,
+    "distribution": 0.05,
+    "regime": -0.6,
+    "culture": -0.55,
+    "openness": 0.5,
+    "engagement": 0.45
+   },
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.62,
+    "practice": 0.78,
+    "authority": 0.6,
+    "tolerance": 0.58
+   },
+   "projeto": {
+    "name": "as cartas de agradecimento atrasadas",
+    "drives": {
+     "tradition": 0.5,
+     "affection": 0.4,
+     "recognition": 0.2
+    }
+   },
+   "trabalho": null
+  },
+  "vit.otavio": {
+   "name": "Otávio",
+   "age": 52,
+   "gender": "m",
+   "role": "filho de Amália, restaurador monarquista",
+   "education": "Belas-artes, incompleto; heráldica, por conta própria",
+   "voice": "A restauração é inevitável. A cola, porém, demora vinte e quatro horas para secar.",
+   "bio": "Restaura cadeiras de outras famílias enquanto escreve manifestos sobre a própria. Usa colete até para levar o lixo. Precisa da gráfica de Célia, republicana e ex-comunista, para anunciar a volta da Coroa, e paga em dia só para ela.",
+   "public": "O homem do colete. Ninguém o leva a sério e todos o convidam.",
+   "secret": "O envelope com o seu selo reserva a antiga sala real para a sede restauracionista. Falta uma assinatura.",
+   "contradiction": "Defende hierarquia e é o único da casa que pede licença à neta da vizinha para passar.",
+   "hook": "Quer assinar antes de domingo. Só a filha leu as entrelinhas.",
+   "humor": "Ensaia discursos para a cadeira que estiver consertando.",
+   "aspiration": "Ver o brasão de volta à estação e ser citado sem aspas.",
+   "casa": "casa.valenca",
+   "tracos": {
+    "openness": 0.36,
+    "conscientiousness": 0.66,
+    "extraversion": 0.62,
+    "agreeableness": 0.48,
+    "emotionality": 0.52,
+    "honesty": 0.46,
+    "impulsivity": 0.34,
+    "risk_tolerance": 0.38,
+    "assertiveness": 0.64
+   },
+   "facetas": {
+    "curiosity": 0.384,
+    "self_control": 0.66,
+    "empathy": 0.487,
+    "novelty_seeking": 0.362,
+    "adaptability": 0.426
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.74,
+    "power": 0.42,
+    "autonomy": 0.12,
+    "affection": 0.28,
+    "belonging": 0.44,
+    "romance": 0.12,
+    "knowledge": 0.12,
+    "competence": 0.4,
+    "family": 0.52,
+    "justice": 0.12,
+    "tradition": 0.94,
+    "spirituality": 0.32,
+    "adventure": 0.12,
+    "comfort": 0.12,
+    "creativity": 0.48
+   },
+   "corpo": {
+    "noise_sensitivity": 0.55,
+    "sleep_recovery": 0.46,
+    "appetite": 0.56,
+    "satiety": 0.5,
+    "metabolism": 0.44,
+    "activity": 0.36,
+    "stress_sensitivity": 0.58
+   },
+   "autoimagem": {
+    "generosity": 0.55,
+    "diligence": 0.8,
+    "courage": 0.85,
+    "sociability": 0.6,
+    "honesty": 0.82,
+    "civic": 0.9
+   },
+   "medos": [
+    {
+     "text": "virar anedota",
+     "tags": [
+      "exposicao",
+      "irrelevancia"
+     ],
+     "weight": 0.85
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero o brasão de volta à estação.",
+     "match": {
+      "action": [
+       "projeto"
+      ]
+     },
+     "weight": 0.7
+    },
+    {
+     "text": "Quero que Célia imprima sem fazer piada.",
+     "match": {
+      "action": [
+       "conversar",
+       "debater"
+      ],
+      "target": "vit.celia"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Terminar o brasão de madeira",
+    "Conversar com Inês sobre o envelope sem levantar a voz"
+   ],
+   "politica": {
+    "property": -0.2,
+    "distribution": -0.1,
+    "regime": -0.95,
+    "culture": -0.8,
+    "openness": 0.34,
+    "engagement": 0.88
+   },
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.44,
+    "practice": 0.66,
+    "authority": 0.82,
+    "tolerance": 0.4
+   },
+   "projeto": {
+    "name": "o brasão de madeira da estação",
+    "drives": {
+     "tradition": 0.8,
+     "creativity": 0.4,
+     "recognition": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Restaurador de móveis",
+    "employer": "ext.clientes",
+    "place": "casa.valenca",
+    "wage": 6.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 9.0,
+    "end": 13.0
+   }
+  },
+  "vit.beatriz": {
+   "name": "Beatriz",
+   "age": 49,
+   "gender": "f",
+   "role": "filha de Amália, leiloeira",
+   "education": "Direito; trocou a toga pelo martelo",
+   "voice": "Servimos seis pessoas com cinco garfos desde março. Otávio chama isso de tradição.",
+   "bio": "Sabe o preço de tudo dentro de casa e não conta a ninguém. Vendeu a prataria para pagar a primeira metade do telhado; a segunda metade continua pingando. Cria Lia sozinha e acredita que carinho também é imposto pago em dia.",
+   "public": "Martelo firme, conversa curta. Quem tem pressa de vender procura Beatriz.",
+   "secret": "A prataria não está no polimento. Está na cobertura dos Varela.",
+   "contradiction": "Cobra franqueza dos sobrinhos e mente para a mãe todos os domingos.",
+   "hook": "Raul reconheceu o faqueiro e ainda não disse o que quer em troca.",
+   "humor": "Avalia presentes de aniversário em voz alta.",
+   "aspiration": "Uma casa que não peça dinheiro toda vez que chove.",
+   "casa": "casa.valenca",
+   "tracos": {
+    "openness": 0.44,
+    "conscientiousness": 0.7,
+    "extraversion": 0.66,
+    "agreeableness": 0.4,
+    "emotionality": 0.5,
+    "honesty": 0.4,
+    "impulsivity": 0.42,
+    "risk_tolerance": 0.46,
+    "assertiveness": 0.82
+   },
+   "facetas": {
+    "curiosity": 0.452,
+    "self_control": 0.646,
+    "empathy": 0.425,
+    "novelty_seeking": 0.442,
+    "adaptability": 0.453
+   },
+   "motivacoes": {
+    "security": 0.92,
+    "wealth": 0.5,
+    "recognition": 0.34,
+    "power": 0.22,
+    "autonomy": 0.56,
+    "affection": 0.3,
+    "belonging": 0.12,
+    "romance": 0.12,
+    "knowledge": 0.12,
+    "competence": 0.48,
+    "family": 0.72,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.12,
+    "comfort": 0.3,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.78,
+    "sleep_recovery": 0.4,
+    "appetite": 0.44,
+    "satiety": 0.56,
+    "metabolism": 0.54,
+    "activity": 0.58,
+    "stress_sensitivity": 0.6
+   },
+   "autoimagem": {
+    "generosity": 0.45,
+    "diligence": 0.9,
+    "courage": 0.75,
+    "sociability": 0.55,
+    "honesty": 0.5,
+    "civic": 0.3
+   },
+   "medos": [
+    {
+     "text": "despejo",
+     "tags": [
+      "ruina",
+      "divida"
+     ],
+     "weight": 0.9
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Preciso pagar o telhado antes da chuva.",
+     "match": {
+      "action": [
+       "trabalhar",
+       "bico",
+       "pagar_contas"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero saber o preço do silêncio de Raul.",
+     "match": {
+      "action": [
+       "conversar",
+       "confrontar"
+      ],
+      "target": "vit.raul"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Quitar o telhado",
+    "Parar de mentir sobre a prata"
+   ],
+   "politica": {
+    "property": -0.45,
+    "distribution": -0.15,
+    "regime": 0.1,
+    "culture": 0.05,
+    "openness": 0.6,
+    "engagement": 0.36
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.16,
+    "practice": 0.14,
+    "authority": 0.2,
+    "tolerance": 0.72
+   },
+   "projeto": {
+    "name": "o inventário do que ainda dá para vender",
+    "drives": {
+     "security": 0.8,
+     "competence": 0.3,
+     "family": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Leiloeira",
+    "employer": "inst.feira",
+    "place": "lugar.feira",
+    "wage": 10.0,
+    "days": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "start": 9.0,
+    "end": 15.0,
+    "stall": true
+   }
+  },
+  "vit.ines": {
+   "name": "Inês",
+   "age": 27,
+   "gender": "f",
+   "role": "filha de Otávio, arquivista",
+   "education": "Arquivologia",
+   "voice": "Papel não grita. É por isso que as pessoas esquecem que ele responde.",
+   "bio": "Cataloga documentos que ninguém pede. Na gaveta de baixo, duas escrituras do mesmo salão. Em casa, um pai que ainda a chama para conferir vírgulas. Tem uma caligrafia tão boa que já lhe pediram para escrever bilhetes de amor alheios; os próprios, ela arquiva.",
+   "public": "A moça do arquivo. Séria, pontual, acha tudo.",
+   "secret": "Abriu o envelope do pai, leu a primeira página e fechou de novo.",
+   "contradiction": "Defende a verdade pública e esconde de casa tudo o que sente por Davi.",
+   "hook": "Pode levar o envelope à assembleia, devolvê-lo ao pai ou faltar.",
+   "humor": "Numera as listas de compras e arquiva as cumpridas.",
+   "aspiration": "Que a verdade sobre a estação caiba numa ata sem destruir a família.",
+   "casa": "casa.valenca",
+   "tracos": {
+    "openness": 0.64,
+    "conscientiousness": 0.9,
+    "extraversion": 0.3,
+    "agreeableness": 0.6,
+    "emotionality": 0.62,
+    "honesty": 0.86,
+    "impulsivity": 0.12,
+    "risk_tolerance": 0.22,
+    "assertiveness": 0.36
+   },
+   "facetas": {
+    "curiosity": 0.588,
+    "self_control": 0.891,
+    "empathy": 0.644,
+    "novelty_seeking": 0.41,
+    "adaptability": 0.541
+   },
+   "motivacoes": {
+    "security": 0.26,
+    "wealth": 0.12,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.4,
+    "affection": 0.5,
+    "belonging": 0.34,
+    "romance": 0.38,
+    "knowledge": 0.74,
+    "competence": 0.52,
+    "family": 0.66,
+    "justice": 0.92,
+    "tradition": 0.28,
+    "spirituality": 0.12,
+    "adventure": 0.12,
+    "comfort": 0.12,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.74,
+    "sleep_recovery": 0.44,
+    "appetite": 0.38,
+    "satiety": 0.6,
+    "metabolism": 0.46,
+    "activity": 0.4,
+    "stress_sensitivity": 0.68
+   },
+   "autoimagem": {
+    "generosity": 0.55,
+    "diligence": 0.92,
+    "courage": 0.25,
+    "sociability": 0.3,
+    "honesty": 0.6,
+    "civic": 0.65
+   },
+   "medos": [
+    {
+     "text": "perder o pai",
+     "tags": [
+      "conflito_familiar",
+      "abandono"
+     ],
+     "weight": 0.85
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero contar a verdade antes que meu pai assine.",
+     "match": {
+      "seed": "duas_escrituras"
+     },
+     "weight": 1.0
+    },
+    {
+     "text": "Quero cinco minutos com Davi sem ninguém olhando.",
+     "match": {
+      "action": [
+       "conversar",
+       "desabafar",
+       "sair_juntos"
+      ],
+      "target": "vit.davi"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Tornar pública a escritura de uso coletivo",
+    "Dizer ao pai o que leu"
+   ],
+   "politica": {
+    "property": 0.4,
+    "distribution": 0.42,
+    "regime": 0.55,
+    "culture": 0.35,
+    "openness": 0.82,
+    "engagement": 0.7
+   },
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.48,
+    "practice": 0.52,
+    "authority": 0.24,
+    "tolerance": 0.84
+   },
+   "projeto": {
+    "name": "o catálogo das escrituras da estação",
+    "drives": {
+     "knowledge": 0.7,
+     "justice": 0.6,
+     "competence": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Arquivista municipal",
+    "employer": "inst.camara",
+    "place": "lugar.camara",
+    "wage": 10.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 8.5,
+    "end": 16.0
+   }
+  },
+  "vit.tomas": {
+   "name": "Tomás",
+   "age": 24,
+   "gender": "m",
+   "role": "filho de Otávio, especulador",
+   "education": "Três cursos começados",
+   "voice": "Não é dívida. É confiança com data em aberto.",
+   "bio": "Tem um terno bom e o usa em rodízio com desculpas. Promete pagar tudo quando a Vitcoin subir. É gentil com quem não pode ajudá-lo em nada, o que confunde seus credores.",
+   "public": "Bonito, falante, sempre quase rico.",
+   "secret": "Parou de abrir a cotação há duas semanas porque tem medo do número.",
+   "contradiction": "Sonha em salvar a casa com uma aposta só e nunca pagou a própria conta de luz.",
+   "hook": "Noa ainda guarda o recibo e ele ainda não disse à avó quem ela é.",
+   "humor": "Batiza cada plano com nome de navio.",
+   "aspiration": "Resgatar o casarão e contar a história como se tivesse sido fácil.",
+   "casa": "casa.valenca",
+   "tracos": {
+    "openness": 0.66,
+    "conscientiousness": 0.2,
+    "extraversion": 0.86,
+    "agreeableness": 0.56,
+    "emotionality": 0.4,
+    "honesty": 0.22,
+    "impulsivity": 0.86,
+    "risk_tolerance": 0.92,
+    "assertiveness": 0.6
+   },
+   "facetas": {
+    "curiosity": 0.648,
+    "self_control": 0.173,
+    "empathy": 0.469,
+    "novelty_seeking": 0.778,
+    "adaptability": 0.619
+   },
+   "motivacoes": {
+    "security": 0.08,
+    "wealth": 0.8,
+    "recognition": 0.62,
+    "power": 0.12,
+    "autonomy": 0.88,
+    "affection": 0.4,
+    "belonging": 0.12,
+    "romance": 0.66,
+    "knowledge": 0.12,
+    "competence": 0.12,
+    "family": 0.36,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.72,
+    "comfort": 0.44,
+    "creativity": 0.26
+   },
+   "corpo": {
+    "noise_sensitivity": 0.3,
+    "sleep_recovery": 0.62,
+    "appetite": 0.6,
+    "satiety": 0.42,
+    "metabolism": 0.62,
+    "activity": 0.66,
+    "stress_sensitivity": 0.34
+   },
+   "autoimagem": {
+    "generosity": 0.8,
+    "diligence": 0.65,
+    "courage": 0.92,
+    "sociability": 0.92,
+    "honesty": 0.7,
+    "civic": 0.2
+   },
+   "medos": [
+    {
+     "text": "parecer comum",
+     "tags": [
+      "irrelevancia",
+      "fracasso"
+     ],
+     "weight": 0.75
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero resgatar a casa com uma aposta só.",
+     "match": {
+      "action": [
+       "vitcoin"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero que Noa ria antes de cobrar.",
+     "match": {
+      "action": [
+       "conversar",
+       "flertar",
+       "sair_juntos"
+      ],
+      "target": "vit.noa"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Pagar Noa",
+    "Juntar cem coroas ao mesmo tempo"
+   ],
+   "politica": {
+    "property": -0.6,
+    "distribution": -0.35,
+    "regime": 0.1,
+    "culture": 0.55,
+    "openness": 0.7,
+    "engagement": 0.18
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.1,
+    "practice": 0.05,
+    "authority": 0.1,
+    "tolerance": 0.8
+   },
+   "projeto": {
+    "name": "o plano infalível número sete",
+    "drives": {
+     "wealth": 0.6,
+     "autonomy": 0.5,
+     "adventure": 0.3
+    }
+   },
+   "trabalho": null
+  },
+  "vit.lia": {
+   "name": "Lia",
+   "age": 11,
+   "gender": "f",
+   "role": "filha de Beatriz, colecionadora",
+   "education": "Sexto ano na Escola do Cais",
+   "voice": "Não peguei emprestado sem pedir. Eu cataloguei antes.",
+   "bio": "Coleciona botões, tampas, recibos e segredos de adulto. Achou no piano a chave que faltava à fotografia da escola. Divide as coleções em três caixas: coisas, quase coisas e coisas que ninguém devia ter jogado fora.",
+   "public": "A menina das caixas. Pergunta tudo duas vezes.",
+   "secret": "A chave está costurada na barra do casaco de inverno.",
+   "contradiction": "Guarda tudo para não ser esquecida e esquece de avisar onde está.",
+   "hook": "A sala que todos dizem estar vazia continua trancada.",
+   "humor": "Cobra ingresso de um botão para mostrar a coleção de botões.",
+   "aspiration": "Abrir um museu das coisas pequenas.",
+   "casa": "casa.valenca",
+   "tracos": {
+    "openness": 0.92,
+    "conscientiousness": 0.46,
+    "extraversion": 0.62,
+    "agreeableness": 0.68,
+    "emotionality": 0.58,
+    "honesty": 0.6,
+    "impulsivity": 0.62,
+    "risk_tolerance": 0.64,
+    "assertiveness": 0.5
+   },
+   "facetas": {
+    "curiosity": 0.82,
+    "self_control": 0.424,
+    "empathy": 0.643,
+    "novelty_seeking": 0.776,
+    "adaptability": 0.697
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.36,
+    "power": 0.12,
+    "autonomy": 0.12,
+    "affection": 0.72,
+    "belonging": 0.82,
+    "romance": 0.0,
+    "knowledge": 0.8,
+    "competence": 0.12,
+    "family": 0.44,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.68,
+    "comfort": 0.24,
+    "creativity": 0.5
+   },
+   "corpo": {
+    "noise_sensitivity": 0.6,
+    "sleep_recovery": 0.66,
+    "appetite": 0.5,
+    "satiety": 0.52,
+    "metabolism": 0.7,
+    "activity": 0.72,
+    "stress_sensitivity": 0.52
+   },
+   "autoimagem": {
+    "generosity": 0.6,
+    "diligence": 0.5,
+    "courage": 0.8,
+    "sociability": 0.7,
+    "honesty": 0.75,
+    "civic": 0.1
+   },
+   "medos": [
+    {
+     "text": "ser esquecida",
+     "tags": [
+      "abandono",
+      "esquecimento"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero abrir a sala que todos dizem estar vazia.",
+     "match": {
+      "action": [
+       "explorar"
+      ],
+      "place": "lugar.estacao"
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero mostrar a chave só para o Bento.",
+     "match": {
+      "action": [
+       "conversar",
+       "brincar"
+      ],
+      "target": "vit.bento"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Descobrir o que a chave abre",
+    "Completar a primeira vitrine do museu"
+   ],
+   "politica": {},
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.4,
+    "practice": 0.5,
+    "authority": 0.4,
+    "tolerance": 0.8
+   },
+   "projeto": {
+    "name": "o museu das coisas pequenas",
+    "drives": {
+     "creativity": 0.5,
+     "knowledge": 0.4,
+     "belonging": 0.3
+    }
+   },
+   "trabalho": null
+  },
+  "vit.raul": {
+   "name": "Raul",
+   "age": 61,
+   "gender": "m",
+   "role": "fundador Varela, empresário",
+   "education": "Ensino técnico em contabilidade; o resto, no balcão",
+   "voice": "O edifício é nosso. A varanda ainda é deles.",
+   "bio": "Começou carregando sacas na plataforma que agora quer comprar. Fala alto porque passou vinte anos falando por cima de caminhão. A cobertura tem vista para a mesa dos Valença, e é para lá que ele olha quando acha que ninguém está vendo.",
+   "public": "Generoso com o garçom, duro no contrato.",
+   "secret": "Comprou a prataria dos Valença e janta com ela sozinho às terças.",
+   "contradiction": "Compra tudo o que quer e só deseja o que não está à venda: um convite.",
+   "hook": "Vai jantar no casarão. Pode devolver a prata, cobrar o segredo ou fingir surpresa.",
+   "humor": "Dá nome de santo aos caminhões e de adversário às multas.",
+   "aspiration": "Pôr o nome Varela numa porta que não precise de placa.",
+   "casa": "casa.varela",
+   "tracos": {
+    "openness": 0.48,
+    "conscientiousness": 0.6,
+    "extraversion": 0.88,
+    "agreeableness": 0.42,
+    "emotionality": 0.3,
+    "honesty": 0.3,
+    "impulsivity": 0.6,
+    "risk_tolerance": 0.74,
+    "assertiveness": 0.92
+   },
+   "facetas": {
+    "curiosity": 0.524,
+    "self_control": 0.51,
+    "empathy": 0.372,
+    "novelty_seeking": 0.582,
+    "adaptability": 0.545
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.72,
+    "recognition": 0.84,
+    "power": 0.92,
+    "autonomy": 0.12,
+    "affection": 0.26,
+    "belonging": 0.6,
+    "romance": 0.12,
+    "knowledge": 0.12,
+    "competence": 0.36,
+    "family": 0.48,
+    "justice": 0.12,
+    "tradition": 0.2,
+    "spirituality": 0.12,
+    "adventure": 0.12,
+    "comfort": 0.4,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.2,
+    "sleep_recovery": 0.55,
+    "appetite": 0.78,
+    "satiety": 0.34,
+    "metabolism": 0.52,
+    "activity": 0.6,
+    "stress_sensitivity": 0.3
+   },
+   "autoimagem": {
+    "generosity": 0.88,
+    "diligence": 0.92,
+    "courage": 0.8,
+    "sociability": 0.85,
+    "honesty": 0.65,
+    "civic": 0.7
+   },
+   "medos": [
+    {
+     "text": "ficar de fora",
+     "tags": [
+      "irrelevancia",
+      "rejeicao"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero comprar a estação e ser convidado para o jantar.",
+     "match": {
+      "seed": "prata_jantar"
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero o voto de quem tem banca.",
+     "match": {
+      "action": [
+       "campanha",
+       "debater"
+      ]
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Ser convidado de novo ao casarão",
+    "Ver a concessão aprovada"
+   ],
+   "politica": {
+    "property": -0.85,
+    "distribution": -0.6,
+    "regime": 0.3,
+    "culture": -0.1,
+    "openness": 0.42,
+    "engagement": 0.66
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.12,
+    "practice": 0.1,
+    "authority": 0.3,
+    "tolerance": 0.6
+   },
+   "projeto": {
+    "name": "a proposta de concessão da estação",
+    "drives": {
+     "power": 0.7,
+     "wealth": 0.5,
+     "recognition": 0.4
+    }
+   },
+   "trabalho": {
+    "title": "Dono da Varela Empreendimentos",
+    "employer": "inst.varela",
+    "place": "lugar.varela",
+    "wage": 26.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 8.0,
+    "end": 16.0
+   }
+  },
+  "vit.yara": {
+   "name": "Yara",
+   "age": 58,
+   "gender": "f",
+   "role": "esposa de Raul, engenheira",
+   "education": "Engenharia civil",
+   "voice": "Concreto avisa. Quem faz barulho é gente.",
+   "bio": "Calcula de cabeça o peso de qualquer sala cheia. Sabe quanto custou a cobertura e quanto custaria a verdade sobre a ala norte. Dorme mal quando chove, porque escuta o prédio dos outros.",
+   "public": "A que assina embaixo. Fala pouco e quase sempre tem razão.",
+   "secret": "Leu o laudo de Ivo, concordou com cada linha e pediu silêncio.",
+   "contradiction": "Interditaria um elevador por um ruído e não interditou a estação por uma rachadura.",
+   "hook": "Cada noite de trem deixa a fenda um pouco mais comprida.",
+   "humor": "Bate nas paredes antes de elogiar a decoração.",
+   "aspiration": "Dormir sem repassar cálculos.",
+   "casa": "casa.varela",
+   "tracos": {
+    "openness": 0.54,
+    "conscientiousness": 0.92,
+    "extraversion": 0.24,
+    "agreeableness": 0.52,
+    "emotionality": 0.64,
+    "honesty": 0.66,
+    "impulsivity": 0.1,
+    "risk_tolerance": 0.12,
+    "assertiveness": 0.34
+   },
+   "facetas": {
+    "curiosity": 0.504,
+    "self_control": 0.911,
+    "empathy": 0.571,
+    "novelty_seeking": 0.326,
+    "adaptability": 0.473
+   },
+   "motivacoes": {
+    "security": 0.9,
+    "wealth": 0.12,
+    "recognition": 0.14,
+    "power": 0.12,
+    "autonomy": 0.3,
+    "affection": 0.34,
+    "belonging": 0.12,
+    "romance": 0.12,
+    "knowledge": 0.54,
+    "competence": 0.82,
+    "family": 0.6,
+    "justice": 0.46,
+    "tradition": 0.12,
+    "spirituality": 0.38,
+    "adventure": 0.12,
+    "comfort": 0.32,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.8,
+    "sleep_recovery": 0.34,
+    "appetite": 0.34,
+    "satiety": 0.66,
+    "metabolism": 0.4,
+    "activity": 0.38,
+    "stress_sensitivity": 0.74
+   },
+   "autoimagem": {
+    "generosity": 0.4,
+    "diligence": 0.92,
+    "courage": 0.2,
+    "sociability": 0.22,
+    "honesty": 0.45,
+    "civic": 0.4
+   },
+   "medos": [
+    {
+     "text": "errar em público",
+     "tags": [
+      "exposicao",
+      "fracasso"
+     ],
+     "weight": 0.88
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero interditar a ala norte sem fechar o mercado.",
+     "match": {
+      "action": [
+       "debater",
+       "conversar"
+      ],
+      "target": "vit.iris"
+     },
+     "weight": 0.7
+    },
+    {
+     "text": "Quero que Ivo pare de me olhar como cúmplice.",
+     "match": {
+      "action": [
+       "conversar",
+       "desabafar",
+       "pedir_desculpas"
+      ],
+      "target": "vit.ivo"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Tornar o laudo público, por qualquer caminho",
+    "Entregar o projeto de reforço"
+   ],
+   "politica": {
+    "property": -0.25,
+    "distribution": 0.1,
+    "regime": 0.5,
+    "culture": 0.1,
+    "openness": 0.7,
+    "engagement": 0.34
+   },
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.46,
+    "practice": 0.42,
+    "authority": 0.2,
+    "tolerance": 0.8
+   },
+   "projeto": {
+    "name": "o reforço da ala norte que ninguém encomendou",
+    "drives": {
+     "competence": 0.6,
+     "security": 0.6,
+     "justice": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Engenheira-chefe",
+    "employer": "inst.varela",
+    "place": "lugar.varela",
+    "wage": 19.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 8.0,
+    "end": 16.5
+   }
+  },
+  "vit.noa": {
+   "name": "Noa",
+   "age": 32,
+   "gender": "f",
+   "role": "filha de Yara e Raul, corretora",
+   "education": "Economia",
+   "voice": "Eu não guardo mágoa. Guardo recibo.",
+   "bio": "Fecha negócio em pé. Guarda na carteira o comprovante da primeira Vitcoin que emprestou, dobrado em quatro. Quer cobrar Tomás sem admitir que queria ter sido apresentada como namorada. Cria Sol com agenda, planilha e uma ternura que só aparece depois das nove.",
+   "public": "Rápida, elegante, cara.",
+   "secret": "Sacou tudo na véspera da corrida bancária porque ouviu uma conversa do pai.",
+   "contradiction": "Exige contratos claros e aceita ser chamada de contadora.",
+   "hook": "Pode cobrar em público, em particular ou rasgar o papel.",
+   "humor": "Dá nota aos pedidos de desculpa, de zero a dez, com vírgula.",
+   "aspiration": "Ser escolhida primeiro, em voz alta.",
+   "casa": "casa.varela",
+   "tracos": {
+    "openness": 0.52,
+    "conscientiousness": 0.8,
+    "extraversion": 0.72,
+    "agreeableness": 0.34,
+    "emotionality": 0.52,
+    "honesty": 0.42,
+    "impulsivity": 0.32,
+    "risk_tolerance": 0.6,
+    "assertiveness": 0.88
+   },
+   "facetas": {
+    "curiosity": 0.512,
+    "self_control": 0.746,
+    "empathy": 0.397,
+    "novelty_seeking": 0.504,
+    "adaptability": 0.47
+   },
+   "motivacoes": {
+    "security": 0.42,
+    "wealth": 0.68,
+    "recognition": 0.9,
+    "power": 0.44,
+    "autonomy": 0.58,
+    "affection": 0.56,
+    "belonging": 0.12,
+    "romance": 0.52,
+    "knowledge": 0.12,
+    "competence": 0.66,
+    "family": 0.46,
+    "justice": 0.22,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.12,
+    "comfort": 0.3,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.45,
+    "sleep_recovery": 0.48,
+    "appetite": 0.5,
+    "satiety": 0.54,
+    "metabolism": 0.52,
+    "activity": 0.64,
+    "stress_sensitivity": 0.5
+   },
+   "autoimagem": {
+    "generosity": 0.5,
+    "diligence": 0.94,
+    "courage": 0.8,
+    "sociability": 0.65,
+    "honesty": 0.78,
+    "civic": 0.25
+   },
+   "medos": [
+    {
+     "text": "ser usada",
+     "tags": [
+      "traicao",
+      "rejeicao"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero receber o que me deve em público.",
+     "match": {
+      "action": [
+       "cobrar",
+       "confrontar"
+      ],
+      "target": "vit.tomas"
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero uma manhã inteira só com a Sol.",
+     "match": {
+      "action": [
+       "brincar",
+       "conversar",
+       "ensinar"
+      ],
+      "target": "vit.sol"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Receber de Tomás o que está no recibo",
+    "Ouvir de Tomás o que são"
+   ],
+   "politica": {
+    "property": -0.7,
+    "distribution": -0.4,
+    "regime": 0.45,
+    "culture": 0.45,
+    "openness": 0.6,
+    "engagement": 0.4
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.14,
+    "practice": 0.08,
+    "authority": 0.12,
+    "tolerance": 0.7
+   },
+   "projeto": {
+    "name": "a carteira própria, longe do pai",
+    "drives": {
+     "wealth": 0.5,
+     "autonomy": 0.5,
+     "competence": 0.4
+    }
+   },
+   "trabalho": {
+    "title": "Corretora",
+    "employer": "inst.varela",
+    "place": "lugar.banco",
+    "wage": 15.5,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 9.0,
+    "end": 17.0
+   }
+  },
+  "vit.caue": {
+   "name": "Cauê",
+   "age": 29,
+   "gender": "m",
+   "role": "filho do casal, cozinheiro",
+   "education": "Gastronomia, meio curso; feira, todos os dias",
+   "voice": "Se estão brigando, é porque ainda não comeram.",
+   "bio": "Põe o fogão da família a serviço da feira. Aprendeu a cozinhar com Rosa, no hospital, ouvindo a receita da sopa que ela levou. Resolve quase tudo com um prato a mais e quase nunca diz o que ele próprio quer.",
+   "public": "Todo mundo já comeu da mão dele.",
+   "secret": "Completa o caixa da cozinha do próprio bolso e marca como doação anônima.",
+   "contradiction": "Apazigua todas as mesas, menos a de casa.",
+   "hook": "Chega o fornecedor do jantar com a encomenda errada e Eva tem uma ideia.",
+   "humor": "Batiza receitas com o nome da briga que elas encerraram.",
+   "aspiration": "Uma cozinha aberta o ano inteiro, com o nome de Rosa na porta.",
+   "casa": "casa.varela",
+   "tracos": {
+    "openness": 0.64,
+    "conscientiousness": 0.48,
+    "extraversion": 0.6,
+    "agreeableness": 0.9,
+    "emotionality": 0.5,
+    "honesty": 0.7,
+    "impulsivity": 0.46,
+    "risk_tolerance": 0.52,
+    "assertiveness": 0.28
+   },
+   "facetas": {
+    "curiosity": 0.612,
+    "self_control": 0.507,
+    "empathy": 0.77,
+    "novelty_seeking": 0.568,
+    "adaptability": 0.643
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.3,
+    "affection": 0.76,
+    "belonging": 0.9,
+    "romance": 0.36,
+    "knowledge": 0.12,
+    "competence": 0.5,
+    "family": 0.48,
+    "justice": 0.46,
+    "tradition": 0.12,
+    "spirituality": 0.34,
+    "adventure": 0.12,
+    "comfort": 0.32,
+    "creativity": 0.62
+   },
+   "corpo": {
+    "noise_sensitivity": 0.35,
+    "sleep_recovery": 0.56,
+    "appetite": 0.7,
+    "satiety": 0.4,
+    "metabolism": 0.52,
+    "activity": 0.6,
+    "stress_sensitivity": 0.42
+   },
+   "autoimagem": {
+    "generosity": 0.6,
+    "diligence": 0.58,
+    "courage": 0.24,
+    "sociability": 0.74,
+    "honesty": 0.72,
+    "civic": 0.5
+   },
+   "medos": [
+    {
+     "text": "decepcionar Rosa",
+     "tags": [
+      "fracasso",
+      "rejeicao"
+     ],
+     "weight": 0.7
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero manter a cozinha comunitária aberta.",
+     "match": {
+      "action": [
+       "trabalhar",
+       "mutirao"
+      ]
+     },
+     "weight": 0.8
+    },
+    {
+     "text": "Quero ver Rosa sentada enquanto outra pessoa serve.",
+     "match": {
+      "action": [
+       "ajudar",
+       "conversar",
+       "presentear"
+      ],
+      "target": "vit.rosa"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Terminar o caderno de receitas",
+    "Ouvir do pai uma pergunta sobre o próprio trabalho"
+   ],
+   "politica": {
+    "property": 0.35,
+    "distribution": 0.6,
+    "regime": 0.4,
+    "culture": 0.45,
+    "openness": 0.88,
+    "engagement": 0.44
+   },
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.5,
+    "practice": 0.62,
+    "authority": 0.14,
+    "tolerance": 0.92
+   },
+   "projeto": {
+    "name": "o caderno de receitas da cozinha",
+    "drives": {
+     "creativity": 0.5,
+     "belonging": 0.4,
+     "competence": 0.4
+    }
+   },
+   "trabalho": {
+    "title": "Cozinheiro da Cozinha Comunitária",
+    "employer": "inst.cozinha",
+    "place": "lugar.cozinha",
+    "wage": 6.5,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "start": 10.0,
+    "end": 15.0
+   }
+  },
+  "vit.eva": {
+   "name": "Eva",
+   "age": 19,
+   "gender": "f",
+   "role": "filha do casal, ativista vegana",
+   "education": "Primeiro ano de Biologia, trancado em protesto",
+   "voice": "Se o jantar é propaganda, eu também sou.",
+   "bio": "Lê contratos em voz alta diante das empresas, inclusive a do pai. Parou de comer carne aos doze e de aceitar mesada aos dezessete. Quer que o pai a escute sem chamar o advogado; o pai quer que ela almoce em casa.",
+   "public": "Megafone, camiseta, razão demais.",
+   "secret": "No fim do vídeo de Nilo, ela chora e pede para voltar para casa.",
+   "contradiction": "Grita que não precisa da família e confere, toda noite, se a luz da cozinha está acesa.",
+   "hook": "Nilo tem o vídeo inteiro. O pai tem um convite. Ela tem uma mochila pronta.",
+   "humor": "Escreve cartazes com nota de rodapé.",
+   "aspiration": "Mudar a empresa do pai antes que a empresa mude o pai.",
+   "casa": "casa.varela",
+   "tracos": {
+    "openness": 0.76,
+    "conscientiousness": 0.42,
+    "extraversion": 0.74,
+    "agreeableness": 0.3,
+    "emotionality": 0.72,
+    "honesty": 0.84,
+    "impulsivity": 0.76,
+    "risk_tolerance": 0.78,
+    "assertiveness": 0.92
+   },
+   "facetas": {
+    "curiosity": 0.664,
+    "self_control": 0.339,
+    "empathy": 0.486,
+    "novelty_seeking": 0.766,
+    "adaptability": 0.5
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.46,
+    "power": 0.12,
+    "autonomy": 0.78,
+    "affection": 0.56,
+    "belonging": 0.5,
+    "romance": 0.28,
+    "knowledge": 0.42,
+    "competence": 0.12,
+    "family": 0.46,
+    "justice": 0.94,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.52,
+    "comfort": 0.12,
+    "creativity": 0.3
+   },
+   "corpo": {
+    "noise_sensitivity": 0.62,
+    "sleep_recovery": 0.52,
+    "appetite": 0.46,
+    "satiety": 0.56,
+    "metabolism": 0.6,
+    "activity": 0.74,
+    "stress_sensitivity": 0.62
+   },
+   "autoimagem": {
+    "generosity": 0.62,
+    "diligence": 0.55,
+    "courage": 0.95,
+    "sociability": 0.6,
+    "honesty": 0.92,
+    "civic": 0.95
+   },
+   "medos": [
+    {
+     "text": "ser comprada",
+     "tags": [
+      "dependencia",
+      "traicao"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero que meu pai me escute sem chamar o advogado.",
+     "match": {
+      "action": [
+       "conversar",
+       "debater",
+       "confrontar"
+      ],
+      "target": "vit.raul"
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero que Nilo apague o fim do vídeo na minha frente.",
+     "match": {
+      "action": [
+       "conversar",
+       "confrontar"
+      ],
+      "target": "vit.nilo"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Ser ouvida pelo pai",
+    "Fechar o dossiê da estação"
+   ],
+   "politica": {
+    "property": 0.65,
+    "distribution": 0.72,
+    "regime": 0.75,
+    "culture": 0.8,
+    "openness": 0.5,
+    "engagement": 0.94
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.12,
+    "practice": 0.06,
+    "authority": 0.04,
+    "tolerance": 0.62
+   },
+   "projeto": {
+    "name": "o dossiê da estação",
+    "drives": {
+     "justice": 0.8,
+     "knowledge": 0.4,
+     "recognition": 0.2
+    }
+   },
+   "trabalho": {
+    "title": "Ajudante na Cozinha Comunitária",
+    "employer": "inst.cozinha",
+    "place": "lugar.cozinha",
+    "wage": 3.5,
+    "days": [
+     1,
+     3,
+     5
+    ],
+    "start": 10.0,
+    "end": 14.0
+   }
+  },
+  "vit.sol": {
+   "name": "Sol",
+   "age": 9,
+   "gender": "f",
+   "role": "filha de Noa, inventora",
+   "education": "Quarto ano na Escola do Cais",
+   "voice": "O rádio não é brinquedo. É uma testemunha.",
+   "bio": "Transforma sucata em aparelhos que quase funcionam. O rádio funciona, e escuta mais do que devia. Desenha diagramas nas margens da lição e assina com um sol de sete pontas porque a oitava caiu.",
+   "public": "A neta do Raul que desmonta campainha.",
+   "secret": "O rádio gravou uma conversa sobre a ala norte. Ela acha que é uma novela.",
+   "contradiction": "Quer fazer tudo sozinha e precisa de alguém para apertar o último parafuso.",
+   "hook": "Pode transmitir a assembleia inteira do quarto, se alguém deixar um microfone na estação.",
+   "humor": "Dá garantia de sete dias para as próprias invenções.",
+   "aspiration": "Inventar uma coisa que os adultos usem sem saber que foi ela.",
+   "casa": "casa.varela",
+   "tracos": {
+    "openness": 0.9,
+    "conscientiousness": 0.52,
+    "extraversion": 0.5,
+    "agreeableness": 0.6,
+    "emotionality": 0.48,
+    "honesty": 0.72,
+    "impulsivity": 0.54,
+    "risk_tolerance": 0.6,
+    "assertiveness": 0.54
+   },
+   "facetas": {
+    "curiosity": 0.824,
+    "self_control": 0.493,
+    "empathy": 0.588,
+    "novelty_seeking": 0.738,
+    "adaptability": 0.707
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.3,
+    "power": 0.12,
+    "autonomy": 0.84,
+    "affection": 0.56,
+    "belonging": 0.5,
+    "romance": 0.0,
+    "knowledge": 0.6,
+    "competence": 0.64,
+    "family": 0.4,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.46,
+    "comfort": 0.12,
+    "creativity": 0.86
+   },
+   "corpo": {
+    "noise_sensitivity": 0.5,
+    "sleep_recovery": 0.68,
+    "appetite": 0.42,
+    "satiety": 0.58,
+    "metabolism": 0.66,
+    "activity": 0.68,
+    "stress_sensitivity": 0.44
+   },
+   "autoimagem": {
+    "generosity": 0.5,
+    "diligence": 0.7,
+    "courage": 0.65,
+    "sociability": 0.45,
+    "honesty": 0.8,
+    "civic": 0.15
+   },
+   "medos": [
+    {
+     "text": "perder a amiga",
+     "tags": [
+      "abandono",
+      "rejeicao"
+     ],
+     "weight": 0.7
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero transmitir a assembleia do meu quarto.",
+     "match": {
+      "action": [
+       "projeto"
+      ]
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero que Malu fale no meu rádio.",
+     "match": {
+      "action": [
+       "conversar",
+       "brincar",
+       "telefonar"
+      ],
+      "target": "vit.malu"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Terminar o rádio de sete pontas",
+    "Pôr Malu no ar"
+   ],
+   "politica": {},
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.36,
+    "practice": 0.4,
+    "authority": 0.2,
+    "tolerance": 0.9
+   },
+   "projeto": {
+    "name": "o rádio de sete pontas",
+    "drives": {
+     "creativity": 0.7,
+     "autonomy": 0.4,
+     "competence": 0.4
+    }
+   },
+   "trabalho": null
+  },
+  "vit.lidia": {
+   "name": "Lídia",
+   "age": 72,
+   "gender": "f",
+   "role": "avó Monteiro, costureira",
+   "education": "Primário e quarenta anos de agulha",
+   "voice": "A história é escrita pelos vencedores. A bainha, por mim.",
+   "bio": "Costurou a bandeira que subiu na estação às seis e outra, igual, que ninguém pediu. Uma foi para a fotografia, a outra para o fundo do baú. Sabe por que a multidão olha para baixo naquele retrato e espera, há quarenta e um anos, alguém fazer a pergunta certa.",
+   "public": "Aperta roupa e solta frase.",
+   "secret": "Existe uma segunda bandeira, com o verso bordado com os nomes dos grevistas de então.",
+   "contradiction": "Diz que o passado é pano velho e não deixa ninguém jogar um retalho fora.",
+   "hook": "O museu pediu a bandeira. Ela precisa escolher qual entregar.",
+   "humor": "Mede as pessoas com o olho e erra de propósito a favor da vaidade.",
+   "aspiration": "Que a cidade saiba o que está costurado do lado de dentro.",
+   "casa": "casa.monteiro",
+   "tracos": {
+    "openness": 0.5,
+    "conscientiousness": 0.76,
+    "extraversion": 0.34,
+    "agreeableness": 0.52,
+    "emotionality": 0.4,
+    "honesty": 0.7,
+    "impulsivity": 0.18,
+    "risk_tolerance": 0.28,
+    "assertiveness": 0.5
+   },
+   "facetas": {
+    "curiosity": 0.52,
+    "self_control": 0.787,
+    "empathy": 0.517,
+    "novelty_seeking": 0.37,
+    "adaptability": 0.539
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.24,
+    "power": 0.12,
+    "autonomy": 0.42,
+    "affection": 0.36,
+    "belonging": 0.4,
+    "romance": 0.12,
+    "knowledge": 0.3,
+    "competence": 0.62,
+    "family": 0.66,
+    "justice": 0.44,
+    "tradition": 0.9,
+    "spirituality": 0.48,
+    "adventure": 0.12,
+    "comfort": 0.34,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.66,
+    "sleep_recovery": 0.36,
+    "appetite": 0.34,
+    "satiety": 0.66,
+    "metabolism": 0.34,
+    "activity": 0.34,
+    "stress_sensitivity": 0.36
+   },
+   "autoimagem": {
+    "generosity": 0.45,
+    "diligence": 0.82,
+    "courage": 0.4,
+    "sociability": 0.35,
+    "honesty": 0.72,
+    "civic": 0.3
+   },
+   "medos": [
+    {
+     "text": "ver a história apagada",
+     "tags": [
+      "esquecimento",
+      "injustica"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero escolher qual delas vai ao museu.",
+     "match": {
+      "action": [
+       "projeto"
+      ]
+     },
+     "weight": 0.8
+    },
+    {
+     "text": "Quero saber se Amália lembra do vestido.",
+     "match": {
+      "action": [
+       "conversar"
+      ],
+      "target": "vit.amalia"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Contar a alguém sobre a segunda bandeira",
+    "Terminar o avesso da bandeira"
+   ],
+   "politica": {
+    "property": 0.3,
+    "distribution": 0.4,
+    "regime": 0.7,
+    "culture": -0.3,
+    "openness": 0.6,
+    "engagement": 0.5
+   },
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.66,
+    "practice": 0.7,
+    "authority": 0.38,
+    "tolerance": 0.66
+   },
+   "projeto": {
+    "name": "o avesso da segunda bandeira",
+    "drives": {
+     "tradition": 0.7,
+     "competence": 0.4,
+     "justice": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Costureira",
+    "employer": "ext.clientes",
+    "place": "casa.monteiro",
+    "wage": 4.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 9.0,
+    "end": 12.5
+   }
+  },
+  "vit.rosa": {
+   "name": "Rosa",
+   "age": 50,
+   "gender": "f",
+   "role": "filha de Lídia, merendeira",
+   "education": "Ensino médio noturno",
+   "voice": "Aqui ninguém deve nada. Mas leva a tigela de volta.",
+   "bio": "Sabe quem janta sem pagar e quem paga sem jantar. Abriu a cozinha na enchente e só fechou quando a água pediu licença. Conta os pratos em voz alta para ninguém notar que está contando pessoas.",
+   "public": "Se Rosa está lá, tem comida.",
+   "secret": "Três famílias que não estão na lista recebem merenda. A lista oficial também é dela.",
+   "contradiction": "Dá sem anotar e não dorme se receber um favor.",
+   "hook": "Alguém pagou o gás e deixou o recibo em branco. Ela sabe quem foi.",
+   "humor": "Repreende panelas pelo nome.",
+   "aspiration": "Ver os três filhos na mesma mesa sem precisar mediar.",
+   "casa": "casa.monteiro",
+   "tracos": {
+    "openness": 0.46,
+    "conscientiousness": 0.78,
+    "extraversion": 0.66,
+    "agreeableness": 0.9,
+    "emotionality": 0.56,
+    "honesty": 0.66,
+    "impulsivity": 0.24,
+    "risk_tolerance": 0.34,
+    "assertiveness": 0.56
+   },
+   "facetas": {
+    "curiosity": 0.456,
+    "self_control": 0.771,
+    "empathy": 0.779,
+    "novelty_seeking": 0.38,
+    "adaptability": 0.541
+   },
+   "motivacoes": {
+    "security": 0.46,
+    "wealth": 0.12,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.54,
+    "affection": 0.72,
+    "belonging": 0.92,
+    "romance": 0.12,
+    "knowledge": 0.12,
+    "competence": 0.46,
+    "family": 0.82,
+    "justice": 0.52,
+    "tradition": 0.34,
+    "spirituality": 0.46,
+    "adventure": 0.12,
+    "comfort": 0.2,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.4,
+    "sleep_recovery": 0.46,
+    "appetite": 0.52,
+    "satiety": 0.5,
+    "metabolism": 0.44,
+    "activity": 0.66,
+    "stress_sensitivity": 0.46
+   },
+   "autoimagem": {
+    "generosity": 0.62,
+    "diligence": 0.8,
+    "courage": 0.45,
+    "sociability": 0.7,
+    "honesty": 0.55,
+    "civic": 0.4
+   },
+   "medos": [
+    {
+     "text": "dever favores",
+     "tags": [
+      "dependencia",
+      "divida"
+     ],
+     "weight": 0.78
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero servir o jantar sem dever favores.",
+     "match": {
+      "action": [
+       "cozinhar",
+       "presentear"
+      ]
+     },
+     "weight": 0.8
+    },
+    {
+     "text": "Quero que Davi e Nina lavem a mesma louça.",
+     "match": {
+      "action": [
+       "conversar"
+      ],
+      "target": "vit.davi"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Fazer os filhos se acertarem",
+    "Colher a primeira couve da horta"
+   ],
+   "politica": {
+    "property": 0.45,
+    "distribution": 0.62,
+    "regime": 0.5,
+    "culture": 0.05,
+    "openness": 0.8,
+    "engagement": 0.48
+   },
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.6,
+    "practice": 0.72,
+    "authority": 0.22,
+    "tolerance": 0.9
+   },
+   "projeto": {
+    "name": "a horta atrás da escola",
+    "drives": {
+     "belonging": 0.5,
+     "family": 0.4,
+     "competence": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Merendeira da Escola do Cais",
+    "employer": "inst.escola",
+    "place": "lugar.escola",
+    "wage": 9.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 7.0,
+    "end": 13.5
+   }
+  },
+  "vit.davi": {
+   "name": "Davi",
+   "age": 26,
+   "gender": "m",
+   "role": "filho de Rosa, sindicalista comunista",
+   "education": "Técnico em mecânica ferroviária",
+   "voice": "A estação é de quem acordou cedo nela.",
+   "bio": "Organiza trabalhadores de um trem que não circula. Quer coletivizar a estação, a feira e, segundo a irmã, o forno. Encontrou no arquivo do sindicato a segunda escritura e levou à única pessoa que saberia lê-la, com a mão tremendo mais do que o papel.",
+   "public": "Bom de discurso, péssimo de louça.",
+   "secret": "Aceitou uma carona no caminhão de Raul no dia da greve e nunca contou a ninguém.",
+   "contradiction": "Fala em dividir tudo e esconde da família quanto do salário deixa no sindicato.",
+   "hook": "Tem até domingo para convencer vinte pessoas. Conhece os argumentos; falta conhecer as pessoas.",
+   "humor": "Convoca assembleia para decidir a janta.",
+   "aspiration": "A estação nas mãos dos trabalhadores e o nome da avó numa placa.",
+   "casa": "casa.monteiro",
+   "tracos": {
+    "openness": 0.62,
+    "conscientiousness": 0.5,
+    "extraversion": 0.68,
+    "agreeableness": 0.58,
+    "emotionality": 0.6,
+    "honesty": 0.78,
+    "impulsivity": 0.58,
+    "risk_tolerance": 0.66,
+    "assertiveness": 0.72
+   },
+   "facetas": {
+    "curiosity": 0.576,
+    "self_control": 0.464,
+    "empathy": 0.615,
+    "novelty_seeking": 0.624,
+    "adaptability": 0.535
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.44,
+    "power": 0.4,
+    "autonomy": 0.46,
+    "affection": 0.5,
+    "belonging": 0.72,
+    "romance": 0.46,
+    "knowledge": 0.36,
+    "competence": 0.34,
+    "family": 0.42,
+    "justice": 0.96,
+    "tradition": 0.3,
+    "spirituality": 0.12,
+    "adventure": 0.12,
+    "comfort": 0.12,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.3,
+    "sleep_recovery": 0.52,
+    "appetite": 0.66,
+    "satiety": 0.4,
+    "metabolism": 0.6,
+    "activity": 0.7,
+    "stress_sensitivity": 0.52
+   },
+   "autoimagem": {
+    "generosity": 0.8,
+    "diligence": 0.76,
+    "courage": 0.82,
+    "sociability": 0.7,
+    "honesty": 0.86,
+    "civic": 0.96
+   },
+   "medos": [
+    {
+     "text": "trair a greve",
+     "tags": [
+      "traicao",
+      "injustica"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero a estação nas mãos dos trabalhadores.",
+     "match": {
+      "action": [
+       "debater",
+       "assembleia",
+       "mutirao",
+       "votar"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero que Inês não solte a mão da próxima vez.",
+     "match": {
+      "action": [
+       "conversar",
+       "sair_juntos",
+       "flertar"
+      ],
+      "target": "vit.ines"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Ver a cooperativa aprovada",
+    "Terminar o estatuto"
+   ],
+   "politica": {
+    "property": 0.95,
+    "distribution": 0.9,
+    "regime": 0.8,
+    "culture": 0.4,
+    "openness": 0.54,
+    "engagement": 0.96
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.22,
+    "practice": 0.1,
+    "authority": 0.06,
+    "tolerance": 0.74
+   },
+   "projeto": {
+    "name": "o estatuto da cooperativa",
+    "drives": {
+     "justice": 0.8,
+     "belonging": 0.4,
+     "competence": 0.2
+    }
+   },
+   "trabalho": {
+    "title": "Secretário do Sindicato dos Ferroviários",
+    "employer": "inst.sindicato",
+    "place": "lugar.estacao",
+    "wage": 8.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 9.0,
+    "end": 16.0
+   }
+  },
+  "vit.nina": {
+   "name": "Nina",
+   "age": 23,
+   "gender": "f",
+   "role": "filha de Rosa, empreendedora",
+   "education": "Curso de panificação e três planilhas",
+   "voice": "Meu irmão quer coletivizar o forno. Primeiro queria que ele lavasse a assadeira.",
+   "bio": "Vende pão em pé, sonha com porta de vidro e letreiro. Recusou um pedido de casamento e aceitou um compasso quatro por quatro. Calcula margem de lucro no guardanapo e distribui o que sobra antes de voltar para casa.",
+   "public": "O melhor pão da plataforma. Não aceita fiado nem conselho.",
+   "secret": "Já visitou uma loja vazia ao lado do banco. Duas vezes. Com trena.",
+   "contradiction": "Quer abrir a padaria sem dever a ninguém e a única banca disponível vem com um padrinho.",
+   "hook": "A oferta de Gael vale até as urnas fecharem.",
+   "humor": "Batizou a massa-mãe de Conselho Fiscal.",
+   "aspiration": "Uma padaria com o próprio nome, sem sobrenome de ninguém no aluguel.",
+   "casa": "casa.monteiro",
+   "tracos": {
+    "openness": 0.56,
+    "conscientiousness": 0.82,
+    "extraversion": 0.62,
+    "agreeableness": 0.4,
+    "emotionality": 0.4,
+    "honesty": 0.68,
+    "impulsivity": 0.32,
+    "risk_tolerance": 0.62,
+    "assertiveness": 0.86
+   },
+   "facetas": {
+    "curiosity": 0.568,
+    "self_control": 0.757,
+    "empathy": 0.442,
+    "novelty_seeking": 0.53,
+    "adaptability": 0.542
+   },
+   "motivacoes": {
+    "security": 0.46,
+    "wealth": 0.62,
+    "recognition": 0.42,
+    "power": 0.12,
+    "autonomy": 0.94,
+    "affection": 0.36,
+    "belonging": 0.3,
+    "romance": 0.3,
+    "knowledge": 0.12,
+    "competence": 0.72,
+    "family": 0.44,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.24,
+    "adventure": 0.12,
+    "comfort": 0.12,
+    "creativity": 0.4
+   },
+   "corpo": {
+    "noise_sensitivity": 0.45,
+    "sleep_recovery": 0.6,
+    "appetite": 0.48,
+    "satiety": 0.52,
+    "metabolism": 0.58,
+    "activity": 0.8,
+    "stress_sensitivity": 0.4
+   },
+   "autoimagem": {
+    "generosity": 0.36,
+    "diligence": 0.94,
+    "courage": 0.76,
+    "sociability": 0.52,
+    "honesty": 0.8,
+    "civic": 0.24
+   },
+   "medos": [
+    {
+     "text": "depender de um padrinho",
+     "tags": [
+      "dependencia",
+      "divida"
+     ],
+     "weight": 0.85
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero abrir minha padaria sem pedir licença ao meu irmão.",
+     "match": {
+      "action": [
+       "projeto",
+       "trabalhar"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero que Davi lave uma assadeira sem fazer discurso.",
+     "match": {
+      "action": [
+       "conversar",
+       "confrontar"
+      ],
+      "target": "vit.davi"
+     },
+     "weight": 0.5
+    }
+   ],
+   "marcos": [
+    "Juntar oitenta coroas para a loja",
+    "Fechar o plano da padaria"
+   ],
+   "politica": {
+    "property": -0.4,
+    "distribution": 0.1,
+    "regime": 0.5,
+    "culture": 0.2,
+    "openness": 0.62,
+    "engagement": 0.4
+   },
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.42,
+    "practice": 0.38,
+    "authority": 0.24,
+    "tolerance": 0.72
+   },
+   "projeto": {
+    "name": "o plano da padaria",
+    "drives": {
+     "autonomy": 0.7,
+     "wealth": 0.4,
+     "competence": 0.4
+    }
+   },
+   "trabalho": {
+    "title": "Padeira de banca",
+    "employer": "inst.feira",
+    "place": "lugar.feira",
+    "wage": 7.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "start": 6.5,
+    "end": 12.0,
+    "stall": true
+   }
+  },
+  "vit.bento": {
+   "name": "Bento",
+   "age": 12,
+   "gender": "m",
+   "role": "filho de Rosa, aprendiz de piano",
+   "education": "Sétimo ano na Escola do Cais",
+   "voice": "Eu toco melhor quando ninguém pergunta como foi.",
+   "bio": "Aprendeu piano no casarão dos Valença, em troca de afinar o silêncio da casa. Achou a chave entre o martelo do lá e a madeira. Só quer um piano que não esconda nada e uma amiga que não precise mentir por ele.",
+   "public": "O caçula quieto dos Monteiro.",
+   "secret": "Conhece uma passagem atrás da plataforma que não aparece na planta.",
+   "contradiction": "Tem ouvido absoluto e fala tão baixo que ninguém escuta.",
+   "hook": "Se o salão ficar livre, a primeira apresentação dele é esta semana.",
+   "humor": "Dá nota musical às portas da casa. A do banheiro é fá sustenido.",
+   "aspiration": "Tocar inteira uma música que ninguém interrompa.",
+   "casa": "casa.monteiro",
+   "tracos": {
+    "openness": 0.7,
+    "conscientiousness": 0.66,
+    "extraversion": 0.12,
+    "agreeableness": 0.76,
+    "emotionality": 0.8,
+    "honesty": 0.78,
+    "impulsivity": 0.2,
+    "risk_tolerance": 0.24,
+    "assertiveness": 0.14
+   },
+   "facetas": {
+    "curiosity": 0.6,
+    "self_control": 0.723,
+    "empathy": 0.773,
+    "novelty_seeking": 0.462,
+    "adaptability": 0.537
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.12,
+    "affection": 0.84,
+    "belonging": 0.66,
+    "romance": 0.0,
+    "knowledge": 0.36,
+    "competence": 0.5,
+    "family": 0.54,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.24,
+    "adventure": 0.26,
+    "comfort": 0.44,
+    "creativity": 0.78
+   },
+   "corpo": {
+    "noise_sensitivity": 0.82,
+    "sleep_recovery": 0.52,
+    "appetite": 0.4,
+    "satiety": 0.6,
+    "metabolism": 0.56,
+    "activity": 0.42,
+    "stress_sensitivity": 0.76
+   },
+   "autoimagem": {
+    "generosity": 0.4,
+    "diligence": 0.5,
+    "courage": 0.08,
+    "sociability": 0.1,
+    "honesty": 0.6,
+    "civic": 0.05
+   },
+   "medos": [
+    {
+     "text": "errar no palco",
+     "tags": [
+      "palco",
+      "exposicao"
+     ],
+     "weight": 0.9
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero tocar na festa com ela.",
+     "match": {
+      "action": [
+       "musica",
+       "projeto"
+      ]
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero mostrar a passagem para a Lua, sem adulto.",
+     "match": {
+      "action": [
+       "conversar",
+       "brincar"
+      ],
+      "target": "vit.lua"
+     },
+     "weight": 0.5
+    }
+   ],
+   "marcos": [
+    "Terminar a música da festa",
+    "Tocar em público"
+   ],
+   "politica": {},
+   "fe": {
+    "community": "",
+    "conviction": 0.26,
+    "practice": 0.1,
+    "authority": 0.2,
+    "tolerance": 0.88
+   },
+   "projeto": {
+    "name": "a música para a festa",
+    "drives": {
+     "creativity": 0.7,
+     "competence": 0.4,
+     "affection": 0.3
+    }
+   },
+   "trabalho": null
+  },
+  "vit.vera": {
+   "name": "Vera",
+   "age": 46,
+   "gender": "f",
+   "role": "filha de Lídia, bancária",
+   "education": "Ciências contábeis",
+   "voice": "Eu não desconfio de você. Desconfio de quarta-feira.",
+   "bio": "Viu a corrida bancária do lado de dentro do vidro. Desde então guarda três meses de despesa em três lugares diferentes e não conta a ninguém qual é o terceiro. Mora com a mãe, a irmã e um regulamento.",
+   "public": "Correta. Fria até o cafezinho, morna depois.",
+   "secret": "Reconheceu o padrão do saque de Noa e nunca registrou a ocorrência.",
+   "contradiction": "Protege as contas dos feirantes e não confia o próprio dinheiro ao banco.",
+   "hook": "Pode oferecer crédito a Nina com a mesma regra dos demais. A regra é dela.",
+   "humor": "Conta o troco do cofrinho do sobrinho.",
+   "aspiration": "Que ninguém da feira perca o que juntou.",
+   "casa": "casa.monteiro",
+   "tracos": {
+    "openness": 0.32,
+    "conscientiousness": 0.94,
+    "extraversion": 0.22,
+    "agreeableness": 0.44,
+    "emotionality": 0.68,
+    "honesty": 0.8,
+    "impulsivity": 0.08,
+    "risk_tolerance": 0.06,
+    "assertiveness": 0.42
+   },
+   "facetas": {
+    "curiosity": 0.32,
+    "self_control": 0.931,
+    "empathy": 0.554,
+    "novelty_seeking": 0.194,
+    "adaptability": 0.344
+   },
+   "motivacoes": {
+    "security": 0.96,
+    "wealth": 0.44,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.38,
+    "affection": 0.28,
+    "belonging": 0.12,
+    "romance": 0.12,
+    "knowledge": 0.36,
+    "competence": 0.62,
+    "family": 0.5,
+    "justice": 0.52,
+    "tradition": 0.32,
+    "spirituality": 0.12,
+    "adventure": 0.12,
+    "comfort": 0.4,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.85,
+    "sleep_recovery": 0.38,
+    "appetite": 0.36,
+    "satiety": 0.64,
+    "metabolism": 0.38,
+    "activity": 0.32,
+    "stress_sensitivity": 0.72
+   },
+   "autoimagem": {
+    "generosity": 0.3,
+    "diligence": 0.9,
+    "courage": 0.3,
+    "sociability": 0.2,
+    "honesty": 0.86,
+    "civic": 0.38
+   },
+   "medos": [
+    {
+     "text": "perder a poupança",
+     "tags": [
+      "ruina",
+      "divida"
+     ],
+     "weight": 0.92
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero proteger as contas dos feirantes.",
+     "match": {
+      "action": [
+       "trabalhar",
+       "projeto"
+      ]
+     },
+     "weight": 0.8
+    },
+    {
+     "text": "Quero perguntar a Noa o que ela sabia.",
+     "match": {
+      "action": [
+       "conversar",
+       "confrontar"
+      ],
+      "target": "vit.noa"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Publicar a cartilha da feira",
+    "Ter cento e vinte coroas guardadas"
+   ],
+   "politica": {
+    "property": -0.15,
+    "distribution": 0.2,
+    "regime": 0.55,
+    "culture": -0.1,
+    "openness": 0.58,
+    "engagement": 0.46
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.18,
+    "practice": 0.1,
+    "authority": 0.2,
+    "tolerance": 0.66
+   },
+   "projeto": {
+    "name": "a cartilha de poupança da feira",
+    "drives": {
+     "security": 0.7,
+     "justice": 0.4,
+     "competence": 0.4
+    }
+   },
+   "trabalho": {
+    "title": "Caixa e crédito no Banco da Lua",
+    "employer": "inst.banco",
+    "place": "lugar.banco",
+    "wage": 13.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 9.0,
+    "end": 17.0
+   }
+  },
+  "vit.celia": {
+   "name": "Célia",
+   "age": 68,
+   "gender": "f",
+   "role": "avó Salles, tipógrafa",
+   "education": "Aprendiz de linotipo aos catorze",
+   "voice": "Se era para ser segredo, por que pediu mil cópias?",
+   "bio": "Imprimiu a república, a greve, o cardápio da feira e o manifesto da Coroa, tudo na mesma máquina. Cobra mais caro por adjetivo. Guarda uma prova de cada coisa que mandaram destruir, por higiene histórica.",
+   "public": "Dona da gráfica e da última palavra.",
+   "secret": "A última cópia do manifesto de Otávio está emoldurada atrás do calendário.",
+   "contradiction": "Prega que nada deve ser escondido e tem um cofre cheio de coisas que mandaram destruir.",
+   "hook": "Chegam à gráfica, na mesma tarde, o laudo e o vídeo.",
+   "humor": "Corrige bilhete de geladeira com caneta vermelha.",
+   "aspiration": "Imprimir uma verdade que ninguém consiga recolher.",
+   "casa": "casa.salles",
+   "tracos": {
+    "openness": 0.8,
+    "conscientiousness": 0.5,
+    "extraversion": 0.8,
+    "agreeableness": 0.34,
+    "emotionality": 0.22,
+    "honesty": 0.76,
+    "impulsivity": 0.72,
+    "risk_tolerance": 0.84,
+    "assertiveness": 0.9
+   },
+   "facetas": {
+    "curiosity": 0.796,
+    "self_control": 0.401,
+    "empathy": 0.373,
+    "novelty_seeking": 0.796,
+    "adaptability": 0.701
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.5,
+    "power": 0.24,
+    "autonomy": 0.94,
+    "affection": 0.12,
+    "belonging": 0.26,
+    "romance": 0.12,
+    "knowledge": 0.54,
+    "competence": 0.52,
+    "family": 0.36,
+    "justice": 0.62,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.46,
+    "comfort": 0.12,
+    "creativity": 0.44
+   },
+   "corpo": {
+    "noise_sensitivity": 0.35,
+    "sleep_recovery": 0.42,
+    "appetite": 0.46,
+    "satiety": 0.52,
+    "metabolism": 0.46,
+    "activity": 0.58,
+    "stress_sensitivity": 0.22
+   },
+   "autoimagem": {
+    "generosity": 0.4,
+    "diligence": 0.7,
+    "courage": 0.92,
+    "sociability": 0.6,
+    "honesty": 0.88,
+    "civic": 0.8
+   },
+   "medos": [
+    {
+     "text": "ser silenciada",
+     "tags": [
+      "perda_de_poder",
+      "esquecimento"
+     ],
+     "weight": 0.72
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero expor a última cópia na vitrine.",
+     "match": {
+      "action": [
+       "trabalhar",
+       "projeto"
+      ]
+     },
+     "weight": 0.7
+    },
+    {
+     "text": "Quero ver Otávio pedir por favor sem adjetivo.",
+     "match": {
+      "action": [
+       "conversar",
+       "debater"
+      ],
+      "target": "vit.otavio"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Pôr na rua a edição da estação",
+    "Expor o manifesto na vitrine"
+   ],
+   "politica": {
+    "property": 0.1,
+    "distribution": 0.35,
+    "regime": 0.95,
+    "culture": 0.75,
+    "openness": 0.86,
+    "engagement": 0.8
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.08,
+    "practice": 0.02,
+    "authority": 0.02,
+    "tolerance": 0.6
+   },
+   "projeto": {
+    "name": "a edição especial da estação",
+    "drives": {
+     "autonomy": 0.6,
+     "justice": 0.4,
+     "recognition": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Tipógrafa",
+    "employer": "inst.grafica",
+    "place": "lugar.grafica",
+    "wage": 9.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 8.0,
+    "end": 15.0
+   }
+  },
+  "vit.ivo": {
+   "name": "Ivo",
+   "age": 47,
+   "gender": "m",
+   "role": "filho de Célia, cientista",
+   "education": "Doutorado em materiais",
+   "voice": "A rachadura tem nome, histórico e nota de rodapé. Falta-lhe apenas um responsável.",
+   "bio": "Mede a rachadura da ala norte todas as manhãs, com o cuidado de quem mede febre. Assinou um laudo que pode salvar o prédio e fechar o laboratório. Reza no Sino, cita fontes no café e nunca, em vinte anos, admitiu um erro de digitação.",
+   "public": "O doutor. Explica bem, escuta mal.",
+   "secret": "O laudo está pronto há quase um mês, com cópia.",
+   "contradiction": "Exige rigor dos estagiários e adia a própria conclusão.",
+   "hook": "Se o laudo sair por outra mão, o nome dele sai junto.",
+   "humor": "Os estagiários batizaram a fenda de Doutora.",
+   "aspiration": "Salvar o laboratório sem vender o nome.",
+   "casa": "casa.salles",
+   "tracos": {
+    "openness": 0.68,
+    "conscientiousness": 0.88,
+    "extraversion": 0.3,
+    "agreeableness": 0.32,
+    "emotionality": 0.58,
+    "honesty": 0.54,
+    "impulsivity": 0.12,
+    "risk_tolerance": 0.16,
+    "assertiveness": 0.5
+   },
+   "facetas": {
+    "curiosity": 0.628,
+    "self_control": 0.88,
+    "empathy": 0.418,
+    "novelty_seeking": 0.412,
+    "adaptability": 0.517
+   },
+   "motivacoes": {
+    "security": 0.54,
+    "wealth": 0.12,
+    "recognition": 0.92,
+    "power": 0.26,
+    "autonomy": 0.44,
+    "affection": 0.12,
+    "belonging": 0.12,
+    "romance": 0.12,
+    "knowledge": 0.84,
+    "competence": 0.76,
+    "family": 0.4,
+    "justice": 0.3,
+    "tradition": 0.36,
+    "spirituality": 0.42,
+    "adventure": 0.12,
+    "comfort": 0.12,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.72,
+    "sleep_recovery": 0.4,
+    "appetite": 0.38,
+    "satiety": 0.6,
+    "metabolism": 0.42,
+    "activity": 0.32,
+    "stress_sensitivity": 0.66
+   },
+   "autoimagem": {
+    "generosity": 0.5,
+    "diligence": 0.95,
+    "courage": 0.62,
+    "sociability": 0.36,
+    "honesty": 0.92,
+    "civic": 0.55
+   },
+   "medos": [
+    {
+     "text": "retratação pública",
+     "tags": [
+      "exposicao",
+      "fracasso"
+     ],
+     "weight": 0.88
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero salvar o laboratório sem vender meu nome.",
+     "match": {
+      "action": [
+       "trabalhar",
+       "projeto"
+      ]
+     },
+     "weight": 0.8
+    },
+    {
+     "text": "Quero que Yara diga em voz alta que concorda comigo.",
+     "match": {
+      "action": [
+       "conversar",
+       "debater"
+      ],
+      "target": "vit.yara"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Publicar o artigo sobre a fenda",
+    "Assumir o laudo com o próprio nome"
+   ],
+   "politica": {
+    "property": -0.1,
+    "distribution": 0.05,
+    "regime": 0.3,
+    "culture": -0.25,
+    "openness": 0.56,
+    "engagement": 0.36
+   },
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.7,
+    "practice": 0.58,
+    "authority": 0.56,
+    "tolerance": 0.52
+   },
+   "projeto": {
+    "name": "o artigo sobre a fenda",
+    "drives": {
+     "recognition": 0.6,
+     "knowledge": 0.6,
+     "competence": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Diretor do laboratório da ala norte",
+    "employer": "inst.laboratorio",
+    "place": "lugar.laboratorio",
+    "wage": 13.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 8.5,
+    "end": 17.0
+   }
+  },
+  "vit.marta": {
+   "name": "Marta",
+   "age": 45,
+   "gender": "f",
+   "role": "esposa de Ivo, vereadora",
+   "education": "Administração pública",
+   "voice": "Voto é como goteira. É preciso saber onde pôr o balde antes.",
+   "bio": "Negocia a votação cadeira por cadeira. Tem um mapa da cidade com alfinetes coloridos e sabe qual morador muda de ideia depois do almoço. Guardou o guardanapo em que Gael prometeu desistir, mas esqueceu a data.",
+   "public": "Preparada, cordial, sempre a um telefonema de distância.",
+   "secret": "Já redigiu os dois discursos de vitória.",
+   "contradiction": "Defende transparência em todas as falas e nunca diz à família de que lado vai votar.",
+   "hook": "Quer uma maioria antes de abrirem as urnas e ainda não escolheu qual.",
+   "humor": "Faz pauta para o almoço de domingo e registra ausência.",
+   "aspiration": "Governar uma decisão que dure mais que o mandato.",
+   "casa": "casa.salles",
+   "tracos": {
+    "openness": 0.54,
+    "conscientiousness": 0.8,
+    "extraversion": 0.74,
+    "agreeableness": 0.5,
+    "emotionality": 0.34,
+    "honesty": 0.34,
+    "impulsivity": 0.2,
+    "risk_tolerance": 0.46,
+    "assertiveness": 0.86
+   },
+   "facetas": {
+    "curiosity": 0.564,
+    "self_control": 0.8,
+    "empathy": 0.436,
+    "novelty_seeking": 0.448,
+    "adaptability": 0.574
+   },
+   "motivacoes": {
+    "security": 0.4,
+    "wealth": 0.12,
+    "recognition": 0.58,
+    "power": 0.94,
+    "autonomy": 0.12,
+    "affection": 0.32,
+    "belonging": 0.4,
+    "romance": 0.12,
+    "knowledge": 0.34,
+    "competence": 0.64,
+    "family": 0.46,
+    "justice": 0.42,
+    "tradition": 0.12,
+    "spirituality": 0.3,
+    "adventure": 0.12,
+    "comfort": 0.12,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.5,
+    "sleep_recovery": 0.54,
+    "appetite": 0.48,
+    "satiety": 0.52,
+    "metabolism": 0.52,
+    "activity": 0.56,
+    "stress_sensitivity": 0.4
+   },
+   "autoimagem": {
+    "generosity": 0.6,
+    "diligence": 0.86,
+    "courage": 0.66,
+    "sociability": 0.8,
+    "honesty": 0.76,
+    "civic": 0.94
+   },
+   "medos": [
+    {
+     "text": "perder a maioria",
+     "tags": [
+      "perda_de_poder",
+      "fracasso"
+     ],
+     "weight": 0.82
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero uma maioria antes de abrirem as urnas.",
+     "match": {
+      "action": [
+       "debater",
+       "campanha",
+       "assembleia"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero lembrar a data do guardanapo.",
+     "match": {
+      "action": [
+       "conversar",
+       "confrontar"
+      ],
+      "target": "vit.gael"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Terminar a votação com quórum",
+    "Completar o mapa dos votos"
+   ],
+   "politica": {
+    "property": 0.05,
+    "distribution": 0.3,
+    "regime": 0.7,
+    "culture": 0.25,
+    "openness": 0.64,
+    "engagement": 0.98
+   },
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.34,
+    "practice": 0.46,
+    "authority": 0.3,
+    "tolerance": 0.78
+   },
+   "projeto": {
+    "name": "o mapa dos votos",
+    "drives": {
+     "power": 0.8,
+     "competence": 0.4
+    }
+   },
+   "trabalho": {
+    "title": "Vereadora",
+    "employer": "inst.camara",
+    "place": "lugar.camara",
+    "wage": 14.5,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 9.0,
+    "end": 16.5
+   }
+  },
+  "vit.nilo": {
+   "name": "Nilo",
+   "age": 22,
+   "gender": "m",
+   "role": "filho do casal, documentarista",
+   "education": "Cinema, por conta própria",
+   "voice": "Eu só filmo. Quem corta é a consciência.",
+   "bio": "Filma a cidade desde que o trem parou. Tem quatro horas de protesto e quarenta segundos que não sabe se pode mostrar. Prefere perguntar a responder, e por isso todos lhe contam coisas.",
+   "public": "O rapaz da câmera. Fica no canto, vê tudo.",
+   "secret": "Guardou o fim do vídeo depois de prometer que apagaria.",
+   "contradiction": "Acredita que tudo deve ser mostrado, menos os próprios sentimentos.",
+   "hook": "Publicar, cortar ou perguntar primeiro.",
+   "humor": "Narra o café da manhã em voz de documentário.",
+   "aspiration": "Fazer um filme em que ninguém se arrependa de aparecer.",
+   "casa": "casa.salles",
+   "tracos": {
+    "openness": 0.8,
+    "conscientiousness": 0.56,
+    "extraversion": 0.26,
+    "agreeableness": 0.66,
+    "emotionality": 0.56,
+    "honesty": 0.72,
+    "impulsivity": 0.36,
+    "risk_tolerance": 0.44,
+    "assertiveness": 0.28
+   },
+   "facetas": {
+    "curiosity": 0.728,
+    "self_control": 0.596,
+    "empathy": 0.644,
+    "novelty_seeking": 0.604,
+    "adaptability": 0.646
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.46,
+    "power": 0.12,
+    "autonomy": 0.44,
+    "affection": 0.58,
+    "belonging": 0.42,
+    "romance": 0.34,
+    "knowledge": 0.62,
+    "competence": 0.36,
+    "family": 0.12,
+    "justice": 0.84,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.36,
+    "comfort": 0.12,
+    "creativity": 0.76
+   },
+   "corpo": {
+    "noise_sensitivity": 0.6,
+    "sleep_recovery": 0.52,
+    "appetite": 0.44,
+    "satiety": 0.56,
+    "metabolism": 0.5,
+    "activity": 0.48,
+    "stress_sensitivity": 0.56
+   },
+   "autoimagem": {
+    "generosity": 0.5,
+    "diligence": 0.56,
+    "courage": 0.32,
+    "sociability": 0.26,
+    "honesty": 0.58,
+    "civic": 0.62
+   },
+   "medos": [
+    {
+     "text": "expor uma amiga",
+     "tags": [
+      "traicao",
+      "exposicao"
+     ],
+     "weight": 0.82
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero publicar o protesto sem perder minha amiga.",
+     "match": {
+      "action": [
+       "conversar",
+       "projeto"
+      ],
+      "target": "vit.eva"
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero gravar o apito da tia Ada.",
+     "match": {
+      "action": [
+       "conversar",
+       "projeto"
+      ],
+      "target": "vit.ada"
+     },
+     "weight": 0.5
+    }
+   ],
+   "marcos": [
+    "Resolver o vídeo com Eva",
+    "Terminar o documentário"
+   ],
+   "politica": {
+    "property": 0.35,
+    "distribution": 0.5,
+    "regime": 0.8,
+    "culture": 0.65,
+    "openness": 0.84,
+    "engagement": 0.6
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.2,
+    "practice": 0.08,
+    "authority": 0.08,
+    "tolerance": 0.84
+   },
+   "projeto": {
+    "name": "o documentário do último trem",
+    "drives": {
+     "justice": 0.5,
+     "creativity": 0.6,
+     "knowledge": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Fotógrafo e editor da gráfica",
+    "employer": "inst.grafica",
+    "place": "lugar.grafica",
+    "wage": 5.5,
+    "days": [
+     1,
+     2,
+     4
+    ],
+    "start": 13.0,
+    "end": 18.0
+   }
+  },
+  "vit.malu": {
+   "name": "Malu",
+   "age": 14,
+   "gender": "f",
+   "role": "filha do casal, radialista",
+   "education": "Nono ano na Escola do Cais",
+   "voice": "Boa noite, Porto da Lua! São três da tarde, mas a emoção não tem hora.",
+   "bio": "Apresenta para o espelho um programa que ainda não existe. Tem vinheta, patrocinador imaginário e uma ouvinte fiel de nove anos que construiu a emissora. Ensaia até pedido de desculpa.",
+   "public": "A voz da rua, em volume alto.",
+   "secret": "Tem medo de que, no ar, ninguém esteja ouvindo.",
+   "contradiction": "Quer uma multidão e só se solta de verdade diante de Sol.",
+   "hook": "A antena funciona. Falta coragem para apertar o botão ao vivo.",
+   "humor": "Anuncia o cardápio do almoço como plantão de notícias.",
+   "aspiration": "Apresentar o programa das seis.",
+   "casa": "casa.salles",
+   "tracos": {
+    "openness": 0.74,
+    "conscientiousness": 0.36,
+    "extraversion": 0.94,
+    "agreeableness": 0.58,
+    "emotionality": 0.66,
+    "honesty": 0.46,
+    "impulsivity": 0.66,
+    "risk_tolerance": 0.6,
+    "assertiveness": 0.7
+   },
+   "facetas": {
+    "curiosity": 0.66,
+    "self_control": 0.351,
+    "empathy": 0.582,
+    "novelty_seeking": 0.682,
+    "adaptability": 0.568
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.94,
+    "power": 0.12,
+    "autonomy": 0.42,
+    "affection": 0.5,
+    "belonging": 0.62,
+    "romance": 0.0,
+    "knowledge": 0.12,
+    "competence": 0.36,
+    "family": 0.3,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.44,
+    "comfort": 0.3,
+    "creativity": 0.66
+   },
+   "corpo": {
+    "noise_sensitivity": 0.3,
+    "sleep_recovery": 0.64,
+    "appetite": 0.52,
+    "satiety": 0.46,
+    "metabolism": 0.66,
+    "activity": 0.62,
+    "stress_sensitivity": 0.5
+   },
+   "autoimagem": {
+    "generosity": 0.5,
+    "diligence": 0.44,
+    "courage": 0.72,
+    "sociability": 0.95,
+    "honesty": 0.6,
+    "civic": 0.3
+   },
+   "medos": [
+    {
+     "text": "falar para ninguém",
+     "tags": [
+      "irrelevancia",
+      "abandono"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero apresentar o programa das seis.",
+     "match": {
+      "action": [
+       "projeto"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero que Sol me diga se ficou bom, de verdade.",
+     "match": {
+      "action": [
+       "conversar",
+       "brincar",
+       "telefonar"
+      ],
+      "target": "vit.sol"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Entrar no ar",
+    "Fechar o roteiro do programa das seis"
+   ],
+   "politica": {},
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.38,
+    "practice": 0.42,
+    "authority": 0.34,
+    "tolerance": 0.82
+   },
+   "projeto": {
+    "name": "o programa das seis",
+    "drives": {
+     "recognition": 0.7,
+     "creativity": 0.5,
+     "belonging": 0.2
+    }
+   },
+   "trabalho": null
+  },
+  "vit.ada": {
+   "name": "Ada",
+   "age": 38,
+   "gender": "f",
+   "role": "filha de Célia, maquinista",
+   "education": "Escola ferroviária",
+   "voice": "Trem não some. Trem espera linha livre.",
+   "bio": "Conduziu o último trem e, sem contar a ninguém, continua conduzindo outro: o de manutenção, sem passageiros, uma noite a cada três. Recebe meio salário e um pedido de sigilo. Sabe a hora pelo cheiro do óleo.",
+   "public": "A maquinista sem trem.",
+   "secret": "O barulho das duas e quarenta é ela.",
+   "contradiction": "Tem saudade da linha e é a única que ainda a percorre.",
+   "hook": "O aniversário da cidade se aproxima, e a locomotiva ainda sabe apitar.",
+   "humor": "Pede passagem no corredor de casa com dois toques curtos.",
+   "aspiration": "Ouvir a locomotiva com gente dentro.",
+   "casa": "casa.salles",
+   "tracos": {
+    "openness": 0.5,
+    "conscientiousness": 0.62,
+    "extraversion": 0.28,
+    "agreeableness": 0.6,
+    "emotionality": 0.5,
+    "honesty": 0.64,
+    "impulsivity": 0.26,
+    "risk_tolerance": 0.48,
+    "assertiveness": 0.34
+   },
+   "facetas": {
+    "curiosity": 0.5,
+    "self_control": 0.674,
+    "empathy": 0.581,
+    "novelty_seeking": 0.446,
+    "adaptability": 0.52
+   },
+   "motivacoes": {
+    "security": 0.34,
+    "wealth": 0.12,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.46,
+    "affection": 0.42,
+    "belonging": 0.52,
+    "romance": 0.24,
+    "knowledge": 0.12,
+    "competence": 0.74,
+    "family": 0.44,
+    "justice": 0.42,
+    "tradition": 0.86,
+    "spirituality": 0.36,
+    "adventure": 0.4,
+    "comfort": 0.12,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.15,
+    "sleep_recovery": 0.5,
+    "appetite": 0.52,
+    "satiety": 0.5,
+    "metabolism": 0.48,
+    "activity": 0.54,
+    "stress_sensitivity": 0.38
+   },
+   "autoimagem": {
+    "generosity": 0.45,
+    "diligence": 0.66,
+    "courage": 0.5,
+    "sociability": 0.24,
+    "honesty": 0.48,
+    "civic": 0.36
+   },
+   "medos": [
+    {
+     "text": "perder o ofício",
+     "tags": [
+      "irrelevancia",
+      "ruina"
+     ],
+     "weight": 0.78
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero ouvir a locomotiva no aniversário da cidade.",
+     "match": {
+      "action": [
+       "projeto",
+       "trabalhar"
+      ]
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero devolver a Téo os dez metros que ele me deu de volta.",
+     "match": {
+      "action": [
+       "conversar",
+       "ajudar",
+       "ensinar"
+      ],
+      "target": "vit.teo"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Terminar a revisão da locomotiva",
+    "Contar que o trem ainda passa"
+   ],
+   "politica": {
+    "property": 0.55,
+    "distribution": 0.45,
+    "regime": 0.6,
+    "culture": -0.05,
+    "openness": 0.66,
+    "engagement": 0.52
+   },
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.44,
+    "practice": 0.4,
+    "authority": 0.16,
+    "tolerance": 0.82
+   },
+   "projeto": {
+    "name": "a revisão da locomotiva",
+    "drives": {
+     "tradition": 0.6,
+     "competence": 0.6
+    }
+   },
+   "trabalho": {
+    "title": "Maquinista em regime de manutenção",
+    "employer": "inst.estacao",
+    "place": "lugar.estacao",
+    "wage": 7.0,
+    "days": [
+     0,
+     2,
+     4
+    ],
+    "start": 13.0,
+    "end": 18.0
+   }
+  },
+  "vit.teo": {
+   "name": "Téo",
+   "age": 74,
+   "gender": "m",
+   "role": "avô Prado, ferroviário",
+   "education": "Escola ferroviária e cinquenta e um anos de plataforma",
+   "voice": "Ida e volta. A segunda metade continua valendo.",
+   "bio": "Carrega no bolso um bilhete de volta que Ada nunca recolheu. Varre a plataforma aposentado, por educação. Reconhece passageiro antigo pelo passo e trem atrasado pelo silêncio.",
+   "public": "O relógio da estação, quando o da parede para.",
+   "secret": "Era ele quem tinha a chave do cofre na noite da fotografia. Perdeu.",
+   "contradiction": "Ensina todo mundo a esperar e está cansado de esperar.",
+   "hook": "O bilhete vale até a próxima viagem. Ninguém disse que não haverá.",
+   "humor": "Anuncia a chegada das visitas com número de plataforma.",
+   "aspiration": "Que a plataforma continue pública e alguém saiba por quê.",
+   "casa": "casa.prado",
+   "tracos": {
+    "openness": 0.48,
+    "conscientiousness": 0.7,
+    "extraversion": 0.52,
+    "agreeableness": 0.78,
+    "emotionality": 0.42,
+    "honesty": 0.82,
+    "impulsivity": 0.12,
+    "risk_tolerance": 0.36,
+    "assertiveness": 0.44
+   },
+   "facetas": {
+    "curiosity": 0.5,
+    "self_control": 0.781,
+    "empathy": 0.696,
+    "novelty_seeking": 0.372,
+    "adaptability": 0.575
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.18,
+    "power": 0.12,
+    "autonomy": 0.12,
+    "affection": 0.46,
+    "belonging": 0.7,
+    "romance": 0.12,
+    "knowledge": 0.32,
+    "competence": 0.44,
+    "family": 0.62,
+    "justice": 0.52,
+    "tradition": 0.92,
+    "spirituality": 0.5,
+    "adventure": 0.12,
+    "comfort": 0.4,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.1,
+    "sleep_recovery": 0.32,
+    "appetite": 0.42,
+    "satiety": 0.6,
+    "metabolism": 0.3,
+    "activity": 0.46,
+    "stress_sensitivity": 0.28
+   },
+   "autoimagem": {
+    "generosity": 0.55,
+    "diligence": 0.7,
+    "courage": 0.4,
+    "sociability": 0.6,
+    "honesty": 0.6,
+    "civic": 0.62
+   },
+   "medos": [
+    {
+     "text": "ser o último a lembrar",
+     "tags": [
+      "esquecimento",
+      "abandono"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero que a plataforma continue pública.",
+     "match": {
+      "action": [
+       "assembleia",
+       "votar",
+       "debater",
+       "mutirao"
+      ]
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero mostrar a maquete para a Lua.",
+     "match": {
+      "action": [
+       "ensinar",
+       "conversar",
+       "brincar"
+      ],
+      "target": "vit.lua"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Terminar a maquete",
+    "Contar quem perdeu a chave"
+   ],
+   "politica": {
+    "property": 0.6,
+    "distribution": 0.45,
+    "regime": 0.62,
+    "culture": -0.4,
+    "openness": 0.7,
+    "engagement": 0.66
+   },
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.64,
+    "practice": 0.68,
+    "authority": 0.24,
+    "tolerance": 0.88
+   },
+   "projeto": {
+    "name": "a maquete da linha antiga",
+    "drives": {
+     "tradition": 0.7,
+     "knowledge": 0.3,
+     "family": 0.3
+    }
+   },
+   "trabalho": null
+  },
+  "vit.bia": {
+   "name": "Bia",
+   "age": 55,
+   "gender": "f",
+   "role": "filha de Téo, guardiã do Sino",
+   "education": "Magistério",
+   "voice": "Uma porta aberta também precisa de dobradiça.",
+   "bio": "Guarda a lista dos nomes, a chave do salão e a paciência dos dois lados. Abriu o Sino para a Maré durante a enchente e nunca mais conseguiu explicar por que deveria fechar. Dá bronca em voz baixa, o que é mais grave.",
+   "public": "Todo mundo pede conselho; ninguém pergunta como ela está.",
+   "secret": "Um dos nomes que o sino toca é o do pai de Íris e Luca, que não morreu.",
+   "contradiction": "Concilia duas comunidades e não consegue juntar os próprios filhos no jantar.",
+   "hook": "O ensaio de Luca e o jantar comunitário têm a mesma reserva.",
+   "humor": "Marca reunião para evitar reunião.",
+   "aspiration": "Dividir o salão sem dividir a comunidade.",
+   "casa": "casa.prado",
+   "tracos": {
+    "openness": 0.56,
+    "conscientiousness": 0.72,
+    "extraversion": 0.68,
+    "agreeableness": 0.84,
+    "emotionality": 0.48,
+    "honesty": 0.6,
+    "impulsivity": 0.2,
+    "risk_tolerance": 0.4,
+    "assertiveness": 0.6
+   },
+   "facetas": {
+    "curiosity": 0.552,
+    "self_control": 0.756,
+    "empathy": 0.714,
+    "novelty_seeking": 0.44,
+    "adaptability": 0.602
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.26,
+    "power": 0.28,
+    "autonomy": 0.12,
+    "affection": 0.6,
+    "belonging": 0.94,
+    "romance": 0.12,
+    "knowledge": 0.12,
+    "competence": 0.38,
+    "family": 0.66,
+    "justice": 0.42,
+    "tradition": 0.52,
+    "spirituality": 0.8,
+    "adventure": 0.12,
+    "comfort": 0.24,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.4,
+    "sleep_recovery": 0.44,
+    "appetite": 0.46,
+    "satiety": 0.54,
+    "metabolism": 0.42,
+    "activity": 0.5,
+    "stress_sensitivity": 0.42
+   },
+   "autoimagem": {
+    "generosity": 0.8,
+    "diligence": 0.74,
+    "courage": 0.52,
+    "sociability": 0.8,
+    "honesty": 0.5,
+    "civic": 0.66
+   },
+   "medos": [
+    {
+     "text": "cindir a comunidade",
+     "tags": [
+      "conflito",
+      "abandono"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero dividir o salão com a Maré.",
+     "match": {
+      "action": [
+       "ritual",
+       "conversar"
+      ],
+      "target": "vit.rosa"
+     },
+     "weight": 0.8
+    },
+    {
+     "text": "Quero os dois filhos na mesma mesa.",
+     "match": {
+      "action": [
+       "cozinhar",
+       "conversar"
+      ],
+      "target": "vit.luca"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Fechar o calendário comum",
+    "Receber a Maré no salão"
+   ],
+   "politica": {
+    "property": 0.25,
+    "distribution": 0.4,
+    "regime": 0.4,
+    "culture": -0.2,
+    "openness": 0.9,
+    "engagement": 0.54
+   },
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.82,
+    "practice": 0.94,
+    "authority": 0.46,
+    "tolerance": 0.92
+   },
+   "projeto": {
+    "name": "o calendário comum do salão",
+    "drives": {
+     "belonging": 0.6,
+     "spirituality": 0.4,
+     "justice": 0.2
+    }
+   },
+   "trabalho": {
+    "title": "Guardiã do Salão do Sino",
+    "employer": "inst.sino",
+    "place": "lugar.salao",
+    "wage": 5.5,
+    "days": [
+     1,
+     3,
+     5
+    ],
+    "start": 9.0,
+    "end": 14.0
+   }
+  },
+  "vit.gael": {
+   "name": "Gael",
+   "age": 39,
+   "gender": "m",
+   "role": "filho de Téo, candidato liberal",
+   "education": "Direito, com ênfase em oratória",
+   "voice": "Eu nunca prometi. Eu sinalizei com entusiasmo.",
+   "bio": "Quer privatizar a operação sem vender o terreno, frase que ensaiou até parecer simples. Prometeu uma banca a Nina, uma desistência a Marta e um passeio à filha, e pretende cumprir pelo menos uma. É melhor pai do que candidato, e não sabe que isso daria voto.",
+   "public": "Sorriso de cartaz, aperto de mão com duas mãos.",
+   "secret": "A dívida da campanha é maior do que ele disse a Raul.",
+   "contradiction": "Defende a livre iniciativa e nunca abriu um negócio.",
+   "hook": "Tem até as urnas fecharem para transformar três promessas em uma.",
+   "humor": "Ensaia espontaneidade no espelho do elevador da prefeitura, que é uma escada.",
+   "aspiration": "Vencer uma vez sem precisar explicar como.",
+   "casa": "casa.prado",
+   "tracos": {
+    "openness": 0.5,
+    "conscientiousness": 0.32,
+    "extraversion": 0.92,
+    "agreeableness": 0.48,
+    "emotionality": 0.36,
+    "honesty": 0.12,
+    "impulsivity": 0.74,
+    "risk_tolerance": 0.86,
+    "assertiveness": 0.84
+   },
+   "facetas": {
+    "curiosity": 0.528,
+    "self_control": 0.293,
+    "empathy": 0.396,
+    "novelty_seeking": 0.656,
+    "adaptability": 0.545
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.58,
+    "recognition": 0.86,
+    "power": 0.94,
+    "autonomy": 0.5,
+    "affection": 0.38,
+    "belonging": 0.38,
+    "romance": 0.34,
+    "knowledge": 0.12,
+    "competence": 0.12,
+    "family": 0.48,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.4,
+    "comfort": 0.34,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.35,
+    "sleep_recovery": 0.58,
+    "appetite": 0.56,
+    "satiety": 0.44,
+    "metabolism": 0.56,
+    "activity": 0.6,
+    "stress_sensitivity": 0.36
+   },
+   "autoimagem": {
+    "generosity": 0.82,
+    "diligence": 0.8,
+    "courage": 0.78,
+    "sociability": 0.92,
+    "honesty": 0.74,
+    "civic": 0.92
+   },
+   "medos": [
+    {
+     "text": "virar coadjuvante",
+     "tags": [
+      "irrelevancia",
+      "perda_de_poder"
+     ],
+     "weight": 0.84
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero vencer com a promessa de propriedade privada.",
+     "match": {
+      "action": [
+       "campanha",
+       "debater",
+       "assembleia"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero uma tarde com a Lua sem falar de voto.",
+     "match": {
+      "action": [
+       "brincar",
+       "caminhar"
+      ],
+      "target": "vit.lua"
+     },
+     "weight": 0.55
+    }
+   ],
+   "marcos": [
+    "Ver a concessão aprovada",
+    "Cumprir uma promessa inteira"
+   ],
+   "politica": {
+    "property": -0.8,
+    "distribution": -0.65,
+    "regime": 0.55,
+    "culture": 0.2,
+    "openness": 0.5,
+    "engagement": 0.98
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.14,
+    "practice": 0.16,
+    "authority": 0.12,
+    "tolerance": 0.7
+   },
+   "projeto": {
+    "name": "o discurso de encerramento",
+    "drives": {
+     "power": 0.6,
+     "recognition": 0.6
+    }
+   },
+   "trabalho": {
+    "title": "Candidato em campanha",
+    "employer": "inst.campanha",
+    "place": "lugar.varela",
+    "wage": 11.0,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 9.5,
+    "end": 15.5,
+    "campaigner": true
+   }
+  },
+  "vit.iris": {
+   "name": "Íris",
+   "age": 31,
+   "gender": "f",
+   "role": "filha de Bia, médica",
+   "education": "Medicina de família",
+   "voice": "Não estou dizendo que vai cair. Estou dizendo onde eu não ficaria.",
+   "bio": "Atende na antiga bilheteria, embaixo de uma parede que escuta demais. Conta macas, saídas e segundos. Parou de rezar numa noite de plantão e não encontrou um jeito de contar isso à mãe que não parecesse diagnóstico.",
+   "public": "Olha no olho e depois para o teto.",
+   "secret": "Sabe que o pai está vivo. Atendeu-o uma vez, com outro sobrenome.",
+   "contradiction": "Cuida de todos com calma e não consegue ficar numa sala sem saída dupla.",
+   "hook": "Quer transferir o ambulatório antes da festa, sem criar pânico.",
+   "humor": "Elogia jantares pela distância até a porta.",
+   "aspiration": "Um ambulatório em chão firme.",
+   "casa": "casa.prado",
+   "tracos": {
+    "openness": 0.58,
+    "conscientiousness": 0.9,
+    "extraversion": 0.4,
+    "agreeableness": 0.62,
+    "emotionality": 0.6,
+    "honesty": 0.74,
+    "impulsivity": 0.1,
+    "risk_tolerance": 0.1,
+    "assertiveness": 0.54
+   },
+   "facetas": {
+    "curiosity": 0.544,
+    "self_control": 0.9,
+    "empathy": 0.633,
+    "novelty_seeking": 0.34,
+    "adaptability": 0.525
+   },
+   "motivacoes": {
+    "security": 0.92,
+    "wealth": 0.12,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.46,
+    "affection": 0.44,
+    "belonging": 0.32,
+    "romance": 0.32,
+    "knowledge": 0.52,
+    "competence": 0.78,
+    "family": 0.42,
+    "justice": 0.54,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.12,
+    "comfort": 0.28,
+    "creativity": 0.12
+   },
+   "corpo": {
+    "noise_sensitivity": 0.7,
+    "sleep_recovery": 0.46,
+    "appetite": 0.4,
+    "satiety": 0.6,
+    "metabolism": 0.46,
+    "activity": 0.52,
+    "stress_sensitivity": 0.62
+   },
+   "autoimagem": {
+    "generosity": 0.6,
+    "diligence": 0.92,
+    "courage": 0.4,
+    "sociability": 0.42,
+    "honesty": 0.66,
+    "civic": 0.52
+   },
+   "medos": [
+    {
+     "text": "chegar tarde",
+     "tags": [
+      "fracasso",
+      "ruina"
+     ],
+     "weight": 0.8
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero transferir o ambulatório antes da festa.",
+     "match": {
+      "action": [
+       "projeto",
+       "debater"
+      ]
+     },
+     "weight": 0.85
+    },
+    {
+     "text": "Quero que Ivo me mostre as medidas.",
+     "match": {
+      "action": [
+       "conversar",
+       "debater",
+       "confrontar"
+      ],
+      "target": "vit.ivo"
+     },
+     "weight": 0.7
+    }
+   ],
+   "marcos": [
+    "Saber o que diz o laudo",
+    "Concluir o plano de mudança"
+   ],
+   "politica": {
+    "property": 0.15,
+    "distribution": 0.5,
+    "regime": 0.6,
+    "culture": 0.3,
+    "openness": 0.78,
+    "engagement": 0.5
+   },
+   "fe": {
+    "community": "",
+    "conviction": 0.12,
+    "practice": 0.04,
+    "authority": 0.06,
+    "tolerance": 0.78
+   },
+   "projeto": {
+    "name": "o plano de mudança do ambulatório",
+    "drives": {
+     "security": 0.7,
+     "competence": 0.4,
+     "justice": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Médica do ambulatório",
+    "employer": "inst.ambulatorio",
+    "place": "lugar.ambulatorio",
+    "wage": 16.5,
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "start": 8.0,
+    "end": 16.0
+   }
+  },
+  "vit.luca": {
+   "name": "Luca",
+   "age": 28,
+   "gender": "m",
+   "role": "filho de Bia, músico",
+   "education": "Conservatório, turma da noite",
+   "voice": "Ela disse não ao pedido. Ao dó maior, disse sim.",
+   "bio": "Pediu Nina em casamento em público e ouviu um não em particular. Transformou a recusa numa valsa que toda a cidade assobia sem saber de quem é. Insiste em ensaiar com ela, e jura, de mão no violão, que é pela música.",
+   "public": "Toca em casamento e chora no terceiro brinde.",
+   "secret": "A valsa que a cidade assobia se chama Nina.",
+   "contradiction": "Compõe sobre desapego e guarda a aliança na caixa do violão.",
+   "hook": "O ensaio está marcado para o mesmo horário do jantar comunitário.",
+   "humor": "Dedica música a quem está saindo do salão.",
+   "aspiration": "Ouvir uma multidão cantar uma coisa sua. Ou só ela.",
+   "casa": "casa.prado",
+   "tracos": {
+    "openness": 0.82,
+    "conscientiousness": 0.34,
+    "extraversion": 0.76,
+    "agreeableness": 0.66,
+    "emotionality": 0.78,
+    "honesty": 0.56,
+    "impulsivity": 0.68,
+    "risk_tolerance": 0.62,
+    "assertiveness": 0.56
+   },
+   "facetas": {
+    "curiosity": 0.7,
+    "self_control": 0.331,
+    "empathy": 0.675,
+    "novelty_seeking": 0.732,
+    "adaptability": 0.578
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.8,
+    "power": 0.12,
+    "autonomy": 0.4,
+    "affection": 0.72,
+    "belonging": 0.46,
+    "romance": 0.84,
+    "knowledge": 0.12,
+    "competence": 0.12,
+    "family": 0.36,
+    "justice": 0.12,
+    "tradition": 0.12,
+    "spirituality": 0.34,
+    "adventure": 0.38,
+    "comfort": 0.3,
+    "creativity": 0.82
+   },
+   "corpo": {
+    "noise_sensitivity": 0.55,
+    "sleep_recovery": 0.56,
+    "appetite": 0.54,
+    "satiety": 0.46,
+    "metabolism": 0.54,
+    "activity": 0.52,
+    "stress_sensitivity": 0.64
+   },
+   "autoimagem": {
+    "generosity": 0.68,
+    "diligence": 0.44,
+    "courage": 0.6,
+    "sociability": 0.8,
+    "honesty": 0.74,
+    "civic": 0.2
+   },
+   "medos": [
+    {
+     "text": "uma segunda recusa",
+     "tags": [
+      "rejeicao",
+      "abandono"
+     ],
+     "weight": 0.82
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero descobrir se ainda há lugar para nós.",
+     "match": {
+      "action": [
+       "conversar",
+       "flertar",
+       "sair_juntos",
+       "desabafar"
+      ],
+      "target": "vit.nina"
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero que a valsa seja ouvida inteira.",
+     "match": {
+      "action": [
+       "musica",
+       "projeto",
+       "trabalhar"
+      ]
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Terminar a valsa sem nome",
+    "Ouvir uma resposta de Nina, qualquer uma"
+   ],
+   "politica": {
+    "property": 0.1,
+    "distribution": 0.35,
+    "regime": 0.45,
+    "culture": 0.55,
+    "openness": 0.8,
+    "engagement": 0.26
+   },
+   "fe": {
+    "community": "inst.sino",
+    "conviction": 0.46,
+    "practice": 0.44,
+    "authority": 0.2,
+    "tolerance": 0.86
+   },
+   "projeto": {
+    "name": "a valsa sem nome",
+    "drives": {
+     "creativity": 0.7,
+     "recognition": 0.4,
+     "romance": 0.3
+    }
+   },
+   "trabalho": {
+    "title": "Músico de baile e professor avulso",
+    "employer": "ext.clientes",
+    "place": "lugar.salao",
+    "wage": 6.5,
+    "days": [
+     2,
+     4,
+     5
+    ],
+    "start": 16.0,
+    "end": 20.0
+   }
+  },
+  "vit.lua": {
+   "name": "Lua",
+   "age": 10,
+   "gender": "f",
+   "role": "filha de Gael, desenhista",
+   "education": "Quinto ano na Escola do Cais",
+   "voice": "Se não está no mapa, alguém tirou.",
+   "bio": "Desenha a cidade como ela é, com goteira, buraco e gente. Mostrou ao pai um palanque vazio e não entendeu por que ele parou de rir. Achou um corredor que não consta da planta e está refazendo a planta.",
+   "public": "A filha do candidato, sempre no chão com um lápis.",
+   "secret": "O mapa completo está atrás do cartaz de campanha do pai.",
+   "contradiction": "Quer que tudo apareça no mapa e esconde o mapa.",
+   "hook": "Falta desenhar uma porta. Ela não sabe o que há do outro lado.",
+   "humor": "Multa adultos por pisar em rua de giz.",
+   "aspiration": "Um mapa que ninguém possa esconder.",
+   "casa": "casa.prado",
+   "tracos": {
+    "openness": 0.84,
+    "conscientiousness": 0.7,
+    "extraversion": 0.4,
+    "agreeableness": 0.54,
+    "emotionality": 0.54,
+    "honesty": 0.92,
+    "impulsivity": 0.28,
+    "risk_tolerance": 0.42,
+    "assertiveness": 0.52
+   },
+   "facetas": {
+    "curiosity": 0.764,
+    "self_control": 0.709,
+    "empathy": 0.597,
+    "novelty_seeking": 0.602,
+    "adaptability": 0.647
+   },
+   "motivacoes": {
+    "security": 0.12,
+    "wealth": 0.12,
+    "recognition": 0.12,
+    "power": 0.12,
+    "autonomy": 0.36,
+    "affection": 0.6,
+    "belonging": 0.46,
+    "romance": 0.0,
+    "knowledge": 0.66,
+    "competence": 0.36,
+    "family": 0.44,
+    "justice": 0.84,
+    "tradition": 0.12,
+    "spirituality": 0.12,
+    "adventure": 0.5,
+    "comfort": 0.12,
+    "creativity": 0.8
+   },
+   "corpo": {
+    "noise_sensitivity": 0.65,
+    "sleep_recovery": 0.62,
+    "appetite": 0.42,
+    "satiety": 0.58,
+    "metabolism": 0.62,
+    "activity": 0.56,
+    "stress_sensitivity": 0.5
+   },
+   "autoimagem": {
+    "generosity": 0.45,
+    "diligence": 0.66,
+    "courage": 0.46,
+    "sociability": 0.36,
+    "honesty": 0.95,
+    "civic": 0.5
+   },
+   "medos": [
+    {
+     "text": "ser desacreditada",
+     "tags": [
+      "injustica",
+      "irrelevancia"
+     ],
+     "weight": 0.78
+    }
+   ],
+   "desejos": [
+    {
+     "text": "Quero desenhar um mapa que ninguém possa esconder.",
+     "match": {
+      "action": [
+       "projeto",
+       "explorar"
+      ]
+     },
+     "weight": 0.9
+    },
+    {
+     "text": "Quero que papai venha ver sem o telefone.",
+     "match": {
+      "action": [
+       "conversar",
+       "brincar"
+      ],
+      "target": "vit.gael"
+     },
+     "weight": 0.6
+    }
+   ],
+   "marcos": [
+    "Terminar o mapa",
+    "Mostrar a passagem a um adulto que acredite"
+   ],
+   "politica": {},
+   "fe": {
+    "community": "inst.mare",
+    "conviction": 0.34,
+    "practice": 0.42,
+    "authority": 0.14,
+    "tolerance": 0.9
+   },
+   "projeto": {
+    "name": "o mapa que ninguém pode esconder",
+    "drives": {
+     "justice": 0.5,
+     "creativity": 0.6,
+     "knowledge": 0.4
+    }
+   },
+   "trabalho": null
+  }
+ }
+}

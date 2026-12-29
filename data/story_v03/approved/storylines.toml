@@ -1,0 +1,146 @@
+# As treze linhas de história da 0.3, na ordem das letras da diretriz de Helen Borges.
+# "approved" é o que Helen aprovou por escrito. "open" é o que continua sem resposta e nenhum experimento pode decidir sozinho.
+
+[[storyline]]
+id = "A"
+title = "Trinta e quatro anos"
+people = ["vit.raul", "vit.yara"]
+around = ["vit.noa", "vit.caue", "vit.eva"]
+priority = 1
+section = "04"
+motif = "o copo de água"
+premise = "Um casamento que já quebrou várias vezes e nunca no mesmo lugar."
+approved = "Raul e Yara estão casados há trinta e quatro anos. Construíram tudo juntos, magoaram-se muito e têm uma tendência forte a voltar."
+open = "O que cada um sabe do passado do outro. Se um dia a tendência a voltar pode falhar."
+[[storyline]]
+id = "B"
+title = "A obra da passarela"
+people = ["vit.yara", "vit.ivo"]
+around = ["vit.raul", "vit.marta"]
+priority = 1
+section = "05"
+motif = "a caixa de plantas"
+premise = "Dois engenheiros do mesmo silêncio, com quinze anos de diferença entre um e outro."
+approved = "Há cerca de quinze anos, Yara e Ivo trabalharam juntos numa obra e tiveram um caso. Os dois eram casados e continuaram casados."
+open = "Se Raul sabe, desconfia ou ignora. Se Marta sabe. O que ainda resta entre os dois."
+[[storyline]]
+id = "C"
+title = "Guarda-chuva emprestado"
+people = ["vit.raul", "vit.iris"]
+around = ["vit.yara", "vit.eva", "vit.noa"]
+priority = 1
+section = "06"
+motif = "o guarda-chuva da mãe de Raul"
+premise = "Ele procura uma vingança e encontra uma pessoa."
+approved = "Raul pode se aproximar de Íris, no começo como revide. A atração por ela é maior no início; o apego, a história e o compromisso continuam com Yara."
+open = "Como termina, para os três."
+[[storyline]]
+id = "D"
+title = "Saída dupla"
+people = ["vit.iris"]
+around = ["vit.bia", "vit.luca", "vit.ada", "vit.teo"]
+priority = 1
+section = "07"
+motif = "a página arrancada do livro de plantão"
+premise = "A pessoa mais calma da cidade conta as portas de cada sala."
+approved = "O pai que Íris julgava morto está vivo e ela o reconheceu num atendimento. Há um episódio grave, ainda sem resolução, ligado a esse encontro. A vida pública e a privada não combinam."
+open = "O que aconteceu no plantão. Se haverá investigação, conversa com a mãe ou distância definitiva. Quem mais tem direito de saber."
+[[storyline]]
+id = "E"
+title = "Duas da manhã"
+people = ["vit.iris", "vit.ada"]
+around = ["vit.bia", "vit.celia"]
+priority = 7
+section = "08"
+motif = "as luzes acesas de um vagão vazio"
+premise = "Duas pessoas que trabalham enquanto a cidade dorme descobrem que têm o mesmo turno."
+approved = "A conversa na plataforma, às duas da manhã, e a atração recíproca já existiam. A relação cresce por conta própria, não por causa da história do pai."
+open = "Quem dá o primeiro passo. Como Bia reage. O que acontece se Ada souber de Raul."
+[[storyline]]
+id = "F"
+title = "A oitava ponta"
+people = ["vit.noa", "vit.gael"]
+around = ["vit.sol", "vit.lua", "vit.raul", "vit.yara", "vit.bia", "vit.vera"]
+priority = 8
+section = "09"
+motif = "o sol de sete pontas"
+premise = "Sol assina com sete pontas porque a oitava caiu. A oitava mora a doze minutos de caminhada."
+approved = "Gael é o pai biológico de Sol, e a cidade não sabe. Sol e Lua são meias-irmãs. Raul ajudou a proteger a reputação da família."
+open = "Quanto Raul sabe. O que Gael fazia da vida naquela época. Quem conta às meninas, e quando."
+[[storyline]]
+id = "G"
+title = "A contadora"
+people = ["vit.noa", "vit.tomas"]
+around = ["vit.amalia", "vit.eva"]
+priority = 2
+section = "10"
+motif = "o recibo plastificado"
+premise = "Ela não confia nele, gosta dele e guarda prova das duas coisas."
+approved = "A relação sem nome e a dívida da primeira Vitcoin continuam. Noa se sente atraída por alguém em quem não confia, e já esteve antes numa relação que ninguém assumiu."
+open = "Se ele a apresenta. Se ela para de esperar."
+[[storyline]]
+id = "H"
+title = "Dom Otário"
+people = ["vit.tomas"]
+around = ["vit.noa", "vit.eva", "vit.otavio", "vit.ines"]
+priority = 2
+section = "11 e 12"
+motif = "planos com nome de navio"
+premise = "O conquistador mais simpático da cidade, segundo ele mesmo, e o último a saber do apelido."
+approved = "Tomás busca novidade e aprovação de forma recorrente e cobra uma exclusividade que não oferece. Também é capaz de afeto, vergonha e mudança. Tem um interesse escondido em Eva Varela."
+open = "Se alguma relação muda o padrão, e quanto."
+[[storyline]]
+id = "I"
+title = "Conselho Fiscal"
+people = ["vit.nina", "vit.luca", "vit.caue", "vit.gael"]
+around = ["vit.rosa", "vit.vera"]
+priority = 3
+section = "13"
+motif = "a massa-mãe"
+premise = "Três homens fazem propostas a uma mulher que queria um alvará."
+approved = "Nina e Luca namoraram quatro anos, desde os dezenove dela. Ele pediu em público, ela recusou em particular. Interessam a ela, por motivos diferentes, Luca, Cauê e Gael."
+open = "Se escolhe alguém. O interesse futuro por Íris continua como hipótese."
+[[storyline]]
+id = "J"
+title = "Ida e volta"
+people = ["vit.amalia", "vit.teo"]
+around = ["vit.lidia", "vit.bia", "vit.otavio", "vit.lia", "vit.bento"]
+priority = 4
+section = "14"
+motif = "a tampa do bule"
+premise = "Um bilhete de volta, guardado por cinquenta e tantos anos, continua sendo de volta."
+approved = "Amália e Téo viveram um romance de juventude impedido por classe e família. O vínculo sobreviveu. Na noite em que a Coroa caiu aconteceu algo entre eles, e a chave que Téo perdeu apareceu no piano dela."
+open = "O que aconteceu naquela noite. Quem pôs a chave no piano."
+[[storyline]]
+id = "K"
+title = "A terceira gaveta"
+people = ["vit.beatriz"]
+around = ["vit.lia", "vit.otavio", "vit.amalia"]
+priority = 6
+section = "15"
+motif = "o martelo de leiloeira"
+premise = "Todos os Valença herdaram alguma coisa. Beatriz herdou os outros."
+approved = "Otávio ficou com a autoridade e Beatriz com as contas. Casou por volta dos trinta e cinco, teve Lia aos trinta e oito, viveu sob controle financeiro, saiu e voltou com a filha."
+open = "A reserva secreta, o homem que ela não escolheu e a relação com Lia são três hipóteses em teste."
+[[storyline]]
+id = "L"
+title = "O terceiro lugar"
+people = ["vit.vera"]
+around = ["vit.otavio", "vit.davi", "vit.ines", "vit.lidia", "vit.rosa"]
+priority = 5
+section = "16"
+motif = "o terceiro lugar onde ela guarda dinheiro"
+premise = "Ela guarda três reservas e uma história. Só conta que existem duas reservas."
+approved = "Quando jovem, Vera acreditou nas promessas de um homem rico e de prestígio. Engravidou, interrompeu a gravidez em segredo e nunca contou à família. A cautela de hoje vem de muitas experiências, não de uma só."
+open = "Quem era ele. Se uma das certezas de Vera está errada."
+[[storyline]]
+id = "M"
+title = "Sem aspas"
+people = ["vit.otavio"]
+around = ["vit.ines", "vit.tomas", "vit.vera", "vit.celia"]
+priority = 5
+section = "17"
+motif = "a cola que demora vinte e quatro horas para secar"
+premise = "Um homem que restaura cadeiras e deixou a própria história com uma perna mais curta."
+approved = "A mulher de Otávio foi embora quando os filhos eram crianças ou adolescentes. Ele a descreveu a todos como instável e irresponsável. Ela pode ter provas em contrário."
+open = "Por que ela saiu. Se volta. O que Otávio reconhece."

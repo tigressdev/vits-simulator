@@ -25,7 +25,7 @@ ALARM = {BLADDER: 5.0, HUNGER: 3.0, ENERGY: 2.5}
 SURVIVAL = frozenset(("dormir", "cochilar", "usar_banheiro", "comer_em_casa", "lanchar", "comer_fora", "refeicao_comunitaria",
                       "almoco_no_trabalho", "refeicao_em_familia", "esperar"))
 MORNING = 42  # minutes between the alarm and the moment of leaving
-FIXED = frozenset(("trabalhar", "escola", "ritual", "assembleia", "cena", "turno_estacao", "dormir", "esperar", "usar_banheiro"))
+FIXED = frozenset(("trabalhar", "escola", "ritual", "assembleia", "cena", "turno_estacao", "dormir", "esperar", "usar_banheiro", "encontro"))
 
 
 def free(w, v) -> None:
@@ -301,6 +301,9 @@ def outcome(w, v, act: Act, a, done: float, elapsed: int, cut: str) -> None:
         changed = DONE[a.id](w, v, act, a, done, reward)
         if changed is not None:
             reward = changed
+    if w.story is not None:
+        from ..story.moves import finished_alone
+        finished_alone(w, v, act, a, done)
     from ..narrative.life import fulfil
     fulfil(w, v, a.id, place=act.place, quality=done - 0.3)
     if a.group != "rotina":
@@ -587,7 +590,7 @@ def _enter_booth(w, v, a, info):
 
 
 START = {"comer_em_casa": _take_portion, "lanchar": _nibble, "cozinhar": _check_pantry, "refeicao_comunitaria": _public_meal,
-         "ritual": _join_gathering, "assembleia": _join_gathering, "cena": _join_gathering, "consertar": _pick_repair,
+         "ritual": _join_gathering, "assembleia": _join_gathering, "cena": _join_gathering, "encontro": _join_gathering, "consertar": _pick_repair,
          "votar": _enter_booth, "turno_estacao": lambda w, v, a, info: schedule.drop(v, info.get("appt"))}
 
 

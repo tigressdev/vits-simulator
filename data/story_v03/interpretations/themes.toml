@@ -1,0 +1,63 @@
+# Um tema é o assunto de um gesto. A leitura comum vale para quem não tem uma leitura própria.
+# pos e neg: o que o gesto costuma trazer de bom e de pesado, de 0 a 1. Os dois lados existem ao mesmo tempo.
+
+[[theme]]
+id = "dinheiro"
+sense = "dinheiro oferecido por alguém"
+pos = 0.36
+neg = 0.34
+[[theme]]
+id = "presente"
+sense = "um presente sem data"
+pos = 0.46
+neg = 0.18
+[[theme]]
+id = "promessa"
+sense = "uma promessa"
+pos = 0.44
+neg = 0.22
+[[theme]]
+id = "publico"
+sense = "ser visto junto"
+pos = 0.40
+neg = 0.24
+[[theme]]
+id = "segredo"
+sense = "uma confidência"
+pos = 0.40
+neg = 0.24
+[[theme]]
+id = "silencio"
+sense = "um pedido de silêncio"
+pos = 0.24
+neg = 0.30
+[[theme]]
+id = "elogio"
+sense = "um elogio"
+pos = 0.50
+neg = 0.08
+[[theme]]
+id = "cuidado"
+sense = "um cuidado que ninguém pediu"
+pos = 0.54
+neg = 0.08
+[[theme]]
+id = "convite"
+sense = "um convite"
+pos = 0.46
+neg = 0.14
+[[theme]]
+id = "passado"
+sense = "uma história antiga"
+pos = 0.36
+neg = 0.26
+[[theme]]
+id = "ciume"
+sense = "o ciúme de alguém"
+pos = 0.12
+neg = 0.40
+[[theme]]
+id = "desculpa"
+sense = "um pedido de desculpa"
+pos = 0.44
+neg = 0.22

@@ -1,0 +1,1336 @@
+{
+ "o_que_e": "Estado narrativo da 0.2 no primeiro minuto: fatos, quem sabe de quê, cenas escritas e cenas implementadas.",
+ "fatos": [
+  {
+   "id": "fato.prataria",
+   "titulo": "A prataria vendida",
+   "texto": "Beatriz vendeu a prataria dos Valença, e quem comprou foi Raul.",
+   "segredo": 0.9,
+   "sabem": [
+    "vit.beatriz",
+    "vit.raul"
+   ],
+   "prejudica": {
+    "vit.beatriz": 0.8,
+    "vit.amalia": 0.5
+   },
+   "sobre": [
+    "vit.beatriz",
+    "vit.raul"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.escritura_uso",
+   "titulo": "A segunda escritura",
+   "texto": "Uma segunda escritura dá aos ferroviários e às suas famílias o uso coletivo do salão da estação.",
+   "segredo": 0.55,
+   "sabem": [
+    "vit.ines",
+    "vit.davi"
+   ],
+   "prejudica": {
+    "vit.otavio": 0.5
+   },
+   "sobre": [
+    "vit.davi",
+    "vit.ines"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.selo_otavio",
+   "titulo": "O selo de Otávio",
+   "texto": "O envelope com o selo de Otávio reserva a antiga sala real para a sede restauracionista.",
+   "segredo": 0.75,
+   "sabem": [
+    "vit.otavio",
+    "vit.ines"
+   ],
+   "prejudica": {
+    "vit.otavio": 0.7
+   },
+   "sobre": [
+    "vit.otavio"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.laudo",
+   "titulo": "O laudo da ala norte",
+   "texto": "O laudo de Ivo diz que a rachadura da ala norte cresce e que a obra não pode esperar.",
+   "segredo": 0.85,
+   "sabem": [
+    "vit.ivo",
+    "vit.yara"
+   ],
+   "prejudica": {
+    "vit.ivo": 0.6,
+    "vit.yara": 0.5
+   },
+   "sobre": [
+    "vit.ivo",
+    "vit.yara"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.trem_noturno",
+   "titulo": "O trem das duas e quarenta",
+   "texto": "A estação ainda recebe, uma noite a cada três, um trem de manutenção sem passageiros.",
+   "segredo": 0.5,
+   "sabem": [
+    "vit.ada"
+   ],
+   "prejudica": {
+    "vit.ada": 0.4
+   },
+   "sobre": [
+    "vit.ada"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.chave",
+   "titulo": "A chave do piano",
+   "texto": "Uma chave antiga estava escondida dentro do piano dos Valença.",
+   "segredo": 0.7,
+   "sabem": [
+    "vit.lia",
+    "vit.bento"
+   ],
+   "prejudica": {},
+   "sobre": [
+    "vit.lia",
+    "vit.bento"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.passagem",
+   "titulo": "O corredor fora da planta",
+   "texto": "Atrás da plataforma existe um corredor que não aparece na planta da estação.",
+   "segredo": 0.6,
+   "sabem": [
+    "vit.bento",
+    "vit.lua"
+   ],
+   "prejudica": {},
+   "sobre": [
+    "vit.bento",
+    "vit.lua"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.guardanapo",
+   "titulo": "A promessa no guardanapo",
+   "texto": "Gael prometeu a Marta, por escrito num guardanapo, que retiraria a candidatura.",
+   "segredo": 0.6,
+   "sabem": [
+    "vit.marta",
+    "vit.gael"
+   ],
+   "prejudica": {
+    "vit.gael": 0.6,
+    "vit.marta": 0.2
+   },
+   "sobre": [
+    "vit.gael",
+    "vit.marta"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.banca_por_voto",
+   "titulo": "Banca em troca de apoio",
+   "texto": "Gael ofereceu uma banca a Nina em troca de apoio eleitoral.",
+   "segredo": 0.55,
+   "sabem": [
+    "vit.nina",
+    "vit.gael"
+   ],
+   "prejudica": {
+    "vit.gael": 0.8,
+    "vit.nina": 0.2
+   },
+   "sobre": [
+    "vit.gael",
+    "vit.nina"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.manifesto",
+   "titulo": "O verso do manifesto",
+   "texto": "O manifesto monarquista de Otávio foi impresso no verso de um panfleto comunista, e ainda existe uma cópia.",
+   "segredo": 0.4,
+   "sabem": [
+    "vit.celia",
+    "vit.otavio"
+   ],
+   "prejudica": {
+    "vit.otavio": 0.6
+   },
+   "sobre": [
+    "vit.otavio",
+    "vit.celia"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.segunda_bandeira",
+   "titulo": "A segunda bandeira",
+   "texto": "Lídia costurou uma segunda bandeira na noite em que a Coroa caiu, com os nomes dos grevistas no avesso.",
+   "segredo": 0.6,
+   "sabem": [
+    "vit.lidia"
+   ],
+   "prejudica": {},
+   "sobre": [
+    "vit.lidia"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.fotografia",
+   "titulo": "Para onde todos olham",
+   "texto": "Na fotografia da primeira bandeira a multidão procura no chão a chave do cofre. Téo a tinha perdido.",
+   "segredo": 0.45,
+   "sabem": [
+    "vit.teo",
+    "vit.lidia"
+   ],
+   "prejudica": {
+    "vit.teo": 0.3
+   },
+   "sobre": [
+    "vit.teo",
+    "vit.lidia"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.cofre",
+   "titulo": "O que havia no cofre",
+   "texto": "O cofre da estação guardava a caixa de contribuições dos ferroviários, e o livro ainda está no arquivo de bilhetes.",
+   "segredo": 0.2,
+   "sabem": [],
+   "prejudica": {},
+   "sobre": [
+    "vit.teo"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.video_eva",
+   "titulo": "O fim do vídeo",
+   "texto": "No fim do vídeo do protesto, Eva chora e pede para voltar para casa.",
+   "segredo": 0.85,
+   "sabem": [
+    "vit.nilo",
+    "vit.eva"
+   ],
+   "prejudica": {
+    "vit.eva": 0.9
+   },
+   "sobre": [
+    "vit.eva",
+    "vit.nilo"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.recibo",
+   "titulo": "O recibo da Vitcoin",
+   "texto": "Tomás deve a Noa a primeira Vitcoin, e ela guarda o recibo.",
+   "segredo": 0.45,
+   "sabem": [
+    "vit.tomas",
+    "vit.noa"
+   ],
+   "prejudica": {
+    "vit.tomas": 0.5,
+    "vit.noa": 0.2
+   },
+   "sobre": [
+    "vit.tomas",
+    "vit.noa"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.vespera",
+   "titulo": "O saque da véspera",
+   "texto": "Noa sacou tudo do Banco da Lua na véspera da corrida bancária.",
+   "segredo": 0.65,
+   "sabem": [
+    "vit.vera",
+    "vit.noa"
+   ],
+   "prejudica": {
+    "vit.noa": 0.7
+   },
+   "sobre": [
+    "vit.noa",
+    "vit.vera"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.obra_varela",
+   "titulo": "O custo da cobertura",
+   "texto": "A cobertura dos Varela custou o dobro do que Raul conta, e uma parcela está atrasada.",
+   "segredo": 0.8,
+   "sabem": [
+    "vit.yara",
+    "vit.raul"
+   ],
+   "prejudica": {
+    "vit.raul": 0.6
+   },
+   "sobre": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.merenda",
+   "titulo": "A lista da merenda",
+   "texto": "Rosa serve merenda a três famílias que não estão na lista oficial.",
+   "segredo": 0.65,
+   "sabem": [
+    "vit.rosa",
+    "vit.caue"
+   ],
+   "prejudica": {
+    "vit.rosa": 0.6
+   },
+   "sobre": [
+    "vit.rosa"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.carona",
+   "titulo": "A carona na greve",
+   "texto": "No dia da greve, Davi aceitou carona no caminhão de Raul.",
+   "segredo": 0.75,
+   "sabem": [
+    "vit.davi",
+    "vit.raul"
+   ],
+   "prejudica": {
+    "vit.davi": 0.6
+   },
+   "sobre": [
+    "vit.davi",
+    "vit.raul"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.baile",
+   "titulo": "A última caixa de greve",
+   "texto": "A última caixa de greve do sindicato pagou o baile de março, e a nota fiscal da banda ainda existe.",
+   "segredo": 0.55,
+   "sabem": [
+    "vit.davi",
+    "vit.teo",
+    "vit.gael"
+   ],
+   "prejudica": {
+    "vit.davi": 0.5,
+    "vit.teo": 0.3
+   },
+   "sobre": [
+    "vit.davi",
+    "vit.teo"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.escala",
+   "titulo": "A escala de voluntários",
+   "texto": "Na última escala de voluntários da estação, de dez nomes apareceu um: Ada.",
+   "segredo": 0.4,
+   "sabem": [
+    "vit.ada",
+    "vit.bia",
+    "vit.ivo"
+   ],
+   "prejudica": {},
+   "sobre": [
+    "vit.ada"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.garantia",
+   "titulo": "O depósito da Varela",
+   "texto": "A proposta da empresa prevê um depósito: se a obra atrasar, o dinheiro fica com a cidade.",
+   "segredo": 0.35,
+   "sabem": [
+    "vit.yara",
+    "vit.raul",
+    "vit.vera"
+   ],
+   "prejudica": {},
+   "sobre": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "publico": false
+  },
+  {
+   "id": "fato.clausula_nove",
+   "titulo": "A cláusula nove",
+   "texto": "A cláusula nove obriga a empresa a contratar doze pessoas da cidade, e deixa a empresa escolher quais.",
+   "segredo": 0.25,
+   "sabem": [
+    "vit.eva",
+    "vit.raul"
+   ],
+   "prejudica": {},
+   "sobre": [
+    "vit.raul"
+   ],
+   "publico": false
+  }
+ ],
+ "sementes": [
+  {
+   "id": "prata_jantar",
+   "titulo": "O jantar da prata",
+   "situacao": "implementada",
+   "casas": [
+    "casa.valenca",
+    "casa.varela"
+   ],
+   "lugar": "casa.valenca",
+   "presentes": [
+    "vit.beatriz",
+    "vit.raul"
+   ],
+   "convidados": [
+    "vit.amalia",
+    "vit.otavio",
+    "vit.ines",
+    "vit.lia",
+    "vit.yara",
+    "vit.tomas"
+   ],
+   "dias": [
+    2,
+    13
+   ],
+   "condicoes": [
+    {
+     "fact_secret": "fato.prataria"
+    },
+    {
+     "day": {
+      "min": 2
+     }
+    }
+   ],
+   "momentos": [
+    {
+     "id": "garfo",
+     "decide": "vit.beatriz",
+     "alternativas": [
+      {
+       "id": "pedir",
+       "texto": "Pedir a prata de volta, em voz baixa"
+      },
+      {
+       "id": "confessar",
+       "texto": "Contar à mesa que vendeu a prataria"
+      },
+      {
+       "id": "improvisar",
+       "texto": "Inventar que comer com as mãos é tradição da casa"
+      },
+      {
+       "id": "passar",
+       "texto": "Deixar passar e servir mais arroz"
+      }
+     ]
+    },
+    {
+     "id": "reacao_amalia",
+     "decide": "vit.amalia",
+     "alternativas": [
+      {
+       "id": "acolher",
+       "texto": "Agradecer pelo telhado e pedir a sobremesa"
+      },
+      {
+       "id": "retirar_se",
+       "texto": "Levantar-se da mesa com toda a educação"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prata_inventario",
+   "titulo": "O inventário da gaveta",
+   "situacao": "implementada",
+   "casas": [
+    "casa.valenca"
+   ],
+   "lugar": "casa.valenca",
+   "presentes": [
+    "vit.beatriz",
+    "vit.otavio"
+   ],
+   "convidados": [
+    "vit.ines",
+    "vit.amalia"
+   ],
+   "dias": [
+    4,
+    40
+   ],
+   "condicoes": [
+    {
+     "fact_secret": "fato.prataria"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "conta",
+     "decide": "vit.beatriz",
+     "alternativas": [
+      {
+       "id": "contar_irmao",
+       "texto": "Contar só ao irmão"
+      },
+      {
+       "id": "despistar",
+       "texto": "Culpar o polimento outra vez"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "duas_escrituras",
+   "titulo": "As duas escrituras",
+   "situacao": "implementada",
+   "casas": [
+    "casa.valenca",
+    "casa.monteiro"
+   ],
+   "lugar": "casa.valenca",
+   "presentes": [
+    "vit.ines"
+   ],
+   "convidados": [],
+   "dias": [
+    3,
+    5
+   ],
+   "condicoes": [
+    {
+     "fact_secret": "fato.escritura_uso"
+    },
+    {
+     "flag_not": "estacao_decidida"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "envelope",
+     "decide": "vit.ines",
+     "alternativas": [
+      {
+       "id": "levar",
+       "texto": "Levar as duas escrituras à assembleia"
+      },
+      {
+       "id": "contar_pai",
+       "texto": "Entregar o envelope ao pai e dizer que leu"
+      },
+      {
+       "id": "mostrar_davi",
+       "texto": "Mostrar o envelope só a Davi"
+      },
+      {
+       "id": "guardar",
+       "texto": "Guardar tudo e não ir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "envelope_pai",
+   "titulo": "Depois do envelope",
+   "situacao": "implementada",
+   "casas": [
+    "casa.valenca"
+   ],
+   "lugar": "casa.valenca",
+   "presentes": [
+    "vit.otavio",
+    "vit.ines"
+   ],
+   "convidados": [],
+   "dias": [
+    4,
+    30
+   ],
+   "condicoes": [
+    {
+     "flag": "ines_leu_escritura"
+    },
+    {
+     "flag_not": "envelope_conversado"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "conversa",
+     "decide": "vit.otavio",
+     "alternativas": [
+      {
+       "id": "escutar",
+       "texto": "Perguntar o que ela viu nos papéis"
+      },
+      {
+       "id": "cobrar_lealdade",
+       "texto": "Dizer que uma Valença não lê papel alheio em público"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protesto_varela",
+   "titulo": "O protesto contra a Varela",
+   "situacao": "implementada",
+   "casas": [
+    "casa.varela",
+    "casa.salles"
+   ],
+   "lugar": "lugar.varela",
+   "presentes": [
+    "vit.eva",
+    "vit.raul"
+   ],
+   "convidados": [
+    "vit.nilo",
+    "vit.davi",
+    "vit.noa",
+    "vit.yara"
+   ],
+   "dias": [
+    4,
+    12
+   ],
+   "condicoes": [
+    {
+     "flag_not": "raul_escutou_eva"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "porta",
+     "decide": "vit.eva",
+     "alternativas": [
+      {
+       "id": "megafone",
+       "texto": "Ler o contrato em voz alta"
+      },
+      {
+       "id": "subir",
+       "texto": "Desligar o megafone e subir para falar"
+      },
+      {
+       "id": "dispersar",
+       "texto": "Agradecer a presença e adiar"
+      }
+     ]
+    },
+    {
+     "id": "resposta",
+     "decide": "vit.raul",
+     "alternativas": [
+      {
+       "id": "escutar_filha",
+       "texto": "Desligar o telefone e escutar"
+      },
+      {
+       "id": "advogado",
+       "texto": "Passar a ligação para o viva-voz"
+      },
+      {
+       "id": "propaganda",
+       "texto": "Oferecer a ela a coordenação do projeto social da empresa"
+      }
+     ]
+    },
+    {
+     "id": "camera",
+     "decide": "vit.nilo",
+     "alternativas": [
+      {
+       "id": "perguntar",
+       "texto": "Mostrar o corte a Eva antes de publicar"
+      },
+      {
+       "id": "publicar_tudo",
+       "texto": "Publicar o vídeo inteiro hoje"
+      },
+      {
+       "id": "arquivar",
+       "texto": "Guardar tudo e não publicar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vespera_urna",
+   "titulo": "A véspera das urnas",
+   "situacao": "implementada",
+   "casas": [
+    "casa.salles",
+    "casa.prado"
+   ],
+   "lugar": "lugar.camara",
+   "presentes": [
+    "vit.marta"
+   ],
+   "convidados": [
+    "vit.gael",
+    "vit.ines"
+   ],
+   "dias": [
+    5,
+    6
+   ],
+   "condicoes": [
+    {
+     "flag_not": "estacao_decidida"
+    },
+    {
+     "fact_secret": "fato.guardanapo"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "guardanapo",
+     "decide": "vit.marta",
+     "alternativas": [
+      {
+       "id": "divulgar",
+       "texto": "Mandar o guardanapo para a gráfica"
+      },
+      {
+       "id": "negociar",
+       "texto": "Trocar o silêncio por um compromisso público com o ambulatório"
+      },
+      {
+       "id": "engavetar",
+       "texto": "Deixar o guardanapo na gaveta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conta_vencida",
+   "titulo": "A conta em cima da mesa",
+   "situacao": "implementada",
+   "casas": [
+    "casa.monteiro"
+   ],
+   "lugar": "casa.monteiro",
+   "presentes": [
+    "vit.nina",
+    "vit.davi"
+   ],
+   "convidados": [
+    "vit.rosa",
+    "vit.vera",
+    "vit.lidia",
+    "vit.bento"
+   ],
+   "dias": [
+    3,
+    60
+   ],
+   "condicoes": [
+    {
+     "any": [
+      {
+       "obligation": {
+        "debtor": "casa.monteiro",
+        "min": 1
+       }
+      },
+      {
+       "cash": {
+        "account": "casa.monteiro",
+        "below": 12
+       }
+      }
+     ]
+    }
+   ],
+   "momentos": [
+    {
+     "id": "forno",
+     "decide": "vit.nina",
+     "alternativas": [
+      {
+       "id": "pagar",
+       "texto": "Pagar a conta com o dinheiro da padaria"
+      },
+      {
+       "id": "acordo",
+       "texto": "Propor turnos: quem usa o forno, lava e paga"
+      },
+      {
+       "id": "cobrar_davi",
+       "texto": "Perguntar a Davi quanto do salário fica no sindicato"
+      },
+      {
+       "id": "sair_da_mesa",
+       "texto": "Levantar e ir assar as encomendas"
+      }
+     ]
+    },
+    {
+     "id": "louca",
+     "decide": "vit.davi",
+     "alternativas": [
+      {
+       "id": "lavar",
+       "texto": "Lavar a assadeira e dizer o valor"
+      },
+      {
+       "id": "discurso",
+       "texto": "Explicar a importância do fundo de greve"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recibo_noa",
+   "titulo": "O recibo dobrado em quatro",
+   "situacao": "implementada",
+   "casas": [
+    "casa.varela",
+    "casa.valenca"
+   ],
+   "lugar": "lugar.feira",
+   "presentes": [
+    "vit.noa",
+    "vit.tomas"
+   ],
+   "convidados": [
+    "vit.beatriz",
+    "vit.luca",
+    "vit.nina"
+   ],
+   "dias": [
+    4,
+    40
+   ],
+   "condicoes": [
+    {
+     "obligation_between": {
+      "debtor": "vit.tomas",
+      "creditor": "vit.noa"
+     }
+    },
+    {
+     "fact_secret": "fato.recibo"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "cobranca",
+     "decide": "vit.noa",
+     "alternativas": [
+      {
+       "id": "cobrar_publico",
+       "texto": "Ler o recibo em voz alta"
+      },
+      {
+       "id": "cobrar_canto",
+       "texto": "Chamá-lo para um canto e perguntar o que são"
+      },
+      {
+       "id": "rasgar",
+       "texto": "Rasgar o recibo e ir embora"
+      }
+     ]
+    },
+    {
+     "id": "resposta_tomas",
+     "decide": "vit.tomas",
+     "alternativas": [
+      {
+       "id": "assumir",
+       "texto": "Dizer o que sente e propor pagar em parcelas"
+      },
+      {
+       "id": "piada",
+       "texto": "Fazer uma piada e prometer para segunda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "banca_nina",
+   "titulo": "Uma banca com padrinho",
+   "situacao": "implementada",
+   "casas": [
+    "casa.monteiro",
+    "casa.prado"
+   ],
+   "lugar": "lugar.feira",
+   "presentes": [
+    "vit.nina",
+    "vit.gael"
+   ],
+   "convidados": [
+    "vit.beatriz",
+    "vit.caue"
+   ],
+   "dias": [
+    2,
+    6
+   ],
+   "condicoes": [
+    {
+     "flag_not": "estacao_decidida"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "oferta",
+     "decide": "vit.nina",
+     "alternativas": [
+      {
+       "id": "aceitar",
+       "texto": "Aceitar a banca"
+      },
+      {
+       "id": "contrato",
+       "texto": "Pedir contrato aberto a todos os feirantes"
+      },
+      {
+       "id": "contar_davi",
+       "texto": "Recusar e contar a Davi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laudo_grafica",
+   "titulo": "Duas provas na mesma gaveta",
+   "situacao": "implementada",
+   "casas": [
+    "casa.salles"
+   ],
+   "lugar": "lugar.grafica",
+   "presentes": [
+    "vit.celia"
+   ],
+   "convidados": [
+    "vit.nilo",
+    "vit.ivo"
+   ],
+   "dias": [
+    4,
+    9
+   ],
+   "condicoes": [
+    {
+     "fact_secret": "fato.laudo"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "publicar",
+     "decide": "vit.celia",
+     "alternativas": [
+      {
+       "id": "publicar_laudo",
+       "texto": "Publicar o laudo, com o nome de quem assinou"
+      },
+      {
+       "id": "dar_prazo",
+       "texto": "Procurar Ivo e dar a ele até a noite para assumir"
+      },
+      {
+       "id": "verificar",
+       "texto": "Guardar até confirmar com outra fonte"
+      }
+     ]
+    },
+    {
+     "id": "ivo_assume",
+     "decide": "vit.ivo",
+     "alternativas": [
+      {
+       "id": "assinar",
+       "texto": "Publicar o laudo com o próprio nome"
+      },
+      {
+       "id": "pedir_tempo",
+       "texto": "Pedir mais uma semana"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salao_duplo",
+   "titulo": "Duas reservas para o mesmo salão",
+   "situacao": "implementada",
+   "casas": [
+    "casa.prado",
+    "casa.monteiro"
+   ],
+   "lugar": "lugar.salao",
+   "presentes": [
+    "vit.bia",
+    "vit.luca"
+   ],
+   "convidados": [
+    "vit.rosa",
+    "vit.nina",
+    "vit.bento",
+    "vit.caue",
+    "vit.lia",
+    "vit.teo"
+   ],
+   "dias": [
+    3,
+    20
+   ],
+   "condicoes": [
+    {
+     "flag_not": "salao_dividido"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "chave",
+     "decide": "vit.bia",
+     "alternativas": [
+      {
+       "id": "dividir",
+       "texto": "Dividir a noite: jantar com música"
+      },
+      {
+       "id": "prioridade_sino",
+       "texto": "Manter a prioridade do ensaio do Sino"
+      },
+      {
+       "id": "ceder",
+       "texto": "Ceder o salão ao jantar e mandar o ensaio para a rua"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chave_arquivo",
+   "titulo": "A sala que todos dizem estar vazia",
+   "situacao": "implementada",
+   "casas": [
+    "casa.valenca",
+    "casa.monteiro",
+    "casa.prado"
+   ],
+   "lugar": "lugar.estacao",
+   "presentes": [
+    "vit.lia",
+    "vit.bento"
+   ],
+   "convidados": [
+    "vit.lua",
+    "vit.sol",
+    "vit.teo"
+   ],
+   "dias": [
+    5,
+    40
+   ],
+   "condicoes": [
+    {
+     "flag_not": "arquivo_aberto"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "porta",
+     "decide": "vit.lia",
+     "alternativas": [
+      {
+       "id": "abrir",
+       "texto": "Abrir e ler o que houver"
+      },
+      {
+       "id": "chamar_teo",
+       "texto": "Fechar de novo e chamar o avô Téo"
+      }
+     ]
+    },
+    {
+     "id": "livro",
+     "decide": "vit.bento",
+     "alternativas": [
+      {
+       "id": "contar_adultos",
+       "texto": "Levar o livro à assembleia"
+      },
+      {
+       "id": "segredo_nosso",
+       "texto": "Guardar o livro como segredo dos quatro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "programa_seis",
+   "titulo": "O programa das seis",
+   "situacao": "implementada",
+   "casas": [
+    "casa.salles",
+    "casa.varela"
+   ],
+   "lugar": "casa.salles",
+   "presentes": [
+    "vit.malu",
+    "vit.sol"
+   ],
+   "convidados": [
+    "vit.celia",
+    "vit.nilo",
+    "vit.lia"
+   ],
+   "dias": [
+    3,
+    40
+   ],
+   "condicoes": [
+    {
+     "flag_not": "programa_no_ar"
+    }
+   ],
+   "momentos": [
+    {
+     "id": "botao",
+     "decide": "vit.malu",
+     "alternativas": [
+      {
+       "id": "ao_vivo",
+       "texto": "Entrar no ar"
+      },
+      {
+       "id": "gravar",
+       "texto": "Gravar para passar depois"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valsa_nina",
+   "titulo": "A valsa sem nome",
+   "situacao": "implementada",
+   "casas": [
+    "casa.prado",
+    "casa.monteiro"
+   ],
+   "lugar": "lugar.salao",
+   "presentes": [
+    "vit.luca",
+    "vit.nina"
+   ],
+   "convidados": [
+    "vit.bento"
+   ],
+   "dias": [
+    7,
+    60
+   ],
+   "condicoes": [
+    {
+     "flag_not": "luca_nina_resolvido"
+    },
+    {
+     "project": {
+      "vit": "vit.luca",
+      "min": 0.45
+     }
+    }
+   ],
+   "momentos": [
+    {
+     "id": "nome",
+     "decide": "vit.luca",
+     "alternativas": [
+      {
+       "id": "dizer_nome",
+       "texto": "Dizer que se chama Nina"
+      },
+      {
+       "id": "sem_nome",
+       "texto": "Dizer que ainda não tem nome"
+      }
+     ]
+    },
+    {
+     "id": "resposta_nina",
+     "decide": "vit.nina",
+     "alternativas": [
+      {
+       "id": "tentar",
+       "texto": "Dizer: devagar, e sem aliança"
+      },
+      {
+       "id": "amigos",
+       "texto": "Dizer que quer a música, não o pedido"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bandeira_museu",
+   "titulo": "Qual bandeira vai ao museu",
+   "situacao": "autoria",
+   "casas": [
+    "casa.monteiro",
+    "casa.valenca"
+   ]
+  },
+  {
+   "id": "nome_na_lista",
+   "titulo": "Um nome que não morreu",
+   "situacao": "autoria",
+   "casas": [
+    "casa.prado"
+   ]
+  },
+  {
+   "id": "merenda_fiscal",
+   "titulo": "A auditoria da merenda",
+   "situacao": "autoria",
+   "casas": [
+    "casa.monteiro",
+    "casa.salles"
+   ]
+  },
+  {
+   "id": "trem_flagrado",
+   "titulo": "O trem das duas e quarenta tem testemunha",
+   "situacao": "autoria",
+   "casas": [
+    "casa.salles",
+    "casa.varela",
+    "casa.prado"
+   ]
+  },
+  {
+   "id": "contadora_avo",
+   "titulo": "Chá com a contadora",
+   "situacao": "autoria",
+   "casas": [
+    "casa.valenca",
+    "casa.varela"
+   ]
+  },
+  {
+   "id": "corrida_feira",
+   "titulo": "Boato na feira",
+   "situacao": "autoria",
+   "casas": [
+    "casa.monteiro",
+    "casa.varela"
+   ]
+  },
+  {
+   "id": "estagiario_doutora",
+   "titulo": "O aniversário da Doutora",
+   "situacao": "autoria",
+   "casas": [
+    "casa.salles"
+   ]
+  },
+  {
+   "id": "forno_coletivo",
+   "titulo": "O forno do Sino",
+   "situacao": "autoria",
+   "casas": [
+    "casa.monteiro",
+    "casa.prado"
+   ]
+  },
+  {
+   "id": "retrato_palanque",
+   "titulo": "O palanque desenhado",
+   "situacao": "autoria",
+   "casas": [
+    "casa.prado"
+   ]
+  },
+  {
+   "id": "bule_sem_tampa",
+   "titulo": "A tampa do bule",
+   "situacao": "autoria",
+   "casas": [
+    "casa.valenca"
+   ]
+  },
+  {
+   "id": "carona_greve",
+   "titulo": "A carona",
+   "situacao": "autoria",
+   "casas": [
+    "casa.monteiro",
+    "casa.varela"
+   ]
+  },
+  {
+   "id": "mudanca_ambulatorio",
+   "titulo": "Quarenta caixas até domingo",
+   "situacao": "autoria",
+   "casas": [
+    "casa.prado",
+    "casa.salles"
+   ]
+  }
+ ],
+ "dividas_pessoais": [
+  {
+   "debtor": "vit.tomas",
+   "creditor": "vit.noa",
+   "amount": 42,
+   "reason": "a primeira Vitcoin",
+   "due_in_days": 3
+  },
+  {
+   "debtor": "vit.gael",
+   "creditor": "inst.varela",
+   "amount": 120,
+   "reason": "panfletos da campanha",
+   "due_in_days": 20
+  }
+ ]
+}

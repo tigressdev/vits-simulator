@@ -1,0 +1,423 @@
+# Lembranças novas dos Varela e dos Salles. Primeira pessoa. Cada uma tem lado bom (pos) e lado ruim (neg), que nunca se anulam.
+# basis: de onde vem o acontecimento. invented = true: a cena concreta é proposta da equipe de simulação, a confirmar com Helen.
+# object: coisa que traz a lembrança de volta.
+
+# ---------------------------------------------------------------- Raul e Yara
+[[memory]]
+id = "raul.primeira_casa"
+who = "vit.raul"
+text = "Nosso primeiro quarto ficava em cima de uma borracharia. Yara calculou onde pôr a cama para o chão aguentar. Aguentou."
+years = 33
+pos = 0.85
+neg = 0.05
+importance = 0.74
+about = ["vit.yara"]
+tags = ["amor", "casamento", "familia"]
+cat = "casamento"
+object = "um peso de papel de borracha"
+basis = "Diretriz V0.3, seção 04: construíram a riqueza juntos"
+invented = true
+[[memory]]
+id = "raul.flores"
+who = "vit.raul"
+text = "Levei flores depois da pior briga. Ela pôs na água sem dizer nada e aparou os cabos. Entendi que eu podia dormir em casa."
+years = 11
+pos = 0.55
+neg = 0.40
+importance = 0.66
+about = ["vit.yara"]
+tags = ["perdao", "presente", "culpa", "casamento"]
+cat = "reconciliacao"
+object = "um vaso com a borda lascada"
+basis = "Diretriz V0.3, seção 04: reconciliações periódicas"
+invented = true
+[[memory]]
+id = "raul.premio"
+who = "vit.raul"
+text = "Na noite do prêmio, agradeci à cidade inteira. Yara contou depois, sem levantar a voz, que eu tinha esquecido um nome."
+years = 6
+pos = 0.35
+neg = 0.50
+importance = 0.62
+about = ["vit.yara"]
+tags = ["publico", "orgulho", "culpa"]
+cat = "reconhecimento"
+object = "uma placa de acrílico"
+basis = "Diretriz V0.3, seção 05: obsessão com status e reconhecimento"
+invented = true
+[[memory]]
+id = "yara.planilha"
+who = "vit.yara"
+text = "Ele errava a soma e acertava o negócio. Corrigi a primeira planilha rindo. Foi a última vez que alguém me pediu ajuda com aquela cara."
+years = 34.5
+pos = 0.85
+neg = 0.05
+importance = 0.76
+about = ["vit.raul"]
+tags = ["amor", "casamento"]
+cat = "casamento"
+object = "um lápis de duas cores"
+basis = "Memória de Raul na 0.1, vista pelo lado de Yara; diretriz V0.3, seção 04"
+[[memory]]
+id = "yara.mala"
+who = "vit.yara"
+text = "Fiz a mala pequena três vezes em trinta e quatro anos. Na terceira, Raul sentou na cama e dobrou minhas blusas. Dobrou mal. Fiquei."
+years = 9
+pos = 0.45
+neg = 0.55
+importance = 0.80
+about = ["vit.raul"]
+tags = ["casamento", "perdao", "silencio"]
+cat = "reconciliacao"
+object = "a mala pequena"
+repeated = 2
+basis = "Diretriz V0.3, seção 04: dinâmica cíclica"
+invented = true
+[[memory]]
+id = "yara.inauguracao"
+who = "vit.yara"
+text = "No discurso da cobertura ele agradeceu ao prefeito, ao banco e ao caminhão. Eu estava segurando o casaco dele."
+years = 1.4
+pos = 0.05
+neg = 0.65
+importance = 0.72
+about = ["vit.raul"]
+tags = ["publico", "humilhacao", "casamento"]
+cat = "humilhacao"
+object = "o casaco"
+basis = "Diretriz V0.3, seção 05: a obsessão de Raul com riqueza e reconhecimento"
+invented = true
+[[memory]]
+id = "raul.hospital"
+who = "vit.raul"
+text = "Quando o coração falhou, Yara ficou oito noites numa cadeira de plástico e corrigiu a dosagem do soro. O médico agradeceu. Eu também."
+years = 4
+pos = 0.80
+neg = 0.20
+importance = 0.76
+about = ["vit.yara"]
+tags = ["cuidado", "casamento", "hospital"]
+cat = "apoio"
+object = "uma pulseira de internação"
+basis = "Diretriz V0.3, seção 04: medo de perder a vida em comum"
+invented = true
+[[memory]]
+id = "yara.hospital"
+who = "vit.yara"
+text = "Oito noites ouvindo o monitor. Descobri que eu sabia viver com raiva dele, mas não sem o barulho dele."
+years = 4
+pos = 0.60
+neg = 0.40
+importance = 0.78
+about = ["vit.raul"]
+tags = ["cuidado", "casamento", "hospital"]
+cat = "sacrificio"
+basis = "Diretriz V0.3, seção 04: apego e medo de perda"
+invented = true
+[[memory]]
+id = "caue.porta"
+who = "vit.caue"
+text = "Ouvi a mala de mamãe no corredor e fiz panqueca às onze da noite. Ninguém comentou a hora. Os três comeram."
+years = 9
+pos = 0.40
+neg = 0.45
+importance = 0.60
+about = ["vit.yara", "vit.raul"]
+tags = ["familia", "comida", "silencio"]
+cat = "decepcao_familiar"
+basis = "Diretriz V0.3, seção 04"
+invented = true
+
+# ---------------------------------------------------------------- Yara e Ivo
+[[memory]]
+id = "yara.passarela"
+who = "vit.yara"
+text = "Na obra da passarela, Ivo me perguntou o que eu achava. Depois ficou quieto até eu terminar de responder. Fazia anos que ninguém esperava o fim da minha frase."
+years = 15.5
+pos = 0.70
+neg = 0.45
+importance = 0.82
+about = ["vit.ivo"]
+tags = ["amor", "segredo", "admiracao", "obra"]
+cat = "segredo_a_dois"
+place = "passarela"
+object = "a caixa de plantas"
+basis = "Diretriz V0.3, seção 05"
+[[memory]]
+id = "yara.ultimo_dia"
+who = "vit.yara"
+text = "Terminamos no dia do teste de carga. A passarela aguentou vinte toneladas. Fui para casa e fiz o jantar."
+years = 14.9
+pos = 0.20
+neg = 0.65
+importance = 0.80
+about = ["vit.ivo", "vit.raul"]
+tags = ["amor", "segredo", "culpa", "obra"]
+cat = "separacao"
+object = "a caixa de plantas"
+basis = "Diretriz V0.3, seção 05"
+invented = true
+[[memory]]
+id = "ivo.passarela"
+who = "vit.ivo"
+text = "Yara achou um erro meu no cálculo do vão e riu antes de me contar. Foi a única vez que gostei de estar errado."
+years = 15.4
+pos = 0.72
+neg = 0.40
+importance = 0.80
+about = ["vit.yara"]
+tags = ["amor", "segredo", "elogio", "obra"]
+cat = "segredo_a_dois"
+place = "passarela"
+object = "uma régua de cálculo"
+basis = "Diretriz V0.3, seção 05"
+[[memory]]
+id = "ivo.volta"
+who = "vit.ivo"
+text = "Voltei para casa no dia em que terminou. Marta tinha feito café para dois e lido o meu artigo. Marcou uma vírgula. Eu quase contei."
+years = 14.9
+pos = 0.30
+neg = 0.62
+importance = 0.78
+about = ["vit.marta", "vit.yara"]
+tags = ["segredo", "culpa", "casamento"]
+cat = "segredo_a_dois"
+basis = "Diretriz V0.3, seção 05"
+invented = true
+[[memory]]
+id = "marta.obra"
+who = "vit.marta"
+text = "No ano da passarela, Ivo ficou gentil. Trazia pão, lavava a louça. Votei a favor da gentileza e não li a justificativa."
+years = 15.2
+pos = 0.45
+neg = 0.20
+importance = 0.52
+about = ["vit.ivo"]
+tags = ["casamento", "silencio"]
+basis = "Diretriz V0.3, seção 05: Marta só tem o que viu"
+invented = true
+[[memory]]
+id = "raul.obra"
+who = "vit.raul"
+text = "No ano da passarela eu dormia no canteiro da outra obra. Ganhei as duas concorrências. Yara emagreceu e eu elogiei."
+years = 15.2
+pos = 0.35
+neg = 0.25
+importance = 0.50
+about = ["vit.yara"]
+tags = ["casamento", "orgulho", "obra"]
+basis = "Diretriz V0.3, seção 05: Raul só tem o que viu"
+invented = true
+[[memory]]
+id = "marta.registro"
+who = "vit.marta"
+text = "Casei num cartório com goteira. Ivo pôs a pasta de documentos embaixo do pingo e a mão embaixo da minha."
+years = 23
+pos = 0.82
+neg = 0.03
+importance = 0.72
+about = ["vit.ivo"]
+tags = ["casamento", "amor"]
+cat = "casamento"
+basis = "Fichas da 0.1: casados há vinte e três anos"
+invented = true
+[[memory]]
+id = "ivo.eleicao"
+who = "vit.ivo"
+text = "Na noite dos onze votos, Marta subiu na cadeira da cozinha e fez um discurso só para mim. Foi melhor que o da praça."
+years = 6
+pos = 0.74
+neg = 0.05
+importance = 0.62
+about = ["vit.marta"]
+tags = ["casamento", "orgulho", "elogio"]
+cat = "casamento"
+basis = "Memória de Marta na 0.1, vista pelo lado de Ivo"
+invented = true
+
+# ---------------------------------------------------------------- Raul e Íris
+[[memory]]
+id = "raul.reuniao_iris"
+who = "vit.raul"
+text = "Íris me pediu um térreo para o ambulatório. Fiz uma piada sobre aluguel. Ela esperou a piada acabar e repetiu o pedido."
+days = 24
+pos = 0.55
+neg = 0.15
+importance = 0.64
+about = ["vit.iris"]
+tags = ["amor", "orgulho", "ambulatorio"]
+object = "um guarda-chuva de cabo de madeira"
+basis = "Diretriz V0.3, seção 06"
+invented = true
+[[memory]]
+id = "iris.reuniao_raul"
+who = "vit.iris"
+text = "Pedi um térreo em chão firme a Raul Varela. Ele me ofereceu café, elogio e nenhuma data. Contei as saídas da sala: uma."
+days = 24
+pos = 0.15
+neg = 0.30
+importance = 0.50
+about = ["vit.raul"]
+tags = ["ambulatorio", "elogio", "suspeita"]
+basis = "Diretriz V0.3, seção 06; gancho de Íris na 0.1"
+invented = true
+
+# ---------------------------------------------------------------- Noa e Gael
+[[memory]]
+id = "noa.promessa_gael"
+who = "vit.noa"
+text = "Gael disse que ia assumir. Usou a palavra assumir. Eu acreditei no verbo."
+years = 9.9
+pos = 0.15
+neg = 0.80
+importance = 0.86
+about = ["vit.gael"]
+tags = ["promessa", "amor", "abandono"]
+cat = "promessa_quebrada"
+object = "uma carta sem resposta"
+basis = "Diretriz V0.3, seção 09"
+[[memory]]
+id = "noa.registro"
+who = "vit.noa"
+text = "No cartório perguntaram o nome do pai. Meu pai respondeu por mim: deixa em branco. A caneta falhou bem nessa linha."
+years = 9
+pos = 0.15
+neg = 0.70
+importance = 0.84
+about = ["vit.raul", "vit.sol"]
+tags = ["publico", "familia", "silencio", "vergonha"]
+cat = "humilhacao"
+object = "a certidão de Sol"
+basis = "Diretriz V0.3, seção 09: Raul participou de proteger a reputação"
+invented = true
+[[memory]]
+id = "noa.sol_nasceu"
+who = "vit.noa"
+text = "Sol nasceu às cinco da manhã, brava. Pensei: pronto, agora somos duas."
+years = 9
+pos = 0.92
+neg = 0.10
+importance = 0.90
+about = ["vit.sol"]
+tags = ["familia", "ternura"]
+basis = "Diretriz V0.3, seção 09"
+invented = true
+[[memory]]
+id = "raul.registro"
+who = "vit.raul"
+text = "Mandei deixar a linha em branco. Noa nunca me agradeceu nem reclamou. Eu preferia que reclamasse."
+years = 9
+pos = 0.10
+neg = 0.50
+importance = 0.66
+about = ["vit.noa", "vit.sol"]
+tags = ["familia", "silencio", "culpa"]
+cat = "sacrificio"
+basis = "Diretriz V0.3, seção 09"
+invented = true
+
+# ---------------------------------------------------------------- Noa e Tomás; Eva e Tomás
+[[memory]]
+id = "noa.escada"
+who = "vit.noa"
+text = "Tomás subiu nove andares porque o elevador anunciava visita. Chegou sem ar, com um pão de queijo amassado, e disse que era investimento."
+days = 170
+pos = 0.75
+neg = 0.10
+importance = 0.62
+about = ["vit.tomas"]
+tags = ["amor", "presente", "riso"]
+basis = "Diretriz V0.3, seção 10"
+invented = true
+[[memory]]
+id = "noa.espera"
+who = "vit.noa"
+text = "Reservei mesa para dois no meu nome. Às nove o garçom tirou o segundo prato sem me perguntar."
+days = 118
+pos = 0.05
+neg = 0.72
+importance = 0.74
+about = ["vit.tomas"]
+tags = ["convite", "amor", "rejeicao"]
+cat = "rejeicao"
+basis = "Diretriz V0.3, seção 10: decepções repetidas"
+invented = true
+[[memory]]
+id = "eva.rodape"
+who = "vit.eva"
+text = "O Tomás leu minha nota de rodapé inteira e disse que concordava. Perguntei com qual parte. Ele disse que com a letra."
+days = 60
+pos = 0.20
+neg = 0.20
+importance = 0.42
+about = ["vit.tomas"]
+tags = ["protesto", "riso", "elogio"]
+basis = "Diretriz V0.3, seção 11"
+invented = true
+[[memory]]
+id = "eva.nilo_telhado"
+who = "vit.eva"
+text = "Fiquei no telhado da gráfica com Nilo até a luz voltar. Ele não filmou. Disse que aquela parte era nossa."
+days = 130
+pos = 0.80
+neg = 0.05
+importance = 0.62
+about = ["vit.nilo"]
+tags = ["amizade", "segredo", "ternura"]
+basis = "Diretriz V0.3, seção 18"
+invented = true
+[[memory]]
+id = "nilo.telhado"
+who = "vit.nilo"
+text = "No telhado, sem luz, Eva encostou a cabeça no meu ombro para ver melhor uma estrela. Era um avião. Não corrigi."
+days = 130
+pos = 0.78
+neg = 0.20
+importance = 0.70
+about = ["vit.eva"]
+tags = ["amor", "silencio", "ternura"]
+cat = "aspiracao"
+basis = "Diretriz V0.3, seção 18"
+invented = true
+
+# ---------------------------------------------------------------- Cauê e Nina
+[[memory]]
+id = "caue.nina_massa"
+who = "vit.caue"
+text = "Nina provou meu caldo, pensou e disse: falta preço. Fiquei uma semana sem saber se era elogio."
+days = 95
+pos = 0.60
+neg = 0.10
+importance = 0.56
+about = ["vit.nina"]
+tags = ["comida", "elogio", "trabalho"]
+basis = "Diretriz V0.3, seção 13"
+invented = true
+
+# ---------------------------------------------------------------- Ada e Íris
+[[memory]]
+id = "ada.iris_plataforma"
+who = "vit.ada"
+text = "Às duas da manhã Íris sentou no meu banco e não perguntou por que eu estava ali. Tomamos café de garrafa. Ela contou as portas do vagão em voz alta."
+days = 50
+pos = 0.78
+neg = 0.08
+importance = 0.72
+about = ["vit.iris"]
+tags = ["trem", "ternura", "noite", "amor"]
+place = "lugar.estacao"
+object = "a garrafa de café"
+basis = "Memória de Íris na 0.1, vista pelo lado de Ada; diretriz V0.3, seção 08"
+[[memory]]
+id = "ada.lampada"
+who = "vit.ada"
+text = "Uma vez apresentei alguém em casa como colega. Mamãe pôs mais um prato e disse que colega também come. Dormi bem aquela noite."
+years = 7
+pos = 0.72
+neg = 0.12
+importance = 0.60
+about = ["vit.celia"]
+tags = ["familia", "publico", "amor"]
+cat = "reconhecimento"
+basis = "Diretriz V0.3, seção 02: relações anteriores ao jogo"
+invented = true

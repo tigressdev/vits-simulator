@@ -23,8 +23,10 @@ from .rng import RngHub
 from .world import House, Vit, World, new_stats
 
 AUTHORED = "porto_da_lua"
+STORY = "v03"                  # the same city with the relationship layer and its branches
 KIN = {"affection": 0.55, "trust": 0.50, "familiarity": 0.90, "respect": 0.40, "resentment": 0.05}
 UNSPECIFIED_DRIVE = 0.12
+UNDATED_UNION = 3650 / 365.25  # years
 PORTRAIT = {"skin": ("#f0d3bd", "#ecc6a6", "#d9a47c", "#b97f57", "#8f5b3a", "#6b4029"), "hair": ("#2a1c18", "#3b2620", "#5a3a28", "#8a5a34", "#b9b2a8", "#1d1a1e"),
             "cloth": ("#8a3a45", "#0f5f66", "#a5642b", "#3f5f8a", "#5b6b3a", "#6a4a7a"), "style": ("curto", "repartido", "rabo", "coque", "crespo_curto", "cacheado_medio", "liso_longo", "chanel"),
             "face": ("oval", "redondo", "longo", "quadrado")}
@@ -52,12 +54,18 @@ def build(seed: int = 0, mode: str = "deep", scenario: str = AUTHORED, overrides
     for v in w.vits.values():
         v.emotions, v.emo_t = list(v._cache.baseline), START
     commitments(w)
+    if w.content.story is not None:
+        from ..story.state import open_story
+        open_story(w)
     if tweak:
         tweak(w)
         for v in w.vits.values():
             T.refresh(w, v)
         w._index()
     engine.open_world(w)
+    if w.story is not None:
+        from ..story.state import begin
+        begin(w)
     return w
 
 
@@ -164,7 +172,9 @@ def commitments(w) -> None:
             days = 0.4 if near else 1 + 8 * w.rng.fixed("ultimo_contato", *sorted((v.id, other)))
             v.met[other] = [START - round(days * DAY), round(30 * r[V.FAMILIARITY])]
     for a, b in w.couples:
-        w.agreements.append({"a": a, "b": b, "kind": "exclusivo", "since": START - 3650 * DAY})
+        union = w.content.unions.get(tuple(sorted((a, b))))
+        years = union["years"] if union else UNDATED_UNION  # couples of generated cities have no written history
+        w.agreements.append({"a": a, "b": b, "kind": "exclusivo", "since": START - round(years * 365.25) * DAY})
     for d in w.content.personal_debts:
         if d["debtor"] in w.vits:
             household.owe(w, d["debtor"], d["creditor"], cents(d["amount"]), d["reason"], d["due_in_days"], "pessoal")
@@ -197,6 +207,9 @@ def content_for(scenario: str) -> Content:
     if scenario == AUTHORED:
         return load()
     kind, _, rest = scenario.partition(":")
+    if kind == STORY:
+        from ..story import overlay
+        return overlay.compose(overlay.parse(scenario))
     if kind != "sintetica":
         raise ValueError(f"unknown scenario {scenario!r}")
     n, _, city = rest.partition("/")
@@ -209,7 +222,7 @@ def synthetic(n: int, city: int = 0) -> Content:
     c = copy.copy(base)
     c.hash = f"{base.hash}+{n}/{city}"
     c.places = {k: p for k, p in base.places.items() if p["kind"] != "home"}
-    c.houses, c.vits, c.facts, c.seeds, c.personal_debts = {}, {}, {}, {}, []
+    c.houses, c.vits, c.facts, c.seeds, c.personal_debts, c.unions = {}, {}, {}, {}, [], {}
     c.institutions = {k: dict(i) for k, i in base.institutions.items()}
     rng = RngHub(10_000_019 * (city + 1) + n)
     rng.day = 1

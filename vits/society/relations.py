@@ -53,6 +53,12 @@ def can_romance(w, a, b) -> bool:
     if not (a.adult and b.adult) or a.id == b.id:
         return False
     gap = abs(a.age - b.age)
+    if w.story is not None:
+        from ..story import hooks
+        if hooks.blood(w, a.id, b.id):
+            return False
+        if gap > 16 and hooks.allowed_gap(w, a, b):
+            gap = 0
     if gap > 16 or (min(a.age, b.age) < 21 and gap > 6):
         return False
     kind = kinship(w, a.id, b.id)
@@ -89,14 +95,25 @@ def change(w, a, b: str, deltas, scale: float) -> list[tuple[str, float]]:
     """Move a's view of b. Gains shrink near the ceiling, losses near the floor."""
     r = a.bond(b)
     full = w.on["relations"]
+    top = 1.0  # what a scar still allows somebody to trust
+    if w.story is not None:
+        from ..story import hooks
+        from ..story.state import ceiling
+        top = ceiling(w, a.id, b)
     out = []
     for i, x in deltas:
         if not full and i not in (AFFECTION, FAMILIARITY):
             continue
+        if i == ATTRACTION and x > 0 and w.story is not None and not hooks.drawn(w, a, w.vits[b]):
+            continue
         d = x * scale
+        if d < 0 and i <= TRUST and w.story is not None:  # a shared life absorbs part of a bad day
+            d *= 1.0 - (0.65 if i == AFFECTION else 0.35) * hooks.root(w, a.id, b)
         lo = -1.0 if SIGNED[i] else 0.0
         room = (1.0 - r[i]) if d > 0 else (r[i] - lo)
         new = clamp(r[i] + d * min(1.0, room), lo, 1.0)
+        if i == TRUST and d > 0 and new > top:
+            new = max(r[i], top)
         if abs(new - r[i]) >= 5e-4:
             out.append((RELATION[i], round(new - r[i], 4)))
         r[i] = new
@@ -112,6 +129,11 @@ def touch(w, a, b: str) -> None:
         m[0], m[1] = w.time, m[1] + 1
 
 
+def _drawn(w, v, o) -> bool:
+    from ..story import hooks
+    return hooks.drawn(w, v, o)
+
+
 def drift(w, v) -> None:
     """Once a day: resentment cools, unattended familiarity fades, chemistry grows with contact."""
     if not w.on["relations"]:
@@ -125,7 +147,7 @@ def drift(w, v) -> None:
             r[FAMILIARITY] *= 0.996
         if r[ATTRACTION] > 0 or r[FAMILIARITY] > 0.35:
             o = w.vits[other]
-            if can_romance(w, v, o):
+            if can_romance(w, v, o) and (w.story is None or _drawn(w, v, o)):
                 goal = max(r[ATTRACTION] * (1.0 - 0.4 * r[RESENTMENT]), chemistry(w, v.id, other) * (0.4 + 0.6 * r[FAMILIARITY]) * (0.5 + 0.5 * max(0.0, r[AFFECTION])))
                 r[ATTRACTION] += 0.05 * (goal - r[ATTRACTION])
 
@@ -167,7 +189,7 @@ def breaches(w, v, other: str) -> str:
 def record_breach(w, v, other: str, witnesses) -> None:
     """An agreement was broken. Only the two and whoever saw it know; it can travel as gossip."""
     hurt = breaches(w, v, other)
-    if not hurt:
+    if not hurt or w.story is not None:  # the relationship layer keeps its own record of facts and witnesses
         return
     fid = f"fato.d{w.new_id()}"
     w.facts[fid] = {"id": fid, "title": "Um acordo quebrado", "secrecy": 0.7, "about": [v.id, other],

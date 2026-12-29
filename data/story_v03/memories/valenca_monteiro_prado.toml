@@ -1,0 +1,516 @@
+# Lembranças novas dos Valença, dos Monteiro e dos Prado. Mesmo formato de varela_salles.toml.
+
+# ---------------------------------------------------------------- Amália e Téo
+[[memory]]
+id = "amalia.conservatorio"
+who = "vit.amalia"
+text = "No inverno do conservatório, Téo carregava o meu metrônomo até a estação. Dizia que era para o trem aprender a não atrasar."
+years = 55.95
+pos = 0.92
+neg = 0.20
+importance = 0.94
+about = ["vit.teo"]
+tags = ["amor", "trem", "passado"]
+cat = "primeiro_amor"
+place = "lugar.estacao"
+object = "um metrônomo parado"
+basis = "Diretriz V0.3, seção 14; ficha de Amália: um inverno de conservatório"
+invented = true
+[[memory]]
+id = "amalia.escolha"
+who = "vit.amalia"
+text = "Papai não gritou. Mandou trocar a fechadura da porta de serviço. Eu estava do lado de dentro e entendi de que lado ia ficar."
+years = 55.8
+pos = 0.02
+neg = 0.85
+importance = 0.90
+about = ["vit.teo"]
+tags = ["familia", "amor", "silencio", "passado"]
+cat = "separacao"
+basis = "Diretriz V0.3, seção 14: pressão familiar e classe social"
+invented = true
+[[memory]]
+id = "teo.bilhete"
+who = "vit.teo"
+text = "Comprei ida e volta para dois. Fui sozinho até a primeira parada e voltei a pé. O bilhete de Amália ainda diz volta."
+years = 55.8
+pos = 0.35
+neg = 0.72
+importance = 0.94
+about = ["vit.amalia"]
+tags = ["amor", "trem", "bilhete", "passado"]
+cat = "primeiro_amor"
+object = "o bilhete de volta"
+basis = "Diretriz V0.3, seção 14; ficha de Téo: ida e volta"
+invented = true
+[[memory]]
+id = "teo.musica"
+who = "vit.teo"
+text = "Ela tocava com a janela aberta em dia de frio. Diziam que era orgulho. Era para eu ouvir do pátio."
+years = 55.9
+pos = 0.90
+neg = 0.10
+importance = 0.84
+about = ["vit.amalia"]
+tags = ["amor", "musica", "passado"]
+cat = "primeiro_amor"
+object = "o bilhete de volta"
+basis = "Diretriz V0.3, seção 14"
+invented = true
+[[memory]]
+id = "amalia.noite"
+who = "vit.amalia"
+text = "Na noite em que a Coroa caiu, alguém bateu na porta de serviço. Eu abri. O resto daquela noite eu guardo inteiro."
+years = 41
+pos = 0.45
+neg = 0.55
+importance = 0.92
+about = ["vit.teo"]
+tags = ["coroa", "segredo", "amor", "passado"]
+cat = "segredo_a_dois"
+object = "a tampa do bule"
+basis = "Diretriz V0.3, seção 14: algo importante aconteceu; o conteúdo fica em aberto"
+[[memory]]
+id = "teo.noite"
+who = "vit.teo"
+text = "Naquela noite eu estive num lugar onde não devia. Quando voltei à praça, a chave não estava mais no bolso."
+years = 41
+pos = 0.35
+neg = 0.60
+importance = 0.92
+about = ["vit.amalia"]
+tags = ["coroa", "segredo", "chave", "passado"]
+cat = "segredo_a_dois"
+basis = "Diretriz V0.3, seção 14: algo importante aconteceu; o conteúdo fica em aberto"
+[[memory]]
+id = "teo.aceno"
+who = "vit.teo"
+text = "Vejo Amália às terças, da calçada. Ela faz de conta que conta as janelas. Eu faço de conta que varro."
+days = 40
+pos = 0.45
+neg = 0.25
+importance = 0.56
+about = ["vit.amalia"]
+tags = ["amor", "silencio"]
+repeated = 6
+basis = "Diretriz V0.3, seção 14: encontros breves"
+invented = true
+[[memory]]
+id = "amalia.varre"
+who = "vit.amalia"
+text = "O homem da estação varre a nossa calçada às terças. Ninguém pediu. Mandei servir água. Ele devolveu o copo lavado."
+days = 40
+pos = 0.45
+neg = 0.25
+importance = 0.56
+about = ["vit.teo"]
+tags = ["amor", "silencio", "cuidado"]
+repeated = 6
+basis = "Diretriz V0.3, seção 14: encontros breves"
+invented = true
+
+# ---------------------------------------------------------------- Beatriz
+[[memory]]
+id = "beatriz.herdeiro"
+who = "vit.beatriz"
+text = "Papai deu a Otávio o anel e a mim o molho de chaves. Disse que eram heranças iguais. As minhas abriam a despensa."
+years = 31
+pos = 0.10
+neg = 0.60
+importance = 0.76
+about = ["vit.otavio"]
+tags = ["familia", "injustica", "humilhacao"]
+cat = "decepcao_familiar"
+object = "o molho de chaves"
+basis = "Diretriz V0.3, seção 15: Otávio herdou a autoridade simbólica, Beatriz a responsabilidade"
+invented = true
+[[memory]]
+id = "beatriz.caderno"
+who = "vit.beatriz"
+text = "Meu marido anotava o troco do pão. Um dia li a coluna inteira e percebi que a despesa era eu."
+years = 9
+pos = 0.02
+neg = 0.85
+importance = 0.90
+about = []
+tags = ["dinheiro", "humilhacao", "casamento"]
+cat = "exploracao"
+object = "um caderno de capa dura"
+basis = "Diretriz V0.3, seção 15: comportamento financeiro controlador"
+invented = true
+[[memory]]
+id = "beatriz.duas_malas"
+who = "vit.beatriz"
+text = "Saí numa quarta, com Lia dormindo no ombro e duas malas. O bonde demorou. Foi a melhor meia hora da minha vida."
+years = 8
+pos = 0.60
+neg = 0.45
+importance = 0.88
+about = ["vit.lia"]
+tags = ["autonomia", "familia", "medo"]
+cat = "separacao"
+basis = "Diretriz V0.3, seção 15"
+invented = true
+[[memory]]
+id = "beatriz.volta"
+who = "vit.beatriz"
+text = "Mamãe abriu a porta e perguntou se eu tinha trazido a louça. Depois arrumou minha cama ela mesma, com o lençol bom."
+years = 8
+pos = 0.40
+neg = 0.50
+importance = 0.78
+about = ["vit.amalia"]
+tags = ["familia", "vergonha", "cuidado"]
+cat = "humilhacao"
+basis = "Diretriz V0.3, seção 15: voltou com Lia para a casa da família"
+invented = true
+[[memory]]
+id = "beatriz.lia_bicicleta"
+who = "vit.beatriz"
+text = "Lia pedalou até a esquina sem olhar para trás. Senti orgulho e, logo depois, uma coisa mais feia que orgulho."
+years = 2
+pos = 0.60
+neg = 0.40
+importance = 0.66
+about = ["vit.lia"]
+tags = ["familia", "autonomia", "ternura"]
+basis = "Diretriz V0.3, seção 15: ambivalência"
+invented = true
+
+# ---------------------------------------------------------------- Vera
+[[memory]]
+id = "vera.promessa"
+who = "vit.vera"
+text = "Ele dizia quando, nunca dizia se. Eu tinha vinte e dois anos e anotei o quando numa agenda."
+years = 24
+pos = 0.30
+neg = 0.72
+importance = 0.84
+about = []
+tags = ["promessa", "amor", "abandono"]
+cat = "promessa_quebrada"
+object = "uma agenda de vinte e quatro anos atrás"
+basis = "Diretriz V0.3, seção 16"
+invented = true
+[[memory]]
+id = "vera.sozinha"
+who = "vit.vera"
+text = "Resolvi sozinha o que era meu para resolver. Voltei de ônibus. Mamãe tinha feito sopa e eu disse que era gripe."
+years = 23.8
+pos = 0.15
+neg = 0.55
+importance = 0.84
+about = ["vit.lidia"]
+tags = ["silencio", "segredo", "familia"]
+cat = ""
+basis = "Diretriz V0.3, seção 16. Tratado sem supor consequência única."
+[[memory]]
+id = "vera.primeira_poupanca"
+who = "vit.vera"
+text = "Abri minha primeira poupança no meu nome, só no meu. A moça do balcão perguntou se era conjunta. Eu disse não com gosto."
+years = 23
+pos = 0.75
+neg = 0.05
+importance = 0.72
+about = []
+tags = ["dinheiro", "autonomia", "orgulho"]
+basis = "Diretriz V0.3, seção 16: preferência por independência financeira"
+invented = true
+[[memory]]
+id = "vera.davi_banco"
+who = "vit.vera"
+text = "Davi, com sete anos, me trouxe um dente e perguntou quanto rendia. Abri uma conta para o dente."
+years = 19
+pos = 0.82
+neg = 0.02
+importance = 0.60
+about = ["vit.davi"]
+tags = ["familia", "riso", "banco"]
+basis = "Diretriz V0.3, seção 16: vínculo com o sobrinho"
+invented = true
+
+# ---------------------------------------------------------------- Otávio, Inês e Tomás
+[[memory]]
+id = "otavio.porta"
+who = "vit.otavio"
+text = "A mãe dos meninos saiu sem bater a porta. Contei na praça que tinha batido."
+years = 12
+pos = 0.05
+neg = 0.70
+importance = 0.84
+about = ["vit.ines", "vit.tomas"]
+tags = ["familia", "vergonha", "segredo", "abandono"]
+cat = "abandono"
+object = "uma caixa rotulada contas antigas"
+basis = "Diretriz V0.3, seção 17"
+invented = true
+[[memory]]
+id = "ines.mae_porta"
+who = "vit.ines"
+text = "Eu tinha quinze anos. Papai disse que mamãe não estava bem da cabeça. Ela me ajeitou a gola antes de ir. Foi com a mão firme."
+years = 12
+pos = 0.20
+neg = 0.72
+importance = 0.86
+about = ["vit.otavio"]
+tags = ["familia", "abandono", "duvida"]
+cat = "abandono"
+object = "uma blusa de gola alta"
+basis = "Diretriz V0.3, seção 17"
+invented = true
+[[memory]]
+id = "tomas.mae"
+who = "vit.tomas"
+text = "Quando mamãe foi embora eu fiz a escola inteira rir por uma semana. Foi assim que aprendi que dava."
+years = 12
+pos = 0.25
+neg = 0.65
+importance = 0.80
+about = ["vit.otavio"]
+tags = ["familia", "abandono", "riso"]
+cat = "abandono"
+basis = "Diretriz V0.3, seções 11 e 17"
+invented = true
+[[memory]]
+id = "otavio.tomas_espelho"
+who = "vit.otavio"
+text = "Tomás prometeu e não apareceu. Eu disse a frase que meu pai me dizia. Ele riu do jeito que eu ria."
+days = 140
+pos = 0.15
+neg = 0.45
+importance = 0.58
+about = ["vit.tomas"]
+tags = ["familia", "promessa", "vergonha"]
+cat = "decepcao_familiar"
+basis = "Diretriz V0.3, seção 17: semelhança entre gerações"
+invented = true
+[[memory]]
+id = "tomas.eva_cartaz"
+who = "vit.tomas"
+text = "Eva escreveu um cartaz com nota de rodapé. Li a nota inteira, duas vezes, na chuva. Eu nem gosto de ler."
+days = 60
+pos = 0.60
+neg = 0.25
+importance = 0.60
+about = ["vit.eva"]
+tags = ["amor", "protesto", "segredo"]
+basis = "Diretriz V0.3, seção 11: interesse secreto por Eva"
+invented = true
+[[memory]]
+id = "tomas.noa_escada"
+who = "vit.tomas"
+text = "Subi nove andares para ver Noa. No oitavo pensei em descer. No nono ela abriu a porta antes de eu bater."
+days = 170
+pos = 0.78
+neg = 0.12
+importance = 0.66
+about = ["vit.noa"]
+tags = ["amor", "convite"]
+basis = "Diretriz V0.3, seção 10"
+invented = true
+
+# ---------------------------------------------------------------- Íris, Bia e Luca
+[[memory]]
+id = "iris.atendimento"
+who = "vit.iris"
+text = "Atendi um homem com outro sobrenome e a minha testa. Ele olhou o meu crachá mais tempo do que se olha um crachá. Eu disse: respire fundo."
+years = 2.5
+pos = 0.05
+neg = 0.80
+importance = 0.92
+about = []
+tags = ["familia", "segredo", "hospital"]
+cat = "descoberta"
+place = "um plantão"
+object = "a página que falta no livro de plantão"
+basis = "Ficha de Íris; diretriz V0.3, seção 07"
+invented = true
+[[memory]]
+id = "iris.depois"
+who = "vit.iris"
+text = "Depois daquela noite passei a escolher a cadeira perto da porta. Ninguém reparou. Faço parecer educação."
+years = 2.5
+pos = 0.05
+neg = 0.60
+importance = 0.74
+about = []
+tags = ["medo", "silencio"]
+basis = "Diretriz V0.3, seção 07: medo de perder o controle. O episódio em si fica em aberto."
+invented = true
+[[memory]]
+id = "iris.sino"
+who = "vit.iris"
+text = "O sino tocou pelo meu pai e mamãe segurou minha mão com força demais. Agora sei o que ela segurava."
+years = 1
+pos = 0.10
+neg = 0.65
+importance = 0.78
+about = ["vit.bia"]
+tags = ["familia", "fe", "segredo"]
+cat = "decepcao_familiar"
+basis = "Fichas de Íris e Bia"
+invented = true
+[[memory]]
+id = "bia.lista"
+who = "vit.bia"
+text = "Íris tinha onze anos e perguntava todo dia. Um nome na lista acaba com as perguntas. Acabou com as dela. As minhas começaram."
+years = 20
+pos = 0.10
+neg = 0.72
+importance = 0.86
+about = ["vit.iris", "vit.luca"]
+tags = ["familia", "segredo", "fe", "culpa"]
+cat = "sacrificio"
+object = "a lista do sino"
+basis = "Ficha de Bia: pôs na lista o nome de um homem vivo"
+invented = true
+[[memory]]
+id = "luca.pai_sino"
+who = "vit.luca"
+text = "Todo ano toco depois do sino, pelo meu pai. Não lembro da voz dele. Invento uma, em lá menor."
+years = 1
+pos = 0.35
+neg = 0.45
+importance = 0.70
+about = ["vit.bia"]
+tags = ["familia", "musica", "luto"]
+cat = "perda"
+basis = "Ficha de Bia: o nome do pai de Íris e Luca está na lista"
+invented = true
+
+# ---------------------------------------------------------------- Gael
+[[memory]]
+id = "gael.promessa_noa"
+who = "vit.gael"
+text = "Noa me contou no banco de trás de um táxi. Eu disse vamos resolver. Ela ouviu vamos, eu ouvi resolver."
+years = 9.9
+pos = 0.15
+neg = 0.65
+importance = 0.82
+about = ["vit.noa"]
+tags = ["promessa", "culpa", "amor"]
+cat = "promessa_quebrada"
+object = "uma carta que não respondeu"
+basis = "Diretriz V0.3, seção 09"
+invented = true
+[[memory]]
+id = "gael.sol_feira"
+who = "vit.gael"
+text = "Sol consertou o megafone da minha campanha na feira e cobrou dois parafusos. Paguei. Fiquei olhando a orelha dela."
+days = 75
+pos = 0.50
+neg = 0.50
+importance = 0.74
+about = ["vit.sol"]
+tags = ["familia", "segredo", "culpa"]
+cat = "aspiracao"
+object = "dois parafusos"
+basis = "Diretriz V0.3, seção 09"
+invented = true
+[[memory]]
+id = "gael.lua_colo"
+who = "vit.gael"
+text = "Lua dormiu no meu colo durante um comício inteiro. Perdi a votação e não me mexi."
+years = 4
+pos = 0.85
+neg = 0.05
+importance = 0.66
+about = ["vit.lua"]
+tags = ["familia", "ternura", "campanha"]
+basis = "Ficha de Gael: é melhor pai do que candidato"
+invented = true
+
+# ---------------------------------------------------------------- Nina e Luca; Nina e Cauê
+[[memory]]
+id = "nina.luca_comeco"
+who = "vit.nina"
+text = "Eu tinha dezenove e queimava pão. Luca comprou o queimado e disse que tinha swing. Quatro anos depois ainda não sei o que isso quer dizer."
+years = 4.3
+pos = 0.85
+neg = 0.05
+importance = 0.80
+about = ["vit.luca"]
+tags = ["amor", "riso", "trabalho"]
+cat = "primeiro_amor"
+object = "um guardanapo com uma pauta desenhada"
+basis = "Diretriz V0.3, seção 13"
+invented = true
+[[memory]]
+id = "nina.pedido"
+who = "vit.nina"
+text = "Luca ajoelhou no meio da feira e a feira respondeu por mim. Eu só consegui falar em casa, no escuro. Falei não."
+days = 110
+pos = 0.15
+neg = 0.60
+importance = 0.86
+about = ["vit.luca"]
+tags = ["publico", "amor", "culpa"]
+cat = "separacao"
+basis = "Fichas de Nina e Luca; diretriz V0.3, seção 13"
+[[memory]]
+id = "luca.nina_comeco"
+who = "vit.luca"
+text = "Nina pesava farinha marcando o compasso com o pé. Fiz a primeira música dela ali, encostado no freezer."
+years = 4.3
+pos = 0.92
+neg = 0.02
+importance = 0.86
+about = ["vit.nina"]
+tags = ["amor", "musica"]
+cat = "primeiro_amor"
+object = "a aliança na caixa do violão"
+basis = "Diretriz V0.3, seção 13"
+invented = true
+[[memory]]
+id = "nina.caue_forno"
+who = "vit.nina"
+text = "Cauê me emprestou o forno da cozinha às cinco da manhã e ficou lavando forma. Não perguntou quanto eu ia ganhar."
+days = 95
+pos = 0.68
+neg = 0.03
+importance = 0.58
+about = ["vit.caue"]
+tags = ["trabalho", "cuidado", "comida"]
+cat = "apoio"
+basis = "Diretriz V0.3, seção 13"
+invented = true
+[[memory]]
+id = "nina.gael_coreto"
+who = "vit.nina"
+text = "Gael me apresentou a três comerciantes como o futuro da panificação. Gostei da frase. Depois lembrei quem escreve as frases dele."
+days = 9
+pos = 0.40
+neg = 0.40
+importance = 0.56
+about = ["vit.gael"]
+tags = ["elogio", "publico", "campanha"]
+basis = "Diretriz V0.3, seção 13: poder, oportunidade e fascínio"
+invented = true
+
+# ---------------------------------------------------------------- Davi e Inês
+[[memory]]
+id = "ines.bilhete_davi"
+who = "vit.ines"
+text = "Escrevi um bilhete para Davi e arquivei sob a letra D, de documento."
+days = 200
+pos = 0.45
+neg = 0.30
+importance = 0.60
+about = ["vit.davi"]
+tags = ["amor", "silencio", "documento"]
+cat = "aspiracao"
+object = "a ficha da letra D"
+basis = "Ficha de Inês: os próprios bilhetes ela arquiva"
+invented = true
+[[memory]]
+id = "davi.ines_ata"
+who = "vit.davi"
+text = "Inês corrigiu a ata do sindicato a lápis, para eu poder apagar. Passei à tinta por cima da letra dela."
+days = 150
+pos = 0.78
+neg = 0.04
+importance = 0.64
+about = ["vit.ines"]
+tags = ["amor", "elogio", "documento"]
+basis = "Diretriz V0.3, seção 18: admiração intelectual"
+invented = true

@@ -1,0 +1,152 @@
+{
+ "made_with": {
+  "engine": "0.2.0",
+  "content": "0b55082df7fb86a8",
+  "python": "3.14.6",
+  "system": "Windows 11"
+ },
+ "date": "2026-12-29",
+ "cpu": {
+  "name": "Intel(R) Core(TM) i5-14600KF",
+  "architecture": "AMD64",
+  "logical": 20,
+  "physical": 14,
+  "fast_logical": 12,
+  "base_mhz": 3500
+ },
+ "memory_gb": {
+  "total": 31.8,
+  "available": 12.0,
+  "source": "psutil"
+ },
+ "gpu": [
+  {
+   "name": "NVIDIA GeForce RTX 4070 Ti",
+   "driver": "616.92",
+   "cuda_of_driver": "13.4",
+   "compute_capability": "8.9",
+   "power_limit_w": 285.0,
+   "pcie_generation": 4,
+   "pcie_lanes": 16,
+   "cuda_cores": 7680,
+   "source": "NVML",
+   "now": {
+    "gpu": 49,
+    "vram_mb": 3537,
+    "gpu_w": 25.0,
+    "gpu_c": 47
+   },
+   "vram_total_gb": 12.0,
+   "vram_free_gb": 8.5
+  }
+ ],
+ "system": "Windows 11",
+ "python": {
+  "version": "3.14.6",
+  "implementation": "CPython",
+  "bits": 64,
+  "compiler": "MSC v.1944 64 bit (AMD64)",
+  "gil": true,
+  "free_threading_build": false,
+  "jit_available": true,
+  "jit_enabled": false,
+  "virtual_environment": true
+ },
+ "libraries": {
+  "numpy": "2.6.0",
+  "scipy": "1.18.1",
+  "psutil": "7.2.2",
+  "nvidia-ml-py": "13.620.70",
+  "cupy-cuda13x": "14.3.0",
+  "cupy-cuda12x": null,
+  "numba": null,
+  "torch": null,
+  "jax": null
+ },
+ "blas": {
+  "variables": {
+   "OMP_NUM_THREADS": "4",
+   "OPENBLAS_NUM_THREADS": "4",
+   "MKL_NUM_THREADS": null,
+   "NUMEXPR_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null,
+   "BLIS_NUM_THREADS": null
+  },
+  "library": "scipy-openblas 0.3.34.481.7",
+  "detail": "USE_64BITINT=1 NO_CBLAS= NO_LAPACK= NO_LAPACKE= DYNAMIC_ARCH=ON DYNAMIC_OLDER=OFF NO_AFFINITY=1 USE_OPENMP=0 PRESCOTT MAX_THREADS=24",
+  "numpy": "2.6.0"
+ },
+ "parallelism": {
+  "start_method": "spawn",
+  "profile": "balanced",
+  "workers": 4,
+  "previous_default": 16,
+  "distinct_processes": 4,
+  "nested_processes": 0,
+  "threads_per_worker": [
+   4
+  ],
+  "rss_mb_per_worker": 34.9,
+  "numerical_library_loaded_in_workers": false,
+  "thread_variables_in_workers": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "VECLIB_MAXIMUM_THREADS": "1",
+   "BLIS_NUM_THREADS": "1"
+  }
+ },
+ "profiles": {
+  "eco": {
+   "workers": 2,
+   "ceiling_percent": 45,
+   "priority": "idle",
+   "gpu": false,
+   "gpu_memory_gb": 0
+  },
+  "balanced": {
+   "workers": 4,
+   "ceiling_percent": 65,
+   "priority": "below",
+   "gpu": true,
+   "gpu_memory_gb": 8
+  },
+  "performance": {
+   "workers": 16,
+   "ceiling_percent": 95,
+   "priority": "below",
+   "gpu": true,
+   "gpu_memory_gb": 10
+  },
+  "cpu_only": {
+   "workers": 4,
+   "ceiling_percent": 65,
+   "priority": "below",
+   "gpu": false,
+   "gpu_memory_gb": 0
+  },
+  "gpu_batch": {
+   "workers": 2,
+   "ceiling_percent": 65,
+   "priority": "below",
+   "gpu": true,
+   "gpu_memory_gb": 8
+  }
+ },
+ "active_profile": "balanced",
+ "trial": {
+  "usable": true,
+  "reason": "placa disponível",
+  "opening_s": 1.33,
+  "first_call_ms": 111.6,
+  "next_call_ms": 0.2,
+  "worst_error": 0.0,
+  "gb_per_s": {
+   "send": 9.3,
+   "receive": 6.0
+  },
+  "memory_limit_gb": 8.0,
+  "libraries": "cuBLAS, NVRTC e runtime da CUDA dentro do ambiente do projeto"
+ }
+}

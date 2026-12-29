@@ -1,0 +1,129 @@
+# Por quem cada pessoa adulta pode se sentir atraída. É só isso: não entra em nenhuma conta de caráter, fidelidade, fé ou estabilidade.
+# to: "f", "m" ou os dois. Lista vazia quer dizer "a autora ainda não disse", e então nenhum romance começa sozinho para essa pessoa.
+# canon: "approved" quando a diretriz ou a ficha dizem; "provisional" quando foi deduzido dos vínculos que já existiam.
+
+[[orientation]]
+who = "vit.tomas"
+to = ["f"]
+canon = "approved"
+basis = "Diretriz V0.3, seção 11: heterossexual"
+[[orientation]]
+who = "vit.iris"
+to = ["f", "m"]
+canon = "approved"
+basis = "Diretriz V0.3, seções 07 e 08: atração recíproca por Ada e possível interesse por homens mais velhos"
+[[orientation]]
+who = "vit.ada"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: a atração por Íris é a única escrita"
+[[orientation]]
+who = "vit.raul"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Yara e Íris"
+[[orientation]]
+who = "vit.yara"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: Raul e Ivo"
+[[orientation]]
+who = "vit.noa"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: Gael e Tomás"
+[[orientation]]
+who = "vit.caue"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Nina"
+[[orientation]]
+who = "vit.eva"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: Nilo"
+[[orientation]]
+who = "vit.nilo"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Eva"
+[[orientation]]
+who = "vit.davi"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Inês"
+[[orientation]]
+who = "vit.ines"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: Davi"
+[[orientation]]
+who = "vit.nina"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: Luca, Cauê e Gael. O ramo N-G acrescenta mulheres."
+[[orientation]]
+who = "vit.luca"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Nina"
+[[orientation]]
+who = "vit.gael"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Noa e Nina"
+[[orientation]]
+who = "vit.ivo"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Marta e Yara"
+[[orientation]]
+who = "vit.marta"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: Ivo"
+[[orientation]]
+who = "vit.amalia"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: Téo"
+[[orientation]]
+who = "vit.teo"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Amália"
+[[orientation]]
+who = "vit.beatriz"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: o casamento e o homem da história K2"
+[[orientation]]
+who = "vit.vera"
+to = ["m"]
+canon = "provisional"
+basis = "Dedução: o relacionamento da história L"
+[[orientation]]
+who = "vit.otavio"
+to = ["f"]
+canon = "provisional"
+basis = "Dedução: Cecília. O ramo O-F acrescenta homens."
+[[orientation]]
+who = "vit.bia"
+to = []
+canon = "provisional"
+basis = "Não declarada por Helen"
+[[orientation]]
+who = "vit.rosa"
+to = []
+canon = "provisional"
+basis = "Não declarada por Helen"
+[[orientation]]
+who = "vit.celia"
+to = []
+canon = "provisional"
+basis = "Não declarada por Helen"
+[[orientation]]
+who = "vit.lidia"
+to = []
+canon = "provisional"
+basis = "Não declarada por Helen"

@@ -1,0 +1,598 @@
+# A mesma cena, lida por pessoas diferentes. says é a frase que a pessoa diria a si mesma.
+# basis indica a lembrança ou a ficha que sustenta a leitura.
+
+# ---------------------------------------------------------------- dinheiro
+[[reading]]
+who = "vit.beatriz"
+theme = "dinheiro"
+sense = "dinheiro que vem com dono"
+pos = 0.14
+neg = 0.72
+says = "Quem paga a conta escolhe o prato. Já jantei assim seis anos."
+basis = "beatriz.caderno; diretriz V0.3, seção 20"
+[[reading]]
+who = "vit.noa"
+theme = "dinheiro"
+sense = "a suspeita de estar sendo usada"
+pos = 0.12
+neg = 0.62
+says = "Quem me fala em dinheiro nunca está falando só de dinheiro."
+basis = "Recibo da 0.1; diretriz V0.3, seção 20"
+[[reading]]
+who = "vit.vera"
+theme = "dinheiro"
+sense = "uma promessa antiga com letra bonita"
+pos = 0.10
+neg = 0.76
+says = "Homem generoso com pressa quer pagar por alguma coisa que ainda não disse."
+basis = "vera.promessa; diretriz V0.3, seção 20"
+[[reading]]
+who = "vit.tomas"
+theme = "dinheiro"
+sense = "alívio, e um pouco de vergonha"
+pos = 0.66
+neg = 0.30
+says = "Eu ia devolver. Eu sempre ia devolver."
+basis = "Ficha de Tomás"
+[[reading]]
+who = "vit.iris"
+theme = "dinheiro"
+sense = "cuidado, ou o preço de alguma coisa"
+pos = 0.32
+neg = 0.52
+says = "Tenho salário. Então o que é que ele está comprando?"
+basis = "Diretriz V0.3, seção 07: dinheiro é só uma motivação possível"
+[[reading]]
+who = "vit.nina"
+theme = "dinheiro"
+sense = "um padrinho em formação"
+pos = 0.18
+neg = 0.64
+says = "Depois ele vai querer o nome dele no pão."
+basis = "Medo de depender de um padrinho, ficha da 0.1"
+[[reading]]
+who = "vit.rosa"
+theme = "dinheiro"
+sense = "um favor que não vai deixá-la dormir"
+pos = 0.24
+neg = 0.52
+says = "Leva de volta. Ou então leva uma tigela."
+basis = "Ficha de Rosa"
+[[reading]]
+who = "vit.eva"
+theme = "dinheiro"
+sense = "o jeito da família de pedir desculpa"
+pos = 0.10
+neg = 0.60
+says = "Meu pai também resolve assim."
+basis = "Ficha de Eva"
+[[reading]]
+who = "vit.luca"
+theme = "dinheiro"
+sense = "uma corda de violão nova"
+pos = 0.56
+neg = 0.20
+says = "Dinheiro é igual a música: some quando para de tocar."
+basis = "Ficha de Luca"
+[[reading]]
+who = "vit.yara"
+theme = "dinheiro"
+toward = "vit.raul"
+sense = "o assunto que ele usa quando não sabe outro"
+pos = 0.24
+neg = 0.38
+says = "Raul paga jantares como quem assina ponto."
+basis = "Diretriz V0.3, seção 05"
+
+# ---------------------------------------------------------------- presente
+[[reading]]
+who = "vit.yara"
+theme = "presente"
+toward = "vit.raul"
+sense = "as flores de quando ele precisa se desculpar"
+pos = 0.32
+neg = 0.46
+says = "Antes de cheirar, pergunto a data."
+basis = "raul.flores"
+[[reading]]
+who = "vit.iris"
+theme = "presente"
+sense = "alguém que a viu fora do plantão"
+pos = 0.56
+neg = 0.26
+says = "Ninguém me dá coisa que não seja caneta."
+basis = "Ficha de Íris"
+[[reading]]
+who = "vit.beatriz"
+theme = "presente"
+sense = "um objeto com preço e etiqueta escondida"
+pos = 0.32
+neg = 0.34
+says = "Vale quarenta. Ele pagou sessenta. Está com culpa."
+basis = "Ficha de Beatriz: avalia presentes em voz alta"
+[[reading]]
+who = "vit.amalia"
+theme = "presente"
+sense = "uma gentileza que ela vai precisar devolver"
+pos = 0.38
+neg = 0.30
+says = "Preciso achar alguma coisa à altura. Alguma coisa que ainda seja nossa."
+basis = "Ficha de Amália"
+[[reading]]
+who = "vit.noa"
+theme = "presente"
+sense = "uma parcela de outra dívida"
+pos = 0.40
+neg = 0.36
+says = "Bonito. Falta a nota fiscal."
+basis = "Ficha de Noa"
+[[reading]]
+who = "vit.nina"
+theme = "presente"
+sense = "uma coisa bonita que ocupa balcão"
+pos = 0.40
+neg = 0.26
+says = "Se fosse uma assadeira, eu casava."
+basis = "Ficha de Nina"
+[[reading]]
+who = "vit.teo"
+theme = "presente"
+sense = "alguém que lembrou"
+pos = 0.72
+neg = 0.04
+says = "Vou guardar o papel."
+basis = "Ficha de Téo"
+
+# ---------------------------------------------------------------- promessa
+[[reading]]
+who = "vit.noa"
+theme = "promessa"
+sense = "a mesma frase com outro sapato"
+pos = 0.22
+neg = 0.70
+says = "Já ouvi esse verbo em outra boca."
+basis = "noa.promessa_gael; diretriz V0.3, seção 10"
+[[reading]]
+who = "vit.vera"
+theme = "promessa"
+sense = "um quando sem se"
+pos = 0.10
+neg = 0.80
+says = "Ponha por escrito. Depois ponha a data. Depois a gente conversa."
+basis = "vera.promessa"
+[[reading]]
+who = "vit.nina"
+theme = "promessa"
+sense = "um prazo de validade"
+pos = 0.24
+neg = 0.46
+says = "Promessa é massa. Se demora, passa do ponto."
+basis = "Ficha de Nina"
+[[reading]]
+who = "vit.yara"
+theme = "promessa"
+toward = "vit.raul"
+sense = "um cálculo que ele nunca confere"
+pos = 0.34
+neg = 0.44
+says = "Ele promete com a mesma cara com que esquece."
+basis = "Diretriz V0.3, seção 04"
+[[reading]]
+who = "vit.tomas"
+theme = "promessa"
+sense = "um lugar confortável até o dia marcado"
+pos = 0.46
+neg = 0.34
+says = "Prometer é a parte boa."
+basis = "Ficha de Tomás"
+[[reading]]
+who = "vit.teo"
+theme = "promessa"
+sense = "a segunda metade do bilhete"
+pos = 0.66
+neg = 0.16
+says = "Ninguém disse que não haverá viagem."
+basis = "Ficha de Téo"
+
+# ---------------------------------------------------------------- publico
+[[reading]]
+who = "vit.noa"
+theme = "publico"
+toward = "vit.tomas"
+sense = "ser chamada pelo nome certo"
+pos = 0.92
+neg = 0.10
+says = "Diz. Em voz alta. Na frente do bule."
+basis = "Ficha de Noa: ser escolhida primeiro, em voz alta"
+[[reading]]
+who = "vit.ines"
+theme = "publico"
+toward = "vit.davi"
+sense = "a mão que ela soltou"
+pos = 0.38
+neg = 0.52
+says = "Meu pai pode dobrar a esquina a qualquer hora. Ele sempre dobra."
+basis = "Memória da greve, 0.1"
+[[reading]]
+who = "vit.davi"
+theme = "publico"
+toward = "vit.ines"
+sense = "uma mão que desta vez fica"
+pos = 0.78
+neg = 0.16
+says = "Assembleia aberta. Eu voto a favor."
+basis = "Memória da greve, 0.1"
+[[reading]]
+who = "vit.luca"
+theme = "publico"
+toward = "vit.nina"
+sense = "uma plateia para ouvir não"
+pos = 0.48
+neg = 0.44
+says = "Da última vez aplaudiram antes da resposta."
+basis = "Memória do pedido, 0.1"
+[[reading]]
+who = "vit.nina"
+theme = "publico"
+toward = "vit.luca"
+sense = "a feira respondendo por ela"
+pos = 0.20
+neg = 0.60
+says = "Se tem plateia, não é pergunta."
+basis = "nina.pedido"
+[[reading]]
+who = "vit.iris"
+theme = "publico"
+sense = "a cidade inteira na sala de espera"
+pos = 0.24
+neg = 0.52
+says = "Amanhã metade vem com tosse para olhar minha cara."
+basis = "Ficha de Íris"
+[[reading]]
+who = "vit.ada"
+theme = "publico"
+sense = "mais um prato na mesa"
+pos = 0.52
+neg = 0.20
+says = "Mamãe só vai corrigir a gramática."
+basis = "ada.lampada"
+[[reading]]
+who = "vit.raul"
+theme = "publico"
+sense = "uma fotografia em que ele aparece à frente"
+pos = 0.76
+neg = 0.12
+says = "Se é bom, por que esconder?"
+basis = "Ficha de Raul"
+[[reading]]
+who = "vit.tomas"
+theme = "publico"
+toward = "vit.noa"
+sense = "uma moldura que pode prender"
+pos = 0.42
+neg = 0.44
+says = "Se eu disser namorada, vira data. Se vira data, vira conta."
+basis = "Diretriz V0.3, seção 11"
+[[reading]]
+who = "vit.teo"
+theme = "publico"
+toward = "vit.amalia"
+sense = "sentar no mesmo banco, afinal"
+pos = 0.70
+neg = 0.14
+says = "Com setenta e quatro anos a vergonha já se aposentou."
+basis = "Diretriz V0.3, seção 14"
+[[reading]]
+who = "vit.amalia"
+theme = "publico"
+toward = "vit.teo"
+sense = "a porta da frente"
+pos = 0.40
+neg = 0.46
+says = "Vão dizer que é tarde. Têm razão."
+basis = "amalia.escolha"
+
+# ---------------------------------------------------------------- segredo, silêncio
+[[reading]]
+who = "vit.marta"
+theme = "segredo"
+sense = "uma informação que ainda não virou voto"
+pos = 0.46
+neg = 0.26
+says = "Vou guardar. Guardar também é decidir."
+basis = "Ficha de Marta"
+[[reading]]
+who = "vit.bia"
+theme = "segredo"
+sense = "mais um nome na lista"
+pos = 0.40
+neg = 0.40
+says = "Todo mundo me conta. Ninguém me pergunta."
+basis = "Ficha de Bia"
+[[reading]]
+who = "vit.celia"
+theme = "segredo"
+sense = "matéria-prima"
+pos = 0.60
+neg = 0.10
+says = "Se era para ser segredo, por que escolheu a mim?"
+basis = "Ficha de Célia"
+[[reading]]
+who = "vit.raul"
+theme = "silencio"
+toward = "vit.yara"
+sense = "a porta fechada de Yara"
+pos = 0.08
+neg = 0.60
+says = "Grita comigo. Quebra um prato. Eu compro outro."
+basis = "Diretriz V0.3, seção 04"
+[[reading]]
+who = "vit.yara"
+theme = "silencio"
+toward = "vit.raul"
+sense = "descanso e castigo no mesmo copo"
+pos = 0.34
+neg = 0.36
+says = "Calada eu ainda consigo ficar casada."
+basis = "yara.mala"
+[[reading]]
+who = "vit.ada"
+theme = "silencio"
+toward = "vit.iris"
+sense = "linha livre"
+pos = 0.62
+neg = 0.06
+says = "Silêncio também tem horário."
+basis = "Memória de Íris na 0.1"
+[[reading]]
+who = "vit.iris"
+theme = "silencio"
+sense = "uma sala com duas saídas"
+pos = 0.44
+neg = 0.28
+says = "Se ninguém pergunta, ninguém precisa mentir."
+basis = "iris.depois"
+[[reading]]
+who = "vit.tomas"
+theme = "silencio"
+sense = "alguém indo embora"
+pos = 0.04
+neg = 0.62
+says = "Fala alguma coisa. Pode ser ruim."
+basis = "tomas.mae"
+
+# ---------------------------------------------------------------- elogio, cuidado
+[[reading]]
+who = "vit.raul"
+theme = "elogio"
+sense = "a confirmação do que ele já dizia"
+pos = 0.82
+neg = 0.03
+says = "Repete, que eu estava estacionando."
+basis = "Ficha de Raul"
+[[reading]]
+who = "vit.ivo"
+theme = "elogio"
+sense = "uma citação com página"
+pos = 0.78
+neg = 0.06
+says = "Obrigado. Em que parte, exatamente?"
+basis = "Ficha de Ivo"
+[[reading]]
+who = "vit.tomas"
+theme = "elogio"
+sense = "o que ele veio buscar"
+pos = 0.84
+neg = 0.06
+says = "Eu sei. Mas diz de novo."
+basis = "Diretriz V0.3, seção 11"
+[[reading]]
+who = "vit.beatriz"
+theme = "elogio"
+sense = "o lance inicial de um pedido"
+pos = 0.32
+neg = 0.38
+says = "Muito bem. E o que você quer?"
+basis = "Diretriz V0.3, seção 15: valor ligado à utilidade"
+[[reading]]
+who = "vit.yara"
+theme = "elogio"
+sense = "alguém que esperou o fim da frase"
+pos = 0.70
+neg = 0.08
+says = "Fazia tempo."
+basis = "yara.passarela"
+[[reading]]
+who = "vit.nina"
+theme = "elogio"
+sense = "propaganda, até prova em contrário"
+pos = 0.40
+neg = 0.22
+says = "Elogio não paga fermento."
+basis = "Ficha de Nina"
+[[reading]]
+who = "vit.beatriz"
+theme = "cuidado"
+sense = "ajuda que parece vigilância"
+pos = 0.38
+neg = 0.40
+says = "Está cuidando ou está conferindo?"
+basis = "beatriz.caderno"
+[[reading]]
+who = "vit.amalia"
+theme = "cuidado"
+sense = "pena bem-educada"
+pos = 0.34
+neg = 0.46
+says = "Não estou velha. Estou sentada."
+basis = "Ficha de Amália: medo de ser alvo de pena"
+[[reading]]
+who = "vit.iris"
+theme = "cuidado"
+sense = "o descanso de não ser quem cuida"
+pos = 0.74
+neg = 0.18
+says = "Vou deixar. Só cinco minutos."
+basis = "Diretriz V0.3, seção 07"
+[[reading]]
+who = "vit.vera"
+theme = "cuidado"
+sense = "um depósito sem identificação"
+pos = 0.40
+neg = 0.30
+says = "Agradeço e procuro o remetente."
+basis = "Ficha de Vera"
+
+# ---------------------------------------------------------------- convite, passado
+[[reading]]
+who = "vit.noa"
+theme = "convite"
+sense = "uma mesa para dois, no nome dela"
+pos = 0.50
+neg = 0.40
+says = "Vou. E vou chegar atrasada, para ele saber como é."
+basis = "noa.espera"
+[[reading]]
+who = "vit.teo"
+theme = "convite"
+toward = "vit.amalia"
+sense = "uma viagem com volta"
+pos = 0.86
+neg = 0.06
+says = "Que horas? Chego antes."
+basis = "teo.bilhete"
+[[reading]]
+who = "vit.amalia"
+theme = "convite"
+toward = "vit.teo"
+sense = "uma caminhada, apenas uma caminhada"
+pos = 0.60
+neg = 0.30
+says = "Preciso de vinte minutos. E de outro vestido."
+basis = "Tom sugerido por Helen na diretriz V0.3, seção 23"
+[[reading]]
+who = "vit.iris"
+theme = "convite"
+sense = "uma sala nova, com quantas portas?"
+pos = 0.40
+neg = 0.30
+says = "Primeiro eu vejo onde é. Depois respondo."
+basis = "Ficha de Íris"
+[[reading]]
+who = "vit.nina"
+theme = "convite"
+sense = "duas horas de forno desligado"
+pos = 0.34
+neg = 0.28
+says = "Pode ser depois da fornada?"
+basis = "Ficha de Nina"
+[[reading]]
+who = "vit.vera"
+theme = "convite"
+sense = "o começo de uma história que ela conhece"
+pos = 0.24
+neg = 0.52
+says = "Café, sim. Jantar já é contrato."
+basis = "vera.promessa"
+[[reading]]
+who = "vit.otavio"
+theme = "passado"
+sense = "uma história que ele conta melhor do que foi"
+pos = 0.16
+neg = 0.66
+says = "Não foi bem assim. Foi mais bonito."
+basis = "Diretriz V0.3, seção 17"
+[[reading]]
+who = "vit.beatriz"
+theme = "passado"
+sense = "um lote que ela não põe em leilão"
+pos = 0.32
+neg = 0.50
+says = "Esse não tem lance."
+basis = "Diretriz V0.3, seção 15"
+[[reading]]
+who = "vit.ivo"
+theme = "passado"
+toward = "vit.yara"
+sense = "um cálculo que fechou e doeu"
+pos = 0.38
+neg = 0.46
+says = "A passarela está de pé. É o que consta."
+basis = "ivo.passarela"
+[[reading]]
+who = "vit.yara"
+theme = "passado"
+toward = "vit.ivo"
+sense = "uma caixa de plantas no alto do armário"
+pos = 0.36
+neg = 0.52
+says = "Eu devia ter jogado fora. Devia ter guardado melhor."
+basis = "yara.ultimo_dia"
+[[reading]]
+who = "vit.bia"
+theme = "passado"
+sense = "um nome tocado baixo"
+pos = 0.14
+neg = 0.66
+says = "Deixa o sino fazer o barulho dele."
+basis = "bia.lista"
+[[reading]]
+who = "vit.luca"
+theme = "passado"
+toward = "vit.nina"
+sense = "quatro anos em compasso ternário"
+pos = 0.62
+neg = 0.30
+says = "Essa eu sei tocar de olho fechado."
+basis = "luca.nina_comeco"
+
+# ---------------------------------------------------------------- ciúme, desculpa
+[[reading]]
+who = "vit.raul"
+theme = "ciume"
+sense = "um contrato que alguém leu antes dele"
+pos = 0.04
+neg = 0.70
+says = "Quem mais sabia?"
+basis = "Ficha de Raul"
+[[reading]]
+who = "vit.tomas"
+theme = "ciume"
+sense = "a prova de que ele importa"
+pos = 0.44
+neg = 0.36
+says = "Se ela está brava, ainda está aqui."
+basis = "Diretriz V0.3, seção 11"
+[[reading]]
+who = "vit.noa"
+theme = "desculpa"
+sense = "uma nota de zero a dez, com vírgula"
+pos = 0.38
+neg = 0.40
+says = "Seis vírgula cinco. Faltou olhar para mim."
+basis = "Ficha de Noa"
+[[reading]]
+who = "vit.yara"
+theme = "desculpa"
+toward = "vit.raul"
+sense = "a parte da briga que ele faz bem"
+pos = 0.44
+neg = 0.34
+says = "Ele pede desculpa melhor do que dirige."
+basis = "Diretriz V0.3, seção 04"
+[[reading]]
+who = "vit.otavio"
+theme = "desculpa"
+sense = "uma rendição assinada"
+pos = 0.12
+neg = 0.60
+says = "Um Valença esclarece. Não se desculpa."
+basis = "Diretriz V0.3, seção 17"
+[[reading]]
+who = "vit.ines"
+theme = "desculpa"
+sense = "um documento que faltava"
+pos = 0.66
+neg = 0.12
+says = "Aceito. Com data."
+basis = "Ficha de Inês"

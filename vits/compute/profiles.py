@@ -78,6 +78,29 @@ def lower_priority(level: str) -> bool:
         return False
 
 
+def full_speed() -> bool:
+    """Tell Windows that this process is not background work to be parked on the slow cores.
+
+    A program without a window is throttled by default there, and on a processor with two kinds
+    of core that doubles the time of a simulation (measured: 388 against 214 ms per city-day on
+    the reference machine). The hint is about this process only. With the priority below normal,
+    every program in use still goes first.
+    """
+    if sys.platform != "win32":
+        return False
+    try:
+        import ctypes
+
+        class State(ctypes.Structure):
+            _fields_ = [("version", ctypes.c_uint32), ("control", ctypes.c_uint32), ("state", ctypes.c_uint32)]
+        kernel, s = ctypes.windll.kernel32, State(1, 1, 0)
+        kernel.GetCurrentProcess.restype = ctypes.c_void_p
+        kernel.SetProcessInformation.argtypes = (ctypes.c_void_p, ctypes.c_int, ctypes.c_void_p, ctypes.c_uint32)
+        return bool(kernel.SetProcessInformation(kernel.GetCurrentProcess(), 4, ctypes.byref(s), ctypes.sizeof(s)))
+    except (OSError, AttributeError):
+        return False
+
+
 def settle(priority: str = "below", threads: int = 1) -> None:
     """First thing a worker does: one thread per numerical library, no graphics card, polite priority.
 
@@ -88,6 +111,8 @@ def settle(priority: str = "below", threads: int = 1) -> None:
         os.environ[k] = str(threads)
     os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
     lower_priority(priority)
+    if priority != "idle":
+        full_speed()
 
 
 @contextlib.contextmanager

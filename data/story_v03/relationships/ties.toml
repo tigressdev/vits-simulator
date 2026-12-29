@@ -1,0 +1,558 @@
+# Quem é o quê de quem quando a história começa.
+# [[tie]]: o laço como fato entre dois. [[bond]]: o que um sente pelo outro, numa direção só.
+# Valores de Raul por Yara e por Íris, e de Noa e Tomás, seguem as faixas sugeridas por Helen. Os demais são calibração da equipe.
+# thread: quanto cada ano depois do fim ainda contou como vida em comum (cartas, trabalho, encontros breves).
+# rough: quanto o cotidiano deste casal é mais áspero que o de um casal comum (1 = comum).
+# rung: 0 conhecidos, 1 reparou, 2 conversa pessoal, 3 flerte, 4 encontro, 5 beijo, 6 intimidade, 7 relação assumida.
+
+# Só existe para duas pessoas adultas, com mais de 21 anos, sem parentesco, que a autora nomeou.
+[[allowance]]
+a = "vit.raul"
+b = "vit.iris"
+why = "A história C é entre duas pessoas adultas com trinta anos de diferença. A assimetria de idade, dinheiro e posição entra no cálculo como diferença de poder, nunca como atração."
+[[allowance]]
+a = "vit.silvia"
+b = "vit.tomas"
+why = "Ramo T-B: uma mulher de 42 anos e um homem de 24."
+
+# Parentesco biológico, conhecido ou não. Bloqueia romance sempre, fora do conhecimento das personagens.
+[[biology]]
+child = "vit.sol"
+parents = ["vit.noa", "vit.gael"]
+[[biology]]
+child = "vit.lua"
+parents = ["vit.gael", "ext.mae_de_lua"]
+[[biology]]
+child = "vit.iris"
+parents = ["vit.bia", "ext.pai_de_iris"]
+[[biology]]
+child = "vit.luca"
+parents = ["vit.bia", "ext.pai_de_iris"]
+[[biology]]
+child = "vit.ines"
+parents = ["vit.otavio", "vit.cecilia"]
+[[biology]]
+child = "vit.tomas"
+parents = ["vit.otavio", "vit.cecilia"]
+
+# ================================================================ A. Raul e Yara
+[[tie]]
+a = "vit.raul"
+b = "vit.yara"
+kind = "casamento"
+years = 34
+climate = "equilibrio_inquieto"
+climate_days = 160
+rung = 7
+rough = 1.7
+preserved = true
+haunt = "lugar.orla"
+basis = "Fichas da 0.1; diretriz V0.3, seção 04"
+issues = [
+  { topic = "ambicao", who = "vit.yara", load = 0.46, text = "a cidade inteira cabe na agenda de Raul, e o jantar não" },
+  { topic = "reconhecimento", who = "vit.raul", load = 0.34, text = "Yara elogia o concreto e nunca o homem que o pagou" },
+  { topic = "dinheiro", who = "vit.yara", load = 0.30, text = "a parcela atrasada que ele chama de detalhe" },
+]
+[[bond]]
+from = "vit.raul"
+to = "vit.yara"
+attraction = 0.48
+resentment = 0.42
+attachment = 0.92
+commitment = 0.86
+novelty = 0.05
+desire = 0.24
+hope = 0.56
+jealousy = 0.04
+scar = 0.22
+peak = 0.44
+disclosure = 0.62
+basis = "Faixas da diretriz V0.3, seção 06"
+[[bond]]
+from = "vit.yara"
+to = "vit.raul"
+resentment = 0.34
+attachment = 0.90
+commitment = 0.84
+novelty = 0.05
+desire = 0.18
+hope = 0.46
+jealousy = 0.03
+scar = 0.36
+peak = 0.62
+disclosure = 0.44
+basis = "Diretriz V0.3, seção 04: ressentimento acumulado e reconciliações periódicas"
+
+# ================================================================ B. Yara e Ivo; Ivo e Marta
+[[tie]]
+a = "vit.ivo"
+b = "vit.yara"
+kind = "passado"
+years = 15.6
+ended_years = 14.9
+thread = 0.10
+rung = 6
+public = false
+fact = "caso.ivo.yara"
+haunt = "lugar.laboratorio"
+basis = "Diretriz V0.3, seção 05"
+[[bond]]
+from = "vit.yara"
+to = "vit.ivo"
+attraction = 0.20
+attachment = 0.40
+commitment = 0.02
+novelty = 0.30
+desire = 0.06
+hope = 0.10
+scar = 0.18
+peak = 0.40
+disclosure = 0.66
+basis = "Diretriz V0.3, seção 05: intimidade antiga, admiração preservada"
+[[bond]]
+from = "vit.ivo"
+to = "vit.yara"
+attraction = 0.24
+attachment = 0.36
+commitment = 0.02
+novelty = 0.30
+desire = 0.07
+hope = 0.10
+scar = 0.16
+peak = 0.34
+disclosure = 0.60
+basis = "Diretriz V0.3, seção 05"
+[[tie]]
+a = "vit.ivo"
+b = "vit.marta"
+kind = "casamento"
+years = 23
+climate = "parceria"
+climate_days = 700
+rung = 7
+haunt = "lugar.orla"
+basis = "Fichas da 0.1; diretriz V0.3, seção 18"
+issues = [
+  { topic = "ausencia", who = "vit.marta", load = 0.28, text = "Ivo chega em casa e a rachadura chega junto" },
+  { topic = "ausencia", who = "vit.ivo", load = 0.24, text = "o telefone de Marta janta com eles" },
+]
+[[bond]]
+from = "vit.ivo"
+to = "vit.marta"
+attachment = 0.74
+commitment = 0.72
+novelty = 0.08
+desire = 0.20
+hope = 0.58
+scar = 0.08
+disclosure = 0.48
+basis = "Diretriz V0.3, seção 18"
+[[bond]]
+from = "vit.marta"
+to = "vit.ivo"
+attachment = 0.74
+commitment = 0.70
+novelty = 0.08
+desire = 0.20
+hope = 0.58
+scar = 0.06
+disclosure = 0.52
+basis = "Diretriz V0.3, seção 18"
+
+# ================================================================ C. Raul e Íris
+[[tie]]
+a = "vit.iris"
+b = "vit.raul"
+kind = "aproximacao"
+days = 24
+rung = 1
+public = false
+haunt = "lugar.cafe"
+basis = "Diretriz V0.3, seção 06: por enquanto, só um reparou"
+[[bond]]
+from = "vit.raul"
+to = "vit.iris"
+affection = 0.18
+trust = 0.36
+attraction = 0.88
+admiration = 0.56
+respect = 0.62
+familiarity = 0.18
+novelty = 0.95
+attachment = 0.18
+commitment = 0.10
+desire = 0.24
+hope = 0.24
+disclosure = 0.05
+note = "a médica que não riu da piada"
+basis = "Faixas da diretriz V0.3, seção 06"
+[[bond]]
+from = "vit.iris"
+to = "vit.raul"
+affection = 0.04
+trust = 0.12
+attraction = 0.20
+admiration = 0.30
+respect = 0.34
+familiarity = 0.18
+novelty = 0.78
+attachment = 0.03
+desire = 0.04
+hope = 0.08
+disclosure = 0.02
+note = "dono de metade dos prédios que ela pediria emprestados"
+basis = "Proposta da equipe: Íris começa sem reciprocidade. Os ramos IR-B e IR-C mudam isto."
+
+# ================================================================ E. Íris e Ada
+[[tie]]
+a = "vit.ada"
+b = "vit.iris"
+kind = "aproximacao"
+days = 50
+last_days = 6
+rung = 2
+public = false
+haunt = "lugar.estacao"
+basis = "Fichas da 0.1; diretriz V0.3, seção 08"
+[[bond]]
+from = "vit.iris"
+to = "vit.ada"
+attachment = 0.24
+commitment = 0.10
+novelty = 0.58
+desire = 0.28
+hope = 0.36
+disclosure = 0.40
+basis = "Diretriz V0.3, seção 08"
+[[bond]]
+from = "vit.ada"
+to = "vit.iris"
+attachment = 0.22
+commitment = 0.10
+novelty = 0.54
+desire = 0.24
+hope = 0.32
+disclosure = 0.38
+basis = "Diretriz V0.3, seção 08"
+
+# ================================================================ F. Noa e Gael
+[[tie]]
+a = "vit.gael"
+b = "vit.noa"
+kind = "passado"
+years = 11
+ended_years = 9.8
+rung = 6
+public = false
+basis = "Diretriz V0.3, seção 09"
+[[bond]]
+from = "vit.noa"
+to = "vit.gael"
+affection = 0.04
+trust = -0.42
+attraction = 0.14
+admiration = 0.12
+respect = 0.08
+resentment = 0.62
+familiarity = 0.60
+attachment = 0.22
+novelty = 0.20
+hope = 0.03
+scar = 0.60
+peak = 0.80
+disclosure = 0.58
+note = "o primeiro que prometeu"
+basis = "Diretriz V0.3, seção 09"
+[[bond]]
+from = "vit.gael"
+to = "vit.noa"
+affection = 0.28
+trust = 0.36
+attraction = 0.28
+admiration = 0.54
+respect = 0.56
+resentment = 0.06
+familiarity = 0.60
+attachment = 0.28
+novelty = 0.24
+hope = 0.08
+scar = 0.05
+disclosure = 0.40
+note = "a única que nunca lhe pediu cargo"
+basis = "Diretriz V0.3, seção 09"
+[[bond]]
+from = "vit.gael"
+to = "vit.sol"
+affection = 0.40
+trust = 0.40
+familiarity = 0.16
+note = "ele sabe o aniversário dela e nunca disse por quê"
+basis = "Diretriz V0.3, seção 09"
+[[bond]]
+from = "vit.sol"
+to = "vit.gael"
+affection = 0.08
+trust = 0.14
+familiarity = 0.16
+note = "o pai da Lua, que dá aperto de mão com duas mãos"
+basis = "Proposta da equipe: na cidade todos se cumprimentam"
+
+# ================================================================ G. Noa e Tomás
+[[tie]]
+a = "vit.noa"
+b = "vit.tomas"
+kind = "aproximacao"
+days = 215
+last_days = 5
+rung = 6
+public = false
+fact = "caso.noa.tomas"
+haunt = "lugar.cafe"
+basis = "Fichas da 0.1; diretriz V0.3, seção 10"
+issues = [
+  { topic = "futuro", who = "vit.noa", load = 0.52, text = "a palavra contadora, dita diante do bule sem tampa" },
+  { topic = "dinheiro", who = "vit.noa", load = 0.36, text = "um recibo dobrado em quatro" },
+  { topic = "liberdade", who = "vit.tomas", load = 0.60, text = "a palavra namorada, que ele treina e não usa" },
+]
+[[bond]]
+from = "vit.noa"
+to = "vit.tomas"
+attachment = 0.46
+commitment = 0.34
+novelty = 0.30
+desire = 0.50
+hope = 0.44
+jealousy = 0.10
+scar = 0.40
+peak = 0.52
+disclosure = 0.42
+basis = "Base assimétrica da diretriz V0.3, seção 10"
+[[bond]]
+from = "vit.tomas"
+to = "vit.noa"
+attachment = 0.40
+commitment = 0.16
+novelty = 0.26
+desire = 0.46
+hope = 0.52
+jealousy = 0.05
+scar = 0.06
+disclosure = 0.34
+basis = "Base assimétrica da diretriz V0.3, seção 10"
+
+# ================================================================ H. Tomás e Eva
+[[bond]]
+from = "vit.tomas"
+to = "vit.eva"
+affection = 0.28
+trust = 0.40
+attraction = 0.62
+admiration = 0.56
+respect = 0.42
+familiarity = 0.34
+novelty = 0.90
+attachment = 0.08
+desire = 0.30
+hope = 0.28
+disclosure = 0.05
+note = "a irmã errada, e ele sabe"
+basis = "Diretriz V0.3, seção 11"
+[[bond]]
+from = "vit.eva"
+to = "vit.tomas"
+affection = 0.10
+trust = 0.10
+attraction = 0.14
+admiration = 0.08
+respect = 0.12
+resentment = 0.08
+familiarity = 0.34
+note = "o rapaz do terno, que concorda depressa demais"
+basis = "Proposta da equipe: Eva começa sem interesse"
+
+# ================================================================ I. Nina, Luca, Cauê, Gael
+[[tie]]
+a = "vit.luca"
+b = "vit.nina"
+kind = "passado"
+years = 4.3
+ended_years = 0.3
+rung = 7
+public = true
+haunt = "lugar.salao"
+basis = "Diretriz V0.3, seção 13"
+issues = [
+  { topic = "liberdade", who = "vit.nina", load = 0.74, text = "um pedido feito diante de todo mundo" },
+  { topic = "futuro", who = "vit.luca", load = 0.40, text = "um não dito no corredor" },
+]
+[[bond]]
+from = "vit.luca"
+to = "vit.nina"
+attachment = 0.80
+commitment = 0.62
+novelty = 0.12
+desire = 0.46
+hope = 0.40
+scar = 0.38
+peak = 0.55
+disclosure = 0.76
+basis = "Diretriz V0.3, seção 13: a mais forte memória romântica"
+[[bond]]
+from = "vit.nina"
+to = "vit.luca"
+attachment = 0.56
+commitment = 0.14
+novelty = 0.10
+desire = 0.22
+hope = 0.18
+scar = 0.10
+peak = 0.20
+disclosure = 0.62
+basis = "Diretriz V0.3, seção 13"
+[[bond]]
+from = "vit.nina"
+to = "vit.caue"
+attraction = 0.28
+novelty = 0.52
+attachment = 0.10
+desire = 0.08
+hope = 0.32
+disclosure = 0.24
+basis = "Fichas da 0.1; diretriz V0.3, seção 13"
+[[bond]]
+from = "vit.caue"
+to = "vit.nina"
+novelty = 0.52
+attachment = 0.14
+desire = 0.18
+hope = 0.30
+disclosure = 0.22
+basis = "Fichas da 0.1; diretriz V0.3, seção 13"
+[[bond]]
+from = "vit.nina"
+to = "vit.gael"
+attraction = 0.20
+novelty = 0.66
+desire = 0.04
+hope = 0.08
+basis = "Diretriz V0.3, seção 13: fascínio possível. Os ramos N-A e N-B decidem quando."
+[[bond]]
+from = "vit.gael"
+to = "vit.nina"
+attraction = 0.44
+novelty = 0.72
+attachment = 0.04
+desire = 0.18
+hope = 0.24
+basis = "Diretriz V0.3, seção 13"
+
+# ================================================================ J. Amália e Téo
+[[tie]]
+a = "vit.amalia"
+b = "vit.teo"
+kind = "passado"
+years = 56.0
+ended_years = 55.8
+thread = 0.12
+rung = 6
+public = false
+fact = "amor.amalia_teo"
+haunt = "lugar.orla"
+basis = "Diretriz V0.3, seção 14"
+[[bond]]
+from = "vit.amalia"
+to = "vit.teo"
+affection = 0.52
+trust = 0.58
+attraction = 0.32
+admiration = 0.50
+respect = 0.62
+resentment = 0.16
+familiarity = 0.62
+attachment = 0.66
+commitment = 0.12
+novelty = 0.34
+desire = 0.12
+hope = 0.24
+scar = 0.34
+peak = 0.60
+disclosure = 0.70
+note = "metade de um bilhete"
+basis = "Diretriz V0.3, seção 14. Na 0.2 os dois não tinham vínculo escrito."
+[[bond]]
+from = "vit.teo"
+to = "vit.amalia"
+affection = 0.62
+trust = 0.60
+attraction = 0.36
+admiration = 0.66
+respect = 0.72
+resentment = 0.10
+familiarity = 0.62
+attachment = 0.72
+commitment = 0.14
+novelty = 0.34
+desire = 0.15
+hope = 0.34
+scar = 0.28
+peak = 0.50
+disclosure = 0.66
+note = "a volta, que continua valendo"
+basis = "Diretriz V0.3, seção 14. Na 0.2 os dois não tinham vínculo escrito."
+
+# ================================================================ Inês e Davi; Eva e Nilo
+[[tie]]
+a = "vit.davi"
+b = "vit.ines"
+kind = "aproximacao"
+days = 345
+last_days = 3
+rung = 3
+public = false
+haunt = "lugar.orla"
+basis = "Fichas da 0.1; diretriz V0.3, seção 18"
+issues = [ { topic = "familia", who = "vit.davi", load = 0.38, text = "a mão que ela soltou quando o pai dobrou a esquina" } ]
+[[bond]]
+from = "vit.ines"
+to = "vit.davi"
+attachment = 0.40
+commitment = 0.30
+novelty = 0.44
+desire = 0.34
+hope = 0.42
+scar = 0.05
+disclosure = 0.42
+basis = "Diretriz V0.3, seção 18"
+[[bond]]
+from = "vit.davi"
+to = "vit.ines"
+attachment = 0.42
+commitment = 0.34
+novelty = 0.44
+desire = 0.40
+hope = 0.40
+scar = 0.18
+peak = 0.30
+disclosure = 0.44
+basis = "Diretriz V0.3, seção 18"
+[[bond]]
+from = "vit.eva"
+to = "vit.nilo"
+attachment = 0.34
+commitment = 0.10
+novelty = 0.30
+desire = 0.08
+hope = 0.36
+scar = 0.08
+disclosure = 0.62
+basis = "Diretriz V0.3, seção 18: amizade forte, atração menor da parte dela"
+[[bond]]
+from = "vit.nilo"
+to = "vit.eva"
+attachment = 0.38
+commitment = 0.14
+novelty = 0.36
+desire = 0.20
+hope = 0.28
+disclosure = 0.28
+basis = "Diretriz V0.3, seção 18"

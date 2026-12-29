@@ -1,0 +1,653 @@
+# Cenas das histórias D (Íris e a família) e E (Íris e Ada).
+# O que houve no plantão continua em aberto e não é mostrado. As cenas tratam de escolha, limite, apoio e conversa.
+# Nenhuma cena romântica usa a história do pai como motivo.
+
+# ================================================================ D
+[[scene]]
+id = "segundo_sobrenome"
+line = "D"
+title = "Um sobrenome virado para baixo"
+place = "casa.prado"
+hour = 20.75
+minutes = 35
+days = [8, 90]
+when = []
+required = ["vit.iris"]
+opening = "Íris escreveu um sobrenome num papel e deixou o papel virado para baixo. A ficha ficou no ambulatório, onde fichas ficam."
+absence = "O papel passou a noite virado para baixo sem ninguém para virá-lo."
+[[scene.stage]]
+id = "papel"
+actor = "vit.iris"
+prompt = "O endereço do homem está numa ficha que ela não tem o direito de usar para isto."
+[[scene.stage.choice]]
+id = "regra"
+label = "Deixar paciente ser paciente"
+cost = "Fecha uma porta com a própria mão."
+drives = { justice = 0.4, security = 0.5, competence = 0.2 }
+traits = { conscientiousness = 0.6, honesty = 0.3 }
+image = { honesty = 0.4 }
+outcome = "Íris molhou o papel na pia até o sobrenome virar uma mancha azul. O que ela quiser saber, vai ter de perguntar a alguém que possa responder."
+effects = [
+  { emotion = { who = "vit.iris", stress = -0.06, confidence = 0.06 } },
+  { keep = { who = "vit.iris", text = "Eu tinha o endereço a uma gaveta de distância. Não abri a gaveta. Essa parte eu fiz direito.", pos = 0.56, neg = 0.36, importance = 0.70, about = [], tags = ["limite", "trabalho", "familia"], cat = "" } },
+]
+[[scene.stage.choice]]
+id = "data"
+label = "Marcar no calendário o dia de perguntar em casa"
+cost = "Uma data não deixa ninguém adiar com elegância."
+base = -0.2
+drives = { knowledge = 0.6, family = 0.3, justice = 0.3 }
+traits = { assertiveness = 0.5, risk_tolerance = 0.4 }
+fears = ["conflito_familiar", "exposicao"]
+image = { courage = 0.5 }
+outcome = "Íris abriu o calendário da cozinha e escreveu 'perguntar' num quadrado vazio. Não escreveu a quem. A letra saiu firme."
+effects = [
+  { flag = "iris_procura" },
+  { emotion = { who = "vit.iris", hope = 0.08, stress = 0.06 } },
+  { keep = { who = "vit.iris", text = "Marquei no calendário da cozinha o dia de perguntar. Luca achou que era aniversário de alguém. De certo modo.", pos = 0.44, neg = 0.34, importance = 0.72, about = ["vit.bia"], tags = ["familia", "verdade", "coragem"], object = "o calendário da cozinha" } },
+]
+[[scene.stage.choice]]
+id = "carta"
+label = "Escrever uma carta e não mandar"
+cost = "Ninguém responde ao que não foi enviado."
+drives = { autonomy = 0.3, affection = 0.3 }
+traits = { emotionality = 0.5, assertiveness = -0.3 }
+outcome = "Íris escreveu duas páginas. Assinou, leu, tirou o 'querido' e depois tirou a assinatura. Sobrou uma carta de ninguém para ninguém."
+effects = [
+  { emotion = { who = "vit.iris", stress = 0.04, loneliness = 0.06, satisfaction = 0.03 } },
+  { keep = { who = "vit.iris", text = "Escrevi a carta e tirei dela o começo e o fim. O meio era uma pergunta só.", pos = 0.26, neg = 0.48, importance = 0.66, about = [], tags = ["familia", "silencio"], object = "uma carta sem nome" } },
+]
+
+[[scene]]
+id = "plataforma_do_avo"
+line = "D"
+proposes = "Téo viu o pai de Íris embarcar, com bilhete só de ida."
+title = "O trem que o avô não anunciou"
+place = "casa.prado"
+hour = 18.5
+minutes = 35
+days = [10, 120]
+when = [ { flag = "iris_procura" }, { in_town = "vit.teo" } ]
+required = ["vit.iris", "vit.teo"]
+opening = "Téo anuncia todas as chegadas da casa com número de plataforma. Íris pergunta se houve alguma que ele não anunciou."
+absence = "A pergunta esperou em pé no corredor. {ausente} não passou por lá."
+[[scene.stage]]
+id = "teo_ouve"
+actor = "vit.teo"
+prompt = "Téo desconfia há vinte anos do sino que tocou por um homem sem enterro. Nunca disse à filha que desconfiava."
+[[scene.stage.choice]]
+id = "dizer_o_que_viu"
+label = "Contar só o que viu"
+cost = "Vai doer em Bia antes de aliviar em Íris."
+base = -0.2
+drives = { justice = 0.4, affection = 0.4, family = -0.2 }
+traits = { honesty = 0.6 }
+fears = ["conflito_familiar"]
+bonds = { "vit.iris" = { affection = 0.6 } }
+image = { honesty = 0.5 }
+outcome = "'Vi o seu pai embarcar', disse Téo. 'Comprou só ida. Eu mesmo furei o bilhete.' Não disse mais nada porque não sabia mais nada, e avisou isso também."
+effects = [
+  { believe = { vit = "vit.teo", story_fact = "pai.iris_vivo", push = 1.2, how = "deduziu", from = "vit.iris", cause = "a pergunta de Íris" } },
+  { rel = { from = "vit.iris", to = "vit.teo", trust = 0.14, affection = 0.08 } },
+  { keep = { who = "vit.iris", text = "Vovô furou o bilhete do meu pai. Guardou isso por vinte anos e me entregou em uma frase. Não tentou enfeitar.", pos = 0.60, neg = 0.44, importance = 0.84, about = ["vit.teo"], tags = ["familia", "verdade", "apoio"], cat = "descoberta", object = "um bilhete só de ida" } },
+  { keep = { who = "vit.teo", text = "Contei à menina o que eu tinha visto. Era pouco. Ela agradeceu como se fosse uma mala inteira.", pos = 0.50, neg = 0.40, importance = 0.78, about = ["vit.iris", "vit.bia"], tags = ["familia", "verdade"], object = "um furador de bilhetes" } },
+]
+[[scene.stage.choice]]
+id = "mandar_a_mae"
+label = "Dizer que essa plataforma é da mãe dela"
+cost = "É justo e é uma forma de não responder."
+drives = { family = 0.5, tradition = 0.2 }
+traits = { conscientiousness = 0.3, honesty = 0.1 }
+bonds = { "vit.bia" = { affection = 0.6 } }
+outcome = "'Essa plataforma é da sua mãe', disse Téo. 'Eu só varro.' Ofereceu café. Íris aceitou o café e ficou com a informação que havia nele."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.teo", trust = 0.02 } },
+  { emotion = { who = "vit.iris", frustration = 0.05 } },
+  { keep = { who = "vit.iris", text = "Vovô me mandou perguntar à mamãe. Ninguém manda perguntar onde não há resposta.", pos = 0.24, neg = 0.36, importance = 0.66, about = ["vit.teo", "vit.bia"], tags = ["familia", "segredo"] } },
+]
+
+[[scene]]
+id = "nome_na_lista_do_sino"
+line = "D"
+title = "Depois do sino"
+place = "lugar.salao"
+hour = 18.5
+minutes = 45
+days = [16, 170]
+when = [ { any = [ { flag = "iris_procura" }, { day = { min = 48 } } ] } ]
+required = ["vit.iris", "vit.bia"]
+opening = "O salão esvaziou. A lista dos nomes continua aberta no púlpito, e Íris fica de pé diante da letra P."
+absence = "Bia fechou a lista mais tarde do que costuma. {ausente} não tinha ficado para conversar."
+[[scene.stage]]
+id = "letra_p"
+actor = "vit.iris"
+prompt = "Há vinte anos o sino toca por um homem que ela atendeu."
+[[scene.stage.choice]]
+id = "perguntar"
+label = "Perguntar por que o nome dele está ali"
+cost = "Depois da resposta, as duas vão ter de jantar na mesma casa."
+base = -0.2
+drives = { justice = 0.5, knowledge = 0.4 }
+traits = { honesty = 0.5, assertiveness = 0.5 }
+fears = ["conflito_familiar"]
+image = { courage = 0.6 }
+next = "bia_responde"
+outcome = "'Mãe, quem foi que morreu?', perguntou Íris. Bia estava com a mão na capa da lista e não a fechou."
+effects = [
+  { flag = "iris_perguntou" },
+  { emotion = { who = "vit.bia", stress = 0.24 } },
+]
+[[scene.stage.choice]]
+id = "esperar"
+label = "Fechar a lista e oferecer o braço"
+cost = "Mais um ano de sino."
+drives = { family = 0.4, affection = 0.4, security = 0.2 }
+traits = { agreeableness = 0.4, assertiveness = -0.4 }
+outcome = "Íris fechou a lista e deu o braço à mãe. No caminho falaram de abóbora. As duas falaram de abóbora por tempo demais."
+effects = [
+  { emotion = { who = "vit.iris", loneliness = 0.06 } },
+  { keep = { who = "vit.bia", text = "Íris fechou a lista por mim. Falamos de abóbora até em casa. Ela sabe alguma coisa. Ninguém gosta tanto de abóbora.", pos = 0.30, neg = 0.44, importance = 0.72, about = ["vit.iris"], tags = ["familia", "segredo", "culpa"], object = "a lista dos nomes" } },
+]
+[[scene.stage]]
+id = "bia_responde"
+actor = "vit.bia"
+prompt = "Bia abriu aquela porta há vinte anos, por dentro, e escondeu a chave de si mesma."
+[[scene.stage.choice]]
+id = "contar"
+label = "Contar por que pôs o nome"
+cost = "A guardiã da lista vai ter de confessar a lista."
+drives = { justice = 0.4, family = 0.5, spirituality = 0.3 }
+traits = { honesty = 0.6 }
+fears = ["exposicao", "abandono"]
+bonds = { "vit.iris" = { affection = 0.6, trust = 0.4 } }
+image = { honesty = 0.5, courage = 0.5 }
+outcome = "'Ele foi embora', disse Bia. 'Você perguntava todo dia. Eu quis que uma resposta parasse em pé.' Pediu desculpa sem pedir perdão, que ela sabe distinguir."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.bia", trust = 0.10, resentment = 0.06, respect = 0.08 } },
+  { mend = { who = "vit.iris", by = "vit.bia", amount = 0.10 } },
+  { emotion = { who = "vit.iris", stress = -0.05, rejection = 0.05 } },
+  { keep = { who = "vit.iris", text = "Mamãe contou. Enterrou um homem vivo para eu dormir. Estou com raiva e entendi, e as duas coisas estão sentadas na mesma cadeira.", pos = 0.50, neg = 0.62, importance = 0.94, about = ["vit.bia"], tags = ["familia", "verdade", "perdao"], cat = "decepcao_familiar", object = "a lista dos nomes" } },
+  { keep = { who = "vit.bia", text = "Contei à minha filha o que fiz com um lápis há vinte anos. Ela não gritou. Perguntou se eu queria que ela fechasse a janela.", pos = 0.48, neg = 0.54, importance = 0.92, about = ["vit.iris"], tags = ["familia", "verdade", "culpa"], cat = "sacrificio", object = "a lista dos nomes" } },
+]
+[[scene.stage.choice]]
+id = "pedir_tempo"
+label = "Pedir até domingo"
+cost = "Ela marca reunião quando quer fugir de uma. Íris sabe."
+drives = { security = 0.4, tradition = 0.2 }
+traits = { conscientiousness = 0.3, assertiveness = -0.4 }
+fears = ["exposicao"]
+outcome = "'Domingo eu respondo', disse Bia, e anotou domingo na própria mão, para não ter como perder o papel."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.bia", trust = -0.03 } },
+  { emotion = { who = "vit.bia", stress = 0.10 } },
+  { keep = { who = "vit.iris", text = "Mamãe pediu até domingo e escreveu na mão. Lavou a louça de luva para não apagar.", pos = 0.34, neg = 0.38, importance = 0.74, about = ["vit.bia"], tags = ["familia", "promessa"], object = "uma palavra na mão" } },
+]
+[[scene.stage.choice]]
+id = "defender"
+label = "Dizer que fez o que uma mãe faz"
+cost = "Também é verdade. Não era a pergunta."
+drives = { family = 0.5, recognition = 0.2 }
+traits = { assertiveness = 0.5, agreeableness = -0.3 }
+image = { courage = 0.2 }
+outcome = "'Fiz o que uma mãe faz', disse Bia. 'A minha pergunta era outra', disse Íris. O salão tem boa acústica e devolveu as duas frases."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.bia", trust = -0.12, resentment = 0.14 } },
+  { emotion = { who = "vit.iris", frustration = 0.12, rejection = 0.08 } },
+  { keep = { who = "vit.iris", text = "Mamãe se defendeu antes de responder. Ouvi a defesa inteira. A resposta não estava nela.", pos = 0.10, neg = 0.66, importance = 0.84, about = ["vit.bia"], tags = ["familia", "segredo", "injustica"], cat = "decepcao_familiar" } },
+]
+
+[[scene]]
+id = "voz_em_la_menor"
+line = "D"
+title = "A voz em lá menor"
+place = "lugar.orla"
+hour = 18.0
+minutes = 50
+days = [18, 170]
+weekdays = [0, 1, 3, 6]
+when = [ { belief = { vit = "vit.luca", story_fact = "pai.iris_vivo", max = 0.6 } } ]
+required = ["vit.iris", "vit.luca"]
+opening = "Luca ensaia no coreto a música que toca todo ano depois do sino. Inventou uma voz para o pai e ela canta em lá menor."
+absence = "A música do pai ficou pela metade no coreto. {ausente} não ouviu."
+[[scene.stage]]
+id = "coreto"
+actor = "vit.iris"
+prompt = "O irmão tinha oito anos. Também tem direito, e ela sabe disso há dois anos e meio."
+[[scene.stage.choice]]
+id = "contar"
+label = "Contar que o pai está vivo"
+cost = "Ele vai perder um morto e ganhar um ausente."
+base = -0.5
+drives = { justice = 0.5, family = 0.3 }
+traits = { honesty = 0.6 }
+bonds = { "vit.luca" = { trust = 0.7, affection = 0.3 } }
+fears = ["conflito_familiar"]
+image = { honesty = 0.5, courage = 0.5 }
+next = "luca_ouve"
+outcome = "'Ele está vivo', disse Íris. Luca continuou com o acorde preso nos dedos. O som acabou antes de a mão soltar."
+effects = [
+  { believe = { vit = "vit.luca", story_fact = "pai.iris_vivo", push = 3.0, how = "confissao", from = "vit.iris", cause = "Íris contou ao irmão" } },
+  { rel = { from = "vit.iris", to = "vit.luca", trust = 0.08 } },
+]
+[[scene.stage.choice]]
+id = "dias_ruins"
+label = "Contar que tem dias ruins, e não por quê"
+cost = "Ele vai saber que existe um porquê."
+drives = { affection = 0.5, belonging = 0.4 }
+traits = { honesty = 0.3, emotionality = 0.3 }
+bonds = { "vit.luca" = { affection = 0.6 } }
+outcome = "'Tenho dias ruins', disse Íris. Luca não perguntou o tamanho. Tocou a música errada do começo ao fim até ela rir."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.luca", affection = 0.06, trust = 0.06 } },
+  { emotion = { who = "vit.iris", loneliness = -0.14, stress = -0.10, satisfaction = 0.12 } },
+  { keep = { who = "vit.iris", text = "Contei a Luca que tenho dias ruins. Ele tocou tudo errado até eu rir. Depois tocou certo, baixinho.", pos = 0.88, neg = 0.10, importance = 0.78, about = ["vit.luca"], tags = ["apoio", "familia", "riso"], cat = "apoio", object = "o violão" } },
+]
+[[scene.stage.choice]]
+id = "aplaudir"
+label = "Aplaudir e não dizer nada"
+cost = "Ele vai agradecer por uma coisa que ela escondeu."
+drives = { security = 0.4, comfort = 0.2 }
+traits = { assertiveness = -0.3 }
+outcome = "Íris bateu palmas sozinha num coreto vazio. Luca agradeceu ao público pelo nome."
+effects = [
+  { emotion = { who = "vit.iris", stress = 0.08 } },
+  { rel = { from = "vit.luca", to = "vit.iris", affection = 0.03 } },
+  { keep = { who = "vit.iris", text = "Aplaudi a música que o meu irmão fez para um morto que está vivo. Ele me agradeceu pelo nome.", pos = 0.20, neg = 0.60, importance = 0.76, about = ["vit.luca"], tags = ["familia", "culpa", "segredo"] } },
+]
+[[scene.stage]]
+id = "luca_ouve"
+actor = "vit.luca"
+prompt = "Luca olha o violão. A música tinha três partes e a última era um adeus."
+[[scene.stage.choice]]
+id = "a_voz"
+label = "Perguntar como é a voz dele"
+cost = "Vai saber se tinha acertado o tom."
+drives = { creativity = 0.4, family = 0.4, knowledge = 0.3 }
+traits = { openness = 0.5 }
+bonds = { "vit.iris" = { affection = 0.4 } }
+outcome = "'Como é a voz dele?', perguntou Luca. Íris pensou. 'Mais aguda do que você imagina.' Ele riu, e o riso levou um tempo para saber o que era."
+effects = [
+  { rel = { from = "vit.luca", to = "vit.iris", trust = 0.10, affection = 0.06 } },
+  { keep = { who = "vit.luca", text = "Meu pai está vivo e tem a voz mais aguda. Passei anos cantando um homem no tom errado.", pos = 0.44, neg = 0.60, importance = 0.94, about = ["vit.iris"], tags = ["familia", "verdade", "musica"], cat = "descoberta", object = "uma música em lá menor" } },
+]
+[[scene.stage.choice]]
+id = "raiva"
+label = "Perguntar há quanto tempo ela sabe"
+cost = "A resposta tem dois anos e meio."
+drives = { justice = 0.5, recognition = 0.2 }
+traits = { emotionality = 0.4, agreeableness = -0.4 }
+fears = ["traicao"]
+outcome = "'Desde quando você sabe?', perguntou Luca. Íris disse a data. Ele guardou o violão no estojo e errou o fecho três vezes."
+effects = [
+  { rel = { from = "vit.luca", to = "vit.iris", trust = -0.14, resentment = 0.14 } },
+  { emotion = { who = "vit.iris", rejection = 0.10, stress = 0.10 } },
+  { keep = { who = "vit.luca", text = "Íris sabia. Aplaudiu duas vezes a música do meu pai sabendo. Guardei o violão e esqueci de guardar a palheta.", pos = 0.08, neg = 0.78, importance = 0.90, about = ["vit.iris"], tags = ["familia", "traicao", "segredo"], cat = "decepcao_familiar", object = "uma palheta" } },
+]
+[[scene.stage.choice]]
+id = "ela"
+label = "Perguntar como ela ficou"
+cost = "A dele pode esperar uma música."
+drives = { affection = 0.7, family = 0.3 }
+traits = { agreeableness = 0.6 }
+bonds = { "vit.iris" = { affection = 0.8 } }
+outcome = "'E você?', perguntou Luca. Era a primeira pergunta em dois anos e meio que não era sobre o pai. Íris sentou no degrau e respondeu o que quis."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.luca", trust = 0.14, affection = 0.10 } },
+  { emotion = { who = "vit.iris", stress = -0.14, loneliness = -0.18, safety = 0.05 } },
+  { keep = { who = "vit.iris", text = "Contei ao Luca que o nosso pai está vivo e ele perguntou de mim. Disse só o que quis. Coube.", pos = 0.92, neg = 0.16, importance = 0.92, about = ["vit.luca"], tags = ["apoio", "familia", "verdade"], cat = "apoio" } },
+  { keep = { who = "vit.luca", text = "Descobri um pai e percebi uma irmã, na mesma tarde. A irmã estava ali há mais tempo.", pos = 0.62, neg = 0.46, importance = 0.90, about = ["vit.iris"], tags = ["familia", "verdade"], cat = "descoberta" } },
+]
+
+[[scene]]
+id = "duas_saidas"
+line = "D"
+title = "Duas saídas"
+place = "lugar.ambulatorio"
+hour = 16.5
+minutes = 35
+days = [14, 170]
+weekdays = [0, 1, 2, 3, 4]
+when = [ { tie = { a = "vit.iris", b = "vit.raul", min_rung = 2, kinds = ["aproximacao", "caso"] } }, { feels = { from = "vit.raul", to = "vit.iris", dim = "hope", min = 0.34 } } ]
+required = ["vit.iris", "vit.raul"]
+opening = "Raul chegou no fim do expediente com uma desculpa muito bem passada. Íris puxou a cadeira dela para o lado da porta, à vista dele."
+absence = "A desculpa não foi usada. {ausente} já tinha saído."
+[[scene.stage]]
+id = "cadeira"
+actor = "vit.iris"
+prompt = "Ela pode dizer o que quer. Pode também não querer nada e dizer isso."
+[[scene.stage.choice]]
+id = "frase_inteira"
+label = "Dizer não com a frase inteira"
+cost = "Ele é dono do térreo. E daí."
+drives = { autonomy = 0.5, security = 0.4 }
+traits = { assertiveness = 0.6, honesty = 0.4 }
+ties = { "vit.raul" = { desire = -1.0, hope = -0.8, attachment = -0.5 } }
+image = { courage = 0.4 }
+next = "raul_porta"
+outcome = "'Eu não quero que o senhor venha aqui sem ser por trabalho', disse Íris. Não explicou, não pediu desculpa e não sorriu para amaciar."
+effects = [
+  { boundary = { who = "vit.iris", toward = "vit.raul", days = 40, cause = "Íris pediu distância" } },
+  { emotion = { who = "vit.iris", confidence = 0.12, stress = -0.04 } },
+  { keep = { who = "vit.iris", text = "Disse não a Raul Varela com sujeito, verbo e complemento. Ele ficou esperando a vírgula. Não tinha.", pos = 0.74, neg = 0.18, importance = 0.76, about = ["vit.raul"], tags = ["limite", "autonomia"], cat = "" } },
+]
+[[scene.stage.choice]]
+id = "devagar"
+label = "Dizer que pode vir, e que ela decide a distância"
+cost = "Vai ter de decidir em voz alta, toda vez."
+base = -0.2
+drives = { romance = 0.4, affection = 0.3, autonomy = 0.3, adventure = 0.2 }
+traits = { assertiveness = 0.3, openness = 0.3 }
+ties = { "vit.raul" = { desire = 0.8, hope = 0.8, attachment = 0.6 } }
+image = { courage = 0.3 }
+next = "raul_porta"
+outcome = "'Pode vir', disse Íris. 'Sente ali.' Ali ficava a dois metros. Raul sentou, e pela primeira vez em muitos anos foi do tamanho da cadeira."
+effects = [
+  { feels = { from = "vit.iris", to = "vit.raul", hope = 0.05, disclosure = 0.02 } },
+  { feels = { from = "vit.raul", to = "vit.iris", hope = 0.05, attachment = 0.01 } },
+  { emotion = { who = "vit.iris", confidence = 0.08, satisfaction = 0.06 } },
+  { keep = { who = "vit.raul", text = "Íris me mostrou a cadeira e a distância. Sentei onde ela disse. Não me lembro da última vez.", pos = 0.72, neg = 0.14, importance = 0.70, about = ["vit.iris"], tags = ["amor", "respeito", "segredo"], object = "uma cadeira a dois metros" } },
+]
+[[scene.stage.choice]]
+id = "ocupada"
+label = "Dizer que está ocupada"
+cost = "Amanhã ele volta."
+drives = { comfort = 0.3, security = 0.2 }
+traits = { assertiveness = -0.6 }
+fears = ["conflito"]
+outcome = "'Estou ocupada', disse Íris, com a sala vazia. Raul olhou a sala vazia com respeito e disse que voltava."
+effects = [
+  { emotion = { who = "vit.iris", stress = 0.08 } },
+  { keep = { who = "vit.iris", text = "Disse que estava ocupada. Era um não de jaleco. Ele entendeu como um talvez.", pos = 0.16, neg = 0.42, importance = 0.60, about = ["vit.raul"], tags = ["limite", "silencio"] } },
+]
+[[scene.stage]]
+id = "raul_porta"
+actor = "vit.raul"
+prompt = "Raul está acostumado a sair das salas por último."
+[[scene.stage.choice]]
+id = "respeitar"
+label = "Agradecer a clareza e fazer o que ela disse"
+cost = "O orgulho, por uma tarde."
+base = 1.0
+base_why = "A frase dela não deixou dúvida"
+drives = { affection = 0.4, justice = 0.2 }
+traits = { agreeableness = 0.4, conscientiousness = 0.3 }
+bonds = { "vit.iris" = { respect = 0.8 } }
+image = { generosity = 0.2 }
+outcome = "'Entendi', disse Raul. Era uma palavra que ele usava pouco e saiu enferrujada, mas saiu."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.raul", trust = 0.10, respect = 0.10 } },
+  { keep = { who = "vit.raul", text = "Ela falou e eu entendi. Contei a mim mesmo no carro: entendi. Tive de repetir duas vezes.", pos = 0.36, neg = 0.42, importance = 0.70, about = ["vit.iris"], tags = ["respeito", "recusa"] } },
+]
+[[scene.stage.choice]]
+id = "discutir_metragem"
+label = "Responder como quem negocia"
+cost = "Ela não pôs nada à venda."
+drives = { power = 0.6, recognition = 0.4 }
+traits = { agreeableness = -0.5, assertiveness = 0.3 }
+fears = ["perda_de_poder", "rejeicao"]
+outcome = "'Vamos chegar a um meio-termo', disse Raul. Íris abriu a porta e ficou segurando a maçaneta até ele achar o meio-termo do lado de fora."
+effects = [
+  { sign = { who = "vit.iris", about = "vit.raul", signal = -0.6 } },
+  { rel = { from = "vit.iris", to = "vit.raul", trust = -0.14, respect = -0.12, resentment = 0.12 } },
+  { feels = { from = "vit.iris", to = "vit.raul", hope = -0.14, desire = -0.10 } },
+  { boundary = { who = "vit.iris", toward = "vit.raul", days = 60, cause = "Raul negociou um não" } },
+  { keep = { who = "vit.iris", text = "Eu disse o que queria e ele fez uma contraproposta. Segurei a porta aberta. Segurei bem.", pos = 0.40, neg = 0.56, importance = 0.80, about = ["vit.raul"], tags = ["limite", "autonomia", "recusa"] } },
+]
+
+# ================================================================ E
+[[scene]]
+id = "vagao_aceso"
+line = "E"
+title = "Vagão aceso"
+place = "lugar.estacao"
+hour = 20.75
+minutes = 60
+days = [4, 70]
+when = [ { tie = { a = "vit.ada", b = "vit.iris", min_rung = 1, max_rung = 5 } }, { single = "vit.ada" } ]
+required = ["vit.ada", "vit.iris"]
+romance = true
+opening = "O trem parado tem seis vagões apagados. Ada tem a chave do painel. Íris perguntou como é por dentro à noite."
+absence = "O vagão continuou apagado. {ausente} trocou de turno."
+[[scene.stage]]
+id = "painel"
+actor = "vit.ada"
+prompt = "Trem não some, ela costuma dizer. Trem espera linha livre."
+[[scene.stage.choice]]
+id = "acender"
+label = "Acender um vagão inteiro para ela"
+cost = "Dá para ver da vila."
+drives = { romance = 0.6, affection = 0.4, adventure = 0.2 }
+traits = { openness = 0.4, risk_tolerance = 0.4 }
+ties = { "vit.iris" = { hope = 0.6, desire = 0.5 } }
+fears = ["rejeicao"]
+image = { courage = 0.3 }
+next = "iris_no_vagao"
+outcome = "Ada virou a chave e o terceiro vagão acendeu de ponta a ponta. 'Linha livre', disse. Íris entrou sem contar as portas."
+effects = [
+  { sign = { who = "vit.iris", about = "vit.ada", signal = 0.5 } },
+  { rel = { from = "vit.iris", to = "vit.ada", affection = 0.06, attraction = 0.05 } },
+  { keep = { who = "vit.iris", text = "Ada acendeu um vagão inteiro. Só depois de sentar reparei que não tinha contado as portas.", pos = 0.96, neg = 0.02, importance = 0.82, about = ["vit.ada"], tags = ["amor", "trem", "cuidado"], cat = "", object = "um vagão aceso" } },
+]
+[[scene.stage.choice]]
+id = "manutencao"
+label = "Explicar o sistema de freios"
+cost = "É um assunto que ela domina. O outro, nem tanto."
+drives = { competence = 0.5, security = 0.2 }
+traits = { conscientiousness = 0.4, extraversion = -0.3 }
+next = "iris_no_vagao"
+outcome = "Ada explicou o freio a ar com as mãos. Íris fez uma pergunta sobre pressão que nenhum aprendiz tinha feito. A explicação dobrou de tamanho."
+effects = [
+  { rel = { from = "vit.ada", to = "vit.iris", admiration = 0.06, affection = 0.03 } },
+  { rel = { from = "vit.iris", to = "vit.ada", admiration = 0.06, trust = 0.03 } },
+]
+[[scene.stage.choice]]
+id = "solidao"
+label = "Dizer que prefere os plantões em que ela aparece"
+cost = "Depois disso a gentileza muda de nome."
+base = -0.3
+drives = { affection = 0.6, romance = 0.4 }
+traits = { honesty = 0.6 }
+ties = { "vit.iris" = { attachment = 0.6, disclosure = 0.4 } }
+fears = ["rejeicao", "exposicao"]
+image = { honesty = 0.4, courage = 0.4 }
+next = "iris_no_vagao"
+outcome = "'Eu prefiro as noites em que você vem', disse Ada, olhando o manômetro. O manômetro marcava zero e ela conferiu mesmo assim."
+effects = [
+  { feels = { from = "vit.iris", to = "vit.ada", hope = 0.10, disclosure = 0.02 } },
+  { tie = { a = "vit.ada", b = "vit.iris", cause = "Ada disse que prefere as noites com Íris", rung = 3 } },
+  { keep = { who = "vit.ada", text = "Disse a Íris que prefiro as noites em que ela vem. Disse para o manômetro, mas ela ouviu.", pos = 0.76, neg = 0.20, importance = 0.78, about = ["vit.iris"], tags = ["amor", "verdade", "trem"], object = "um manômetro" } },
+]
+[[scene.stage]]
+id = "iris_no_vagao"
+actor = "vit.iris"
+prompt = "Ninguém espera nada. Essa é a parte nova."
+[[scene.stage.choice]]
+id = "ficar"
+label = "Sentar e perguntar quando ele sai"
+cost = "Ficar também é uma resposta."
+drives = { affection = 0.4, romance = 0.5, comfort = 0.2 }
+traits = { openness = 0.3 }
+ties = { "vit.ada" = { hope = 0.7, desire = 0.5 } }
+outcome = "'A que horas sai este trem?', perguntou Íris. 'Às duas e quarenta', disse Ada, 'uma noite a cada três.' Íris tirou os sapatos. Faltavam seis horas."
+effects = [
+  { tie = { a = "vit.ada", b = "vit.iris", cause = "uma noite no vagão aceso", rung = 4 } },
+  { rel = { from = "vit.ada", to = "vit.iris", affection = 0.08, attraction = 0.05, trust = 0.05 } },
+  { rel = { from = "vit.iris", to = "vit.ada", affection = 0.08, trust = 0.06 } },
+  { feels = { from = "vit.ada", to = "vit.iris", hope = 0.10, attachment = 0.02 } },
+  { feels = { from = "vit.iris", to = "vit.ada", hope = 0.10, attachment = 0.02 } },
+  { emotion = { who = "vit.iris", loneliness = -0.16, satisfaction = 0.14, stress = -0.08 } },
+  { keep = { who = "vit.ada", text = "Íris tirou os sapatos no terceiro vagão. Esse trem não vai a lugar nenhum e nunca esteve tão no horário.", pos = 0.94, neg = 0.03, importance = 0.84, about = ["vit.iris"], tags = ["amor", "trem"], object = "um par de sapatos" } },
+]
+[[scene.stage.choice]]
+id = "levantar"
+label = "Agradecer e ir para casa cedo"
+cost = "Amanhã tem ambulatório. Sempre tem."
+drives = { security = 0.5, competence = 0.3 }
+traits = { conscientiousness = 0.3, risk_tolerance = -0.4 }
+fears = ["exposicao", "dependencia"]
+outcome = "Íris agradeceu o vagão e foi embora antes do último bonde. Ada deixou a luz acesa até ela sumir na curva. Dois toques curtos."
+effects = [
+  { feels = { from = "vit.ada", to = "vit.iris", hope = -0.05 } },
+  { rel = { from = "vit.iris", to = "vit.ada", trust = 0.05 } },
+  { keep = { who = "vit.iris", text = "Fui embora cedo. A luz do vagão ficou acesa até a curva. Ela não me perguntou nada e a curva inteira era uma pergunta.", pos = 0.52, neg = 0.30, importance = 0.66, about = ["vit.ada"], tags = ["amor", "medo", "trem"], object = "um vagão aceso" } },
+]
+[[scene.stage.choice]]
+id = "pedir_calma"
+label = "Dizer que quer, e que precisa ir devagar"
+cost = "Explicar o ritmo sem explicar o motivo."
+base = 0.1
+drives = { romance = 0.3, autonomy = 0.4, affection = 0.3 }
+traits = { honesty = 0.5, assertiveness = 0.4 }
+ties = { "vit.ada" = { hope = 0.5, disclosure = 0.5 } }
+image = { honesty = 0.4, courage = 0.4 }
+outcome = "'Eu quero. Devagar', disse Íris. Ada respondeu que tinha trabalhado a vida inteira com horários, e que atrasado não era o mesmo que cancelado."
+effects = [
+  { tie = { a = "vit.ada", b = "vit.iris", cause = "combinaram ir devagar", rung = 4 } },
+  { rel = { from = "vit.iris", to = "vit.ada", trust = 0.12, affection = 0.08 } },
+  { rel = { from = "vit.ada", to = "vit.iris", respect = 0.08, affection = 0.06 } },
+  { feels = { from = "vit.iris", to = "vit.ada", disclosure = 0.05, hope = 0.08 } },
+  { feels = { from = "vit.ada", to = "vit.iris", hope = 0.08 } },
+  { keep = { who = "vit.iris", text = "Pedi devagar e ela não perguntou o motivo. Perguntou se eu queria a janela.", pos = 0.94, neg = 0.06, importance = 0.86, about = ["vit.ada"], tags = ["amor", "limite", "apoio"], cat = "apoio", object = "um lugar na janela" } },
+]
+
+[[scene]]
+id = "mais_um_prato"
+line = "E"
+title = "Mais um prato"
+place = "casa.prado"
+hour = 19.5
+minutes = 70
+days = [14, 170]
+when = [ { tie = { a = "vit.ada", b = "vit.iris", min_rung = 5, kinds = ["aproximacao", "namoro"] } } ]
+required = ["vit.iris", "vit.ada", "vit.bia"]
+guests = ["vit.teo", "vit.luca", "vit.lua"]
+opening = "Íris trouxe Ada para jantar na vila. Bia pôs a mesa para o número certo de pessoas e ficou com um prato a mais na mão."
+absence = "O prato a mais voltou para a pilha. {ausente} não veio jantar."
+meal = true
+[[scene.stage]]
+id = "apresentar"
+actor = "vit.iris"
+prompt = "Bia espera a palavra. Ada, que já foi 'colega' numa outra mesa, espera também."
+[[scene.stage.choice]]
+id = "a_palavra"
+label = "Dizer quem Ada é"
+cost = "Uma palavra. O resto do jantar depende dela."
+drives = { affection = 0.5, justice = 0.3, autonomy = 0.3 }
+traits = { honesty = 0.6, assertiveness = 0.4 }
+ties = { "vit.ada" = { attachment = 0.6, commitment = 0.6 } }
+fears = ["exposicao", "conflito_familiar"]
+image = { courage = 0.6, honesty = 0.4 }
+next = "bia_prato"
+outcome = "'Mãe, a Ada e eu estamos juntas', disse Íris. A panela tampou sozinha. Ada pediu licença para se sentar, como se faz em cabine alheia."
+effects = [
+  { tie = { a = "vit.ada", b = "vit.iris", cause = "Íris disse à mãe quem Ada é", rung = 7, kind = "namoro" } },
+  { rel = { from = "vit.ada", to = "vit.iris", trust = 0.14, admiration = 0.10 } },
+  { feels = { from = "vit.ada", to = "vit.iris", commitment = 0.10, hope = 0.10 } },
+  { keep = { who = "vit.ada", text = "Íris disse a palavra na frente da mãe. Dessa vez eu não fui colega de ninguém.", pos = 0.96, neg = 0.04, importance = 0.90, about = ["vit.iris", "vit.bia"], tags = ["amor", "publico", "familia"], cat = "reconhecimento", object = "um prato a mais" } },
+]
+[[scene.stage.choice]]
+id = "amiga"
+label = "Dizer que Ada é uma amiga"
+cost = "Ada vai sorrir. Já sorriu assim antes."
+drives = { security = 0.4, family = 0.3 }
+traits = { assertiveness = -0.5 }
+fears = ["conflito_familiar"]
+next = "bia_prato"
+outcome = "'Uma amiga', disse Íris. Ada sorriu com a boca. Bia, que escuta gente há trinta anos, reparou em quem tinha ficado com frio."
+effects = [
+  { sign = { who = "vit.ada", about = "vit.iris", signal = -0.35 } },
+  { rel = { from = "vit.ada", to = "vit.iris", trust = -0.05 } },
+  { keep = { who = "vit.ada", text = "Fui amiga até a sobremesa. O arroz estava ótimo.", pos = 0.26, neg = 0.44, importance = 0.70, about = ["vit.iris"], tags = ["amor", "publico", "silencio"], cat = "" } },
+]
+[[scene.stage]]
+id = "bia_prato"
+actor = "vit.bia"
+prompt = "Bia tem uma fé, uma filha e um prato na mão."
+[[scene.stage.choice]]
+id = "servir"
+label = "Pôr o prato na mesa e servir Ada primeiro"
+cost = "No salão vão perguntar. Ela é quem guarda as respostas do salão."
+drives = { family = 0.5, affection = 0.5, belonging = 0.3 }
+traits = { agreeableness = 0.5, openness = 0.4 }
+bonds = { "vit.iris" = { affection = 0.6 } }
+image = { generosity = 0.4 }
+outcome = "Bia serviu Ada antes de todos e perguntou se ela tinha horário para voltar. 'Tenho escala', disse Ada. 'Eu também', disse Bia, e passou a pimenta."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.bia", trust = 0.14, affection = 0.08 } },
+  { rel = { from = "vit.ada", to = "vit.bia", affection = 0.10, trust = 0.10 } },
+  { rel = { from = "vit.bia", to = "vit.ada", affection = 0.08, trust = 0.06 } },
+  { emotion = { who = "vit.iris", stress = -0.12, satisfaction = 0.16, safety = 0.06 } },
+  { keep = { who = "vit.iris", text = "Mamãe serviu Ada primeiro. Uma porta aberta também precisa de dobradiça, ela diz. Foi a dobradiça mais silenciosa da minha vida.", pos = 0.94, neg = 0.03, importance = 0.90, about = ["vit.bia", "vit.ada"], tags = ["familia", "amor", "apoio"], cat = "reconhecimento", object = "um prato a mais" } },
+]
+[[scene.stage.choice]]
+id = "perguntas"
+label = "Fazer as perguntas que faria a qualquer um"
+cost = "São muitas e ela anota."
+base = 0.2
+drives = { knowledge = 0.4, family = 0.4, tradition = 0.2 }
+traits = { assertiveness = 0.4, conscientiousness = 0.4 }
+outcome = "Bia perguntou da mãe, do turno, do salário e se ela cozinhava. Eram exatamente as perguntas que fez ao último namorado de alguém daquela casa. Íris nunca ficou tão contente com um interrogatório."
+effects = [
+  { rel = { from = "vit.bia", to = "vit.ada", trust = 0.05, respect = 0.06 } },
+  { rel = { from = "vit.iris", to = "vit.bia", trust = 0.08 } },
+  { emotion = { who = "vit.iris", satisfaction = 0.10 } },
+  { keep = { who = "vit.ada", text = "A mãe de Íris perguntou se eu cozinho. Perguntou como se pergunta a quem vai voltar.", pos = 0.82, neg = 0.10, importance = 0.76, about = ["vit.bia", "vit.iris"], tags = ["familia", "amor"], cat = "reconhecimento" } },
+]
+[[scene.stage.choice]]
+id = "reuniao"
+label = "Dizer que precisa pensar, e marcar um dia para isso"
+cost = "Ela marca reunião para não ter a conversa. Todos naquela mesa sabem."
+drives = { tradition = 0.5, spirituality = 0.3, security = 0.2 }
+traits = { conscientiousness = 0.3, openness = -0.5, agreeableness = -0.2 }
+fears = ["conflito"]
+outcome = "'Eu preciso de uns dias', disse Bia. Marcou quinta, às quatro, com ela mesma. Pôs o prato na mesa assim mesmo, porque uma coisa era pensar e outra era deixar alguém com fome."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.bia", trust = -0.05, resentment = 0.05 } },
+  { emotion = { who = "vit.iris", stress = 0.10, rejection = 0.05 } },
+  { again = { seed = "quinta_as_quatro", after_days = 4 } },
+  { keep = { who = "vit.iris", text = "Mamãe marcou uma reunião consigo mesma sobre mim. Serviu Ada enquanto marcava.", pos = 0.36, neg = 0.44, importance = 0.78, about = ["vit.bia"], tags = ["familia", "amor", "silencio"], object = "um prato a mais" } },
+]
+
+[[scene]]
+id = "quinta_as_quatro"
+line = "E"
+title = "Quinta, às quatro"
+place = "lugar.salao"
+hour = 16.25
+minutes = 40
+days = [16, 176]
+follow_up = true
+when = []
+required = ["vit.bia", "vit.iris"]
+opening = "Bia preparou a pauta da reunião que marcou consigo mesma. Tem um item. Pediu que Íris viesse como convidada."
+absence = "Bia abriu e fechou a reunião sozinha. {ausente} não pôde vir."
+[[scene.stage]]
+id = "item_unico"
+actor = "vit.bia"
+prompt = "O salão está vazio e as cadeiras, em círculo. Ela sempre arruma em círculo o que a assusta."
+[[scene.stage.choice]]
+id = "convidar_as_duas"
+label = "Convidar as duas para o próximo toque do sino"
+cost = "Primeira fila, para ninguém precisar perguntar duas vezes."
+base = 0.3
+drives = { family = 0.5, belonging = 0.4, affection = 0.4 }
+traits = { openness = 0.4, agreeableness = 0.4 }
+bonds = { "vit.iris" = { affection = 0.6 } }
+image = { courage = 0.3, generosity = 0.3 }
+outcome = "'Item um', leu Bia. 'Guardar dois lugares na primeira fila.' Perguntou se havia objeção. O salão, que tem eco, não apresentou nenhuma."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.bia", trust = 0.16, affection = 0.10, resentment = -0.08 } },
+  { emotion = { who = "vit.iris", stress = -0.12, satisfaction = 0.16 } },
+  { keep = { who = "vit.iris", text = "Mamãe guardou dois lugares na primeira fila. Constou em ata.", pos = 0.94, neg = 0.04, importance = 0.90, about = ["vit.bia", "vit.ada"], tags = ["familia", "amor", "publico"], cat = "reconhecimento", object = "duas cadeiras" } },
+]
+[[scene.stage.choice]]
+id = "nao_entendo"
+label = "Dizer que ainda não entende, e que não vai sair de perto"
+cost = "É honesto e não é o que Íris queria ouvir."
+drives = { family = 0.4, tradition = 0.4, spirituality = 0.3 }
+traits = { honesty = 0.5, openness = -0.3 }
+outcome = "'Ainda não entendo', disse Bia. 'Vou entender sentada do seu lado, não do outro lado da rua.' Íris ficou com a segunda metade da frase."
+effects = [
+  { rel = { from = "vit.iris", to = "vit.bia", trust = 0.05, affection = 0.03 } },
+  { keep = { who = "vit.iris", text = "Mamãe disse que não entende e que não vai embora. Já ouvi declaração pior de gente que entendia.", pos = 0.62, neg = 0.32, importance = 0.82, about = ["vit.bia"], tags = ["familia", "verdade"], cat = "" } },
+]
