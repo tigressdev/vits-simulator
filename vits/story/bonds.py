@@ -28,6 +28,12 @@ FLOW_DAYS = 30.0
 KIN_CHILDREN = 0.12
 
 
+def courtable(w, a: str, b: str) -> bool:
+    """Only two adults who are not blood relatives can hold a romantic dimension at all."""
+    from .hooks import blood
+    return min(w.vits[a].age, w.vits[b].age) >= 18 and not blood(w, a, b)
+
+
 def together(w, a: str, b: str) -> bool:
     va, vb = w.vits[a], w.vits[b]
     return va.home == vb.home and a not in w.story["away"] and b not in w.story["away"]
@@ -70,10 +76,14 @@ def daily(w) -> None:
         x[T.DESIRE] = x[T.DESIRE] * keep_desire + p.desire_rate * pull * (1 - x[T.DESIRE])
         base = grounds(w, a, b, t)
         x[T.HOPE] = base + (x[T.HOPE] - base) * keep_hope
-        x[T.COMMITMENT] += p.commitment_rate * (stay(w, a, b, t) - x[T.COMMITMENT])
+        if courtable(w, a, b):
+            x[T.COMMITMENT] += p.commitment_rate * (stay(w, a, b, t) - x[T.COMMITMENT])
+        else:
+            x[T.COMMITMENT] = x[T.DESIRE] = x[T.JEALOUSY] = 0.0
         for i in range(8):
             x[i] = min(1.0, max(0.0, x[i]))
-        settle(w, key, r, x)
+        if b in va.rel:  # strangers share one read-only default: nothing of theirs to settle
+            settle(w, key, r, x)
     often, less = w.story["often"], math.exp(-1 / 5.0)
     for k in sorted(often):
         often[k] *= less

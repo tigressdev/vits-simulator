@@ -172,6 +172,9 @@ def inspect(c) -> list[str]:
                 elif k == "story_public":
                     fact(where, x)
 
+    def minor(a, b):
+        return any(c.vits.get(p, {}).get("age", 99) < 18 for p in (a, b))
+
     for sid, x in s.scenes.items():
         condition(f"cena {sid}", x["when"])
         for st in x["stage"]:
@@ -193,6 +196,10 @@ def inspect(c) -> list[str]:
                                     person(where, z[p])
                         if "story_fact" in z:
                             fact(where, z["story_fact"])
+                        if k in ("tie", "feels", "rel", "date"):
+                            a, b = (z["a"], z["b"]) if k == "tie" else (z["from"], z["to"])
+                            if minor(a, b) and (k in ("tie", "date") or {"attraction", "desire", "commitment", "jealousy", "hope", "novelty"} & set(z)):
+                                bad.append(f"{where}: efeito amoroso envolvendo menor")
                         if k == "keep" and z["who"] != "presentes":
                             person(where, z["who"])
                         if k == "keep" and z.get("cat") and z["cat"] not in T.CATEGORIES:
