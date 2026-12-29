@@ -187,6 +187,9 @@ on = "lembranca"
 text = ["{a} abriu a gaveta das coisas guardadas. Estava lá {objeto}.", "{a} foi procurar outra coisa e demorou na gaveta. Era {objeto}."]
 [[line]]
 on = "lembranca"
+text = ["{a} ficou um minuto {a:parado/parada} com a gaveta aberta. A lembrança veio inteira: “{assunto}”", "{a} abriu a gaveta, não achou o que queria e lembrou do que não queria: “{assunto}”"]
+[[line]]
+on = "lembranca"
 by = "vit.teo"
 text = ["Téo tirou o bilhete do bolso, leu a segunda metade e guardou. O vinco já é mais velho do que a república."]
 [[line]]

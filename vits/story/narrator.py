@@ -118,8 +118,8 @@ def facts_of(w, e: dict) -> set[str]:
     return out
 
 
-def fits(line: dict, e: dict, out: str, facts: set[str]) -> int:
-    """Specificity of a line for an entry, or -1 when it does not apply."""
+def fits(line: dict, e: dict, out: str, facts: set[str], given=()) -> int:
+    """Specificity of a line for an entry, or -1 when it does not apply. ``given``: words supplied from outside the entry."""
     who, score = e["who"], 0
     if "by" in line:
         if line["by"] != who[0]:
@@ -149,7 +149,7 @@ def fits(line: dict, e: dict, out: str, facts: set[str]) -> int:
     for f in line.get("unless", ()):
         if f in facts:
             return -1
-    if any(f"{{{k}}}" in t and not e.get(NEEDS[k]) for t in line["_all"] for k in NEEDS):
+    if any(f"{{{k}}}" in t and k not in given and not e.get(NEEDS[k]) for t in line["_all"] for k in NEEDS):
         return -1
     return score
 
@@ -158,7 +158,7 @@ def fits(line: dict, e: dict, out: str, facts: set[str]) -> int:
 NEEDS = {"coisa": "thing", "valor": "amount", "tema": "topic", "assunto": "text", "diz": "says", "sentido": "sense", "lembranca": "echo", "vista": "seen", "historia": "said", "objeto": "obj"}
 
 
-def choose(w, key: str, e: dict) -> str:
+def choose(w, key: str, e: dict, given=()) -> str:
     """Best line for this entry. Lines already told give way to others, even less specific ones."""
     pool = w.content.story.lines_by.get(key) or w.content.story.lines_by.get(key.split(".")[0])
     if not pool:
@@ -166,7 +166,7 @@ def choose(w, key: str, e: dict) -> str:
     out, facts, said = outcome(e), facts_of(w, e), w.story["said"]
     best, top = None, -1e9
     for line in pool:
-        k = fits(line, e, out, facts)
+        k = fits(line, e, out, facts, given)
         if k < 0:
             continue
         for i, text in enumerate(line["_all"]):
@@ -198,7 +198,7 @@ def words(w, e: dict) -> dict:
 
 # -- telling -----------------------------------------------------------------------------------------------------------
 def tell(w, key: str, e: dict, extra: dict | None = None) -> str:
-    text = choose(w, key, e)
+    text = choose(w, key, e, [k for k, x in (extra or {}).items() if x])
     return fill(text, {**words(w, e), **(extra or {})}) if text else ""
 
 
@@ -250,10 +250,13 @@ def _key(e: dict) -> str:
 
 def _extra(w, e: dict) -> dict:
     """Words of a kind that are not in every entry."""
+    out = {}
     if e["kind"] in ("soube", "pergunta", "contou", "achou", "publico") and e.get("fid"):
         from .secrets import saying
-        return {"historia": e.get("said") or saying(w, e["fid"])}
-    return {}
+        out["historia"] = e.get("said") or saying(w, e["fid"])
+    if e["kind"] == "achou":
+        out["objeto"] = e["text"]
+    return out
 
 
 def _aside(w, e: dict) -> str:

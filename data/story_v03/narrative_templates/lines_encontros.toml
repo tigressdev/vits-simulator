@@ -671,6 +671,15 @@ text = [
 ]
 [[line]]
 on = "recusa.mensagem"
+unless = ["vista"]
+text = [
+  "{a} escreveu a {b}. {b} respondeu que agora não. {a} leu “agora” várias vezes, por ser a parte boa.",
+  "{b} respondeu a {a} com uma frase inteira, com ponto final. O ponto final ficou.",
+  "{a} mandou mensagem. {b} disse que hoje não ia conversar. Foi a conversa.",
+  "{b} pediu que {a} não escrevesse naquela hora. {a} apagou o que já tinha começado a escrever.",
+]
+[[line]]
+on = "recusa.mensagem"
 by = "vit.raul"
 to = "vit.iris"
 is = { unanswered = true }

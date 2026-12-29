@@ -342,14 +342,18 @@ def test_the_narrator_only_uses_words_and_names_it_was_given(town):
 
 def test_every_entry_can_be_told_without_holes():
     w = snapshot.clone(season())
-    told = 0
+    told, silent = 0, []
     for e in w.story["log"]:
+        if e["kind"] in narrator.SILENT_KINDS:
+            continue
         text = narrator.line(w, e)
         if text:
             told += 1
             assert not any(z in text for z in "{}") and "None" not in text and "vit." not in text and "lugar." not in text, text
             assert text.rstrip()[-1] in ".!?…”\"", text
-    assert told > 100
+        else:
+            silent.append((e["kind"], e.get("act") or e.get("level") or ""))
+    assert told > 100 and not silent, silent[:5]
 
 
 def test_the_narrator_changes_nothing_that_happened():
