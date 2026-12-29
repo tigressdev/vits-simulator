@@ -6,7 +6,7 @@ line used before loses its turn, so the same evening is not told twice with the 
 
 What a line may do: choose the manner, the gesture, the object that the engine recorded and
 the irony. What it may not do: name somebody who was not there, state an amount, a decision or
-a consequence that is not in the entry. ``tests/test_story_narrator.py`` checks the whole pool.
+a consequence that is not in the entry. ``tests/test_story_rules.py`` checks the whole pool.
 
 Tokens: {a} who acts, {b} the other one, {a:ele/ela} by gender, {lugar} {hora} {dia} {coisa}
 {valor} {tema} {assunto} {diz} {sentido} {lembranca} {vista} {par} and the ones a kind adds.

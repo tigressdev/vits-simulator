@@ -118,7 +118,7 @@ def context(w) -> None:
     clocks.refresh(w)
 
 
-HANDLERS = {"story_urge": clocks.ring, "story_letter": moves.deliver, "story_visitor": visitors.arrive, "story_departure": visitors.depart}
+HANDLERS = {"story_urge": clocks.ring, "story_letter": moves.deliver, "story_word": moves.word_read, "story_visitor": visitors.arrive, "story_departure": visitors.depart}
 
 
 # -- integrity --------------------------------------------------------------------------------------------------------

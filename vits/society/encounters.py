@@ -75,6 +75,10 @@ def approach(w, v, o) -> None:
     if a.impulse and w.on["impulses"]:
         v.urges.pop(a.impulse, None)
     if a.remote and (w.story is None or x.place != (v.place or v.home)):
+        if w.story is not None and o.story is not None and not reachable(w, x):
+            from ..story import moves
+            moves.leave_word(w, v, x, a)
+            return
         if not reachable(w, x) or not consent(w, v, x, a):
             decline(w, v, x, a, unanswered=not reachable(w, x))
             return

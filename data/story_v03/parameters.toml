@@ -315,3 +315,11 @@ value = 0.09
 range = [0.0, 0.3]
 unit = "probabilidade por dia"
 meaning = "Chance diária de quem mora junto reparar num rastro que está à vista."
+[[param]]
+id = "evening_weight"
+name = "peso de uma noite boa"
+group = "relações"
+value = 1.2
+range = [0.0, 2.4]
+unit = "utilidade"
+meaning = "Quanto um encontro que correu bem anima cada pessoa a dar o passo seguinte. Hipótese de desenho."

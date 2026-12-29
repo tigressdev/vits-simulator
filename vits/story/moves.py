@@ -14,6 +14,7 @@ from ..behavior.options import BREAK, BUSY, Option, approachable
 from ..psychology import emotions
 from ..society import relations, schedule
 from ..simulation.clock import DAY
+from ..simulation.scheduler import P_IMPULSE
 from . import bonds, clocks, couples, echo, secrets, terms as T
 from .state import climate, climb, count, ensure, feel, log, mate, other, over, shift, tie, ties_of, years
 
@@ -67,6 +68,11 @@ def _interested(w, v, x, urges) -> bool:
     return bool({T.COURT, T.LONGING, T.DECIDE} & urges) or feel(w, v.id, x.id, T.DESIRE) >= 0.32
 
 
+def _fond(w, v, x, t) -> bool:
+    """Slow love also asks somebody out: attachment and hope inside a courtship, without any fever."""
+    return t is not None and t["kind"] == T.COURTSHIP and v.rel_to(x.id)[V.ATTRACTION] >= 0.3 and feel(w, v.id, x.id, T.HOPE) >= 0.36 and feel(w, v.id, x.id, T.ATTACHMENT) >= 0.2
+
+
 # Conditions written as functions of what the person who starts knows and feels. m: Moment, t: tie, near: same place.
 WHEN = {
     "puxar_assunto": lambda w, v, x, m, t, near, u: v.rel_to(x.id)[V.ATTRACTION] >= 0.25 and _interested(w, v, x, u),
@@ -74,7 +80,7 @@ WHEN = {
     "elogiar": lambda w, v, x, m, t, near, u: v.rel_to(x.id)[V.ADMIRATION] >= 0.3 or v.rel_to(x.id)[V.ATTRACTION] >= 0.35,
     "flertar": lambda w, v, x, m, t, near, u: v.rel_to(x.id)[V.ATTRACTION] >= 0.3 and (x.id == mate(w, v.id) or _interested(w, v, x, u)) and _discreet(w, v, x, near),
     "mensagem": lambda w, v, x, m, t, near, u: not near and (_interested(w, v, x, u) or t is not None and t["climate"] == T.APART),
-    "convidar_cafe": lambda w, v, x, m, t, near, u: not _date_open(w, v.id, x.id) and _interested(w, v, x, u),
+    "convidar_cafe": lambda w, v, x, m, t, near, u: not _date_open(w, v.id, x.id) and (_interested(w, v, x, u) or _fond(w, v, x, t)),
     "convidar_jantar": lambda w, v, x, m, t, near, u: not _date_open(w, v.id, x.id) and (_interested(w, v, x, u) or T.CARE in u),
     "sair_juntos": lambda w, v, x, m, t, near, u: near and not hidden(w, v.id, x.id) and v.rel_to(x.id)[V.ATTRACTION] >= 0.2 and 8 <= m.hour <= 21 and (x.id == mate(w, v.id) or _interested(w, v, x, u)),
     "oferecer_presente": lambda w, v, x, m, t, near, u: near and m.purse >= 2100 and (bool(u) or x.id == mate(w, v.id)),
@@ -983,3 +989,38 @@ def deliver(w, data: dict) -> None:
     if t is not None and t["fact"] and not secrets.is_public(w, t["fact"]) and w.rng.uniform("guardou", x.id) < 0.4:  # paper stays in the house
         secrets.drop_clue(w, t["fact"], "carta", x.home, 0.34 + 0.40 * w.rng.uniform("rastro.forca", x.id), x.id, w.content.story.templates["rastros"]["carta"].format(nome=x.name, alvo=v.name))
         count(w, "rastros")
+
+
+# -- messages that wait ---------------------------------------------------------------------------------------------------------
+WORD_WAITS = 14 * 60     # minutes after which silence is taken as silence
+WORD_STEP = 35
+
+
+def leave_word(w, v, x, a) -> None:
+    """The other person is busy or asleep. A message is not a visit: it stays there until they look."""
+    until = w.time + WORD_WAITS
+    w.story["wait"][f"{v.id}>{x.id}"] = until
+    count(w, "recados")
+    w.agenda.at(w.time + WORD_STEP, "story_word", {"v": v.id, "x": x.id, "a": a.id, "until": until}, P_IMPULSE, w.rng.tiebreak(w.time, x.id))
+    w.agenda.at(w.time + 3, "free", {"v": v.id}, 4, w.rng.tiebreak(w.time + 3, v.id))
+
+
+def word_read(w, data: dict) -> None:
+    """Did they look at it by now? Reading is not accepting: the answer is decided as it always is."""
+    from ..society import encounters
+    v, x, a = w.vits[data["v"]], w.vits[data["x"]], w.content.actions[data["a"]]
+    key, s = f"{v.id}>{x.id}", w.content.story.moves[data["a"]]
+    if {v.id, x.id} & set(w.story["away"]) or a.adult and not clocks.may(w, v, x):
+        return
+    if w.time >= data["until"]:
+        declined(w, v, x, a, s, None)
+        return
+    hour = w.time % DAY / 60
+    if hour < 7.5 or hour > 22.5 or not encounters.reachable(w, x) or not encounters.reachable(w, v) or at_work(x, w.time) or w.pending is not None:
+        w.agenda.at(w.time + WORD_STEP, "story_word", data, P_IMPULSE, w.rng.tiebreak(w.time, x.id))
+        return
+    if w.story["wait"].get(key) == data["until"]:
+        del w.story["wait"][key]
+    if x.place == (v.place or v.home) and not x.home == v.home:
+        return  # they met before the answer was typed
+    encounters.approach(w, v, Option(a, v.place or v.home, target=x.id, info={}, story=s))

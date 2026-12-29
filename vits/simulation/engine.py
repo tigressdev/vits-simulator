@@ -155,7 +155,7 @@ def _story(kind: str):
 
 
 HANDLERS = {
-    **{k: _story(k) for k in ("story_urge", "story_letter", "story_visitor", "story_departure")},
+    **{k: _story(k) for k in ("story_urge", "story_letter", "story_word", "story_visitor", "story_departure")},
     "free": deciding.free_event,
     "arrive": lambda w, d: activities.arrive(w, w.acts[d["a"]]),
     "act_end": lambda w, d: activities.finish(w, w.acts[d["a"]]),
