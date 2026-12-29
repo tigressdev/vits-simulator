@@ -568,6 +568,51 @@
       ],
       "venue": "American Psychologist",
       "doi": "10.1037/0003-066X.61.4.305"
+    },
+    {
+      "id": "rusbult_1980",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Commitment and satisfaction in romantic associations: A test of the investment model",
+      "registered_years": [
+        1980
+      ],
+      "venue": "Journal of Experimental Social Psychology",
+      "doi": "10.1016/0022-1031(80)90007-4"
+    },
+    {
+      "id": "andersen_gill_1982",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Cox's Regression Model for Counting Processes: A Large Sample Study",
+      "registered_years": [
+        1982
+      ],
+      "venue": "The Annals of Statistics",
+      "doi": "10.1214/aos/1176345976"
+    },
+    {
+      "id": "kaplan_meier_1958",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Nonparametric Estimation from Incomplete Observations",
+      "registered_years": [
+        1958,
+        2012
+      ],
+      "venue": "Journal of the American Statistical Association",
+      "doi": "10.1080/01621459.1958.10501452"
+    },
+    {
+      "id": "daley_kendall_1964",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Epidemics and Rumours",
+      "registered_years": [
+        1964
+      ],
+      "venue": "Nature",
+      "doi": "10.1038/2041118a0"
     }
   ],
   "software": [
@@ -655,7 +700,7 @@
     {
       "id": "fastapi",
       "status": "confirmado",
-      "version": "0.170.2",
+      "version": "0.170.3",
       "license": "MIT",
       "requires_python": ">=3.11",
       "released": "2026-12-29",

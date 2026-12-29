@@ -296,7 +296,7 @@ def r05():
     said = Counter()
     for r in runs("base").values():
         for act, a, b, o, n in r["deeds"]:
-            if b == "vit.nina" and act in ("convidar_cafe", "convidar_jantar", "tentar_reconciliacao", "beijar", "declarar_se", "combinar_exclusividade", "assumir_em_publico", "mensagem"):
+            if b == "vit.nina" and act in ("convidar_cafe", "convidar_jantar", "tentar_reconciliacao", "beijar", "declarar_se", "combinar_exclusividade", "assumir_em_publico"):
                 said[NAME.get(a, a), "não" if o == "nao" else "sim" if o in ("sim", "mal") else "sem resposta"] += n
     f = [f"No cenário neutro, aos 60 dias, Nina não está com ninguém em {pct(rate('base', lambda r: nina_life(r) == 'ninguém'))}."]
     f += [f"{branch_title(a)}: " + ", ".join(f"{k} {n}" for k, n in sorted(data[a].items(), key=lambda kv: -kv[1])) + f" (de {len(runs(a))} vidas)." for a in arms if a != "base"]
