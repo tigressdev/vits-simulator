@@ -111,3 +111,23 @@ def test_outcome_text_is_never_told_before_it_happens():
             seed = w.content.seeds[e["detail"]["seed"]]
             assert set(e["vits"]) <= set(seed["required"]) | set(seed["guests"])
             assert e["detail"]["vit"] in e["vits"]
+
+
+def test_explaining_never_changes_a_choice(monkeypatch):
+    """Scores come from the exact numbers. Rounding, shortening or silencing the reasons moves nothing."""
+    told = simulate(3, "deep", 12, trace=2)
+    monkeypatch.setattr(director, "reasons", lambda w, c, terms: [])
+    silent = simulate(3, "deep", 12, trace=0)
+    paths = [{sid: [x["choice"] for x in st["log"]] for sid, st in w.scenes.items()} for w in (told, silent)]
+    assert paths[0] == paths[1] and any(paths[0].values())
+    assert [e["t"] for e in told.chronicle] == [e["t"] for e in silent.chronicle] and told.rng.to_dict() == silent.rng.to_dict()
+
+
+def test_score_is_the_sum_of_every_contribution():
+    w = build(0, "deep", trace=0)
+    for sid in DONE:
+        for st in w.content.seeds[sid]["stage"]:
+            v = w.vits[st["actor"]]
+            for terms, o in zip(director.contributions(w, v, st), director.weigh(w, v, st)):
+                assert o["score"] == pytest.approx(sum(z[3] for z in terms), abs=1e-12)
+                assert abs(o["score"] - sum(d["v"] for d in o["why"])) < 0.0005 * len(terms) + 0.005 * len(terms)

@@ -1,0 +1,13 @@
+{
+ "o_que_e": "Efeito de trocar a soma de contribuições arredondadas pela soma exata nas escolhas de cena.",
+ "sementes": 40,
+ "dias": 24,
+ "escolhas": 605,
+ "maior_diferenca_de_nota": 0.0091,
+ "media_da_diferenca_de_nota": 0.00194,
+ "maior_diferenca_de_probabilidade": 0.002451,
+ "media_da_diferenca_de_probabilidade": 0.00045,
+ "trocas_esperadas": 0.3377,
+ "trocas_por_mil_escolhas": 0.5583,
+ "favorito_diferente": 1
+}

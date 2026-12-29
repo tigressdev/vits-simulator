@@ -10,6 +10,10 @@
   {
    "content": "252127387ab63dd6",
    "why": "Casamentos com a duração real (34 e 23 anos) no lugar dos dez anos genéricos. Com a data antiga reposta, as 10 assinaturas anteriores se repetem: nenhuma decisão mudou."
+  },
+  {
+   "content": "252127387ab63dd6",
+   "why": "Nas cenas, a nota passa a ser a soma exata das contribuições, não a soma das explicações arredondadas. Medido em 605 escolhas: diferença máxima de nota 0,009, de probabilidade 0,0025, e 0,34 escolha trocada (reports/v03/director_scoring.json)."
   }
  ],
  "runs": [
@@ -43,7 +47,7 @@
    "scenario": "porto_da_lua",
    "days": 9,
    "trace": 2,
-   "digest": "5c425e3aebd3c1b7"
+   "digest": "01abcb3d9610fb87"
   },
   {
    "seed": 4,

@@ -8,6 +8,8 @@ and memories used everywhere else. With a player in charge of that actor, the pl
 """
 from __future__ import annotations
 
+import math
+
 from .. import vocab as V
 from ..behavior import choice as C
 from ..psychology import drives, emotions, selfimage
@@ -150,9 +152,8 @@ def contributions(w, v, stage: dict) -> list[list[tuple[str, str, str, float]]]:
 
 
 def total(terms) -> float:
-    """Score of an alternative."""
-    seen = sorted((round(z[3], 3) for z in terms if abs(z[3]) >= 0.005), key=lambda z: -abs(z))
-    return round(sum(seen), 4)
+    """Score of an alternative: the exact sum, whatever the explanation later rounds or leaves out."""
+    return math.fsum(z[3] for z in terms)
 
 
 def _label(w, c: dict, part: str, key: str, who: str) -> str:
@@ -198,7 +199,7 @@ def run_stage(w, sid: str, k: str, alone: bool = False) -> None:
     options = weigh(w, v, stage)
     if v.id == w.focus and w.autonomy != "autonomous" and not alone:
         w.pending = {"kind": "cena", "vit": v.id, "seed": sid, "stage": k, "t": w.time, "title": seed["title"], "text": stage["prompt"],
-                     "options": [{**{x: o[x] for x in ("id", "label", "cost", "score", "blocked")}, "why": o["why"][:4]} for o in options]}
+                     "options": [{**{x: o[x] for x in ("id", "label", "cost", "blocked")}, "score": round(o["score"], 3), "why": o["why"][:4]} for o in options]}
         return
     fit = [o for o in options if not o["blocked"]]
     strategy, _, _, band = C.settings(w, v)
@@ -224,7 +225,8 @@ def resolve(w, sid: str, k: str, choice: str, by: str, options: list[dict] | Non
     w.tell("cena", c["outcome"], here, seed["place"], 0.92, "city", ["historia"],
            {"seed": sid, "stage": k, "choice": choice, "by": by, "vit": v.id, "label": c["label"], "why": chosen["why"][:6]})
     if w.trace == 2 or w.trace == 1 and w.focus == v.id:
-        v.log.append({"t": w.time, "kind": "cena", "title": seed["title"], "text": stage["prompt"], "pick": choice, "by": by, "options": options})
+        v.log.append({"t": w.time, "kind": "cena", "title": seed["title"], "text": stage["prompt"], "pick": choice, "by": by,
+                      "options": [{**o, "score": round(o["score"], 3)} for o in options]})
         del v.log[:-16]
     drives.satisfy(v, w.time, w.p, [(V.DRIVE_IX[d], x) for d, x in c.get("drives", {}).items()], 1.0)
     selfimage.observe(w, v, [(V.IMAGE_IX[d], x) for d, x in c.get("image", {}).items()], [w.vits[x] for x in here if x != v.id], 2.0)
