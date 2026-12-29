@@ -27,6 +27,8 @@ IMAGE = ("generosity", "diligence", "courage", "sociability", "honesty", "civic"
 BODY = ("noise_sensitivity", "sleep_recovery", "appetite", "satiety", "metabolism", "activity", "stress_sensitivity")
 
 POLITICS = ("property", "distribution", "regime", "culture", "openness", "engagement")
+#: What -1 and +1 mean on each axis. The sign is a coordinate, not a value judgement.
+AXIS_POLES = {"property": ("privada", "coletiva"), "distribution": ("mercado", "redistribuição"), "regime": ("monarquia", "república"), "culture": ("tradicional", "liberal")}
 
 IMPULSES = ("contact", "novelty", "romance", "unburden", "confront")
 

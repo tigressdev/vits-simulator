@@ -89,8 +89,8 @@ class Jobs:
 
 
 class Service:
-    def __init__(self, root: Path = ROOT, seed: int = 0, mode: str = "deep", scenario: str = "porto_da_lua", autosave: bool = True):
-        self.root, self.saves, self.autosave = root, root / "saves", autosave
+    def __init__(self, root: Path = ROOT, seed: int = 0, mode: str = "deep", scenario: str = "porto_da_lua", autosave: bool = True, saves: Path | None = None):
+        self.root, self.saves, self.autosave = root, Path(saves) if saves else root / "saves", autosave
         self.lock = threading.RLock()
         self.jobs = Jobs()
         self.rev, self.warnings = 1, []

@@ -28,7 +28,7 @@ def _bar(label: str):
 def cmd_serve(a) -> int:
     from .api.server import serve
     from .api.service import Service
-    service = Service(seed=a.seed, mode=a.mode, scenario=a.scenario)
+    service = Service(seed=a.seed, mode=a.mode, scenario=a.scenario, saves=a.saves)
     if a.resume:
         if not (service.saves / "automatico.json").is_file():
             print("Não há partida automática para retomar. Começando do zero.")
@@ -37,7 +37,7 @@ def cmd_serve(a) -> int:
     server = serve(service, a.host, a.port, verbose=a.verbose)
     host, port = server.server_address[:2]
     url = f"http://{'localhost' if host in ('127.0.0.1', '0.0.0.0') else host}:{port}/"
-    print(f"VITS {__version__} no ar em {url}\nPara encerrar, use Ctrl+C.")
+    print(f"VITS {__version__} no ar em {url}\nPara encerrar, use Ctrl+C.", flush=True)
     if host not in ("127.0.0.1", "::1"):
         print("Atenção: qualquer aparelho desta rede pode abrir e controlar a simulação. Não há senha.")
     if not a.no_browser:
@@ -182,6 +182,7 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--host", default="127.0.0.1", help="endereço de escuta; o padrão só aceita este computador")
     q.add_argument("--no-browser", action="store_true", help="não abre o navegador")
     q.add_argument("--resume", action="store_true", help="retoma a última partida automática")
+    q.add_argument("--saves", type=Path, metavar="PASTA", help="onde guardar as partidas (padrão: saves, na pasta do projeto)")
     q.add_argument("--verbose", action="store_true", help="mostra cada pedido no terminal")
     q.set_defaults(run=cmd_serve)
     q = sub.add_parser("run", help="simula sem interface e resume o que aconteceu")

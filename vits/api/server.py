@@ -33,6 +33,13 @@ def whole(q: dict, key: str, default: int = 0) -> int:
         raise Refused(f"'{key}' precisa ser um número inteiro.") from None
 
 
+def real(q: dict, key: str, default: float = 0.0) -> float:
+    try:
+        return float(q.get(key, default) or 0)
+    except (TypeError, ValueError):
+        raise Refused(f"'{key}' precisa ser um número.") from None
+
+
 # -- routes: (service, path parts after the first, query or body) -> dictionary ----------------------------
 GET = {
     "state": lambda s, p, q: s.state(),
@@ -40,7 +47,7 @@ GET = {
     "vit": lambda s, p, q: s.vit(p[0], p[1] if len(p) > 1 else ""),
     "house": lambda s, p, q: s.house(p[0]),
     "timeline": lambda s, p, q: s.read("timeline", section=q.get("section", ""), vit=q.get("vit", ""), house=q.get("house", ""), before=whole(q, "before"),
-                                       limit=max(1, min(200, whole(q, "limit", 60))), floor=float(q.get("floor", 0) or 0), public=q.get("public") == "1"),
+                                       limit=max(1, min(200, whole(q, "limit", 60))), floor=real(q, "floor"), public=q.get("public") == "1"),
     "station": lambda s, p, q: s.read("station"),
     "seeds": lambda s, p, q: s.read("seeds"),
     "laboratory": lambda s, p, q: s.read("laboratory"),
@@ -56,8 +63,8 @@ POST = {
     "load": lambda s, p, b: s.load(b.get("file", "")),
     "delete-save": lambda s, p, b: s.delete_save(b.get("file", "")),
     "import": lambda s, p, b: s.restore(b),
-    "compare": lambda s, p, b: s.compare(b.get("days", 7), b.get("start", "abertura"), b.get("seeds", 1), b.get("vit", "")),
-    "experiment": lambda s, p, b: s.experiment(b.get("id", ""), b.get("seeds", 0)),
+    "compare": lambda s, p, b: s.compare(real(b, "days", 7), b.get("start", "abertura"), whole(b, "seeds", 1), b.get("vit", "")),
+    "experiment": lambda s, p, b: s.experiment(b.get("id", ""), whole(b, "seeds")),
     "cancel": lambda s, p, b: s.jobs.cancel(whole(b, "id")),
 }
 

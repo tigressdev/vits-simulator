@@ -24,6 +24,7 @@ SECTION = {  # chronicle kind -> newspaper section
     "encontro": "lacos", "acordo": "lacos", "rompimento": "lacos", "mudanca": "lacos", "descoberta": "lacos", "segredo": "lacos", "ajuda": "lacos",
     "divida": "dinheiro", "compra": "dinheiro", "imprevisto": "dinheiro",
 }
+URGENT = {0: "Está com o estômago roncando.", 1: "Está caindo de sono.", 3: "Precisa de um banheiro, e já."}
 NEED_WORDS = {
     "hunger": ("com muita fome", "com fome", "sem fome"), "energy": ("sem energia", "com cansaço", "com disposição"),
     "hygiene": ("precisando de banho", "com um banho vencendo", "de banho tomado"), "bladder": ("sem poder esperar", "vai precisar parar logo", "sem pressa"),
@@ -195,7 +196,7 @@ def bond_words(r) -> list[str]:
         out.append("respeita")
     if r[V.RESENTMENT] > 0.3:
         out.append("guarda mágoa")
-    return out or (["mal conhece"] if r[V.FAMILIARITY] < 0.3 else ["convive"])
+    return out or (["mal conhece"] if r[V.FAMILIARITY] < 0.3 else ["só convive"])
 
 
 def relations_view(w, v) -> list[dict]:
@@ -237,6 +238,19 @@ def knowledge_view(w, v) -> list[dict]:
     return out
 
 
+def nights_view(records: list) -> list[dict]:
+    """Sleep per waking day, last two weeks. Someone who wakes at three and goes back to bed had one night, not two."""
+    days: dict[int, list[float]] = {}
+    for day, minutes, energy, quality in records:
+        if day > 1:  # the simulation opens in the middle of the first night
+            d = days.setdefault(day, [0, 0.0, 0.0])
+            d[0], d[1], d[2] = d[0] + minutes, energy, d[2] + quality * minutes
+    if not days:
+        return []
+    return [{"day": k, "hours": round(m / 60, 2), "energy": e, "quality": round(q / max(1, m), 3)}
+            for k, (m, e, q) in ((k, days.get(k, [0, 0.0, 0.0])) for k in range(max(min(days), max(days) - 13), max(days) + 1))]
+
+
 def impulses_view(w, v) -> list[dict]:
     """The Weibull clocks, with the five quantities that must not be confused (docs/04)."""
     terms = impulses.covariates(w, v)
@@ -276,7 +290,7 @@ def account_name(w, a: str) -> str:
     if a in w.content.institutions:
         return w.content.institutions[a]["name"]
     return {"ext.receita": "De fora da cidade", "ext.clientes": "Fregueses", "ext.visitantes": "Visitantes", "ext.previdencia": "Previdência", "ext.abertura": "Saldo inicial",
-            "ext.fornecedores": "Fornecedores", "ext.servicos": "Contas e serviços"}.get(a, a.replace("ext.", "").replace("_", " ").capitalize())
+            "ext.fornecedores": "Fornecedores", "ext.servicos": "Contas e serviços", "ext.gas": "Gás", "ext.oficina": "Oficina", "ext.telhadista": "Telhadista"}.get(a, a.replace("ext.", "").replace("_", " ").capitalize())
 
 
 def movements(w, accounts, limit: int = 30) -> list[dict]:
@@ -308,7 +322,7 @@ def politics_of(w, v) -> dict | None:
         return None
     pref = politics.preference(w, v)
     best, margin = politics.favourite(w, v)
-    return {"axes": [{"id": k, "name": V.pt(k), "value": round(v.politics[k], 2)} for k in ("property", "distribution", "regime", "culture")],
+    return {"axes": [{"id": k, "name": V.pt(k), "value": round(v.politics[k], 2), "poles": list(poles)} for k, poles in V.AXIS_POLES.items()],
             "openness": round(v.politics["openness"], 2), "engagement": round(v.politics["engagement"], 2), "leaning": best, "margin": round(margin, 3), "voted": v.voted,
             "options": [{"id": o, "name": w.content.options[o]["name"], "u": round(pref[o]["u"], 3), "parts": [{"k": k, "label": politics.PART_PT[k], "v": round(x, 3)} for k, x in pref[o]["parts"].items()],
                          "money": [{"label": k, "v": round(x, 3)} for k, x in pref[o]["money"]], "facts": [{"title": w.fact(f).get("title", ""), "v": x} for f, x in pref[o]["facts"]]} for o in politics.OPTIONS],
@@ -354,10 +368,10 @@ def _order_label(w, q: dict) -> str:
 
 def stats_view(v) -> dict:
     s, h = v.stats, max(1, v.stats["clock"])
-    nights = s["nights"][-7:]
+    nights = nights_view(s["nights"])
     return {"needs": [round(x / h, 1) for x in s["need"]], "low": [round(x / h, 4) for x in s["low"]], "days": round(h / clock.DAY, 2), "decisions": s["decisions"],
             "entropy": round(s["entropy"] / max(1, s["decisions"]), 3), "best": round(s["best"] / max(1, s["decisions"]), 3),
-            "sleep_h": round(sum(x[1] for x in nights) / 60 / len(nights), 2) if nights else None, "nights": [{"day": x[0], "hours": round(x[1] / 60, 2), "energy": x[2], "quality": x[3]} for x in nights],
+            "sleep_h": round(sum(x["hours"] for x in nights) / len(nights), 2) if nights else None, "nights": nights,
             "woken": s["woken"], "accidents": s["accidents"], "minutes": dict(sorted(s["min"].items(), key=lambda kv: -kv[1])), "actions": dict(sorted(s["n"].items(), key=lambda kv: -kv[1])[:12]),
             "met": s["met"], "asked": s["asked"], "accepted": s["accepted"], "lessons": s["lessons"], "earned": cr(s["earned"]), "projects": s["projects"]}
 
@@ -467,7 +481,7 @@ def threads(w) -> list[dict]:
         needs = body.read(v, t, w.p)
         i = min((0, 1, 3), key=needs.__getitem__)  # only what the body cannot postpone
         if needs[i] < 14 and not v.asleep:
-            out.append({"kind": "necessidade", "title": v.name, "text": f"Está {NEED_WORDS[V.NEEDS[i]][0]}.", "when": when(t), "place": v.place, "vits": [v.id], "rank": 1.3 + (14 - needs[i]) / 20})
+            out.append({"kind": "necessidade", "title": v.name, "text": URGENT[i], "when": when(t), "place": v.place, "vits": [v.id], "rank": 1.3 + (14 - needs[i]) / 20})
     wishes = sorted(((x["weight"], v.id, x) for v in w.vits.values() for x in v.wants[:2]), key=lambda x: (-x[0], x[1]))
     houses: set[str] = set()
     for weight, vid, x in wishes:
@@ -516,7 +530,7 @@ def places(w) -> list[dict]:
 
 
 def station(w) -> dict:
-    p, st, city = w.politics, w.content.politics["station"], w.city
+    p, st, cal, city = w.politics, w.content.politics["station"], w.content.politics["calendar"], w.city
     adults = [v for v in w.vits.values() if v.politics]
     leaning = []
     for v in adults:
@@ -524,7 +538,7 @@ def station(w) -> dict:
         leaning.append({"id": v.id, "option": best, "margin": round(margin, 3), "voted": v.voted, "engagement": round(v.politics["engagement"], 2)})
     ballots = [r for r in w.result_history]
     return {
-        "state": p["state"], "round": p["round"], "vote_day": p["vote_day"], "result": p["result"], "votes": p["votes"], "turnout": p["turnout"], "eligible": p["eligible"], "regime": p["regime"], "fee": p["fee"], "stall_rent": p["stall_rent"],
+        "state": p["state"], "round": p["round"], "vote_day": p["vote_day"], "vote_hours": [cal["vote_open"], cal["vote_close"]], "result": p["result"], "votes": p["votes"], "turnout": p["turnout"], "eligible": p["eligible"], "regime": p["regime"], "fee": p["fee"], "stall_rent": p["stall_rent"],
         "options": [{"id": o, "name": w.content.options[o]["name"], "text": w.content.options[o]["text"]} for o in politics.OPTIONS],
         "polls": [{"day": x[0], **dict(zip(politics.OPTIONS, x[1:]))} for x in p["polls"]], "leaning": sorted(leaning, key=lambda d: (-d["margin"], d["id"])),
         "assemblies": [{"when": when(a["t"]), "present": a["present"], "speakers": a["speakers"], "split": a["split"], "revealed": [w.fact(f).get("title", f) for f in a["revealed"]]} for a in p["assemblies"]],
@@ -561,7 +575,14 @@ def seeds(w) -> list[dict]:
 
 def decisions(w, vid: str) -> list[dict]:
     """Recorded decisions, newest first, exactly as they were scored at the time."""
-    return [{**e, "when": when(e["t"])} for e in reversed(w.vits[vid].log)]
+    out = []
+    for e in reversed(w.vits[vid].log):
+        d = {**e, "when": when(e["t"])}
+        if e["kind"] == "resposta":  # what someone else proposed, and the yes or no this person gave
+            d["label"] = w.content.actions[e["act"]].label.replace("{alvo}", w.vits[vid].name)
+            d["why"] = [{"label": V.pt(k), "v": x} for k, x in e["why"]]
+        out.append(d)
+    return out
 
 
 # -- laboratory --------------------------------------------------------------------------------

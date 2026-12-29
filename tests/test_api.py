@@ -9,6 +9,7 @@ import urllib.request
 import pytest
 from conftest import DAY, simulate
 
+from vits import vocab as V
 from vits.api import views
 from vits.api.server import serve
 from vits.api.service import AUTO, Missing, Refused, Service, guard, peek, slug
@@ -50,6 +51,37 @@ def test_every_profile_is_complete(deep):
         assert p["behind"]["secret"], "o segredo existe, mas só dentro de 'behind'"
         public = json.dumps({a: b for a, b in p.items() if a != "behind"}, ensure_ascii=False)
         assert p["behind"]["secret"] not in public
+
+
+def test_a_night_interrupted_by_noise_is_one_night():
+    records = [(1, 90, 60.0, 0.9), (3, 240, 70.0, 0.8), (3, 180, 95.0, 0.6), (5, 480, 98.0, 0.9)]  # day, minutes, energy at waking, quality
+    nights = views.nights_view(records)
+    assert [n["day"] for n in nights] == [3, 4, 5], "o primeiro dia começa no meio da noite e não conta"
+    assert [n["hours"] for n in nights] == [7.0, 0.0, 8.0] and nights[0]["energy"] == 95.0
+    assert nights[0]["quality"] == pytest.approx((240 * 0.8 + 180 * 0.6) / 420, abs=1e-3)
+    assert views.nights_view([]) == []
+
+
+def test_answers_to_invitations_are_explained_in_words(deep):
+    found = [d for k in deep.vits for d in views.decisions(deep, k) if d["kind"] == "resposta"]
+    assert found
+    for d in found:
+        assert d["label"][0].isupper() and d["who"] in deep.vits and 0 <= d["p"] <= 1 and d["why"]
+        labels = {r["label"] for r in d["why"]}
+        assert not labels & {*V.RELATION, *V.TRAITS, *V.DRIVES, "base", "mood", "memory", "fatigue", "habit"} and not any("_" in x for x in labels), labels
+
+
+def test_political_axes_say_what_each_end_means(deep):
+    poles = {a["id"]: a["poles"] for a in views.vit(deep, "vit.davi")["politics"]["axes"]}
+    assert poles["property"] == ["privada", "coletiva"] and poles["regime"] == ["monarquia", "república"]
+    at = {k: {a["id"]: a["value"] for a in views.vit(deep, k)["politics"]["axes"]} for k in ("vit.davi", "vit.raul", "vit.otavio", "vit.celia")}
+    assert at["vit.davi"]["property"] > 0.5 > -0.5 > at["vit.raul"]["property"], "o sindicalista defende o coletivo; o empresário, o privado"
+    assert at["vit.otavio"]["regime"] < -0.5 < 0.5 < at["vit.celia"]["regime"], "o monarquista e a jornalista republicana ficam em pontas opostas"
+
+
+def test_station_says_when_people_vote(deep):
+    a, b = views.station(deep)["vote_hours"]
+    assert 0 <= a < b <= 24
 
 
 def test_kin_words_agree_with_the_family_tree(deep):
@@ -167,6 +199,12 @@ def test_save_list_load_delete(service):
     assert service.delete_save("ferias-em-porto.json")["saves"] == []
 
 
+def test_saves_can_live_in_another_folder(tmp_path):
+    s = Service(tmp_path / "projeto", seed=1, saves=tmp_path / "partidas")
+    s.save("Prova")
+    assert (tmp_path / "partidas" / "prova.json").is_file() and not (tmp_path / "projeto").exists()
+
+
 def test_autosave_once_per_day(service):
     service.advance(DAY)
     head = peek(service.saves / AUTO)
@@ -279,6 +317,12 @@ def test_errors_are_sentences(site):
     for path, body in (("advance", {"minutes": -1}), ("command", {}), ("reset", {"mode": "x"}), ("command", {"op": "mode", "args": 3}), ("experiment", {"id": "EXP-01", "seeds": "x"})):
         status, data, _ = call(f"{site}/api/{path}", body)
         assert status in (400, 500) and data["error"], path
+
+
+@pytest.mark.parametrize("path", ["timeline?limit=muitos", "timeline?floor=alto", "timeline?before=ontem", "jobs/primeiro"])
+def test_numbers_that_are_not_numbers_get_a_sentence(site, path):
+    status, body, _ = call(f"{site}/api/{path}")
+    assert status == 400 and body["error"].endswith("."), body
 
 
 def test_other_sites_cannot_reach_the_simulation(site):
