@@ -26,9 +26,9 @@ PUBLIC_WORK = frozenset(("lugar.feira", "lugar.estacao", "lugar.salao", "lugar.g
 
 
 class Option:
-    __slots__ = ("a", "target", "place", "thing", "travel", "minutes", "cost", "info", "scale", "extra", "appt")
+    __slots__ = ("a", "target", "place", "thing", "travel", "minutes", "cost", "info", "scale", "extra", "appt", "story")
 
-    def __init__(self, a, place, travel=0, minutes=None, target="", thing=None, cost=None, info=None, scale=1.0, extra=(), appt=None):
+    def __init__(self, a, place, travel=0, minutes=None, target="", thing=None, cost=None, info=None, scale=1.0, extra=(), appt=None, story=None):
         self.a, self.place, self.travel, self.target = a, place, travel, target
         self.minutes = a.minutes if minutes is None else minutes
         self.thing, self.cost = thing, a.cost if cost is None else cost
@@ -36,6 +36,7 @@ class Option:
         self.scale = scale    # quality of the object, expected acceptance...
         self.extra = extra    # context contributions: (component, label, value)
         self.appt = appt
+        self.story = story    # fields of a relationship move; its memories come in ``extra``, already with two sides
 
     @property
     def key(self) -> str:
@@ -378,7 +379,14 @@ SPECIAL = {
     "campanha": _campaign, "mutirao": _joint_effort, "protestar": _protest, "esperar": _wait, "a_toa": _idle,
     "ritual": _appointments, "assembleia": _appointments, "votar": _appointments, "cena": _appointments, "turno_estacao": _appointments,
     "refeicao_em_familia": lambda *_: "", "insone": lambda *_: "",
+    **{k: (lambda w, v, m, a: _story_alone(w, v, m, a)) for k in ("encontro", "verificar", "rever_lembranca", "carta", "escolher_a_si")},
 }
+
+
+def _story_alone(w, v, m, a):
+    """Solitary actions of the relationship layer. They only exist in its scenarios."""
+    from ..story import dates, moves
+    return dates.appointments(w, v, m, a) if a.id == "encontro" else moves.SPECIAL[a.id](w, v, m, a)
 
 
 # -- interactions --------------------------------------------------------------------------------
@@ -506,11 +514,12 @@ def social(w, v, m, blocked: list) -> list[Option]:
             continue
         out += _pairings(w, v, x, m, place, 0, True, lite)
     if 7.5 <= m.hour <= 21.5 and not m.in_shift:
-        absent = [x for x, r in v.rel.items() if x not in here and r[FAMILIARITY] >= 0.22 and w.vits[x].home != v.home]
+        gone = w.story["away"] if w.story is not None else ()
+        absent = [x for x, r in v.rel.items() if x not in here and r[FAMILIARITY] >= 0.22 and w.vits[x].home != v.home and x not in gone]
         absent.sort(key=lambda x: (-interest(v, m, x), x))
         for tid in absent[:1 if lite else 4]:
             out += _at_distance(w, v, w.vits[tid], m, lite)
-        away = [x for x, r in v.rel.items() if x not in here and w.vits[x].home == v.home and w.vits[x].phone]
+        away = [x for x, r in v.rel.items() if x not in here and w.vits[x].home == v.home and w.vits[x].phone and x not in gone]
         if v.phone and away and not lite:
             out += _calls(w, v, w.vits[max(away, key=lambda x: (interest(v, m, x), x))], m)
     return out
@@ -588,7 +597,11 @@ def available(w, v, m, blocked: list) -> list[Option]:
     if m.critical == BLADDER and not any(o.a.id == "usar_banheiro" for o in out) and any(a.id == "usar_banheiro" and why == "ocupado" for a, why in blocked):
         m.queue = True
         out += _wait(w, v, m, w.content.actions["esperar"])
-    return out + social(w, v, m, blocked)
+    out += social(w, v, m, blocked)
+    if w.story is not None:
+        from ..story import hooks
+        out += hooks.options(w, v, m, blocked)
+    return out
 
 
 __all__ = ["Option", "available", "approachable", "label_of", "words", "money_pull", "tellable"]

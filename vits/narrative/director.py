@@ -28,6 +28,8 @@ def start(w) -> None:
 def cast_free(w, vid: str, start: int, end: int, place: str) -> bool:
     """Nobody is summoned over a shift elsewhere or over another commitment."""
     v = w.vits[vid]
+    if w.story is not None and vid in w.story["away"]:
+        return False
     s = schedule.shift_on(v, start)
     if s and s[0] - 30 < end and start < s[1] + 10 and s[2] != place:
         return False
@@ -137,6 +139,11 @@ def contributions(w, v, stage: dict) -> list[list[tuple[str, str, str, float]]]:
             x += [("relation", k, who, 0.5 * p.relation_weight * z * r[V.REL_IX[k]]) for k, z in dims.items()]
             if who in person:
                 x.append(("memory", "", who, p.memory_weight * person[who] * (1 if sum(dims.values()) > 0 else -1)))
+        if w.story is not None and "ties" in c:
+            from ..story.state import feel
+            from ..story.terms import BOND_IX
+            for who, dims in c["ties"].items():
+                x += [("relation", k, who, 0.5 * p.tie_weight * z * feel(w, v.id, who, BOND_IX[k])) for k, z in dims.items()]
         if on["wants"]:
             worst = max(((v._cache.fear.get(f, 0.0), f) for f in c.get("fears", ())), default=(0.0, ""))
             if worst[0]:
@@ -160,7 +167,8 @@ def _label(w, c: dict, part: str, key: str, who: str) -> str:
     if part == "context":
         return c.get("base_why") or c["cost"].rstrip(".")
     if part == "relation":
-        return f"{V.pt(key)} por {w.vits[who].name}"
+        from ..story.terms import BOND_IX, PT
+        return f"{PT[key]}: {w.vits[who].name}" if key in BOND_IX else f"{V.pt(key)} por {w.vits[who].name}"
     if part == "memory":
         return f"O que viveu com {w.vits[who].name}"
     if part == "fear":

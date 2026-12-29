@@ -53,6 +53,12 @@ def can_romance(w, a, b) -> bool:
     if not (a.adult and b.adult) or a.id == b.id:
         return False
     gap = abs(a.age - b.age)
+    if w.story is not None:
+        from ..story import hooks
+        if hooks.blood(w, a.id, b.id):
+            return False
+        if gap > 16 and hooks.allowed_gap(w, a, b):
+            gap = 0
     if gap > 16 or (min(a.age, b.age) < 21 and gap > 6):
         return False
     kind = kinship(w, a.id, b.id)
@@ -89,6 +95,10 @@ def change(w, a, b: str, deltas, scale: float) -> list[tuple[str, float]]:
     """Move a's view of b. Gains shrink near the ceiling, losses near the floor."""
     r = a.bond(b)
     full = w.on["relations"]
+    top = 1.0  # what a scar still allows somebody to trust
+    if w.story is not None:
+        from ..story.state import ceiling
+        top = ceiling(w, a.id, b)
     out = []
     for i, x in deltas:
         if not full and i not in (AFFECTION, FAMILIARITY):
@@ -97,6 +107,8 @@ def change(w, a, b: str, deltas, scale: float) -> list[tuple[str, float]]:
         lo = -1.0 if SIGNED[i] else 0.0
         room = (1.0 - r[i]) if d > 0 else (r[i] - lo)
         new = clamp(r[i] + d * min(1.0, room), lo, 1.0)
+        if i == TRUST and d > 0 and new > top:
+            new = max(r[i], top)
         if abs(new - r[i]) >= 5e-4:
             out.append((RELATION[i], round(new - r[i], 4)))
         r[i] = new
@@ -167,7 +179,7 @@ def breaches(w, v, other: str) -> str:
 def record_breach(w, v, other: str, witnesses) -> None:
     """An agreement was broken. Only the two and whoever saw it know; it can travel as gossip."""
     hurt = breaches(w, v, other)
-    if not hurt:
+    if not hurt or w.story is not None:  # the relationship layer keeps its own record of facts and witnesses
         return
     fid = f"fato.d{w.new_id()}"
     w.facts[fid] = {"id": fid, "title": "Um acordo quebrado", "secrecy": 0.7, "about": [v.id, other],

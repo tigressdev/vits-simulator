@@ -90,6 +90,8 @@ class Action:
 class Content:
     """Immutable authored content plus compiled indexes. Shared by every simulation."""
 
+    story = None  # authored data of the relationship layer (vits/story/overlay.py), absent in version 0.2 scenarios
+
     def __init__(self, root: Path = DATA):
         self.root = root
         files = sorted(p for s in SOURCES for p in (root / s).glob("*.toml"))

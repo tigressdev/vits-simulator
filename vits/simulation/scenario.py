@@ -23,6 +23,7 @@ from .rng import RngHub
 from .world import House, Vit, World, new_stats
 
 AUTHORED = "porto_da_lua"
+STORY = "v03"                  # the same city with the relationship layer and its branches
 KIN = {"affection": 0.55, "trust": 0.50, "familiarity": 0.90, "respect": 0.40, "resentment": 0.05}
 UNSPECIFIED_DRIVE = 0.12
 UNDATED_UNION = 3650 / 365.25  # years
@@ -53,12 +54,18 @@ def build(seed: int = 0, mode: str = "deep", scenario: str = AUTHORED, overrides
     for v in w.vits.values():
         v.emotions, v.emo_t = list(v._cache.baseline), START
     commitments(w)
+    if w.content.story is not None:
+        from ..story.state import open_story
+        open_story(w)
     if tweak:
         tweak(w)
         for v in w.vits.values():
             T.refresh(w, v)
         w._index()
     engine.open_world(w)
+    if w.story is not None:
+        from ..story.state import begin
+        begin(w)
     return w
 
 
@@ -200,6 +207,9 @@ def content_for(scenario: str) -> Content:
     if scenario == AUTHORED:
         return load()
     kind, _, rest = scenario.partition(":")
+    if kind == STORY:
+        from ..story import overlay
+        return overlay.compose(overlay.parse(scenario))
     if kind != "sintetica":
         raise ValueError(f"unknown scenario {scenario!r}")
     n, _, city = rest.partition("/")

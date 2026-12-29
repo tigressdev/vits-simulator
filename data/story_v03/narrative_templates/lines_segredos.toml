@@ -1,0 +1,306 @@
+# Frases do narrador: recusas, limites, descobertas, cartas, climas do casal e passagens de fase.
+
+# ------------------------------------------------------------------ recusas
+[[line]]
+on = "recusa"
+text = [
+  "{b} disse não. {a} respondeu “claro” antes de entender a palavra.",
+  "{b} recusou com cuidado. O cuidado doeu um pouco mais.",
+  "Não era um bom momento, disse {b}. {a} teve a delicadeza de não perguntar pelo bom.",
+  "{a} pediu. {b} disse não. A conversa continuou sobre outra coisa, com um buraco no meio.",
+]
+[[line]]
+on = "recusa"
+to = "vit.iris"
+text = [
+  "Íris disse não com a voz de quem lê um resultado. {a} procurou uma segunda opinião no rosto dela. Era o mesmo.",
+  "Íris agradeceu, disse que não e já estava de pé. Ninguém se sentiu expulso. Todos saíram.",
+]
+[[line]]
+on = "recusa"
+to = "vit.olga"
+text = [
+  "Olga disse não. Tomás esperou o “mas”. Não havia “mas”.",
+  "“Não. Quer que eu explique ou só que eu diga?”, perguntou Olga. {a} preferiu que ela só dissesse. Ela já tinha dito.",
+]
+by = "vit.tomas"
+[[line]]
+on = "recusa"
+to = "vit.vera"
+text = ["Vera disse que café, sim. O resto do convite ela devolveu carimbado."]
+[[line]]
+on = "recusa"
+to = "vit.beatriz"
+text = ["Beatriz agradeceu e recusou no mesmo tom com que encerra um lote sem lance."]
+[[line]]
+on = "recusa"
+to = "vit.nina"
+text = ["Nina disse não com farinha até o cotovelo. {a} não soube onde pôr as mãos."]
+[[line]]
+on = "recusa"
+to = "vit.eva"
+by = "vit.tomas"
+text = ["Eva disse não e acrescentou uma nota de rodapé: a irmã dela. Tomás ficou olhando para a nota."]
+[[line]]
+on = "recusa"
+to = "vit.noa"
+by = "vit.tomas"
+text = ["Noa disse não e deu nota ao pedido: cinco vírgula cinco. Ele agradeceu a vírgula."]
+[[line]]
+on = "recusa"
+to = "vit.noa"
+by = "vit.gael"
+text = ["Noa ouviu Gael até o fim, por educação de balcão, e disse não por experiência."]
+[[line]]
+on = "recusa"
+to = "vit.yara"
+by = "vit.raul"
+text = ["Yara disse que estava cansada. Raul disse que ela sempre estava. Ela disse “desde quando?”, e não era sobre o sono."]
+[[line]]
+on = "recusa"
+to = "vit.raul"
+by = "vit.yara"
+text = ["Raul disse que hoje não dava. Yara fez a conta de quantos hojes já não tinham dado."]
+[[line]]
+on = "recusa.tentar_reconciliacao"
+text = ["{a} pediu para voltar. {b} disse que ainda não. {a} guardou o “ainda”.", "{b} disse que não. Não disse nunca. {a} reparou, e reparar também cansa."]
+[[line]]
+on = "recusa.beijar"
+text = ["{a} se inclinou. {b} virou o rosto o suficiente. {a:Ele/Ela} parou ali mesmo e pediu desculpa sem teatro.", "{b} pôs a mão entre os dois, aberta. Era um não, e {a} o tratou como não."]
+[[line]]
+on = "recusa.noite_juntos"
+text = ["{b} disse que preferia ir para casa. Foi. {a} disse boa noite e era só isso mesmo."]
+[[line]]
+on = "recusa.dar_dinheiro"
+text = ["{b} devolveu o envelope com a ponta dos dedos. “Isso tem dono”, disse. {a} achou que estava falando do dinheiro."]
+[[line]]
+on = "recusa.oferecer_presente"
+text = ["{b} não aceitou o presente. {a} levou para casa uma coisa bonita que não combinava com nada."]
+[[line]]
+on = "recusa.combinar_exclusividade"
+text = ["{a} quis combinar. {b} disse que preferia não prometer o que ainda estava medindo."]
+[[line]]
+on = "recusa.assumir_em_publico"
+text = ["{a} ia apresentar {b}. {b} balançou a cabeça a tempo. A apresentação virou comentário sobre o tempo."]
+[[line]]
+on = "limite"
+text = [
+  "{a} pôs um limite. {b} ficou do lado de fora dele, como deve ser.",
+  "Ficou combinado que não. {b} tirou o nome de {a} do começo das frases.",
+]
+
+# ------------------------------------------------------------------ saber
+[[line]]
+on = "soube.suspeita"
+text = [
+  "{a} começou a somar: {historia}. Faltavam parcelas. Continuou somando.",
+  "{a} não sabia. Agora também não sabia, mas de outro jeito: {historia}?",
+  "Uma frase entrou na cabeça de {a} e sentou: {historia}. Sem prova, sem pressa.",
+]
+[[line]]
+on = "soube.acredita"
+text = ["{a} acreditou: {historia}. Não tinha visto. Tinha ouvido com atenção.", "Para {a}, estava decidido: {historia}. Ninguém pediu o documento."]
+[[line]]
+on = "soube.sabe"
+text = ["{a} soube: {historia}. Não havia mais o que perguntar, e foi pior.", "Agora {a} sabia: {historia}. Pôs a mão na parede, que continuava ali."]
+[[line]]
+on = "soube.sabe"
+by = "vit.yara"
+text = ["Yara soube: {historia}. Bateu na parede com o nó do dedo. Oco. Já tinha dito isso num relatório.", "Yara soube: {historia}. Concreto avisa. Ela também tinha sido avisada."]
+[[line]]
+on = "soube.sabe"
+by = "vit.raul"
+text = ["Raul soube: {historia}. Pela primeira vez em anos não ligou para ninguém."]
+[[line]]
+on = "soube.sabe"
+by = "vit.marta"
+text = ["Marta soube: {historia}. Abriu o caderno de pautas e não escreveu nada. Fechou. Isso também é registro."]
+[[line]]
+on = "soube.sabe"
+by = "vit.noa"
+text = ["Noa soube: {historia}. Dobrou a informação em quatro."]
+[[line]]
+on = "soube.sabe"
+by = "vit.ines"
+text = ["Inês soube: {historia}. Reconheceu a letra antes de reconhecer a mentira."]
+[[line]]
+on = "achou"
+text = ["{objeto} Foi {a} quem viu.", "{a} não estava procurando. Estava ali: {objeto}"]
+[[line]]
+on = "procurou"
+text = [
+  "{a} abriu uma gaveta que não era {a:dele/dela}. Só havia gaveta.",
+  "{a} procurou uma prova e encontrou um botão. Guardou o botão, sem saber por quê.",
+]
+[[line]]
+on = "procurou"
+by = "vit.yara"
+to = "vit.raul"
+text = ["Yara revistou o escritório de Raul com método, da esquerda para a direita. Não achou nada e achou o método humilhante."]
+[[line]]
+on = "contou"
+text = ["{a} contou a {b}: {historia}."]
+[[line]]
+on = "publico"
+text = ["A cidade ficou sabendo: {historia}. O pão saiu na hora de sempre.", "Agora era de todos: {historia}. Houve quem dissesse que já sabia."]
+[[line]]
+on = "acusacao_falsa"
+text = ["{a} acusou {b} de uma coisa que não tinha acontecido. {b} não soube por onde começar a não ter feito.", "A acusação era falsa e estava bem contada. {b} levou a tarde para se defender de um boato e saiu {b:cansado/cansada} de ser inocente."]
+[[line]]
+on = "boato"
+text = ["A história mudou de nome no caminho. Agora era sobre {a} e {b}, que não tinham feito nada.", "Alguém trocou um nome. {a} e {b} passaram a ter um caso sem o incômodo de se encontrar."]
+
+# ------------------------------------------------------------------ cartas, gavetas, escolhas a sós
+[[line]]
+on = "carta.enviada"
+text = ["{a} escreveu a {b}. Rasgou duas. A terceira foi.", "{a} pôs uma carta no correio e ficou olhando a caixa, como se ela fosse responder dali."]
+[[line]]
+on = "carta.enviada"
+by = "vit.amalia"
+to = "vit.teo"
+text = ["Amália escreveu a Téo numa folha com brasão. Cortou o brasão com a tesourinha de unha.", "Amália escreveu “Senhor Prado”. Riscou. Escreveu “Téo”. Ficou um tempo olhando o nome à vontade."]
+[[line]]
+on = "carta.enviada"
+by = "vit.teo"
+to = "vit.amalia"
+text = ["Téo escreveu no verso de um horário de trens. Do outro lado ainda se lia: sujeito a atraso.", "Téo escreveu quatro linhas. Contou como quem conta vagões. Faltava um. Escreveu mais uma."]
+[[line]]
+on = "carta.enviada"
+by = "vit.ada"
+to = "vit.iris"
+text = ["Ada deixou um bilhete debaixo da porta do ambulatório. Dizia um horário e mais nada. Eram duas da manhã no papel também."]
+[[line]]
+on = "carta.recebida"
+text = ["A carta de {a} chegou. {b} leu de pé, depois sentou e leu.", "{b} recebeu a carta de {a} e a pôs dentro de um livro. O livro mudou de lugar três vezes."]
+[[line]]
+on = "carta.recebida"
+by = "vit.teo"
+to = "vit.amalia"
+text = ["A carta de Téo chegou no meio da terça-feira. Amália serviu o chá com ela no bolso. Ninguém reparou que era a primeira vez que ela sorria para o bule."]
+[[line]]
+on = "carta.recebida"
+by = "vit.amalia"
+to = "vit.teo"
+text = ["Téo recebeu a carta na plataforma. Conferiu o remetente, conferiu o relógio e anunciou, para ninguém, a chegada."]
+[[line]]
+on = "lembranca"
+text = ["{a} abriu a gaveta das coisas guardadas. Estava lá {objeto}.", "{a} foi procurar outra coisa e demorou na gaveta. Era {objeto}."]
+[[line]]
+on = "lembranca"
+by = "vit.teo"
+text = ["Téo tirou o bilhete do bolso, leu a segunda metade e guardou. O vinco já é mais velho do que a república."]
+[[line]]
+on = "lembranca"
+by = "vit.yara"
+to = "vit.ivo"
+text = ["Yara subiu numa cadeira para ver se a caixa de plantas continuava no alto do armário. Continuava. Desceu da cadeira."]
+[[line]]
+on = "lembranca"
+by = "vit.luca"
+text = ["Luca abriu a caixa do violão para trocar uma corda. A aliança estava no lugar da palheta. Trocou a corda."]
+[[line]]
+on = "lembranca"
+by = "vit.noa"
+text = ["Noa conferiu o extrato pela terceira vez. Depois conferiu a carta sem resposta, que é outro tipo de extrato."]
+[[line]]
+on = "sozinho"
+text = ["{a} decidiu que por um tempo não haveria ninguém. Avisou a si {a:mesmo/mesma}, por escrito.", "{a} pôs uma cadeira só na varanda. Ficou bom."]
+[[line]]
+on = "sozinho"
+by = "vit.nina"
+text = ["Nina decidiu que o único compromisso das quatro da manhã seria com o forno."]
+[[line]]
+on = "sozinho"
+by = "vit.noa"
+text = ["Noa riscou da agenda a palavra talvez. Ocupava muito espaço."]
+[[line]]
+on = "sozinho"
+by = "vit.tomas"
+text = ["Tomás passou uma noite em casa por escolha. A avó pôs a mão na testa dele."]
+
+# ------------------------------------------------------------------ fases de um casal
+[[line]]
+on = "clima.parceria"
+text = ["{a} e {b} voltaram a rir das mesmas coisas na mesma hora.", "Entre {a} e {b}, os dias ficaram do tamanho dos dias."]
+[[line]]
+on = "clima.desgaste"
+text = ["Entre {a} e {b} começou uma economia de palavras. Ninguém anunciou a crise.", "{a} e {b} passaram a responder à pergunta seguinte, para ganhar tempo.", "Nada aconteceu entre {a} e {b}. Era isso que vinha acontecendo."]
+[[line]]
+on = "clima.suspeita"
+text = ["Havia agora, entre {a} e {b}, uma pergunta. Ela punha a mesa com eles.", "{a} e {b} continuaram dormindo do mesmo lado da cama. A dúvida ficou com o meio."]
+[[line]]
+on = "clima.distancia"
+text = ["{a} e {b} dividiram a casa sem combinar. A sala ficou com ninguém.", "{a} e {b} passaram a deixar bilhetes. Os bilhetes eram sobre o gás."]
+[[line]]
+on = "clima.conflito"
+text = ["{a} e {b} brigaram. A louça assistiu em silêncio.", "A briga entre {a} e {b} começou por uma janela e terminou em outro ano.", "{a} e {b} disseram, em dez minutos, o que tinham levado meses para não dizer."]
+[[line]]
+on = "clima.conflito"
+pair = ["vit.raul", "vit.yara"]
+text = ["Raul levantou a voz. Yara levantou um dado. A casa inteira escolheu um cômodo distante.", "Brigaram na cozinha. Cauê tirou a panela do fogo e saiu sem apagar a luz. Os dois ficaram discutindo em volta de uma sopa morna."]
+names = ["vit.caue"]
+[[line]]
+on = "clima.separacao"
+text = ["{a} e {b} se separaram dentro da mesma casa. O corredor ficou comprido.", "{a} e {b} pararam. Não foi fim. Também não foi outra coisa."]
+[[line]]
+on = "clima.separacao"
+pair = ["vit.raul", "vit.yara"]
+text = ["Pela primeira vez em trinta e quatro anos, o copo de água ficou só de um lado da cama."]
+[[line]]
+on = "clima.reaproximacao"
+text = ["{a} e {b} voltaram a perguntar um ao outro coisas que não eram sobre a casa.", "{a} deixou a porta encostada. {b} notou que não estava fechada."]
+[[line]]
+on = "clima.reconciliacao"
+text = ["{a} e {b} voltaram. A casa ficou barulhenta de gentileza.", "{a} e {b} fizeram as pazes. Por uns dias, tudo se pediu por favor."]
+[[line]]
+on = "clima.reconciliacao"
+pair = ["vit.raul", "vit.yara"]
+text = ["Raul e Yara voltaram a jantar na mesma ponta da mesa. A prataria dos Valença, que já viu muita coisa, foi lavada à mão."]
+[[line]]
+on = "clima.equilibrio_inquieto"
+text = ["{a} e {b} chegaram a uma paz com manual de instruções.", "Entre {a} e {b} ficou tudo bem, com cuidado. O cuidado aparecia."]
+[[line]]
+on = "clima.fim"
+text = ["Acabou entre {a} e {b}. Sobraram duas versões e uma cafeteira.", "{a} e {b} não são mais. A cidade levou uma semana para acertar os convites."]
+[[line]]
+on = "passo.2"
+text = ["{a} e {b} falaram, pela primeira vez, de uma coisa que importava."]
+[[line]]
+on = "passo.3"
+text = ["Entre {a} e {b}, a conversa mudou de temperatura."]
+[[line]]
+on = "passo.4"
+text = ["{a} e {b} marcaram hora um com o outro, e os dois foram."]
+[[line]]
+on = "passo.5"
+text = ["{a} e {b} passaram do ponto em que ainda se diz que não foi nada."]
+[[line]]
+on = "passo.6"
+text = ["{a} e {b} já não podiam dizer que se conheciam pouco."]
+[[line]]
+on = "passo.7"
+text = ["{a} e {b} ganharam, afinal, um substantivo."]
+[[line]]
+on = "preservado"
+text = ["{a} e {b} chegaram à porta. A porta não abriu. (Neste cenário, a autora decidiu que este casal não se separa.)"]
+[[line]]
+on = "chegada"
+text = ["{a} desceu do trem e olhou a estação como quem confere um troco."]
+[[line]]
+on = "partida"
+text = ["{a} foi embora. A cidade ficou com um lugar a mais."]
+
+# ------------------------------------------------------------------ apartes: o que alguém pensou, lembrou ou viu
+[[line]]
+on = "aparte.leitura"
+text = ["{b} pensou: “{diz}”", "Para {b}, era {sentido}.", "“{diz}”, pensou {b}, e não disse.", "O que {b} ouviu foi outra coisa: {sentido}."]
+[[line]]
+on = "aparte.lembranca"
+text = ["{a} se lembrou: “{lembranca}”", "Veio à cabeça de {a}: “{lembranca}”", "{a} pensou numa coisa antiga. “{lembranca}”"]
+[[line]]
+on = "aparte.testemunha"
+text = ["{vista} viu.", "{vista} estava por perto e olhou para o outro lado, devagar.", "Quem viu foi {vista}."]
+[[line]]
+on = "aparte.testemunha"
+if = ["secreto"]
+text = ["{vista} viu e continuou andando, com mais uma coisa para carregar.", "Havia uma testemunha que ninguém tinha convidado: {vista}."]

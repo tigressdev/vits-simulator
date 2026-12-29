@@ -1,0 +1,107 @@
+# Mudanças de temperamento em relação à 0.2, cada uma com o motivo e a fonte.
+# Nada aqui é diagnóstico. São pesos de motivação e traço, no mesmo formato das fichas.
+# Os números são escolha de modelagem da equipe; as razões vêm da diretriz de Helen.
+
+[[person]]
+who = "vit.raul"
+drives = { romance = 0.44, affection = 0.36 }
+why = "Na 0.2 Raul não tinha motivação romântica escrita. A história C pede alguém capaz de procurar, e a A pede alguém que ainda ama a mulher."
+basis = "Diretriz V0.3, seções 04 e 06"
+[[person]]
+who = "vit.yara"
+drives = { romance = 0.30, affection = 0.46, recognition = 0.26 }
+why = "Yara sofreu com um marido ocupado em ser visto. Querer ser vista por alguém é a parte que faltava na ficha."
+basis = "Diretriz V0.3, seções 04 e 05"
+[[person]]
+who = "vit.ivo"
+drives = { romance = 0.20, affection = 0.34 }
+why = "O passado com Yara exige uma motivação afetiva acima do valor mínimo da 0.2."
+basis = "Diretriz V0.3, seção 05"
+[[person]]
+who = "vit.marta"
+drives = { romance = 0.24 }
+why = "Um casamento de vinte e três anos que ainda funciona precisa de alguém que o queira."
+basis = "Diretriz V0.3, seção 18"
+[[person]]
+who = "vit.ada"
+drives = { romance = 0.36 }
+why = "A atração por Íris já existia. A motivação para agir sobre ela estava abaixo do que a história E descreve."
+basis = "Diretriz V0.3, seção 08"
+[[person]]
+who = "vit.amalia"
+drives = { romance = 0.30 }
+why = "Pessoas mais velhas continuam capazes de amar. A 0.2 punha todas no valor mínimo."
+basis = "Diretriz V0.3, seção 14"
+[[person]]
+who = "vit.teo"
+drives = { romance = 0.34 }
+why = "Pessoas mais velhas continuam capazes de amar. Téo guarda metade de um bilhete há cinquenta e seis anos."
+basis = "Diretriz V0.3, seção 14"
+[[person]]
+who = "vit.tomas"
+drives = { romance = 0.84, recognition = 0.80, adventure = 0.80, tradition = 0.30 }
+traits = { conscientiousness = 0.18 }
+why = "Primeiro grande arquétipo do conquistador compulsivo: muita busca de novidade e de validação, pouca paciência com frustração, tradicionalismo que vale para os outros."
+basis = "Diretriz V0.3, seção 11"
+[[person.fear]]
+text = "ser deixado antes de deixar"
+tags = ["abandono", "rejeicao"]
+weight = 0.62
+[[person]]
+who = "vit.noa"
+drives = { affection = 0.62, romance = 0.56 }
+why = "A história G pede que ela queira uma relação e desconfie dela ao mesmo tempo."
+basis = "Diretriz V0.3, seção 10"
+[[person.fear]]
+text = "ser usada e chamada de prática"
+tags = ["traicao", "abandono"]
+weight = 0.70
+[[person]]
+who = "vit.gael"
+drives = { romance = 0.44 }
+why = "Na história I, Gael se aproxima de Nina com interesse misturado. A motivação precisava existir para poder ser recusada."
+basis = "Diretriz V0.3, seções 09 e 13"
+[[person.fear]]
+text = "que a filha mais nova bata à porta com uma pergunta"
+tags = ["exposicao", "conflito_familiar"]
+weight = 0.60
+[[person]]
+who = "vit.beatriz"
+drives = { autonomy = 0.82, romance = 0.26, affection = 0.42 }
+traits = { conscientiousness = 0.84 }
+self_image = { diligence = 0.92 }
+why = "Autonomia, responsabilidade e planejamento altos; desejo de intimidade que ela administra como despesa."
+basis = "Diretriz V0.3, seção 15"
+[[person.fear]]
+text = "precisar pedir de novo"
+tags = ["dependencia", "pena"]
+weight = 0.85
+[[person]]
+who = "vit.vera"
+drives = { autonomy = 0.64, romance = 0.20, affection = 0.40 }
+why = "Preferência por independência financeira, privacidade e cautela. Está solteira."
+basis = "Diretriz V0.3, seção 16"
+[[person.fear]]
+text = "acreditar de novo numa voz bonita"
+tags = ["traicao", "dependencia"]
+weight = 0.62
+[[person]]
+who = "vit.otavio"
+drives = { recognition = 0.90, romance = 0.30 }
+traits = { agreeableness = 0.36, honesty = 0.34 }
+self_image = { honesty = 0.88, courage = 0.80 }
+why = "Necessidade de admiração, sensibilidade a status e controle da narrativa, em graus. Tradicionalismo e monarquismo ficaram exatamente como estavam: não são causa de nada disto."
+basis = "Diretriz V0.3, seção 17"
+[[person.fear]]
+text = "ser corrigido diante dos filhos"
+tags = ["exposicao", "fracasso"]
+weight = 0.80
+[[person]]
+who = "vit.iris"
+drives = { recognition = 0.26 }
+why = "Identidade pública de responsabilidade. O reconhecimento começa baixo; só o ramo IR-B o aumenta."
+basis = "Diretriz V0.3, seção 07"
+[[person.fear]]
+text = "perder o controle diante de alguém"
+tags = ["exposicao", "dependencia"]
+weight = 0.66

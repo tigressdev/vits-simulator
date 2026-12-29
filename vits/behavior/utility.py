@@ -152,11 +152,11 @@ def score(w, v, m, o) -> tuple[float, list[float]]:
         for i, load in a.bond:
             s += load * r[i]
         x[4] = 0.5 * p.relation_weight * s
-        pull = m.person.get(o.target, 0.0) if m.person else 0.0
+        pull = m.person.get(o.target, 0.0) if m.person and o.story is None else 0.0
         if a.grudge:
             pull = -pull
     if on["memory"]:
-        if a.tags:
+        if a.tags and o.story is None:
             pull += _theme(m, a)
         x[5] = p.memory_weight * pull
     if a.impulse and v.urges and on["impulses"]:
@@ -194,10 +194,14 @@ def score(w, v, m, o) -> tuple[float, list[float]]:
             x[15] = -p.repeat_weight * fresh * (1.6 if a.social else 1.5)
     x[16] = _overlap(w, v, m, o)
     if a.adult and o.target:
-        hurt = relations.breaches(w, v, o.target)
-        if hurt:
-            r = v.rel_to(hurt)
-            x[17] = -(1.0 + 2.4 * max(0.0, r[AFFECTION]) + 1.6 * v.traits[5] - 1.2 * r[RESENTMENT])
+        if w.story is None:
+            hurt = relations.breaches(w, v, o.target)
+            if hurt:
+                r = v.rel_to(hurt)
+                x[17] = -(1.0 + 2.4 * max(0.0, r[AFFECTION]) + 1.6 * v.traits[5] - 1.2 * r[RESENTMENT])
+        else:
+            from ..story import hooks
+            x[17] += hooks.commitment(w, v, o)
     total = sum(x)
     lim = p.score_limit
     return (lim if total > lim else -lim if total < -lim else total), x
@@ -237,17 +241,22 @@ def explain(w, v, m, o, parts: list[float], full: bool = True) -> list[dict]:
         r, name = v.rel_to(o.target), w.vits[o.target].name
         for i, x in a.bond:
             add("relation", f"{V.pt(V.RELATION[i])} por {name}" if i != TRUST else f"Confiança em {name}", 0.5 * p.relation_weight * x * r[i])
-    if parts[5]:
-        best = memory.strongest(w, v, o.target, a.tags, (-1.0 if a.grudge else 1.0) * parts[5] if o.target else parts[5])
-        add("memory", f"“{best['text']}”" if best else "Lembranças ligadas ao tema", parts[5])
-    if parts[7]:
-        add("impulse", f"Impulso: {V.pt(a.impulse).lower()}", parts[7])
+    given = {}  # parts that arrive with their own label and are listed one by one further down
+    for part, _, value in o.extra:
+        given[part] = given.get(part, 0.0) + value
+    pull = parts[5] - given.get("memory", 0.0)
+    if abs(pull) > 1e-12:
+        best = memory.strongest(w, v, o.target, a.tags, (-1.0 if a.grudge else 1.0) * pull if o.target else pull)
+        add("memory", f"“{best['text']}”" if best else "Lembranças ligadas ao tema", pull)
+    if a.impulse and parts[7]:
+        add("impulse", f"Impulso: {V.pt(a.impulse).lower()}", parts[7] - given.get("impulse", 0.0))
     if parts[8]:
         add("habit", "Costuma valer a pena" if parts[8] > 0 else "Não costuma dar certo", parts[8])
     if parts[9]:
         add("want", _want(m, o)[1], parts[9])
-    if parts[10]:
-        add("fear", f"Medo de {FEAR_PT[v._cache.dread[a.ix][1]]}", parts[10])
+    dread = parts[10] - given.get("fear", 0.0)
+    if abs(dread) > 1e-12:
+        add("fear", f"Medo de {FEAR_PT[v._cache.dread[a.ix][1]]}", dread)
     c = _circadian(w, m, o)
     add("context", "Hora de dormir" if a.id == "dormir" and c > 0 else "O corpo pede outra hora", c)
     add("context", "Custa tomar a iniciativa", -a.start_cost)
@@ -266,8 +275,9 @@ def explain(w, v, m, o, parts: list[float], full: bool = True) -> list[dict]:
     add("effort", "Cansaço", parts[14])
     add("repeat", "Fez isso há pouco", parts[15])
     add("overlap", "Atropela o próximo compromisso", parts[16])
-    if parts[17]:
-        add("commitment", f"Acordo com {w.vits[relations.breaches(w, v, o.target)].name}", parts[17])
+    owed = parts[17] - given.get("commitment", 0.0)
+    if abs(owed) > 1e-12:
+        add("commitment", f"Acordo com {w.vits[relations.breaches(w, v, o.target)].name}", owed)
     rest = sum(parts) - sum(d["v"] for d in lines)
     add("context", "Detalhes pequenos somados", rest if abs(rest) >= 0.01 else 0.0)
     lines.sort(key=lambda d: -abs(d["v"]))

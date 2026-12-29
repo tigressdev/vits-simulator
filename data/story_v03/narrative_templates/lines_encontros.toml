@@ -1,0 +1,622 @@
+# Frases do narrador: aproximação, convites, presentes, encontros.
+# on: o gesto (ou o tipo de registro). out: good (bom para os dois), bad (ruim para os dois), so_a (só para quem começou), so_b (só para quem recebeu), torn (só para um).
+# by/to: só quando é essa pessoa. pair: quando são esses dois, em qualquer ordem. if/unless: situação. is: campo do registro.
+# O narrador escolhe a frase mais específica que ainda não gastou.
+
+# ------------------------------------------------------------------ puxar assunto
+[[line]]
+on = "puxar_assunto"
+out = "good"
+text = [
+  "{a} começou pelo tempo. Quando {b} percebeu, já falavam sobre {tema}.",
+  "Era para durar cinco minutos. {a} e {b} foram parar noutro assunto: {tema}.",
+  "{b} já ia embora. Ficou porque {a} perguntou sobre {tema} e esperou a resposta.",
+  "{a} trouxe uma pergunta pronta. {b} respondeu outra, sobre {tema}, e a conversa melhorou.",
+  "Falaram sobre {tema}. Não se resolveu nada, e os dois saíram com vontade de não resolver de novo.",
+]
+[[line]]
+on = "puxar_assunto"
+out = "bad"
+text = [
+  "{a} puxou assunto. O assunto não veio.",
+  "{a} falou sobre {tema}. {b} olhou a hora duas vezes, uma delas num relógio parado.",
+  "Conversaram sobre {tema} com o cuidado de quem carrega um móvel numa escada.",
+]
+[[line]]
+on = "puxar_assunto"
+out = "so_a"
+text = [
+  "{a} achou que a conversa tinha ido bem. {b} achou que tinha ido.",
+  "{a} falou bastante sobre {tema}. {b} contou as pausas e não coube em nenhuma.",
+]
+[[line]]
+on = "puxar_assunto"
+out = "so_b"
+text = ["{b} gostou da conversa mais do que {a}, que passou o tempo todo corrigindo por dentro a primeira frase."]
+[[line]]
+on = "puxar_assunto"
+pair = ["vit.raul", "vit.iris"]
+out = "good"
+text = [
+  "Raul foi falar do térreo e acabou falando sobre {tema}. Íris respondeu de pé, perto da porta, e ficou mais do que a conversa pedia.",
+  "Raul não vendeu nada durante doze minutos. Íris reparou.",
+  "Falaram sobre {tema}. Íris riu uma vez, curta, e olhou para ver se tinha testemunha.",
+]
+[[line]]
+on = "puxar_assunto"
+pair = ["vit.raul", "vit.iris"]
+out = "bad"
+text = ["Raul contou uma história com ele no meio. Íris mediu a distância até a porta: seis passos.", "Raul tentou de novo o charme das reuniões. Íris perguntou pela data do alvará."]
+[[line]]
+on = "puxar_assunto"
+pair = ["vit.ada", "vit.iris"]
+out = "good"
+text = [
+  "Ada e Íris conversaram sobre {tema}. Nas pausas nenhuma das duas procurou o que dizer.",
+  "Íris contou as saídas do lugar em voz alta. Ada disse que tinha mais uma, atrás da caixa-d'água. Íris riu.",
+]
+[[line]]
+on = "puxar_assunto"
+pair = ["vit.nina", "vit.caue"]
+out = "good"
+text = ["Cauê e Nina discutiram {tema} com as mãos na massa, que é quando os dois mentem menos.", "Nina disse o preço do quilo. Cauê disse para quantos dava. Era a mesma conta, por lados diferentes."]
+[[line]]
+on = "puxar_assunto"
+by = "vit.gael"
+to = "vit.nina"
+text = ["Gael falou com Nina como quem inaugura alguma coisa. Nina procurou a fita e a tesoura.", "Gael disse que via futuro nela. Nina perguntou com que prazo e quem assinava."]
+[[line]]
+on = "puxar_assunto"
+by = "vit.tomas"
+to = "vit.eva"
+text = ["Tomás citou uma nota de rodapé de Eva. Errou o número. Eva reparou que ele tinha tentado.", "Tomás perguntou a Eva sobre {tema} e, por três frases seguidas, esqueceu de ser charmoso."]
+[[line]]
+on = "puxar_assunto"
+by = "vit.tomas"
+to = "vit.olga"
+text = ["Tomás disse a melhor frase que tinha. Olga esperou que ele terminasse e perguntou o que era para responder.", "Tomás puxou assunto. Olga respondeu ao assunto, e só ao assunto."]
+
+# ------------------------------------------------------------------ relembrar
+[[line]]
+on = "relembrar"
+out = "good"
+text = [
+  "{a} contou uma história dos dois. {b} corrigiu um detalhe e ficou na conversa por causa dele.",
+  "Lembraram a mesma tarde em versões diferentes. Ninguém pediu para parar.",
+  "{a} disse “lembra?”. {b} lembrava, com data.",
+]
+[[line]]
+on = "relembrar"
+out = "bad"
+text = ["{a} puxou uma lembrança antiga. Ela veio com a raiz.", "{a} contou a história pelo lado engraçado. {b} estava do outro lado quando aconteceu."]
+[[line]]
+on = "relembrar"
+out = "torn"
+text = ["{a} lembrou em voz alta. {b} lembrou em silêncio, e de outra coisa.", "Falaram do passado. Só para um dos dois ele tinha passado."]
+[[line]]
+on = "relembrar"
+if = ["antigo"]
+out = "good"
+text = ["Havia uma história guardada entre {a} e {b}. Abriram só a primeira gaveta.", "{a} e {b} falaram do que foram um para o outro, no passado perfeito, que é o tempo certo para coisas acabadas. Um dos verbos escapou."]
+[[line]]
+on = "relembrar"
+pair = ["vit.amalia", "vit.teo"]
+text = [
+  "Téo disse o nome antigo de uma rua. Amália respondeu com o número da casa.",
+  "Amália falou do inverno do conservatório como quem fala de um parente. Téo perguntou se o parente passava bem.",
+  "Lembraram um concerto de janela aberta. Ela disse que fazia frio. Ele disse que não tinha reparado, e era a segunda vez na vida que dizia isso.",
+]
+[[line]]
+on = "relembrar"
+pair = ["vit.luca", "vit.nina"]
+text = [
+  "Luca cantarolou quatro compassos. Nina marcou o quinto na mesa com a colher e se arrependeu da colher.",
+  "Falaram da fornada queimada. Luca disse que tinha swing. Nina disse que tinha carvão. Riram na mesma hora, que é o problema dos dois.",
+]
+[[line]]
+on = "relembrar"
+pair = ["vit.raul", "vit.yara"]
+text = [
+  "Raul lembrou o quarto em cima da borracharia. Yara lembrou o cálculo da cama. A conta fechou de novo.",
+  "Yara contou aos dois, porque eram só os dois, a história da planilha errada. Raul pediu que contasse outra vez.",
+]
+[[line]]
+on = "relembrar"
+pair = ["vit.ivo", "vit.yara"]
+text = [
+  "Ivo falou da passarela em toneladas. Yara respondeu em toneladas. Não era de carga que falavam.",
+  "Yara disse que a passarela continuava de pé. Ivo disse que tinha ido conferir. Não disse quantas vezes.",
+]
+
+# ------------------------------------------------------------------ elogiar
+[[line]]
+on = "elogiar"
+out = "good"
+text = [
+  "{a} elogiou {b} sem preparar a frase. Foi por isso que ela ficou boa.",
+  "{b} recebeu o elogio, conferiu e guardou.",
+  "{a} disse uma coisa gentil e saiu antes de estragar.",
+  "O elogio de {a} era pequeno e exato. {b} passou o resto do dia do tamanho certo.",
+]
+[[line]]
+on = "elogiar"
+out = "bad"
+text = ["{a} elogiou {b}. Soou como orçamento.", "{a} fez um elogio. {b} procurou o defeito e achou dois."]
+[[line]]
+on = "elogiar"
+out = "so_a"
+text = ["{a} achou o próprio elogio excelente. {b} achou comprido.", "{b} agradeceu com o rosto que se usa em elevador."]
+[[line]]
+on = "elogiar"
+out = "so_b"
+text = ["{b} ganhou o dia com o elogio. {a} ainda procurava uma palavra melhor."]
+[[line]]
+on = "elogiar"
+to = "vit.beatriz"
+text = ["Beatriz ouviu o elogio até o fim, à espera do pedido. O pedido não veio. Ela ficou desarmada até o almoço.", "{a} elogiou o trabalho de Beatriz. Ela agradeceu e perguntou em quanto ficava."]
+[[line]]
+on = "elogiar"
+to = "vit.ivo"
+text = ["Ivo agradeceu o elogio e perguntou a que página se referia."]
+[[line]]
+on = "elogiar"
+to = "vit.tomas"
+text = ["{a} elogiou Tomás. Ele fez cara de surpresa, que é a cara que mais ensaiou.", "Tomás recebeu o elogio e pediu, brincando, por escrito. Não estava brincando."]
+[[line]]
+on = "elogiar"
+by = "vit.raul"
+to = "vit.yara"
+text = ["Raul elogiou o laudo de Yara. Ela esperou. Ele elogiou também quem o escreveu.", "Raul disse que ela tinha razão sobre a laje. Yara pediu que repetisse a parte da razão."]
+[[line]]
+on = "elogiar"
+by = "vit.raul"
+to = "vit.iris"
+text = ["Raul elogiou a firmeza de Íris e, pela primeira vez na semana, não estava vendendo nada.", "Raul disse a Íris que ela era a única pessoa da cidade que não ria por educação. Íris não riu."]
+[[line]]
+on = "elogiar"
+to = "vit.nina"
+text = ["{a} disse que o pão estava perfeito. Nina disse que estava dois minutos passado e que agradecia assim mesmo."]
+[[line]]
+on = "elogiar"
+to = "vit.yara"
+unless = ["casados"]
+text = ["{a} perguntou a opinião de Yara e ouviu a resposta inteira. Ela só foi reparar que era um elogio na escada."]
+
+# ------------------------------------------------------------------ flertar
+[[line]]
+on = "flertar"
+out = "good"
+unless = ["casados"]
+text = [
+  "{a} disse uma bobagem. {b} respondeu com outra, melhor.",
+  "Entre {a} e {b}, a conversa foi ficando com menos palavras e mais intervalo.",
+  "{b} riu antes do fim da frase, o que é um tipo de resposta.",
+  "{a} chegou mais perto para ouvir uma coisa que já tinha ouvido.",
+  "Falaram pouco. Olharam o necessário e um pouco além.",
+]
+[[line]]
+on = "flertar"
+out = "bad"
+text = ["{a} flertou. {b} perguntou se {a:ele/ela} estava passando bem.", "{a} disse a frase. A frase caiu entre os dois e ninguém se abaixou para pegar."]
+[[line]]
+on = "flertar"
+out = "so_a"
+text = ["{a} saiu {a:convencido/convencida} de que tinha havido um olhar. Tinha: {b} procurava a porta.", "{a} achou que era um jogo. {b} achou que era terça-feira."]
+[[line]]
+on = "flertar"
+out = "so_b"
+text = ["{b} gostou. {a} já estava {a:arrependido/arrependida} da ousadia e perdeu a parte boa."]
+[[line]]
+on = "flertar"
+if = ["casados"]
+out = "good"
+text = [
+  "{a} flertou com {b:o próprio marido/a própria mulher} como se não soubesse o número do seu sapato.",
+  "{a} disse a {b} uma coisa que não dizia desde a mudança. {b} pediu que repetisse, por causa do barulho. Não havia barulho.",
+]
+[[line]]
+on = "flertar"
+by = "vit.raul"
+to = "vit.yara"
+out = "good"
+text = ["Raul flertou com Yara no caminho da pia. Ela disse que ele estava atrapalhando a passagem e não passou."]
+[[line]]
+on = "flertar"
+by = "vit.tomas"
+out = "good"
+text = [
+  "Tomás usou a frase do navio. Funcionou, para surpresa do navio.",
+  "Tomás disse que não era de se apaixonar. {b} disse que ele devia trocar de frase. Ele trocou, e a segunda era pior e verdadeira.",
+]
+[[line]]
+on = "flertar"
+by = "vit.tomas"
+out = "bad"
+text = ["Tomás tentou o sorriso número dois. {b} já conhecia o número um.", "O charme de Tomás entrou primeiro na conversa e saiu sozinho."]
+[[line]]
+on = "flertar"
+pair = ["vit.noa", "vit.tomas"]
+out = "good"
+text = [
+  "Tomás chamou Noa de credora com uma voz que não era de devedor. Ela cobrou juros.",
+  "Noa disse que não confiava nele. Disse a dois palmos de distância.",
+]
+[[line]]
+on = "flertar"
+pair = ["vit.raul", "vit.iris"]
+out = "good"
+text = [
+  "Raul perguntou se ela sempre olhava as portas. Íris disse que só quando valia a pena ficar perto de uma. Não era a resposta que tinha preparado.",
+  "Íris percebeu que estava prolongando a conversa. Percebeu também que era ela.",
+]
+[[line]]
+on = "flertar"
+pair = ["vit.ada", "vit.iris"]
+out = "good"
+text = [
+  "Ada disse que a cabine tinha dois lugares. Íris perguntou se os dois eram seguros. Ada disse que um deles, não.",
+  "Íris ajeitou o crachá que não usava. Ada olhou o gesto até o fim.",
+]
+[[line]]
+on = "flertar"
+pair = ["vit.davi", "vit.ines"]
+out = "good"
+text = ["Davi disse que ela tinha a letra mais bonita da Câmara. Inês respondeu que ele só conhecia a dela.", "Inês numerou as razões para não estar ali. Davi pediu para ver a lista. Eram três, e a terceira estava em branco."]
+[[line]]
+on = "flertar"
+pair = ["vit.nina", "vit.caue"]
+out = "good"
+text = ["Cauê limpou farinha do rosto de Nina. Havia farinha nos dois rostos e ele só viu um."]
+[[line]]
+on = "flertar"
+pair = ["vit.nina", "vit.luca"]
+out = "good"
+text = ["Luca errou um acorde de propósito para Nina corrigir. Ela corrigiu e ficou com a mão ali um compasso a mais."]
+
+# ------------------------------------------------------------------ mensagens
+[[line]]
+on = "mensagem"
+out = "good"
+text = [
+  "{a} escreveu, apagou e escreveu de novo. {b} respondeu à terceira versão, {hora}.",
+  "A resposta de {b} chegou antes de {a} guardar o telefone.",
+  "Trocaram onze palavras. {a} releu nove.",
+  "{b} respondeu com uma pergunta, que é o jeito educado de não encerrar.",
+]
+[[line]]
+on = "mensagem"
+out = "bad"
+text = ["{a} mandou a mensagem. {b} leu. Foi só isso, e foi bastante.", "{b} respondeu “ok”. {a} passou a tarde estudando as duas letras."]
+[[line]]
+on = "mensagem"
+out = "torn"
+text = ["{a} escreveu cinco linhas. {b} respondeu com uma, e a linha era sobre {tema}."]
+[[line]]
+on = "mensagem"
+if = ["secreto"]
+out = "good"
+text = [
+  "{a} respondeu com o telefone virado para a parede.",
+  "Falaram sobre {tema}. O assunto podia ser lido por qualquer pessoa. Os horários, não.",
+]
+[[line]]
+on = "mensagem"
+if = ["noite"]
+out = "good"
+text = ["{a} escreveu {hora}, que é quando as mensagens curtas ficam compridas."]
+[[line]]
+on = "mensagem"
+by = "vit.noa"
+to = "vit.tomas"
+text = ["Noa escreveu sobre a parcela. Tomás respondeu sobre a saudade. Os dois arquivaram a conversa, por motivos diferentes."]
+[[line]]
+on = "mensagem"
+by = "vit.tomas"
+to = "vit.noa"
+text = ["Tomás mandou um coração e, logo depois, um prazo. Noa respondeu ao prazo."]
+
+# ------------------------------------------------------------------ convites
+[[line]]
+on = "convidar_cafe"
+out = "good"
+text = [
+  "{a} convidou {b} para um café. Disse “um café” como quem diz “só um café”, e os dois ouviram o “só”.",
+  "{b} aceitou o café antes de perguntar onde.",
+  "{a} convidou. {b} disse que tinha dez minutos e os reservou com três dias de antecedência.",
+]
+[[line]]
+on = "convidar_cafe"
+out = "torn"
+text = ["{b} aceitou o café com a voz de quem aceita um folheto."]
+[[line]]
+on = "convidar_cafe"
+to = "vit.iris"
+text = ["Íris perguntou onde era o café, quantas mesas tinha e se havia porta nos fundos. Depois aceitou."]
+[[line]]
+on = "convidar_cafe"
+pair = ["vit.amalia", "vit.teo"]
+text = [
+  "Téo e Amália combinaram uma caminhada. Ela fez questão da palavra: caminhada.",
+  "O convite era para ver o mar, que não saiu do lugar em cinquenta anos. Aceitaram pelo mar.",
+]
+[[line]]
+on = "convidar_cafe"
+to = "vit.vera"
+text = ["Vera aceitou o café e avisou que cada um pagava o seu. Avisou antes de sentar."]
+[[line]]
+on = "convidar_jantar"
+out = "good"
+unless = ["casados"]
+text = [
+  "{a} convidou {b} para jantar. {b} disse sim e só então perguntou o que se comemorava.",
+  "Café tem hora para acabar. {a} propôs um jantar, e {b} entendeu a diferença.",
+]
+[[line]]
+on = "convidar_jantar"
+if = ["casados"]
+text = [
+  "{a} convidou {b:o próprio marido/a própria mulher} para jantar fora. {b} perguntou o que tinha acontecido com o jantar de dentro.",
+  "{a} reservou mesa para dois. {b} perguntou quem era o outro. Riram os dois, um pouco depois.",
+]
+[[line]]
+on = "convidar_jantar"
+if = ["secreto"]
+out = "good"
+text = ["{a} sugeriu um lugar onde ninguém conhecesse os dois. Em Porto da Lua isso é uma confissão."]
+[[line]]
+on = ["convidar_cafe", "convidar_jantar"]
+is = { date = "" }
+text = ["Os dois queriam. As agendas, não.", "Combinaram de combinar. É como começam as coisas que não começam."]
+
+# ------------------------------------------------------------------ passeios
+[[line]]
+on = "sair_juntos"
+out = "good"
+text = [
+  "{a} e {b} caminharam até o assunto acabar. Depois caminharam mais um pouco.",
+  "Deram a volta comprida. Ninguém comentou que havia uma curta.",
+  "Falaram sobre {tema} até a orla e sobre nada na volta. A volta foi melhor.",
+]
+[[line]]
+on = "sair_juntos"
+out = "bad"
+text = ["Passearam. Foi um passeio comprido para a distância que era.", "{a} e {b} andaram lado a lado, cada um na sua rua."]
+[[line]]
+on = "sair_juntos"
+out = "torn"
+text = ["{a} andou olhando o mar. {b} andou olhando a hora."]
+[[line]]
+on = "sair_juntos"
+if = ["casados"]
+out = "good"
+text = ["{a} e {b} saíram sem destino e sem filhos. Voltaram com pão.", "Andaram de braço dado até alguém conhecido passar. Continuaram de braço dado."]
+[[line]]
+on = "sair_juntos"
+pair = ["vit.davi", "vit.ines"]
+text = ["Inês e Davi começaram o passeio com dois palmos de distância. Na volta era um.", "Passaram pela esquina da greve. Inês não soltou a mão. Também não havia mão: ela reparou nas duas coisas."]
+[[line]]
+on = "sair_juntos"
+pair = ["vit.ivo", "vit.marta"]
+out = "good"
+text = ["Marta contou os postes apagados. Ivo contou as rachaduras do calçadão. Chegaram ao mesmo número e comemoraram com sorvete."]
+
+# ------------------------------------------------------------------ presentes e dinheiro
+[[line]]
+on = "oferecer_presente"
+out = "good"
+text = [
+  "{a} deu a {b} {coisa}. {b} agradeceu e procurou onde pôr, o que é bom sinal.",
+  "{a} apareceu com {coisa}. Não era aniversário de ninguém.",
+  "{b} abriu o embrulho devagar, para dar tempo de escolher a cara. Era {coisa}. Não precisou escolher.",
+]
+[[line]]
+on = "oferecer_presente"
+out = "so_a"
+text = ["{a} entregou {coisa}. {b} disse que não precisava, e disse bem devagar.", "{a} deu {coisa}. {b} agradeceu ao objeto."]
+[[line]]
+on = "oferecer_presente"
+out = "bad"
+text = ["{a} deu {coisa} a {b}. O embrulho foi a melhor parte."]
+[[line]]
+on = "oferecer_presente"
+by = "vit.raul"
+to = "vit.yara"
+text = [
+  "Raul voltou para casa com {coisa}. Yara agradeceu e, por hábito, olhou a data.",
+  "Raul entregou {coisa}. Yara perguntou o que ele tinha feito. Ele disse que nada. Os dois consideraram a hipótese.",
+]
+[[line]]
+on = "oferecer_presente"
+by = "vit.raul"
+to = "vit.yara"
+is = { thing = "um ramo de flores da banca ao lado do escritório" }
+text = [
+  "Raul voltou para casa com flores. Yara percebeu que eram as mesmas de quando ele precisava pedir desculpas, embora ainda não soubesse pelo quê.",
+  "As flores vinham da banca de sempre. Yara cortou os cabos na diagonal, como sempre, e não disse a data em voz alta.",
+]
+[[line]]
+on = "oferecer_presente"
+to = "vit.beatriz"
+text = ["Beatriz virou o presente para ver o fundo. Era {coisa}. Disse quanto valia, em voz alta, e acertou."]
+[[line]]
+on = "oferecer_presente"
+to = "vit.iris"
+text = ["{a} deu a Íris {coisa}. Ela agradeceu e ficou segurando, como quem ainda não assinou o recebimento.", "Íris recebeu {coisa}. Fazia tempo que ninguém lhe dava nada que não fosse prontuário."]
+[[line]]
+on = "oferecer_presente"
+to = "vit.noa"
+text = ["Noa agradeceu {coisa} e perguntou pela nota. Não estava brincando. Estava um pouco."]
+[[line]]
+on = "oferecer_presente"
+to = "vit.amalia"
+text = ["Amália recebeu {coisa} com as duas mãos e passou a tarde procurando na casa alguma coisa à altura para devolver."]
+[[line]]
+on = "oferecer_presente"
+to = "vit.teo"
+text = ["Téo guardou {coisa}. Guardou também o papel, dobrado, no bolso do bilhete."]
+[[line]]
+on = "dar_dinheiro"
+text = [
+  "{a} deixou {valor} sobre a mesa, como quem esquece. {b} não deixou que fosse esquecimento: contou na frente {a:dele/dela}.",
+  "{a} ofereceu {valor}. {b} aceitou e ficou com uma pergunta a mais do que tinha antes.",
+]
+[[line]]
+on = "dar_dinheiro"
+to = "vit.iris"
+text = [
+  "Raul chamou de empréstimo sem prazo. Íris chamou de {valor}, que era o nome.",
+  "Íris pôs o envelope na bolsa sem abrir. Eram {valor}. Ela tinha salário, e foi nisso que pensou na escada.",
+]
+by = "vit.raul"
+[[line]]
+on = "dar_dinheiro"
+to = "vit.noa"
+text = ["{a} ofereceu {valor}. Noa pediu que escrevesse o motivo. A linha do motivo ficou em branco."]
+[[line]]
+on = "dar_dinheiro"
+to = "vit.nina"
+text = ["{a} ofereceu {valor} para a loja. Nina perguntou qual seria o nome na fachada."]
+[[line]]
+on = "dar_dinheiro"
+to = "vit.tomas"
+text = ["Tomás aceitou {valor} com a dignidade de quem faz um favor ao dinheiro."]
+
+# ------------------------------------------------------------------ encontros marcados
+[[line]]
+on = "encontro.cafe"
+out = "good"
+text = [
+  "{a} e {b} se encontraram {lugar}. O café esfriou nas duas xícaras.",
+  "Pediram dois cafés e falaram sobre {tema}. Pediram mais dois para terminar o assunto. O assunto não terminou.",
+  "{b} chegou {b:adiantado/adiantada} e fingiu que não. {a} chegou na hora e fingiu que não viu.",
+]
+unless = ["antigo"]
+[[line]]
+on = "encontro.cafe"
+if = ["antigo"]
+out = "good"
+text = ["{a} e {b} se sentaram frente a frente {lugar}. Fazia muito tempo que não havia só uma mesa entre os dois."]
+[[line]]
+on = "encontro.cafe"
+out = "bad"
+text = ["Encontraram-se {lugar}. O açúcar recebeu mais atenção do que merecia.", "{a} e {b} beberam o café quente demais, para acabar logo."]
+[[line]]
+on = "encontro.cafe"
+out = "torn"
+text = ["Para {p:um/uma} foi um encontro. Para {p:o outro/a outra}, um café.", "{a} falou sobre {tema}. {b} dobrou o guardanapo até não dar mais."]
+[[line]]
+on = "encontro.jantar"
+out = "good"
+text = [
+  "Jantaram {lugar}. A conta chegou e ficou um tempo na mesa sem que ninguém olhasse para ela.",
+  "{a} pediu o que sempre pede. {b} pediu o que nunca pediu. Trocaram os pratos na metade.",
+]
+[[line]]
+on = "encontro.jantar"
+out = "bad"
+text = ["Jantaram {lugar}. O garçom foi quem mais falou."]
+[[line]]
+on = "encontro.jantar"
+out = "torn"
+text = ["O jantar foi bom até a sobremesa, que só {p:um/uma} quis."]
+[[line]]
+on = "encontro.jantar"
+if = ["quarto"]
+text = [
+  "Jantaram num quarto da pensão, com a janela dando para um muro. {a} disse que preferia o muro. {b} entendeu por quê.",
+  "A pensão mandou dois pratos e nenhuma pergunta.",
+]
+[[line]]
+on = ["encontro.cafe", "encontro.jantar"]
+pair = ["vit.raul", "vit.yara"]
+out = "good"
+text = ["Raul e Yara jantaram fora como quem visita a cidade. Ele não atendeu o telefone. Ela contou as vezes que tocou: quatro.", "Yara pediu vinho. Raul pediu que ela escolhesse. Trinta e quatro anos e ele ainda não sabia o nome da uva."]
+[[line]]
+on = ["encontro.cafe", "encontro.passeio"]
+pair = ["vit.amalia", "vit.teo"]
+out = "good"
+text = [
+  "Amália levou vinte minutos para escolher um vestido para um encontro que insistia em chamar de caminhada.",
+  "Téo chegou na orla quinze minutos antes, por hábito de ferroviário. Amália chegou quinze minutos depois, por hábito de Valença. Ninguém se atrasou.",
+  "Andaram devagar. Aos setenta e tantos, disse ele, devagar é uma escolha. Ela disse que sempre foi.",
+]
+[[line]]
+on = ["encontro.cafe", "encontro.jantar", "encontro.passeio"]
+pair = ["vit.raul", "vit.iris"]
+out = "good"
+text = [
+  "Íris escolheu a mesa da porta. Raul escolheu a cadeira de costas para a rua, e assim os dois ficaram a salvo de coisas diferentes.",
+  "Raul contou do pai, que carregava sacas, sem fazer disso um discurso. Íris largou a xícara para ouvir.",
+  "Falaram sobre {tema}. Nenhum dos dois disse o nome de quem não estava na mesa.",
+]
+[[line]]
+on = ["encontro.cafe", "encontro.jantar", "encontro.passeio"]
+pair = ["vit.ada", "vit.iris"]
+out = "good"
+text = [
+  "Íris foi ver as luzes do vagão. Ada acendeu uma por uma, como quem apresenta a família.",
+  "Dividiram um banco, uma garrafa de café e um silêncio que nenhuma das duas quis consertar.",
+]
+[[line]]
+on = ["encontro.cafe", "encontro.jantar", "encontro.passeio"]
+pair = ["vit.noa", "vit.tomas"]
+out = "good"
+text = ["Tomás apareceu na hora. Noa olhou o relógio, depois Tomás, depois o relógio.", "Jantaram bem. A conta veio e os dois olharam para ela com experiências diferentes. Noa pagou a metade dela, com troco."]
+[[line]]
+on = ["encontro.cafe", "encontro.jantar", "encontro.passeio"]
+pair = ["vit.davi", "vit.ines"]
+out = "good"
+text = ["Inês levou um documento para ter o que fazer com as mãos. Davi leu o documento inteiro e só depois segurou a mão."]
+[[line]]
+on = ["encontro.cafe", "encontro.jantar", "encontro.passeio"]
+pair = ["vit.nina", "vit.caue"]
+out = "good"
+text = ["Cauê provou o doce da casa e fez uma careta honesta. Nina pediu a receita do que ele faria no lugar. Passaram a tarde abrindo um restaurante que não existe."]
+[[line]]
+on = "encontro.passeio"
+out = "good"
+text = ["{a} e {b} andaram {lugar} e falaram sobre {tema}. O mar fez a parte dele."]
+[[line]]
+on = "encontro.passeio"
+out = "bad"
+text = ["Caminharam {lugar}. O vento falou por todos."]
+[[line]]
+on = "encontro.passeio"
+out = "torn"
+text = ["Caminharam {lugar}. {p:Um/Uma} queria chegar, {p:o outro/a outra} queria ir."]
+
+# ------------------------------------------------------------------ cadeira vazia
+[[line]]
+on = "bolo"
+text = [
+  "{b} esperou {lugar}. Às tantas o garçom tirou o segundo guardanapo, com delicadeza.",
+  "{a} não apareceu. {b} pagou o próprio café e o de {a}, que tinha pedido com otimismo.",
+  "{b} olhou a porta quarenta minutos. Entraram onze pessoas. Nenhuma era {a}.",
+]
+[[line]]
+on = "bolo"
+by = "vit.tomas"
+to = "vit.noa"
+text = ["Tomás não veio. Noa anotou a hora no verso do recibo. Já não cabia muita coisa ali."]
+[[line]]
+on = "bolo"
+by = "vit.iris"
+text = ["Íris foi até a esquina, contou as saídas do café pela vitrine e voltou para o plantão. {b} esperou."]
+[[line]]
+on = "bolo"
+to = "vit.teo"
+text = ["Téo esperou no banco. Anunciou para si mesmo um atraso de cinquenta minutos, sem previsão."]
+[[line]]
+on = "desistiram"
+text = ["Às vezes {p:dois/duas} covardes combinam. {a} e {b} não foram, {p:cada um convencido/cada uma convencida} de que tinha deixado {p:o outro/a outra} esperando.", "A mesa ficou reservada para {a} e {b}. Sentaram-se nela dois guarda-chuvas de outra pessoa."]
+[[line]]
+on = "quase"
+text = [
+  "{a} ia dizer uma coisa. Disse boa noite.",
+  "{a} ficou um segundo a mais na despedida. {b} viu o segundo e não perguntou.",
+  "Houve um momento. {a} o deixou passar com a educação de quem segura uma porta.",
+]
+[[line]]
+on = "quase"
+pair = ["vit.ada", "vit.iris"]
+text = ["Ada abriu a boca. O apito de um trem de carga falou primeiro.", "Íris pensou numa frase com quatro palavras. Contou as saídas da frase e não achou nenhuma."]

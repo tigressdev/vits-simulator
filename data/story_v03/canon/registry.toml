@@ -1,0 +1,234 @@
+# Camada A: os 23 fatos que já existiam na 0.2, com os campos de registro pedidos na 0.3.
+# O texto, os envolvidos e quem sabe continuam em data/narrative/facts.toml. Aqui não se altera nada, só se documenta.
+# suspected_by e believed_by descrevem o que o elenco da 0.2 já insinuava nas fichas; o motor não usa estes dois campos para fatos originais.
+
+[[registry]]
+fact_id = "fato.prataria"
+authorial_source = "Cânone da 0.1: fichas de Beatriz e Raul; facts.toml"
+publicly_known = false
+suspected_by = [{ vit = "vit.amalia", how = "indicio" }, { vit = "vit.ines", how = "indicio" }]
+believed_by = []
+evidence = "O faqueiro gravado está na cobertura dos Varela. A nota do leilão existe."
+discovery_conditions = "Jantar com Raul, inventário da gaveta ou uma conversa em que Beatriz se canse de mentir."
+historical_timestamp = "há nove meses"
+possible_consequences = "Humilhação de Amália, briga entre os irmãos, uma dívida moral com Raul."
+[[registry]]
+fact_id = "fato.escritura_uso"
+authorial_source = "Cânone da 0.1: fichas de Inês e Davi; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "Dois documentos na gaveta de baixo do Arquivo Municipal."
+discovery_conditions = "Leitura na assembleia, consulta ao arquivo ou confidência."
+historical_timestamp = "encontrada há vinte dias; assinada há cerca de cinquenta anos"
+possible_consequences = "Muda o voto de quem decide por justiça e enfraquece a concessão."
+[[registry]]
+fact_id = "fato.selo_otavio"
+authorial_source = "Cânone da 0.1: fichas de Otávio e Inês; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "O envelope com o selo, aberto e fechado uma vez."
+discovery_conditions = "Inês leva o envelope à assembleia ou Otávio assina."
+historical_timestamp = "há poucos dias"
+possible_consequences = "Exposição de Otávio e ruptura entre pai e filha."
+[[registry]]
+fact_id = "fato.laudo"
+authorial_source = "Cânone da 0.1: fichas de Ivo e Yara; facts.toml"
+publicly_known = false
+suspected_by = [{ vit = "vit.iris", how = "indicio" }, { vit = "vit.marta", how = "indicio" }]
+believed_by = []
+evidence = "Laudo assinado, com cópia. Medidas diárias da fenda."
+discovery_conditions = "Cópia deixada na gráfica, exame do prédio ou confissão de um dos dois engenheiros."
+historical_timestamp = "há vinte e seis dias"
+possible_consequences = "Pânico, mudança do ambulatório, dois nomes manchados."
+[[registry]]
+fact_id = "fato.trem_noturno"
+authorial_source = "Cânone da 0.1: ficha de Ada; facts.toml"
+publicly_known = false
+suspected_by = [{ vit = "vit.teo", how = "indicio" }]
+believed_by = []
+evidence = "O barulho às duas e quarenta. O desgaste do trilho."
+discovery_conditions = "Alguém acordado na plataforma. O rádio de Sol."
+historical_timestamp = "há onze meses, uma noite a cada três"
+possible_consequences = "Ada perde meio salário e ganha uma cidade inteira perguntando."
+[[registry]]
+fact_id = "fato.chave"
+authorial_source = "Cânone da 0.1: fichas de Lia e Bento; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A chave está costurada na barra do casaco de inverno de Lia."
+discovery_conditions = "As crianças resolvem usar a chave."
+historical_timestamp = "achada há trinta e dois dias; escondida há quarenta e um anos"
+possible_consequences = "Abre a sala do arquivo de bilhetes e a pergunta sobre quem a escondeu."
+[[registry]]
+fact_id = "fato.passagem"
+authorial_source = "Cânone da 0.1: fichas de Bento e Lua; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "O mapa de Lua, atrás do cartaz de campanha."
+discovery_conditions = "O mapa muda de parede."
+historical_timestamp = "há quinze dias"
+possible_consequences = "Uma saída a mais num prédio com poucas."
+[[registry]]
+fact_id = "fato.guardanapo"
+authorial_source = "Cânone da 0.1: fichas de Marta e Gael; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "O guardanapo, sem data."
+discovery_conditions = "Marta decide usá-lo ou Gael o nega em público."
+historical_timestamp = "há sessenta dias"
+possible_consequences = "Fim da candidatura de Gael, ou fim da cordialidade de Marta."
+[[registry]]
+fact_id = "fato.banca_por_voto"
+authorial_source = "Cânone da 0.1: fichas de Nina e Gael; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A palavra de Nina. Uma planta da feira com um círculo a lápis."
+discovery_conditions = "Nina conta em voz alta ou aceita a banca sem explicar."
+historical_timestamp = "há nove dias"
+possible_consequences = "Constrange a campanha. Nina perde a banca ou ganha respeito."
+[[registry]]
+fact_id = "fato.manifesto"
+authorial_source = "Cânone da 0.1: fichas de Célia e Otávio; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A última cópia, emoldurada atrás do calendário da gráfica."
+discovery_conditions = "Alguém vira a folha do calendário."
+historical_timestamp = "há três anos"
+possible_consequences = "Otávio vira a anedota que mais teme."
+[[registry]]
+fact_id = "fato.segunda_bandeira"
+authorial_source = "Cânone da 0.1: ficha de Lídia; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A bandeira no fundo do baú, com nomes bordados no avesso."
+discovery_conditions = "O museu pede a bandeira."
+historical_timestamp = "há quarenta e um anos"
+possible_consequences = "Devolve nome aos grevistas e muda a fotografia oficial."
+[[registry]]
+fact_id = "fato.fotografia"
+authorial_source = "Cânone da 0.1: fichas de Téo e Lídia; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A fotografia. Ninguém olha para a bandeira."
+discovery_conditions = "Alguém faz a pergunta certa a Lídia ou a Téo."
+historical_timestamp = "há quarenta e um anos"
+possible_consequences = "Ridiculariza uma cena heroica e reabre a história da chave."
+[[registry]]
+fact_id = "fato.cofre"
+authorial_source = "Cânone da 0.2: facts.toml"
+publicly_known = false
+suspected_by = [{ vit = "vit.teo", how = "indicio" }]
+believed_by = []
+evidence = "O livro no arquivo de bilhetes."
+discovery_conditions = "As crianças abrem a sala."
+historical_timestamp = "há quarenta e um anos"
+possible_consequences = "Prova que a estação foi mantida com dinheiro dos ferroviários."
+[[registry]]
+fact_id = "fato.video_eva"
+authorial_source = "Cânone da 0.1: fichas de Nilo e Eva; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "Quarenta segundos no fim do arquivo."
+discovery_conditions = "Nilo publica, alguém encontra o arquivo ou Eva conta."
+historical_timestamp = "há quarenta e oito dias"
+possible_consequences = "Quebra a amizade de Eva e Nilo. Muda o modo como Raul ouve a filha."
+[[registry]]
+fact_id = "fato.recibo"
+authorial_source = "Cânone da 0.1: fichas de Tomás e Noa; facts.toml"
+publicly_known = false
+suspected_by = [{ vit = "vit.luca", how = "contaram" }]
+believed_by = []
+evidence = "O recibo plastificado, dobrado em quatro."
+discovery_conditions = "Noa cobra diante de alguém."
+historical_timestamp = "há sete meses"
+possible_consequences = "Vergonha de Tomás e uma conversa que os dois evitam."
+[[registry]]
+fact_id = "fato.vespera"
+authorial_source = "Cânone da 0.1: fichas de Vera e Noa; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "O registro do saque, sem ocorrência anotada."
+discovery_conditions = "Auditoria, ou Vera perde a paciência."
+historical_timestamp = "há setecentos dias"
+possible_consequences = "Descrédito de Noa e culpa de Vera por ter calado."
+[[registry]]
+fact_id = "fato.obra_varela"
+authorial_source = "Cânone da 0.1: fichas de Yara e Raul; facts.toml"
+publicly_known = false
+suspected_by = [{ vit = "vit.vera", how = "indicio" }]
+believed_by = []
+evidence = "A parcela atrasada no Banco da Lua."
+discovery_conditions = "Uma cobrança que chega na hora do jantar."
+historical_timestamp = "há um ano e meio"
+possible_consequences = "Raul perde a pose de quem compra à vista."
+[[registry]]
+fact_id = "fato.merenda"
+authorial_source = "Cânone da 0.1: ficha de Rosa; facts.toml"
+publicly_known = false
+suspected_by = [{ vit = "vit.bia", how = "indicio" }]
+believed_by = []
+evidence = "A lista oficial tem três nomes a menos que os pratos."
+discovery_conditions = "Um fiscal que conta."
+historical_timestamp = "há mais de um ano"
+possible_consequences = "Rosa arrisca o emprego por três famílias."
+[[registry]]
+fact_id = "fato.carona"
+authorial_source = "Cânone da 0.1: fichas de Davi e Raul; facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A palavra de Raul contra o silêncio de Davi."
+discovery_conditions = "Raul conta rindo."
+historical_timestamp = "há trezentos e trinta e um dias"
+possible_consequences = "Davi perde autoridade no sindicato."
+[[registry]]
+fact_id = "fato.baile"
+authorial_source = "Cânone da 0.2: facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A nota fiscal da banda."
+discovery_conditions = "Prestação de contas antes da votação."
+historical_timestamp = "há nove meses"
+possible_consequences = "Enfraquece a cooperativa entre os prudentes."
+[[registry]]
+fact_id = "fato.escala"
+authorial_source = "Cânone da 0.2: facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A folha com dez linhas e um nome."
+discovery_conditions = "Bia mostra a folha."
+historical_timestamp = "há alguns meses"
+possible_consequences = "Põe em dúvida o trabalho voluntário na estação."
+[[registry]]
+fact_id = "fato.garantia"
+authorial_source = "Cânone da 0.2: facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A minuta do contrato."
+discovery_conditions = "Leitura da proposta na assembleia."
+historical_timestamp = "há poucas semanas"
+possible_consequences = "Fortalece a concessão entre os prudentes."
+[[registry]]
+fact_id = "fato.clausula_nove"
+authorial_source = "Cânone da 0.2: facts.toml"
+publicly_known = false
+suspected_by = []
+believed_by = []
+evidence = "A cláusula nove da minuta."
+discovery_conditions = "Eva lê em voz alta."
+historical_timestamp = "há poucas semanas"
+possible_consequences = "Divide quem precisa de emprego e quem desconfia da escolha."

@@ -1,0 +1,533 @@
+# Camada B: fatos aprovados por Helen Borges na diretriz da 0.3, e fatos que já estavam nas fichas e ganharam registro.
+# canon_status: original (já estava nas fichas), approved (aprovado na diretriz), unresolved (existe, mas o conteúdo só a autora pode decidir).
+# short é a frase que alguém usaria para passar a história adiante. Sem short, o assunto não circula como fofoca.
+# silent = true: só a própria pessoa pode contar, numa cena. Nenhum boato nasce daqui.
+# hurts: quanto a descoberta fere cada um. blame: com quem a pessoa se magoa. felt: a lembrança que fica.
+
+# ---------------------------------------------------------------- A. Trinta e quatro anos
+[[fact]]
+fact_id = "uniao.raul_yara"
+line = "A"
+title = "Trinta e quatro anos de casamento"
+canon_status = "original"
+authorial_source = "Fichas da 0.1; diretriz V0.3, seção 04"
+involved_characters = ["vit.raul", "vit.yara"]
+actual_truth = "Raul e Yara estão casados há trinta e quatro anos e construíram juntos tudo o que têm."
+publicly_known = true
+known_by = []
+suspected_by = []
+believed_by = []
+evidence = "Certidão, três filhos e uma empresa com duas assinaturas."
+discovery_conditions = "Não é segredo."
+historical_timestamp = "há trinta e quatro anos"
+possible_consequences = "Tudo o que um faz contra o outro acontece dentro desta duração."
+[[fact]]
+fact_id = "vezes.raul_yara"
+line = "A"
+title = "As vezes em que quase acabou"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 04"
+involved_characters = ["vit.raul", "vit.yara"]
+actual_truth = "O casamento já esteve perto do fim mais de uma vez. Os dois se afastaram e voltaram."
+publicly_known = false
+known_by = [{ vit = "vit.raul", how = "viveu" }, { vit = "vit.yara", how = "viveu" }]
+suspected_by = [{ vit = "vit.caue", how = "indicio" }, { vit = "vit.noa", how = "indicio" }]
+believed_by = []
+evidence = "Uma mala pequena no fundo do armário de Yara, sempre pronta e nunca usada até o fim."
+discovery_conditions = "Uma briga ouvida pelos filhos."
+historical_timestamp = "ao longo de trinta e quatro anos"
+possible_consequences = "Cada crise nova chega com a lembrança de que as outras passaram."
+kind = "familia"
+silent = true
+secrecy = 0.7
+
+# ---------------------------------------------------------------- B. A obra da passarela
+[[fact]]
+fact_id = "caso.ivo.yara"
+line = "B"
+title = "A obra da passarela"
+short = "Yara e Ivo tiveram um caso na época da obra da passarela"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 05"
+involved_characters = ["vit.yara", "vit.ivo"]
+actual_truth = "Há cerca de quinze anos, durante uma obra em que trabalharam juntos, Yara e Ivo tiveram um relacionamento. Os dois eram adultos e casados. Terminaram e continuaram casados com quem estavam."
+publicly_known = false
+known_by = [{ vit = "vit.yara", how = "viveu" }, { vit = "vit.ivo", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Uma caixa de plantas da passarela, com anotações nas margens que não são de engenharia."
+discovery_conditions = "A caixa aberta por outra pessoa, uma confissão, ou alguém que lembre dos horários daquela obra."
+historical_timestamp = "de quinze anos e meio a quinze anos atrás"
+possible_consequences = "Explica por que os dois calam juntos sobre o laudo. Pode pôr dois casamentos em dúvida."
+kind = "caso"
+pair = ["vit.ivo", "vit.yara"]
+hurts = { "vit.raul" = 0.75, "vit.marta" = 0.72 }
+felt = { "vit.raul" = "Quinze anos. Eu pagava o cimento e não sabia de quê.", "vit.marta" = "Refiz as contas daquele ano. Todas fechavam, menos ele." }
+years_ago = 15
+ongoing = false
+secrecy = 0.95
+
+# ---------------------------------------------------------------- C. Guarda-chuva emprestado
+[[fact]]
+fact_id = "olhar.raul_iris"
+line = "C"
+title = "O que Raul reparou"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 06"
+involved_characters = ["vit.raul", "vit.iris"]
+actual_truth = "Raul sente por Íris uma atração que não planejou. Nada aconteceu entre os dois."
+publicly_known = false
+known_by = [{ vit = "vit.raul", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Nenhuma. Ele passou a ir pessoalmente a reuniões para as quais mandava gente."
+discovery_conditions = "Só se virar gesto."
+historical_timestamp = "há poucas semanas"
+possible_consequences = "Pode virar revide, pode virar afeto, pode não virar nada."
+silent = true
+secrecy = 0.9
+
+# ---------------------------------------------------------------- D. Saída dupla
+[[fact]]
+fact_id = "pai.iris_vivo"
+line = "D"
+title = "O nome no sino"
+short = "o pai de Íris e Luca não morreu"
+canon_status = "original"
+authorial_source = "Fichas de Bia e Íris; diretriz V0.3, seção 07"
+involved_characters = ["vit.bia", "vit.iris", "vit.luca"]
+actual_truth = "O homem por quem o sino toca todo ano, pai de Íris e Luca, está vivo. Bia pôs o nome na lista sabendo disso."
+publicly_known = false
+known_by = [{ vit = "vit.bia", how = "viveu" }, { vit = "vit.iris", how = "testemunhou" }]
+suspected_by = [{ vit = "vit.teo", p = 0.42, how = "indicio" }]
+believed_by = []
+evidence = "A lista do sino, na letra de Bia. Um prontuário com outro sobrenome."
+discovery_conditions = "Íris pergunta, Bia conta, ou alguém compara a lista com um registro civil."
+historical_timestamp = "o nome foi para a lista há vinte anos"
+possible_consequences = "Luca perde um luto e ganha uma mentira. Bia precisa explicar por quê."
+kind = "familia"
+blame = ["vit.bia"]
+hurts = { "vit.luca" = 0.8, "vit.teo" = 0.3 }
+felt = { "vit.luca" = "Chorei vinte anos por um homem que estava em outro endereço.", "vit.teo" = "Bia tocou baixo porque o nome não era de morto. Eu devia ter perguntado." }
+years_ago = 20
+secrecy = 0.95
+adult = true
+[[fact]]
+fact_id = "encontro.iris_pai"
+line = "D"
+title = "O paciente com outro sobrenome"
+canon_status = "original"
+authorial_source = "Ficha de Íris; diretriz V0.3, seção 07"
+involved_characters = ["vit.iris"]
+actual_truth = "Íris atendeu o próprio pai uma vez, num plantão, e o reconheceu apesar do outro sobrenome."
+publicly_known = false
+known_by = [{ vit = "vit.iris", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Uma ficha de atendimento. Falta uma página no livro de plantão."
+discovery_conditions = "Só Íris pode contar."
+historical_timestamp = "há dois anos e meio"
+possible_consequences = "Muda o que Bia pensa que a filha sabe."
+kind = "familia"
+hurts = { "vit.bia" = 0.4 }
+blame = []
+silent = true
+secrecy = 1.0
+[[fact]]
+fact_id = "plantao.iris"
+line = "D"
+title = "O que ficou daquela noite"
+canon_status = "unresolved"
+authorial_source = "Diretriz V0.3, seção 07: o episódio existe e é grave; o conteúdo não foi definido"
+involved_characters = ["vit.iris"]
+actual_truth = "Existe um episódio grave, ligado à história do pai, que Íris não resolveu. O conteúdo não está escrito em nenhum lugar deste projeto e aguarda decisão da autora."
+publicly_known = false
+known_by = [{ vit = "vit.iris", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Deixada em aberto de propósito."
+discovery_conditions = "Só a autora pode definir. O motor simula apenas as consequências: vigilância, vergonha, limite, apoio."
+historical_timestamp = "ligado ao plantão de dois anos e meio atrás"
+possible_consequences = "Nenhuma consequência é automática. Cada ramo IR testa um caminho possível."
+silent = true
+secrecy = 1.0
+
+# ---------------------------------------------------------------- E. Duas da manhã
+[[fact]]
+fact_id = "plataforma.ada_iris"
+line = "E"
+title = "A conversa das duas da manhã"
+canon_status = "original"
+authorial_source = "Fichas de Ada e Íris; diretriz V0.3, seção 08"
+involved_characters = ["vit.ada", "vit.iris"]
+actual_truth = "Ada e Íris conversaram na plataforma às duas da manhã, há cinquenta dias. A atração é recíproca e nenhuma das duas disse isso."
+publicly_known = false
+known_by = [{ vit = "vit.ada", how = "viveu" }, { vit = "vit.iris", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Dois copos de café numa plataforma vazia."
+discovery_conditions = "Alguém mais acordado naquela hora."
+historical_timestamp = "há cinquenta dias"
+possible_consequences = "Amizade, namoro ou uma saudade sem nome."
+silent = true
+secrecy = 0.4
+
+# ---------------------------------------------------------------- F. A oitava ponta
+[[fact]]
+fact_id = "pai.sol"
+line = "F"
+title = "Quem é o pai de Sol"
+short = "Gael é o pai de Sol"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 09"
+involved_characters = ["vit.noa", "vit.gael", "vit.sol"]
+actual_truth = "Gael é o pai biológico de Sol. O parentesco vale mesmo quando ninguém sabe dele."
+publicly_known = false
+known_by = [{ vit = "vit.noa", how = "viveu" }, { vit = "vit.gael", how = "confissao", from = "vit.noa" }]
+suspected_by = []
+believed_by = []
+evidence = "Uma carta que Gael não respondeu. A mesma orelha dobrada na ponta, em duas meninas."
+discovery_conditions = "Noa conta, Gael assume, registros financeiros antigos ou o desenho de uma criança que repara em tudo."
+historical_timestamp = "há dez anos"
+possible_consequences = "Reputação do candidato, confiança dentro de duas casas, herança, e duas meninas que têm direito a uma versão que caiba na idade delas."
+kind = "parentesco"
+blame = ["vit.noa", "vit.gael"]
+hurts = { "vit.raul" = 0.5, "vit.yara" = 0.5, "vit.bia" = 0.42, "vit.teo" = 0.45, "vit.iris" = 0.3, "vit.luca" = 0.25, "vit.eva" = 0.25, "vit.caue" = 0.25 }
+felt = { "vit.teo" = "Tenho uma neta a quatro ruas daqui e ninguém me avisou.", "vit.yara" = "Noa carregou isso dez anos e me disse que estava cansada do trabalho.", "vit.bia" = "Tenho uma sobrinha que me cumprimenta como se eu fosse a senhora do salão." }
+years_ago = 10
+secrecy = 0.95
+adult = true
+[[fact]]
+fact_id = "promessa.gael_noa"
+line = "F"
+title = "O que Gael prometeu"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 09"
+involved_characters = ["vit.noa", "vit.gael"]
+actual_truth = "Gael prometeu a Noa que assumiria a relação e a criança. Não cumpriu."
+publicly_known = false
+known_by = [{ vit = "vit.noa", how = "viveu" }, { vit = "vit.gael", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "A lembrança de cada um. As duas versões não têm a mesma data."
+discovery_conditions = "Uma briga."
+historical_timestamp = "há dez anos"
+possible_consequences = "Pesa em toda promessa que alguém faça a Noa depois."
+silent = true
+secrecy = 0.9
+[[fact]]
+fact_id = "silencio.raul_sol"
+line = "F"
+title = "A parte de Raul no silêncio"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 09"
+involved_characters = ["vit.raul", "vit.noa"]
+actual_truth = "Raul ajudou a proteger a reputação da família quando Sol nasceu: decidiu com Noa que a pergunta não seria respondida. Quanto ele sabe do resto está em aberto."
+publicly_known = false
+known_by = [{ vit = "vit.raul", how = "viveu" }, { vit = "vit.noa", how = "viveu" }]
+suspected_by = [{ vit = "vit.yara", p = 0.36, how = "indicio" }]
+believed_by = []
+evidence = "Um registro de nascimento com uma linha em branco."
+discovery_conditions = "Yara pergunta quem mandou deixar a linha em branco."
+historical_timestamp = "há nove anos"
+possible_consequences = "Noa pode agradecer ou cobrar. Raul não sabe qual das duas vem."
+kind = "familia"
+blame = ["vit.raul"]
+hurts = { "vit.yara" = 0.35 }
+silent = true
+secrecy = 0.8
+[[fact]]
+fact_id = "irmas.sol_lua"
+line = "F"
+title = "Sol e Lua"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 09"
+involved_characters = ["vit.sol", "vit.lua"]
+actual_truth = "Sol e Lua são irmãs por parte de pai."
+publicly_known = false
+known_by = [{ vit = "vit.noa", how = "deduziu" }, { vit = "vit.gael", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "As duas nasceram com pouco mais de um ano de diferença. Desenham o mesmo nariz sem combinar."
+discovery_conditions = "Depende de um adulto contar, com cuidado."
+historical_timestamp = "há nove anos"
+possible_consequences = "Ganhar uma irmã é a melhor parte de uma notícia difícil."
+silent = true
+secrecy = 0.95
+
+# ---------------------------------------------------------------- G. A contadora
+[[fact]]
+fact_id = "caso.noa.tomas"
+line = "G"
+title = "O que Noa e Tomás não chamam de nada"
+short = "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê"
+canon_status = "original"
+authorial_source = "Fichas de Noa e Tomás; diretriz V0.3, seção 10"
+involved_characters = ["vit.noa", "vit.tomas"]
+actual_truth = "Noa e Tomás se envolveram. Ele a apresentou à avó como contadora."
+publicly_known = false
+known_by = [{ vit = "vit.noa", how = "viveu" }, { vit = "vit.tomas", how = "viveu" }, { vit = "vit.luca", p = 0.6, how = "contaram", from = "vit.tomas" }]
+suspected_by = [{ vit = "vit.amalia", p = 0.4, how = "indicio" }, { vit = "vit.ines", p = 0.36, how = "indicio" }]
+believed_by = []
+evidence = "Um recibo plastificado num dia de chuva. Ninguém plastifica recibo de contadora."
+discovery_conditions = "Tomás a apresenta com outro nome, ou alguém repara no chá."
+historical_timestamp = "há cerca de sete meses"
+possible_consequences = "Vira namoro, vira dívida ou vira distância."
+kind = "romance"
+pair = ["vit.noa", "vit.tomas"]
+hurts = {}
+years_ago = 0
+ongoing = true
+secrecy = 0.5
+
+# ---------------------------------------------------------------- H. Dom Otário
+[[fact]]
+fact_id = "interesse.eva.tomas"
+line = "H"
+title = "O interesse de Tomás por Eva"
+short = "Tomás anda de olho em Eva"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 11"
+involved_characters = ["vit.tomas", "vit.eva"]
+actual_truth = "Tomás tem um interesse por Eva, irmã de Noa, e não contou a ninguém."
+publicly_known = false
+known_by = [{ vit = "vit.tomas", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Ele leu as notas de rodapé dos cartazes dela."
+discovery_conditions = "Um gesto dele, ou as duas irmãs comparando histórias."
+historical_timestamp = "há cerca de dois meses"
+possible_consequences = "Fere Noa duas vezes: por ele e pela irmã."
+kind = "romance"
+pair = ["vit.eva", "vit.tomas"]
+hurts = { "vit.noa" = 0.6 }
+felt = { "vit.noa" = "Ele decorou uma nota de rodapé da minha irmã. De mim, decorou a senha." }
+years_ago = 0
+ongoing = true
+secrecy = 0.7
+
+# ---------------------------------------------------------------- I. Conselho Fiscal
+[[fact]]
+fact_id = "namoro.luca_nina"
+line = "I"
+title = "Quatro anos de Luca e Nina"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 13"
+involved_characters = ["vit.luca", "vit.nina"]
+actual_truth = "Nina e Luca namoraram quatro anos. Ela tinha dezenove quando começou."
+publicly_known = true
+known_by = []
+suspected_by = []
+believed_by = []
+evidence = "A cidade inteira viu."
+discovery_conditions = "Não é segredo."
+historical_timestamp = "de quatro anos e quatro meses atrás até cento e dez dias atrás"
+possible_consequences = "Tudo o que Nina vive com outra pessoa é comparado com isto."
+[[fact]]
+fact_id = "recusa.nina"
+line = "I"
+title = "O não em particular"
+short = "Nina disse não ao pedido de Luca"
+canon_status = "original"
+authorial_source = "Fichas de Luca e Nina; diretriz V0.3, seção 13"
+involved_characters = ["vit.nina", "vit.luca"]
+actual_truth = "Luca pediu Nina em casamento diante de todos. Ela recusou depois, em particular, e aceitou continuar tocando com ele."
+publicly_known = false
+known_by = [{ vit = "vit.nina", how = "viveu" }, { vit = "vit.luca", how = "viveu" }, { vit = "vit.iris", p = 0.9, how = "confissao", from = "vit.luca" }, { vit = "vit.rosa", p = 0.9, how = "confissao", from = "vit.nina" }]
+suspected_by = [{ vit = "vit.bia", p = 0.45, how = "indicio" }, { vit = "vit.davi", p = 0.5, how = "indicio" }]
+believed_by = []
+evidence = "Nina não usa aliança. Luca mudou de assunto três vezes."
+discovery_conditions = "Alguém pergunta a data da festa."
+historical_timestamp = "há cento e dez dias"
+possible_consequences = "Pena de Luca, julgamento de Nina."
+kind = "familia"
+hurts = {}
+secrecy = 0.55
+[[fact]]
+fact_id = "valsa.luca"
+line = "I"
+title = "O nome da valsa"
+short = "a valsa que todo mundo assobia se chama Nina"
+canon_status = "original"
+authorial_source = "Ficha de Luca"
+involved_characters = ["vit.luca", "vit.nina"]
+actual_truth = "A valsa que a cidade assobia se chama Nina."
+publicly_known = false
+known_by = [{ vit = "vit.luca", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "O nome, a lápis, na primeira folha da partitura."
+discovery_conditions = "Nina pergunta o nome da música."
+historical_timestamp = "há três meses"
+possible_consequences = "Uma recusa que toca no rádio."
+kind = "familia"
+hurts = {}
+secrecy = 0.5
+[[fact]]
+fact_id = "loja.nina"
+line = "I"
+title = "A loja ao lado do banco"
+short = "Nina anda medindo uma loja vazia ao lado do banco"
+canon_status = "original"
+authorial_source = "Ficha de Nina"
+involved_characters = ["vit.nina"]
+actual_truth = "Nina visitou duas vezes, com trena, uma loja vazia ao lado do Banco da Lua."
+publicly_known = false
+known_by = [{ vit = "vit.nina", how = "viveu" }]
+suspected_by = [{ vit = "vit.vera", p = 0.5, how = "indicio" }]
+believed_by = []
+evidence = "Marcas de giz no chão da loja."
+discovery_conditions = "Vera levanta os olhos do balcão."
+historical_timestamp = "há poucas semanas"
+possible_consequences = "Nina tem um plano que não depende de nenhum dos três."
+kind = "trabalho"
+hurts = {}
+secrecy = 0.4
+
+# ---------------------------------------------------------------- J. Ida e volta
+[[fact]]
+fact_id = "amor.amalia_teo"
+line = "J"
+title = "Um inverno de conservatório"
+short = "dona Amália e seu Téo já foram outra coisa um para o outro"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 14"
+involved_characters = ["vit.amalia", "vit.teo"]
+actual_truth = "Na juventude, já adultos, Amália e Téo se amaram. A diferença de classe e a pressão das duas famílias impediram o casamento. Cada um fez a própria vida."
+publicly_known = false
+known_by = [{ vit = "vit.amalia", how = "viveu" }, { vit = "vit.teo", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Um bilhete de ida e volta em que só a ida foi usada."
+discovery_conditions = "As cartas, a chave, ou os dois vistos juntos na orla sem assunto."
+historical_timestamp = "há cinquenta e seis anos"
+possible_consequences = "Obriga os Valença a rever quem usava a porta dos fundos."
+kind = "familia"
+hurts = { "vit.otavio" = 0.35, "vit.beatriz" = 0.1 }
+blame = ["vit.amalia"]
+felt = { "vit.otavio" = "Minha mãe amou um ferroviário. A frase não muda por mais que eu a repita.", "vit.beatriz" = "Mamãe também não escolheu. Ninguém nesta casa escolhe." }
+years_ago = 56
+secrecy = 0.85
+[[fact]]
+fact_id = "noite.amalia_teo"
+line = "J"
+title = "A noite em que a Coroa caiu"
+canon_status = "unresolved"
+authorial_source = "Diretriz V0.3, seção 14: algo importante aconteceu; o que foi não está decidido"
+involved_characters = ["vit.amalia", "vit.teo"]
+actual_truth = "Amália e Téo estiveram juntos em algum momento daquela noite. O que aconteceu está em aberto por decisão da autora."
+publicly_known = false
+known_by = [{ vit = "vit.amalia", how = "viveu" }, { vit = "vit.teo", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Uma chave que estava com ele às cinco e apareceu dentro do piano dela quarenta e um anos depois."
+discovery_conditions = "Só os dois sabem. Nenhum ramo revela mais do que aquilo que o próprio ramo supõe."
+historical_timestamp = "há quarenta e um anos"
+possible_consequences = "Quem conta primeiro decide o que a noite foi."
+silent = true
+secrecy = 1.0
+[[fact]]
+fact_id = "chave.amalia"
+line = "J"
+title = "Como a chave foi parar no piano"
+canon_status = "unresolved"
+authorial_source = "Diretriz V0.3, seção 14: o mistério deve ser preservado"
+involved_characters = ["vit.amalia", "vit.teo"]
+actual_truth = "Não se sabe como a chave do cofre foi parar no piano dos Valença."
+publicly_known = false
+known_by = []
+suspected_by = []
+believed_by = [{ vit = "vit.teo", p = 0.6, how = "deduziu" }]
+evidence = "A chave está com Lia."
+discovery_conditions = "Alguém devolve a chave a Téo e ele a reconhece."
+historical_timestamp = "há quarenta e um anos"
+possible_consequences = "Acidente, proteção ou traição: cada resposta muda o que Téo pensa dela."
+silent = true
+secrecy = 0.9
+
+# ---------------------------------------------------------------- K. A terceira gaveta
+[[fact]]
+fact_id = "volta.beatriz"
+line = "K"
+title = "Por que Beatriz voltou"
+short = "Beatriz voltou para casa porque o marido controlava até o troco do pão"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 15"
+involved_characters = ["vit.beatriz"]
+actual_truth = "Beatriz casou aos trinta e cinco com um homem de vida segura. Ele passou a controlar o dinheiro e, com o dinheiro, o resto. Ela saiu com Lia e voltou para a casa da mãe."
+publicly_known = false
+known_by = [{ vit = "vit.beatriz", how = "viveu" }]
+suspected_by = [{ vit = "vit.amalia", p = 0.5, how = "indicio" }]
+believed_by = []
+evidence = "Um caderno de despesas com a letra dele nas margens."
+discovery_conditions = "Beatriz conta, ou Lia pergunta."
+historical_timestamp = "há oito anos"
+possible_consequences = "Explica por que ela recusa ajuda antes de ouvir a oferta."
+kind = "familia"
+hurts = { "vit.amalia" = 0.35 }
+blame = []
+felt = { "vit.amalia" = "Minha filha voltou com duas malas e eu perguntei pela louça." }
+secrecy = 0.85
+
+# ---------------------------------------------------------------- L. O terceiro lugar
+[[fact]]
+fact_id = "passado.vera"
+line = "L"
+title = "O homem que prometeu"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 16"
+involved_characters = ["vit.vera"]
+actual_truth = "Quando jovem, já adulta, Vera acreditou nas promessas de um homem rico e respeitado. A relação terminou. Quem ele era está em aberto."
+publicly_known = false
+known_by = [{ vit = "vit.vera", how = "viveu" }]
+suspected_by = [{ vit = "vit.lidia", p = 0.4, how = "indicio" }]
+believed_by = []
+evidence = "Um vestido que Lídia ajustou para um jantar que não houve."
+discovery_conditions = "Só Vera pode contar."
+historical_timestamp = "há cerca de vinte e quatro anos"
+possible_consequences = "Explica parte da cautela. Não explica a pessoa inteira."
+silent = true
+secrecy = 1.0
+[[fact]]
+fact_id = "intimo.vera"
+line = "L"
+title = "O que Vera nunca contou em casa"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 16"
+involved_characters = ["vit.vera"]
+actual_truth = "Vera engravidou e interrompeu a gravidez, sozinha, e nunca contou à família. O que isso significa para ela é dela."
+publicly_known = false
+known_by = [{ vit = "vit.vera", how = "viveu" }]
+suspected_by = []
+believed_by = []
+evidence = "Não há, e o motor não procura."
+discovery_conditions = "Só Vera pode contar, a quem quiser, se quiser."
+historical_timestamp = "há cerca de vinte e quatro anos"
+possible_consequences = "Nenhuma presumida. A história não trata isto como causa única de nada."
+silent = true
+secrecy = 1.0
+
+# ---------------------------------------------------------------- M. Sem aspas
+[[fact]]
+fact_id = "versao.otavio"
+line = "M"
+title = "A versão de Otávio"
+short = "a história que Otávio conta sobre a mãe dos meninos não é bem assim"
+canon_status = "approved"
+authorial_source = "Diretriz V0.3, seção 17"
+involved_characters = ["vit.otavio", "vit.ines", "vit.tomas"]
+actual_truth = "Otávio contou à cidade e aos filhos que a ex-mulher era instável e irresponsável. A versão é falsa em pontos essenciais: ela saiu por causa dele e tentou manter contato."
+publicly_known = false
+known_by = [{ vit = "vit.otavio", how = "viveu" }]
+suspected_by = [{ vit = "vit.beatriz", p = 0.5, how = "indicio" }, { vit = "vit.ines", p = 0.3, how = "indicio" }]
+believed_by = []
+evidence = "Cartas dela aos filhos, guardadas e nunca entregues."
+discovery_conditions = "Inês abre a caixa que o pai chama de contas antigas."
+historical_timestamp = "há doze anos"
+possible_consequences = "Dois filhos precisam escolher o que fazer com um pai e com uma ausência."
+kind = "familia"
+blame = ["vit.otavio"]
+hurts = { "vit.ines" = 0.8, "vit.tomas" = 0.75, "vit.amalia" = 0.4 }
+felt = { "vit.ines" = "Reconheci a letra da minha mãe antes de reconhecer a mentira do meu pai.", "vit.tomas" = "Ela escreveu. Eu passei doze anos sendo filho de quem não escreveu.", "vit.amalia" = "Eu vi as cartas chegarem. Não perguntei para onde iam." }
+years_ago = 12
+secrecy = 0.9

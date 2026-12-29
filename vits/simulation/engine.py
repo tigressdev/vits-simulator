@@ -76,6 +76,9 @@ def _daily(w, data) -> None:
         politics.roster(w)
     for vid in sorted(w.vits):
         life.daily(w, w.vits[vid])
+    if w.story is not None:
+        from ..story import hooks
+        hooks.daily(w)
     director.daily(w)
     _diary(w)
     w.agenda.at(w.time + DAY, "daily", {}, P_WORLD)
@@ -98,6 +101,9 @@ def _context(w, data) -> None:
     if w.on["impulses"]:
         for vid in sorted(w.vits):
             impulses.refresh(w, w.vits[vid])
+        if w.story is not None:
+            from ..story import hooks
+            hooks.context(w)
     w.agenda.at(w.time + CONTEXT_EVERY, "context", {}, P_WORLD)
 
 
@@ -140,7 +146,16 @@ def _gather_open(w, data) -> None:
         w.agenda.at(w.time + 2, "scene_open", {"s": g["ref"], "n": 0})
 
 
+def _story(kind: str):
+    """Events that only the relationship layer creates."""
+    def handler(w, data) -> None:
+        from ..story import hooks
+        hooks.HANDLERS[kind](w, data)
+    return handler
+
+
 HANDLERS = {
+    **{k: _story(k) for k in ("story_urge", "story_letter", "story_visitor", "story_departure")},
     "free": deciding.free_event,
     "arrive": lambda w, d: activities.arrive(w, w.acts[d["a"]]),
     "act_end": lambda w, d: activities.finish(w, w.acts[d["a"]]),
@@ -170,7 +185,7 @@ def problems(w) -> list[str]:
     out = list(w.ledger.problems())
     waiting = {d["v"] for (_, _, _, kind, d) in w.agenda._live.values() if kind == "free"}
     seated = {x for (_, _, _, kind, d) in w.agenda._live.values() if kind == "meal" for x in d["v"]}
-    held = {w.pending["vit"]} if w.pending else set()
+    held = {w.pending["vit"], w.pending.get("from", "")} if w.pending else set()
     for v in w.vits.values():
         if any(not 0 <= x <= 100 for x in read(v, w.time, w.p)):
             out.append(f"{v.id}: necessidade fora de 0..100")
@@ -203,4 +218,7 @@ def problems(w) -> list[str]:
     for d in w.debts:
         if d["amount"] <= 0:
             out.append(f"dívida {d['id']} sem valor")
+    if w.story is not None:
+        from ..story import hooks
+        out += hooks.problems(w)
     return out

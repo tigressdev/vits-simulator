@@ -1,0 +1,400 @@
+# O que aconteceu antes do jogo. years = quantos anos antes da primeira manhã.
+# status: original (0.1 e 0.2), approved (diretriz da 0.3), provisional (só dentro de um ramo).
+# public: a cidade sabe que aconteceu. Quem sabe o porquê está nos fatos, não aqui.
+
+[[event]]
+id = "h.conservatorio"
+years = 56
+who = ["vit.amalia", "vit.teo"]
+line = "J"
+status = "approved"
+public = false
+title = "Um inverno de conservatório"
+text = "Amália Valença estuda piano na capital da província. Téo Prado, aprendiz de ferroviário, carrega o metrônomo dela até a estação."
+[[event]]
+id = "h.separacao_amalia_teo"
+years = 55.8
+who = ["vit.amalia", "vit.teo"]
+line = "J"
+status = "approved"
+public = false
+title = "Ida e volta"
+text = "As duas famílias encerram o romance. Téo compra dois bilhetes e viaja sozinho. Um deles continua guardado, com a volta por usar."
+[[event]]
+id = "h.nasce_bia"
+years = 55
+who = ["vit.teo", "vit.bia"]
+line = "J"
+status = "original"
+public = true
+title = "Nasce Bia"
+text = "Téo é pai aos dezenove anos. Falta pouco tempo entre o fim de um inverno e o começo de uma família."
+[[event]]
+id = "h.nasce_otavio"
+years = 52
+who = ["vit.amalia", "vit.otavio"]
+line = "M"
+status = "original"
+public = true
+title = "Nasce Otávio"
+text = "O primeiro filho homem dos Valença herda o nome, o anel e a expectativa."
+[[event]]
+id = "h.nasce_beatriz"
+years = 49
+who = ["vit.amalia", "vit.beatriz"]
+line = "K"
+status = "original"
+public = true
+title = "Nasce Beatriz"
+text = "Beatriz herda o molho de chaves."
+[[event]]
+id = "h.queda_coroa"
+years = 41
+who = ["vit.amalia", "vit.teo", "vit.lidia", "vit.celia", "vit.otavio"]
+line = "J"
+status = "original"
+public = true
+title = "A noite em que a Coroa caiu"
+text = "A primeira bandeira da república sobe na estação às seis da manhã. A multidão da fotografia olha para o chão: procura a chave do cofre dos ferroviários, que estava com Téo cinco minutos antes."
+[[event]]
+id = "h.noite_amalia_teo"
+years = 41
+who = ["vit.amalia", "vit.teo"]
+line = "J"
+status = "approved"
+public = false
+title = "Na mesma noite, na porta de serviço"
+text = "Amália e Téo se encontram. O que aconteceu está em aberto por decisão da autora."
+[[event]]
+id = "h.casam_raul_yara"
+years = 34
+who = ["vit.raul", "vit.yara"]
+line = "A"
+status = "original"
+public = true
+title = "Raul e Yara se casam"
+text = "Ele tem um caminhão e uma planilha errada. Ela tem um diploma e um lápis de duas cores."
+[[event]]
+id = "h.nasce_noa"
+years = 32
+who = ["vit.raul", "vit.yara", "vit.noa"]
+line = "A"
+status = "original"
+public = true
+title = "Nasce Noa"
+text = "A primeira filha aprende a ler em nota fiscal."
+[[event]]
+id = "h.nasce_iris"
+years = 31
+who = ["vit.bia", "vit.iris"]
+line = "D"
+status = "original"
+public = true
+title = "Nasce Íris"
+text = "Bia é mãe pela primeira vez. O pai ainda mora em casa."
+[[event]]
+id = "h.nasce_caue"
+years = 29
+who = ["vit.raul", "vit.yara", "vit.caue"]
+line = "A"
+status = "original"
+public = true
+title = "Nasce Cauê"
+text = "A empresa ganha o segundo caminhão na mesma semana."
+[[event]]
+id = "h.nasce_ines"
+years = 27
+who = ["vit.otavio", "vit.ines"]
+line = "M"
+status = "original"
+public = true
+title = "Nasce Inês"
+text = "Otávio tem vinte e cinco anos e escreve o anúncio do nascimento em caligrafia."
+[[event]]
+id = "h.vera_promessa"
+years = 24
+who = ["vit.vera"]
+line = "L"
+status = "approved"
+public = false
+title = "Um homem que dizia quando"
+text = "Vera, aos vinte e dois anos, acredita nas promessas de um homem rico e respeitado. A relação termina. O que ela viveu depois, viveu sozinha."
+[[event]]
+id = "h.nasce_tomas"
+years = 24
+who = ["vit.otavio", "vit.tomas"]
+line = "M"
+status = "original"
+public = true
+title = "Nasce Tomás"
+text = "O herdeiro chega rindo, diz a avó."
+[[event]]
+id = "h.casam_ivo_marta"
+years = 23
+who = ["vit.ivo", "vit.marta"]
+line = "B"
+status = "original"
+public = true
+title = "Ivo e Marta se casam"
+text = "Num cartório com goteira. Ela já tinha uma pauta."
+[[event]]
+id = "h.nome_no_sino"
+years = 20
+who = ["vit.bia", "vit.iris", "vit.luca"]
+line = "D"
+status = "original"
+public = false
+title = "Um homem vivo entra na lista dos mortos"
+text = "O pai de Íris e Luca vai embora. Bia põe o nome dele na lista do sino e as perguntas acabam."
+[[event]]
+id = "h.nasce_eva"
+years = 19
+who = ["vit.raul", "vit.yara", "vit.eva"]
+line = "A"
+status = "original"
+public = true
+title = "Nasce Eva"
+text = "A empresa já tem prédio próprio. Raul chega à maternidade com um contrato no bolso."
+[[event]]
+id = "h.passarela"
+years = 15.6
+who = ["vit.yara", "vit.ivo"]
+line = "B"
+status = "approved"
+public = false
+title = "A obra da passarela"
+text = "Yara e Ivo trabalham no mesmo projeto por oito meses. Os dois são casados. A relação dura quase tanto quanto a obra."
+[[event]]
+id = "h.teste_carga"
+years = 14.9
+who = ["vit.yara", "vit.ivo"]
+line = "B"
+status = "approved"
+public = false
+title = "O teste de carga"
+text = "A passarela aguenta vinte toneladas. A relação termina no mesmo dia. Cada um volta para casa."
+[[event]]
+id = "h.nasce_malu"
+years = 14.4
+who = ["vit.ivo", "vit.marta", "vit.malu"]
+line = "B"
+status = "original"
+public = true
+title = "Nasce Malu"
+text = "A segunda filha de Ivo e Marta nasce no ano em que o casamento ficou gentil."
+[[event]]
+id = "h.casa_beatriz"
+years = 14
+who = ["vit.beatriz"]
+line = "K"
+status = "approved"
+public = true
+title = "Beatriz se casa"
+text = "Aos trinta e cinco anos, com um homem de vida segura. Amália aprova o aparelho de jantar."
+[[event]]
+id = "h.mae_valenca_parte"
+years = 12
+who = ["vit.otavio", "vit.ines", "vit.tomas"]
+line = "M"
+status = "approved"
+public = true
+title = "A mãe de Inês e Tomás vai embora"
+text = "Otávio conta à cidade que ela era instável. Ninguém pede a versão dela."
+[[event]]
+id = "h.nasce_lia"
+years = 11
+who = ["vit.beatriz", "vit.lia"]
+line = "K"
+status = "original"
+public = true
+title = "Nasce Lia"
+text = "Beatriz começa a guardar moedas numa lata de biscoito que o marido não abre."
+[[event]]
+id = "h.noa_gael"
+years = 10.8
+who = ["vit.noa", "vit.gael"]
+line = "F"
+status = "approved"
+public = false
+title = "Noa e Gael"
+text = "Ela tem vinte e um anos. Ele tem vinte e oito e ainda não é candidato a nada."
+[[event]]
+id = "h.nasce_lua"
+years = 10.5
+who = ["vit.gael", "vit.lua"]
+line = "F"
+status = "original"
+public = true
+title = "Nasce Lua"
+text = "Gael vira pai em público."
+[[event]]
+id = "h.promessa_gael"
+years = 9.9
+who = ["vit.noa", "vit.gael"]
+line = "F"
+status = "approved"
+public = false
+title = "O verbo assumir"
+text = "Noa conta que está grávida. Gael promete assumir. A promessa não chega ao cartório."
+[[event]]
+id = "h.nasce_sol"
+years = 9.2
+who = ["vit.noa", "vit.sol", "vit.raul"]
+line = "F"
+status = "approved"
+public = true
+title = "Nasce Sol"
+text = "No registro, a linha do pai fica em branco. Foi Raul quem mandou deixar."
+[[event]]
+id = "h.terceira_mala"
+years = 9
+who = ["vit.yara", "vit.raul", "vit.caue"]
+line = "A"
+status = "approved"
+public = false
+title = "A terceira mala"
+text = "Yara faz a mala pequena pela terceira vez. Raul dobra as blusas dela. Ninguém viaja."
+[[event]]
+id = "h.beatriz_volta"
+years = 8
+who = ["vit.beatriz", "vit.lia", "vit.amalia"]
+line = "K"
+status = "approved"
+public = true
+title = "Beatriz volta para casa"
+text = "Com Lia no colo e duas malas. Diz que é por uns dias."
+[[event]]
+id = "h.demissao_vera"
+years = 9.9
+who = ["vit.vera", "vit.lidia"]
+line = "L"
+status = "original"
+public = true
+title = "Vera perde o emprego antigo"
+text = "Lídia cobre o espelho naquela semana. Vera guarda dinheiro em três lugares desde então."
+[[event]]
+id = "h.eleicao_marta"
+years = 6
+who = ["vit.marta", "vit.ivo"]
+line = "B"
+status = "original"
+public = true
+title = "Onze votos e um café"
+text = "Marta ganha a primeira eleição e derrama café no adversário."
+[[event]]
+id = "h.nina_luca"
+years = 4.3
+who = ["vit.nina", "vit.luca"]
+line = "I"
+status = "approved"
+public = true
+title = "Nina e Luca começam a namorar"
+text = "Ela tem dezenove anos e uma fornada queimada. Ele compra a fornada."
+[[event]]
+id = "h.enchente"
+years = 4.1
+who = ["vit.rosa", "vit.bia", "vit.luca"]
+line = "I"
+status = "original"
+public = true
+title = "A enchente"
+text = "Quarenta pessoas dormem na cozinha de Rosa. Bia conta os nomes. Luca toca na chuva."
+[[event]]
+id = "h.coracao_raul"
+years = 4
+who = ["vit.raul", "vit.yara"]
+line = "A"
+status = "approved"
+public = true
+title = "Oito noites numa cadeira de plástico"
+text = "Raul é internado. Yara não sai do quarto."
+[[event]]
+id = "h.plantao"
+years = 2.5
+who = ["vit.iris"]
+line = "D"
+status = "original"
+public = false
+title = "Um paciente com outro sobrenome"
+text = "Íris atende o próprio pai num plantão. Algo grave ligado àquela história ficou sem resolver. O conteúdo está em aberto."
+[[event]]
+id = "h.corrida"
+years = 1.92
+who = ["vit.vera", "vit.noa"]
+line = "L"
+status = "original"
+public = true
+title = "A corrida bancária"
+text = "Noa saca tudo na véspera. Vera carimba sem levantar os olhos."
+[[event]]
+id = "h.greve"
+years = 0.9
+who = ["vit.ines", "vit.davi", "vit.otavio", "vit.raul"]
+line = "M"
+status = "original"
+public = true
+title = "A greve e o último trem"
+text = "Inês segura a mão de Davi e solta quando o pai chega. Na mesma semana, Ada conduz o último trem de passageiros."
+[[event]]
+id = "h.vitcoin"
+years = 0.58
+who = ["vit.noa", "vit.tomas"]
+line = "G"
+status = "original"
+public = false
+title = "A primeira Vitcoin"
+text = "Noa empresta. Tomás assina um recibo. Ela o plastifica depois."
+[[event]]
+id = "h.pedido_luca"
+years = 0.3
+who = ["vit.luca", "vit.nina"]
+line = "I"
+status = "original"
+public = true
+title = "O pedido"
+text = "Luca se ajoelha na feira. A cidade vê o pedido. A resposta vem em particular."
+[[event]]
+id = "h.contadora"
+years = 0.2
+who = ["vit.tomas", "vit.noa", "vit.amalia"]
+line = "G"
+status = "original"
+public = true
+title = "Minha contadora"
+text = "Tomás apresenta Noa à avó. Noa serve o chá."
+[[event]]
+id = "h.protesto_eva"
+years = 0.13
+who = ["vit.eva", "vit.nilo", "vit.raul"]
+line = "A"
+status = "original"
+public = true
+title = "O contrato em voz alta"
+text = "Eva lê o contrato do pai na porta da empresa. Nilo filma. Ela pede para ele apagar o fim."
+[[event]]
+id = "h.plataforma"
+years = 0.137
+who = ["vit.ada", "vit.iris"]
+line = "E"
+status = "original"
+public = false
+title = "Duas da manhã"
+text = "Íris e Ada dividem uma garrafa de café numa plataforma sem trem."
+[[event]]
+id = "h.laudo"
+years = 0.07
+who = ["vit.ivo", "vit.yara"]
+line = "B"
+status = "original"
+public = false
+title = "Mais uma semana de silêncio"
+text = "Ivo assina o laudo da ala norte. Yara lê, concorda com cada linha e pede tempo."
+[[event]]
+id = "h.terreo"
+years = 0.066
+who = ["vit.raul", "vit.iris"]
+line = "C"
+status = "approved"
+public = false
+title = "Um térreo em chão firme"
+text = "Íris pede a Raul um lugar para o ambulatório. Ele responde com uma piada e passa a ir pessoalmente às reuniões."

@@ -1,0 +1,151 @@
+# Pessoas de fora, todas adultas. Só existem dentro de ramos experimentais. Nomes provisórios, à espera de Helen.
+# arrives: dia em que descem do trem de manutenção que virou carona. spouse: força do compromisso com alguém que não está no elenco.
+
+[[external]]
+id = "vit.dora"
+name = "Dora"
+gender = "f"
+age = 25
+role = "ex-namorada de Tomás"
+arrives = 4
+bio = "Namorou Tomás dois anos e saiu com a metade certa dos discos. Volta para resolver um documento e quatro perguntas."
+public = "A moça que ria antes da piada dele terminar."
+secret = "Ainda sabe de cor o telefone da casa dos Valença."
+voice = "Você não mudou nada. Era para ser elogio?"
+humor = "Corrige a história dele pela data."
+arrival_news = "Dora desceu do trem com uma mala pequena e um documento para assinar."
+traits = { openness = 0.60, conscientiousness = 0.58, extraversion = 0.66, agreeableness = 0.54, emotionality = 0.52, honesty = 0.70, impulsivity = 0.44, risk_tolerance = 0.48, assertiveness = 0.66 }
+drives = { autonomy = 0.60, affection = 0.56, romance = 0.46, competence = 0.44, recognition = 0.36, adventure = 0.34 }
+wallet = 70
+past = [
+  { text = "Tomás me deu um navio de papel com o nome do nosso futuro. O navio eu guardei.", years = 2, pos = 0.6, neg = 0.3, importance = 0.7, about = ["vit.tomas"], tags = ["amor", "promessa"] },
+  { text = "Descobri a outra pelo jeito como ele ficou carinhoso.", years = 1.4, pos = 0.05, neg = 0.75, importance = 0.8, about = ["vit.tomas"], tags = ["amor", "traicao"] },
+  { text = "Aprendi a dormir no meio da cama.", years = 1.2, pos = 0.7, neg = 0.1, importance = 0.6, about = [], tags = ["autonomia", "orgulho"] },
+]
+[[external]]
+id = "vit.silvia"
+name = "Sílvia"
+gender = "f"
+age = 42
+role = "divorciada, dona de uma galeria"
+arrives = 3
+bio = "Divorciou-se bem e fala disso como quem indica um advogado. Procura uma casa de veraneio e, no meio-tempo, companhia que saiba conversar."
+public = "Chega cinco minutos antes e paga a conta sem olhar."
+secret = "Comprou de volta, em leilão, o próprio piano."
+voice = "Você é divertido. Não confunda com necessário."
+humor = "Avalia homens com a mesma ficha dos quadros: técnica, conservação, procedência."
+arrival_news = "Sílvia alugou o melhor quarto da Pensão Miramar e perguntou onde ficava a vista."
+traits = { openness = 0.74, conscientiousness = 0.62, extraversion = 0.64, agreeableness = 0.42, emotionality = 0.34, honesty = 0.66, impulsivity = 0.34, risk_tolerance = 0.60, assertiveness = 0.80 }
+drives = { autonomy = 0.78, comfort = 0.60, romance = 0.46, recognition = 0.40, creativity = 0.44, wealth = 0.40, adventure = 0.44 }
+wallet = 420
+past = [
+  { text = "No dia do divórcio almocei sozinha e pedi sobremesa.", years = 3, pos = 0.75, neg = 0.15, importance = 0.7, about = [], tags = ["autonomia", "orgulho"] },
+  { text = "Um rapaz me chamou de musa. Perguntei de quantas.", years = 1, pos = 0.4, neg = 0.2, importance = 0.45, about = [], tags = ["elogio", "riso"] },
+  { text = "Vinte anos de casamento cabem em onze caixas. Etiquetei dez.", years = 3, pos = 0.2, neg = 0.55, importance = 0.7, about = [], tags = ["amor", "passado"] },
+]
+[[external]]
+id = "vit.olga"
+name = "Olga"
+gender = "f"
+age = 29
+role = "engenheira ferroviária, em vistoria"
+arrives = 3
+bio = "Veio medir trilho por conta da companhia. Fala pouco, escuta com o caderno aberto e responde o que lhe perguntam. Não acha graça por educação."
+public = "A engenheira que recusou o cafezinho e aceitou a cadeira."
+secret = "Escreve cartas para o pai, que não sabe ler, e telefona para ler."
+voice = "Não. Quer que eu explique ou só que eu diga?"
+humor = "Cronometra discursos."
+arrival_news = "Olga desceu com uma maleta de instrumentos e perguntou pelo quilômetro zero."
+traits = { openness = 0.62, conscientiousness = 0.86, extraversion = 0.34, agreeableness = 0.52, emotionality = 0.38, honesty = 0.90, impulsivity = 0.14, risk_tolerance = 0.34, assertiveness = 0.84 }
+drives = { competence = 0.80, autonomy = 0.76, knowledge = 0.60, justice = 0.44, affection = 0.36, romance = 0.24 }
+wallet = 110
+past = [
+  { text = "Um chefe riu do meu relatório. O túnel concordou comigo.", years = 4, pos = 0.4, neg = 0.45, importance = 0.65, about = [], tags = ["trabalho", "orgulho"] },
+  { text = "Disse não uma vez e o rapaz achou que era charme. Desde então digo não e fecho o caderno.", years = 6, pos = 0.1, neg = 0.6, importance = 0.7, about = [], tags = ["amor", "rejeicao"] },
+  { text = "Papai aprendeu a ler o meu nome nos envelopes.", years = 8, pos = 0.9, neg = 0.05, importance = 0.8, about = [], tags = ["familia", "ternura"] },
+]
+[[external]]
+id = "vit.jonas"
+name = "Jonas"
+gender = "m"
+age = 51
+role = "afinador de pianos"
+arrives = 5
+spouse = 0.82
+bio = "Afinava o piano dos Valença e entrava pela porta de serviço. Foi embora quando Beatriz marcou o casamento. Casou depois, teve uma vida boa e não pede desculpa por ela."
+public = "Um homem que escuta antes de tocar."
+secret = "Deixou uma corda do piano dos Valença um quarto de tom abaixo, de propósito, para ser chamado de volta."
+voice = "O senhor quer que fique certo ou que fique como era?"
+humor = "Afina conversas: abaixa a voz até todos abaixarem."
+arrival_news = "Jonas voltou a Porto da Lua com a mesma maleta de diapasões e uma aliança."
+traits = { openness = 0.66, conscientiousness = 0.74, extraversion = 0.38, agreeableness = 0.74, emotionality = 0.46, honesty = 0.82, impulsivity = 0.16, risk_tolerance = 0.36, assertiveness = 0.50 }
+drives = { competence = 0.70, affection = 0.58, creativity = 0.52, family = 0.52, autonomy = 0.46, romance = 0.30 }
+wallet = 90
+past = [
+  { text = "Beatriz sentava no degrau da biblioteca azul com os processos no colo e me pedia para não acabar logo.", years = 17, pos = 0.85, neg = 0.15, importance = 0.82, about = ["vit.beatriz"], tags = ["amor", "musica", "passado"] },
+  { text = "Recebi o convite do casamento de Beatriz em papel grosso. Afinei um piano de igreja naquele dia e acertei todas.", years = 14, pos = 0.1, neg = 0.65, importance = 0.8, about = ["vit.beatriz"], tags = ["amor", "perda", "passado"] },
+  { text = "Minha mulher canta desafinado de manhã. É a melhor hora do dia.", years = 1, pos = 0.95, neg = 0.0, importance = 0.8, about = [], tags = ["amor", "familia"] },
+]
+[[external]]
+id = "vit.alvaro"
+name = "Álvaro"
+gender = "m"
+age = 54
+role = "armador, herdeiro de armadores"
+arrives = 6
+bio = "Doou uma ala de hospital, um coreto e uma quantidade razoável de explicações. Volta a Porto da Lua por causa de um cais, segundo o jornal."
+public = "Generoso, grisalho, sempre de partida."
+secret = "Guarda uma agenda que não é dele."
+voice = "Eu pretendia escrever."
+humor = "Conta a mesma história em três cidades com três finais."
+arrival_news = "Álvaro chegou no único carro alugado da estação e deixou o motorista esperando."
+traits = { openness = 0.54, conscientiousness = 0.50, extraversion = 0.76, agreeableness = 0.52, emotionality = 0.42, honesty = 0.32, impulsivity = 0.36, risk_tolerance = 0.62, assertiveness = 0.76 }
+drives = { recognition = 0.74, wealth = 0.66, power = 0.50, comfort = 0.52, affection = 0.44, romance = 0.40 }
+wallet = 900
+past = [
+  { text = "Vera anotava as minhas promessas numa agenda. Eu achava encantador.", years = 24, pos = 0.45, neg = 0.45, importance = 0.75, about = ["vit.vera"], tags = ["promessa", "amor", "passado"] },
+  { text = "Disse a ela que ia resolver em casa primeiro. Em casa, não toquei no assunto.", years = 24, pos = 0.05, neg = 0.65, importance = 0.8, about = ["vit.vera"], tags = ["promessa", "culpa", "passado"] },
+  { text = "Inaugurei a ala do hospital. Meu nome ficou torto na placa.", years = 5, pos = 0.4, neg = 0.2, importance = 0.5, about = [], tags = ["publico", "orgulho"] },
+]
+[[external]]
+id = "vit.cecilia"
+name = "Cecília"
+gender = "f"
+age = 50
+role = "mãe de Inês e Tomás"
+arrives = 8
+bio = "Saiu de Porto da Lua com uma mala e a fama de louca. Dá aulas de desenho técnico em outra cidade, paga o próprio aluguel e escreveu quarenta e duas cartas."
+public = "Dizem que era instável. Ela é pontual."
+secret = "Tem cópia de todas as cartas, em papel carbono."
+voice = "Eu vim ver os meus filhos. A versão dele eu já li."
+humor = "Desenha as pessoas em corte, com cotas."
+arrival_news = "Uma mulher de cabelo curto perguntou na estação se o casarão dos Valença ainda ficava no mesmo lugar."
+traits = { openness = 0.62, conscientiousness = 0.80, extraversion = 0.40, agreeableness = 0.60, emotionality = 0.56, honesty = 0.86, impulsivity = 0.18, risk_tolerance = 0.40, assertiveness = 0.70 }
+drives = { family = 0.80, autonomy = 0.72, justice = 0.62, affection = 0.62, competence = 0.52, romance = 0.14 }
+wallet = 80
+past = [
+  { text = "Ajeitei a gola de Inês para ter o que fazer com as mãos.", years = 12, pos = 0.15, neg = 0.85, importance = 0.95, about = ["vit.ines"], tags = ["familia", "abandono", "passado"] },
+  { text = "Escrevi todo mês durante três anos e meio. O carteiro entregava. A casa não.", years = 9, pos = 0.05, neg = 0.75, importance = 0.88, about = ["vit.otavio", "vit.ines", "vit.tomas"], tags = ["familia", "silencio", "promessa"] },
+  { text = "Meu primeiro aluguel em meu nome venceu num dia dez. Paguei no dia nove.", years = 11, pos = 0.8, neg = 0.05, importance = 0.7, about = [], tags = ["autonomia", "orgulho"] },
+]
+[[external]]
+id = "vit.renato"
+name = "Renato"
+gender = "m"
+age = 53
+role = "cenógrafo, amigo antigo de Otávio"
+arrives = 7
+bio = "Dividiu ateliê, quarto e enciclopédia com Otávio na faculdade de belas-artes. Pinta palácios de lona para teatros de verdade."
+public = "Ri alto e beija todo mundo no rosto."
+secret = "Guarda um colete que não é dele."
+voice = "Otávio, você continua restaurando cadeira para não sentar."
+humor = "Diz que a monarquia sempre foi um problema de iluminação."
+arrival_news = "Renato desceu com três tubos de desenho e perguntou se ainda existia alguém de colete nesta cidade."
+traits = { openness = 0.88, conscientiousness = 0.52, extraversion = 0.80, agreeableness = 0.68, emotionality = 0.52, honesty = 0.80, impulsivity = 0.46, risk_tolerance = 0.62, assertiveness = 0.62 }
+drives = { creativity = 0.88, affection = 0.64, autonomy = 0.60, belonging = 0.42, romance = 0.36, recognition = 0.40 }
+wallet = 100
+past = [
+  { text = "Otávio dormiu no chão do ateliê para a minha cadeira secar em pé. A cadeira ficou torta. Nunca consertei.", years = 29, pos = 0.88, neg = 0.10, importance = 0.85, about = ["vit.otavio"], tags = ["amor", "amizade", "passado"] },
+  { text = "Ele anunciou o noivado e me pediu para pintar o cenário da festa. Pintei.", years = 27.5, pos = 0.15, neg = 0.70, importance = 0.85, about = ["vit.otavio"], tags = ["amor", "perda", "passado"] },
+  { text = "Num camarim, um ator me perguntou por quem eu pintava janelas abertas em todo cenário. Eu disse que era ventilação.", years = 10, pos = 0.4, neg = 0.4, importance = 0.6, about = [], tags = ["passado", "silencio"] },
+]

@@ -53,6 +53,9 @@ def respond(w, x, v, a) -> dict:
         hurt = relations.breaches(w, x, v.id)
         if hurt:
             terms.append(("compromisso com outra pessoa", -(1.5 + 2.4 * max(0.0, x.rel_to(hurt)[AFFECTION]) + 1.6 * x.traits[5])))
+    if w.story is not None:
+        from ..story import hooks
+        terms = hooks.answer(w, x, v, a, terms)
     if a.id == "pedir_emprestimo":
         purse = w.ledger.balance(x.id)
         terms.append(("folga no bolso", 1.6 * math.tanh((purse - 1500) / 2500) + 0.6 * (x.traits[3] - 0.5) + 0.6 * (x.drives[10] - 0.5) * (v.house == x.house)))
@@ -65,11 +68,13 @@ def respond(w, x, v, a) -> dict:
 def approach(w, v, o) -> None:
     """Start of an interaction: by phone, face to face, or walking to where the other person should be."""
     a, x = o.a, w.vits[o.target]
-    info = {k: z for k, z in o.info.items() if k in ("fato",)}
+    if w.story is not None and _hold(w, v, x, o):
+        return
+    info = {k: z for k, z in o.info.items() if k in ("fato", "noite", "encontro")}
     v.last[f"{a.id}>{x.id}"] = v.last[a.id] = w.time
     if a.impulse and w.on["impulses"]:
         v.urges.pop(a.impulse, None)
-    if a.remote:
+    if a.remote and (w.story is None or x.place != (v.place or v.home)):
         if not reachable(w, x) or not consent(w, v, x, a):
             decline(w, v, x, a, unanswered=not reachable(w, x))
             return
@@ -93,6 +98,34 @@ def approach(w, v, o) -> None:
         decline(w, v, x, a)
         return
     start(w, v, x, a, v.place or v.home, info)
+
+
+def _hold(w, v, x, o) -> bool:
+    """Somebody asks something of the person the player accompanies: the answer belongs to the player."""
+    if x.id != w.focus or w.autonomy == "autonomous" or o.story is None or w.reply is not None and w.reply.get("player"):
+        return False
+    from ..story import moves
+    if o.a.id in moves.ENDING or not (o.a.adult or o.a.major) or o.a.remote and not reachable(w, x) or not o.a.remote and x.place != (v.place or v.home):
+        return False
+    from ..behavior.options import words
+    text = o.a.label.format(**words(w, o.info, x.id, o.place))
+    w.pending = {"kind": "resposta", "vit": x.id, "from": v.id, "t": w.time, "title": f"{v.name} espera uma resposta", "text": f"{v.name}: {text[0].lower()}{text[1:]}.",
+                 "ask": {"act": o.a.id, "place": o.place, "travel": o.travel, "info": dict(o.info)},
+                 "options": [{"id": "sim", "label": "Aceitar", "cost": "", "score": 0.0, "blocked": "", "why": []}, {"id": "nao", "label": "Recusar", "cost": "", "score": 0.0, "blocked": "", "why": []}]}
+    return True
+
+
+def reply(w, asked: dict, yes: bool | None) -> None:
+    """The player answered for the person who was asked, or handed the answer back (None)."""
+    from ..behavior.options import Option
+    v, x, k = w.vits[asked["from"]], w.vits[asked["vit"]], asked["ask"]
+    a = w.content.actions[k["act"]]
+    w.reply = {"player": True, "yes": yes, "p": 1.0 if yes else 0.0, "terms": [("escolha do jogador", 0.0)]}
+    approach(w, v, Option(a, k["place"], k["travel"], target=x.id, info=dict(k["info"]), story=w.content.story.moves.get(a.id)))
+    w.reply = None
+    for p in (v, x):
+        if p.act is None:
+            free(w, p)
 
 
 def reachable(w, x) -> bool:
@@ -127,7 +160,9 @@ def meet(w, v, a, info: dict) -> None:
 
 def consent(w, v, x, a) -> bool:
     settle(x, w.time, w.p)
-    answer = respond(w, x, v, a)
+    answer = w.reply if w.reply is not None and w.reply.get("player") and w.reply["yes"] is not None else respond(w, x, v, a)
+    if w.story is not None:
+        w.reply = answer
     x.stats["asked"] += 1
     x.stats["accepted"] += answer["yes"]
     if w.trace == 2 or w.trace == 1 and w.focus in (v.id, x.id):
@@ -147,6 +182,10 @@ def decline(w, v, x, a, unanswered: bool = False) -> None:
         learn_from(w, v, a, -0.35)
         if a.adult or v.rel_to(x.id)[AFFECTION] > 0.45:
             note(w, v, "recusa", -0.35, 0.3 + (0.25 if a.adult else 0.0), ("rejeicao",) + (("amor",) if a.adult else ()), (x.id,), alvo=x.name)
+    if w.story is not None:
+        from ..story import hooks
+        hooks.declined(w, v, x, a, unanswered)
+        w.reply = None
     w.agenda.at(w.time + 3, "free", {"v": v.id}, 4, w.rng.tiebreak(w.time + 3, v.id))
 
 
@@ -165,9 +204,9 @@ def start(w, v, x, a, place: str, info: dict) -> None:
     if a.cost:
         pay = min(a.cost, w.ledger.balance(v.id))
         if pay:
-            w.ledger.post(w.time, v.id, "ext.fornecedores", pay, "presentes" if a.id == "presentear" else "lazer", a.label.format(alvo=x.name))
+            w.ledger.post(w.time, v.id, "ext.fornecedores", pay, "presentes" if a.id in ("presentear", "oferecer_presente") else "lazer", a.label.format(alvo=x.name))
     info = dict(info, alvo=x.id)
-    if a.remote:
+    if a.remote and (w.story is None or x.place != place):
         _remote(w, v, x, a, max(3, round(minutes)), info)
     else:
         perform(w, [v, x], a, here, max(4, round(minutes)), info)
@@ -237,7 +276,8 @@ def conclude(w, act, a, people, done: float) -> None:
             mood["hope"] = 0.25 * z
         emotions.feel(w, me, mood)
         drives.satisfy(me, w.time, p, a.drives, done * (0.5 + 0.5 * z) if z > 0 else 0.15)
-        _remember(w, me, other, a, z, first, act)
+        if w.story is None or a.id not in w.content.story.moves:
+            _remember(w, me, other, a, z, first, act)
     if a.emotions:
         emotions.feel(w, v, a.emotions, done * (1.0 if q[v.id] > 0 else 0.3))
     learn_from(w, v, a, q[v.id])
@@ -248,9 +288,16 @@ def conclude(w, act, a, people, done: float) -> None:
     selfimage.observe(w, v, a.image, seen, done)
     if a.id in EFFECT:
         EFFECT[a.id](w, v, x, act, q, done, seen)
+    told = None
+    if w.story is not None:
+        from ..story import hooks, narrator
+        told = hooks.after(w, act, a, v, x, q, done, seen)
     heat = max(abs(q[v.id]), abs(q[x.id]))
     weight = 0.10 + 0.38 * heat + (0.20 if a.group in ("romance", "conflito") else 0.0)
-    if weight > 0.24:
+    if told is not None:
+        if weight > 0.24 and not told.get("cut"):
+            w.tell("encontro", narrator.line(w, told), [v.id, x.id], act.place, weight, hooks.scope(w, a, v, x), a.tags, {"act": a.id, "q": {k: round(z, 2) for k, z in q.items()}, "delta": detail, "story": told["id"]})
+    elif weight > 0.24:
         text = f"{v.name} {a.past.format(**words(w, {}, x.id, act.place))}"
         if "remoto" not in act.info and act.place not in (v.home,) and not a.adult:
             text += f" {w.loc(act.place)}"
@@ -325,7 +372,7 @@ def _apologise(w, v, x, act, q, done, seen):
 
 
 def _date(w, v, x, act, q, done, seen):
-    if done > 0.3:
+    if done > 0.3 and w.story is None:
         others = [o for o in seen if o.id != x.id]
         relations.record_breach(w, v, x.id, others)
         relations.record_breach(w, x, v.id, others)

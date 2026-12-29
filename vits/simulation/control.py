@@ -9,7 +9,7 @@ from __future__ import annotations
 from ..behavior import activities, deciding
 from ..narrative import director
 from ..psychology import impulses, traits
-from ..society import politics
+from ..society import encounters, politics
 from ..vocab import AUTONOMY, DRIVE_IX, MODES, TRAIT_IX
 from .world import FEATURES, Params, World
 
@@ -41,6 +41,9 @@ def set_mode(w: World, mode: str) -> None:
 
 def _sync_impulses(w: World) -> None:
     (impulses.resume_all if w.on["impulses"] else impulses.pause_all)(w)
+    if w.story is not None:
+        from ..story import clocks
+        (clocks.refresh if w.on["impulses"] else clocks.pause_all)(w)
 
 
 def set_switches(w: World, switches: dict) -> None:
@@ -190,7 +193,9 @@ def answer(w: World, option: str = "") -> None:
     if not option:
         w.pending = None
         v = w.vits[p["vit"]]
-        if p["kind"] == "cena":
+        if p["kind"] == "resposta":
+            encounters.reply(w, p, None)
+        elif p["kind"] == "cena":
             director.run_stage(w, p["seed"], p["stage"], alone=True)
         elif p["kind"] == "voto":
             politics.cast(w, v, alone=True)
@@ -203,7 +208,9 @@ def answer(w: World, option: str = "") -> None:
     if chosen["blocked"]:
         raise CommandError(f"Essa opção não está disponível: {chosen['blocked']}.")
     w.pending = None
-    if p["kind"] == "cena":
+    if p["kind"] == "resposta":
+        encounters.reply(w, p, option == "sim")
+    elif p["kind"] == "cena":
         director.resolve(w, p["seed"], p["stage"], option, "jogador")
     elif p["kind"] == "voto":
         politics.settle_vote(w, w.vits[p["vit"]], option)

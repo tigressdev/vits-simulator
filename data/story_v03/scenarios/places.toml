@@ -1,0 +1,57 @@
+# Lugares e casa que só existem na camada de histórias. A cidade da 0.2 não muda.
+[[place]]
+id = "lugar.cafe"
+loc = "no Café Dois Relógios"
+name = "Café Dois Relógios"
+short = "Café"
+kind = "leisure"
+x = 57
+y = 63
+open = [7, 22]
+note = "Os dois relógios da parede nunca concordam. Quem marca encontro ali já chega com desculpa."
+[[place]]
+id = "lugar.pensao"
+loc = "num quarto da Pensão Miramar"
+name = "Pensão Miramar, quartos"
+short = "Pensão"
+kind = "leisure"
+x = 21
+y = 78
+open = [0, 24]
+note = "Não se avista o mar."
+[[place]]
+id = "casa.pensao"
+loc = "na Pensão Miramar"
+name = "Pensão Miramar"
+short = "Pensão Miramar"
+kind = "home"
+x = 20
+y = 77
+noise = 0.35
+
+# Endereço dos visitantes. Só entra no cenário quando um ramo traz alguém de fora.
+[[house]]
+id = "casa.pensao"
+name = "Pensão Miramar"
+order = 5
+title = "Diárias, semanais e perguntas"
+quote = "O senhor fica quantos dias? Todo mundo diz três."
+quote_by = ""
+crest = "chave"
+colors = { main = "#5b5f6e", soft = "#e2e0dc", ink = "#2b2d36", accent = "#b98a4a" }
+wealth_origin = "diárias"
+biography = "Oito quartos, um telefone e um livro de hóspedes em que ninguém escreve o motivo."
+public_history = "Hospeda quem perdeu o último trem. Desde que o trem parou, hospeda quem volta."
+private_secret = "O livro de hóspedes de quarenta e um anos atrás tem uma folha a menos."
+conflict = "Todo hóspede diz que está de passagem."
+everyday = "O café é servido às sete e recolhido às sete e quinze."
+cash = 220
+pantry = 14
+fixed = 6.0
+property_value = 600
+assets_note = "Casa alugada por quarto."
+debts = []
+objects = [
+  { type = "cama_basica", n = 3 }, { type = "geladeira", n = 1, wear = 0.3 }, { type = "fogao", n = 1, wear = 0.3 },
+  { type = "vaso", n = 1 }, { type = "chuveiro", n = 1 }, { type = "sofa", n = 1 }, { type = "estante", n = 1 }, { type = "mesa_jantar", n = 1 },
+]

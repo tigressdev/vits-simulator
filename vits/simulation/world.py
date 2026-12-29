@@ -204,6 +204,8 @@ class World:
         self.result_history: list[dict] = []
         self.stats: dict = {}
         self.origin: dict = {}  # recipe of the opening state, used by replay
+        self.story: dict | None = None  # state of the relationship layer (vits/story/state.py); None in version 0.2 scenarios
+        self.reply: dict | None = None  # last answer given, read at once by whoever asked; never saved
         self._index()
 
     # -- features ------------------------------------------------------------------------
@@ -221,6 +223,8 @@ class World:
                 self.at[v.place].append(vid)
         self.kin: dict[tuple[str, str], str] = {}
         self.compat: dict[tuple[str, str], float] = {}
+        self.echoes: dict = {}     # recalled memories by (person, about, theme), rebuilt on demand
+        self.ties_by: dict | None = None
 
     def set_switches(self, switches: dict) -> None:
         unknown = [k for k in switches if k not in FEATURES]
@@ -281,6 +285,8 @@ class World:
                  vits=[self.vits[k].to_dict() for k in sorted(self.vits)],
                  houses=[h.to_dict() for h in self.houses.values()],
                  acts=[self.acts[k].to_dict() for k in sorted(self.acts)])
+        if self.story is not None:
+            d["story"] = self.story
         return d
 
     @classmethod
@@ -294,6 +300,7 @@ class World:
         w.vits = {x["id"]: Vit.from_dict(x) for x in d["vits"]}
         w.houses = {x["id"]: House.from_dict(x) for x in d["houses"]}
         w.acts = {x["id"]: Act.from_dict(x) for x in d["acts"]}
+        w.story = d.get("story")
         w._index()
         from ..psychology.traits import refresh
         for v in w.vits.values():

@@ -1,0 +1,111 @@
+# Palavras que o motor escolhe e registra: coisas dadas, assuntos de conversa, rastros, versões que mudam no caminho.
+# Regra: {tema} sempre vem depois de "sobre" ou como sujeito, para não brigar com o artigo.
+
+[say]
+distorcoes = [
+  "dizem que {caso}, e que não é de agora",
+  "{caso}, e parece que a família já sabe",
+  "alguém viu: {caso}",
+  "{caso}, com aluguel pago e tudo",
+  "{caso}, e tem carta no meio",
+  "{caso}. Pelo menos foi assim que me contaram, com a mão no peito",
+]
+
+[say.memorias]
+descobriu = [
+  "Fiquei sabendo de uma coisa sobre {alvo}. A cidade continuou no mesmo lugar, o que achei falta de educação.",
+  "Descobri o que {alvo} não me contou. Lavei uma xícara que já estava limpa.",
+  "Agora eu sei. Refiz de cabeça os últimos meses e {alvo} estava em todos, um pouco fora de lugar.",
+  "Soube de {alvo}. O pior foi entender conversas que eu já tinha esquecido.",
+]
+confessou = [
+  "Contei a verdade a {alvo}. Achei que ia sair leve. Saiu.",
+  "Disse tudo a {alvo}. A frase tinha doze palavras. Ensaiei quarenta.",
+  "{alvo} perguntou e eu respondi. Fazia tempo que as duas coisas não aconteciam na mesma conversa.",
+]
+procurou = [
+  "Abri uma gaveta de {alvo}. Só havia gaveta. Fechei com mais cuidado do que abri.",
+  "Procurei e não achei. Arrumei tudo de volta melhor do que estava, que é como se descobre quem procura.",
+  "Mexi nos bolsos de {alvo}. Encontrei uma moeda, um botão e a minha cara no espelho.",
+]
+carta = [
+  "Chegou uma carta de {alvo}. Li de pé. Depois sentei e li.",
+  "{alvo} escreveu. A letra envelheceu menos do que nós.",
+  "Uma carta de {alvo}. Guardei o envelope também, porque foi ele que veio até aqui.",
+]
+
+[say.rastros]
+recibo = "No bolso de {nome} há a conta de um café para dois."
+guarda_chuva = "O guarda-chuva que {nome} trouxe não é de ninguém desta casa."
+flor = "Há uma pétala no casaco de {nome}. Nesta casa não chegou flor."
+horario = "{nome} disse que saiu às cinco. O porteiro disse quatro."
+perfume = "O casaco de {nome} voltou com cheiro de outra casa."
+telefone = "O telefone de {nome} acendeu virado para a mesa."
+bilhete = "Dentro do livro de {nome} há um bilhete sem assinatura e com muita vírgula."
+carta = "Uma carta para {nome}, com letra de gente que aprendeu a escrever devagar."
+
+[say.presentes]
+qualquer = ["um pacote pequeno, bem embrulhado", "uma caixa de bombons", "um livro usado, com dedicatória para outra pessoa", "um cachecol"]
+"vit.raul" = ["um ramo de flores da banca ao lado do escritório", "uma caixa de bombons com laço de inauguração", "um guarda-chuva de cabo de madeira", "uma caneta mais cara do que as assinaturas"]
+"vit.yara" = ["um lápis de duas cores", "um cachecol cinza, medido no olho", "um peso de papel de concreto polido"]
+"vit.noa" = ["uma pasta com divisórias", "um vinho com o preço raspado", "um cachecol dobrado em quatro"]
+"vit.caue" = ["um pote de molho com o nome da última briga", "uma torta embrulhada em pano de prato", "uma colher de pau feita por ele"]
+"vit.eva" = ["um livro com três parágrafos sublinhados", "um broche do protesto", "um cartaz pequeno, com nota de rodapé"]
+"vit.tomas" = ["um navio dobrado em papel de extrato", "uma rosa sem nota fiscal", "um chaveiro em forma de âncora", "um perfume que ele chamou de investimento"]
+"vit.otavio" = ["uma caixinha restaurada, ainda com cheiro de cola", "um porta-retratos com brasão raspado", "uma gravura do porto antigo"]
+"vit.beatriz" = ["uma colher de prata avaliada em quarenta coroas", "um tinteiro sem tampa", "um par de luvas de leilão"]
+"vit.ines" = ["uma fotografia antiga com a data a lápis", "uma cópia em papel bom", "um marcador de página feito de ficha de arquivo"]
+"vit.amalia" = ["um lenço bordado com iniciais antigas", "uma xícara sem pires", "uma partitura com as folhas trocadas"]
+"vit.davi" = ["um broche do sindicato", "uma garrafa de café e dois copos", "um mapa da linha com as estações fechadas"]
+"vit.nina" = ["um pão ainda quente", "um vidro de massa-mãe com instruções", "uma assadeira quase nova"]
+"vit.vera" = ["um cofrinho sem chave", "um calendário com as quartas-feiras riscadas"]
+"vit.ivo" = ["uma pedra com uma concha dentro", "um gráfico emoldurado", "uma lupa"]
+"vit.marta" = ["um alfinete do mapa da cidade", "um guarda-chuva de campanha com o nome descosturado", "uma agenda do ano que vem"]
+"vit.nilo" = ["uma fotografia que ninguém tinha visto", "uma fita com o som da chuva na estação"]
+"vit.ada" = ["uma lanterna de ferroviário", "um apito antigo", "um bilhete para um trem que não parte mais"]
+"vit.teo" = ["um relógio de bolso acertado pela estação", "um ramo de hortelã embrulhado em jornal", "um botão de farda, polido"]
+"vit.gael" = ["uma muda de árvore com fita de inauguração", "uma caneta de campanha com o nome apagado", "dois lugares na primeira fila do coreto"]
+"vit.iris" = ["um caderno sem pauta", "uma lanterna de bolso", "um sabonete que não cheirava a hospital"]
+"vit.luca" = ["um guardanapo com dezesseis compassos", "uma palheta furada, com barbante", "uma corda de violão enrolada em forma de anel"]
+"vit.dora" = ["um disco que era dos dois", "um navio de papel já amarelado"]
+"vit.silvia" = ["um desenho sem assinatura", "uma chave de fenda de prata"]
+"vit.olga" = ["um nível de bolha", "um lápis de carpinteiro"]
+"vit.jonas" = ["um diapasão", "um pano de camurça dobrado"]
+"vit.alvaro" = ["uma caixa forrada de veludo", "uma gravata de outra cidade"]
+"vit.cecilia" = ["um desenho em corte, com cotas", "um estojo de compassos"]
+"vit.renato" = ["um palácio de papelão do tamanho de um livro", "um colete guardado há anos"]
+
+[say.assuntos]
+qualquer = ["a estação", "gente que os dois conheciam", "o preço das coisas", "a chuva da semana"]
+"vit.raul" = ["o pai que carregava sacas", "caminhões com nome de santo", "a porta dos fundos do casarão", "o preço do cimento"]
+"vit.yara" = ["paredes que avisam antes de cair", "o barulho da chuva em laje nova", "a diferença entre peso e carga"]
+"vit.noa" = ["notas de zero a dez para pedidos de desculpa", "recibos", "o preço de coisas que não têm preço"]
+"vit.caue" = ["receitas com nome de briga", "quem lava e quem cozinha", "um molho que ainda não deu certo"]
+"vit.eva" = ["notas de rodapé", "a quadra da estação", "o que se diz a um pai em voz alta"]
+"vit.tomas" = ["um plano com nome de navio", "a cotação que ele não abre", "um relógio vendido"]
+"vit.otavio" = ["a monarquia e a cola de marceneiro", "cadeiras com uma perna mais curta", "discursos para plateias pequenas"]
+"vit.beatriz" = ["o preço justo de uma colher", "leilões em que ninguém dá o primeiro lance", "seis pessoas e cinco garfos"]
+"vit.ines" = ["papéis que não gritam", "listas numeradas", "a caligrafia dos mortos"]
+"vit.amalia" = ["um piano desafinado há quarenta anos", "a goteira, que ela chama de fonte", "as terças-feiras"]
+"vit.lidia" = ["o segundo botão de uma blusa", "bandeiras costuradas à noite"]
+"vit.rosa" = ["uma tigela que não voltou", "a enchente"]
+"vit.davi" = ["horas extras", "quem acordava cedo na estação", "a palavra solidariedade, que ele usa com horário"]
+"vit.nina" = ["a massa-mãe", "aluguel, farinha e liberdade, nessa ordem", "uma loja vazia de que ela não quis falar"]
+"vit.vera" = ["quartas-feiras", "os três lugares onde se guarda dinheiro, dos quais ela citou dois", "gente que promete sentada"]
+"vit.celia" = ["jornais que mandaram destruir", "uma vírgula que derrubou um prefeito"]
+"vit.ivo" = ["a rachadura que ele chama de Doutora", "um erro de digitação que ninguém cometeu", "o tempo que uma pedra leva"]
+"vit.marta" = ["o mapa com alfinetes", "onze votos", "goteiras e eleições"]
+"vit.nilo" = ["o que se corta de um filme", "a diferença entre filmar e olhar", "a última estação antes do mar"]
+"vit.ada" = ["trens que esperam linha livre", "a última viagem com passageiros", "o que se vê da cabine às três da manhã"]
+"vit.teo" = ["o trem das oito", "bilhetes de ida e volta", "uma plataforma varrida para ninguém"]
+"vit.bia" = ["o sino", "a lista dos nomes", "reuniões que evitam reuniões"]
+"vit.gael" = ["o coreto", "a diferença entre prometer e sinalizar", "a primeira fila"]
+"vit.iris" = ["quantas saídas tem uma sala", "plantões que não acabam", "uma bilheteria que virou ambulatório"]
+"vit.luca" = ["uma valsa sem nome", "cordas de violão", "o silêncio entre duas músicas"]
+"vit.dora" = ["discos divididos ao meio", "o que se faz com um nome na agenda"]
+"vit.silvia" = ["quadros com a moldura melhor que a pintura", "divórcios bem redigidos"]
+"vit.olga" = ["trilhos que dilatam ao sol", "a diferença entre teimosia e engenharia", "um túnel que concordou com ela"]
+"vit.jonas" = ["um quarto de tom", "pianos de igreja", "a mulher dele, que canta desafinado de manhã"]
+"vit.alvaro" = ["um cais", "cartas que pretendia escrever", "cidades em que quase morou"]
+"vit.cecilia" = ["desenho técnico", "cartas em papel-carbono", "um aluguel pago um dia antes"]
+"vit.renato" = ["palácios de lona", "um ateliê com duas camas e uma enciclopédia", "problemas de iluminação"]

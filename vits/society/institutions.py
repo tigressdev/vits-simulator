@@ -153,4 +153,10 @@ def close_scene(w, g: dict, here: list) -> None:
     """Scenes resolve themselves (narrative/director.py); nothing is left to do at the end."""
 
 
-CLOSE = {"ritual": close_rite, "assembleia": close_assembly, "turno_estacao": close_shift, "cena": close_scene}
+def close_date(w, g: dict, here: list) -> None:
+    """An appointment between two people (relationship layer)."""
+    from ..story.dates import close
+    close(w, g, here)
+
+
+CLOSE = {"ritual": close_rite, "assembleia": close_assembly, "turno_estacao": close_shift, "cena": close_scene, "encontro": close_date}
