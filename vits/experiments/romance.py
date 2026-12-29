@@ -84,6 +84,8 @@ def arms() -> dict[str, dict]:
     A = {"base": arm("v03", 100, 90), "base180": arm("v03", 30, 180)}
     for b in ("CF-A0", "YI-A", "YI-C", "CT-A2", "CT-A3"):
         A[b] = arm(f"v03:{b}", 60, 90)
+    for b in ("CF-IR0", "CT-IR1", "CT-IR2", "IR-H"):  # the author's update of Íris: before, without states, without the memories, with the hypothesis
+        A[b] = arm(f"v03:{b}", 60 if b == "CF-IR0" else 30, 90)
     for b in ("YI-B", "CT-A1"):
         A[b] = arm(f"v03:{b}", 30, 90)
     A["YI-C+CT-A2"], A["YI-C+CT-A3"] = arm("v03:CT-A2+YI-C", 30, 90), arm("v03:CT-A3+YI-C", 30, 90)
@@ -126,7 +128,7 @@ def execute(names=None, say=print, jobs: int | None = None) -> None:
     from .runner import Pool
     HOME.mkdir(parents=True, exist_ok=True)
     plan, t0 = arms(), time.time()
-    with Pool(jobs) as pool:
+    with Pool(min(4, jobs) if jobs else None) as pool:
         for name in names or plan:
             a = dict(plan[name])
             n, have = a.pop("seeds"), {r["seed"] for r in load(name)}
