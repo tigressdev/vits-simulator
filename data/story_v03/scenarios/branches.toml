@@ -1,0 +1,1020 @@
+# Ramos experimentais. Cada um é uma hipótese, nunca uma decisão. Nada aqui muda o cânone.
+# id, line, title, kind: ramo (hipótese da diretriz), contrafactual ("e se não tivesse sido assim") ou controle (condição de comparação).
+# question: o que o ramo pergunta. changes: o que muda, em palavras. drivers: o que move as pessoas aqui.
+# clash: contradição possível com o que já está escrito. chance: risco de coincidência demais. sameness: risco de previsibilidade.
+# Tudo que um ramo inventa carrega a situação "provisional". Nomes e detalhes sem origem na diretriz são proposta da equipe.
+
+# ================================================================ A. TRINTA E QUATRO ANOS
+[[branch]]
+id = "CT-A1"
+line = "A"
+title = "Apego forte"
+kind = "controle"
+question = "Quanto do retorno de Raul e Yara vem do apego?"
+changes = "Apego e compromisso dos dois no topo da faixa sugerida por Helen."
+drivers = "Apego, medo de perder, história em comum."
+clash = "Nenhuma: são os valores altos da própria diretriz."
+chance = "baixo"
+sameness = "alto: com apego máximo, quase toda crise termina em casa."
+excludes = ["CT-A2"]
+bond = [
+  { from = "vit.raul", to = "vit.yara", attachment = 0.98, commitment = 0.95 },
+  { from = "vit.yara", to = "vit.raul", attachment = 0.97, commitment = 0.94 },
+]
+tie = [ { a = "vit.raul", b = "vit.yara", hold = 1.12 } ]
+[[branch]]
+id = "CT-A2"
+line = "A"
+title = "Apego fraco"
+kind = "controle"
+question = "O casamento resiste quando a história em comum pesa menos?"
+changes = "Apego e compromisso cortados pela metade, e a história em comum sustenta só parte deles."
+drivers = "Satisfação do dia, alternativas."
+clash = "Contraria de propósito a faixa sugerida por Helen (apego entre 0,85 e 0,98)."
+chance = "baixo"
+sameness = "médio"
+excludes = ["CT-A1"]
+bond = [
+  { from = "vit.raul", to = "vit.yara", attachment = 0.42, commitment = 0.44 },
+  { from = "vit.yara", to = "vit.raul", attachment = 0.40, commitment = 0.42 },
+]
+tie = [ { a = "vit.raul", b = "vit.yara", hold = 0.48 } ]
+[[branch]]
+id = "CT-A3"
+line = "A"
+title = "Casamento preservado por decisão autoral"
+kind = "controle"
+question = "O que se perde e o que se ganha quando a autora proíbe o fim?"
+changes = "Raul e Yara podem brigar, separar-se por um tempo e trair, mas a união não se encerra. Toda vez que alguém tenta encerrar, o registro diz que foi a regra que impediu."
+drivers = "Uma regra de fora, declarada."
+clash = "Nenhuma. É a opção B da diretriz, para comparar com a tendência forte de voltar."
+chance = "baixo"
+sameness = "alto: o fim deixa de ser possível e a ameaça de sair perde peso."
+params = { author_preserves = 1.0 }
+[[branch]]
+id = "CF-A0"
+line = "A"
+title = "E se o caso nunca tivesse existido"
+kind = "contrafactual"
+question = "Quanto do casamento de Raul e Yara é resposta ao que houve na passarela?"
+changes = "Yara e Ivo trabalharam juntos na passarela e mais nada. As lembranças do caso, o segredo e as marcas somem. O cansaço de um casamento longo continua."
+drivers = "Ambição, reconhecimento, dinheiro: o que sobra quando se tira o segredo."
+clash = "Desfaz um fato aprovado. Existe só para medir o peso dele."
+chance = "baixo"
+sameness = "médio"
+excludes = ["YI-A", "YI-B", "YI-C", "YI-D", "YI-E", "YI-F", "YI-G"]
+fact = [ { fact_id = "caso.ivo.yara", canon_status = "provisional", true = false, known_by = [], suspected_by = [], hurts = {}, actual_truth = "Neste cenário Yara e Ivo trabalharam juntos na passarela e nada além disso.", authorial_source = "Contrafactual CF-A0" } ]
+drop_tie = [ { a = "vit.ivo", b = "vit.yara" } ]
+drop_memory = [ { id = "yara.passarela" }, { id = "yara.ultimo_dia" }, { id = "ivo.passarela" }, { id = "ivo.volta" }, { id = "marta.obra" }, { id = "raul.obra" } ]
+bond = [
+  { from = "vit.yara", to = "vit.ivo", attraction = 0.06, attachment = 0.10, commitment = 0.0, desire = 0.0, hope = 0.08, scar = 0.0, peak = 0.0, disclosure = 0.24 },
+  { from = "vit.ivo", to = "vit.yara", attraction = 0.06, attachment = 0.10, commitment = 0.0, desire = 0.0, hope = 0.08, scar = 0.0, peak = 0.0, disclosure = 0.24 },
+  { from = "vit.yara", to = "vit.raul", scar = 0.24, peak = 0.40, resentment = 0.28 },
+  { from = "vit.raul", to = "vit.yara", scar = 0.14, peak = 0.30, resentment = 0.34 },
+]
+memory = [
+  { who = "vit.yara", text = "Ivo revisou o meu cálculo da passarela e devolveu com uma pergunta só. Era a pergunta certa. Agradeci por escrito.", years = 15.4, pos = 0.5, neg = 0.0, importance = 0.45, about = ["vit.ivo"], tags = ["trabalho", "respeito"], basis = "Contrafactual CF-A0", invented = true },
+]
+
+# ================================================================ B. A OBRA DA PASSARELA
+[[branch]]
+id = "YI-A"
+line = "B"
+title = "Raul sabe há muito tempo"
+kind = "ramo"
+question = "Como vive um casamento em que o segredo já foi contado e nunca mais mencionado?"
+changes = "Yara contou a Raul meses depois do fim. Ele fez uma pergunta e nunca voltou ao assunto. Aparece nas flores, nas concorrências que ele ganhou de Ivo e no jeito como corta o assunto."
+drivers = "Cicatriz, orgulho, vontade de revide, apego."
+clash = "Raul estende a mão a Ivo em público na 0.2. Aqui o aperto dura um segundo a mais."
+chance = "baixo"
+sameness = "médio: explica bem demais o interesse de Raul por Íris."
+excludes = ["YI-B", "YI-C"]
+know = [ { vit = "vit.raul", fact = "caso.ivo.yara", level = "sabe", how = "confissao", from = "vit.yara", settled = true } ]
+bond = [
+  { from = "vit.raul", to = "vit.yara", resentment = 0.50, scar = 0.50, peak = 0.82, trust = 0.42, disclosure = 0.46 },
+  { from = "vit.yara", to = "vit.raul", disclosure = 0.60 },
+  { from = "vit.raul", to = "vit.ivo", affection = -0.25, trust = -0.30, resentment = 0.56, respect = 0.40 },
+]
+tie = [ { a = "vit.raul", b = "vit.yara", issues = [
+  { topic = "ambicao", who = "vit.yara", load = 0.46, text = "a cidade inteira cabe na agenda de Raul, e o jantar não" },
+  { topic = "reconhecimento", who = "vit.raul", load = 0.34, text = "Yara elogia o concreto e nunca o homem que o pagou" },
+  { topic = "passado", who = "vit.raul", load = 0.44, text = "uma passarela que os dois contornam para não atravessar" },
+  { topic = "dinheiro", who = "vit.yara", load = 0.30, text = "a parcela atrasada que ele chama de detalhe" },
+] } ]
+memory = [
+  { id = "yia.raul_pergunta", who = "vit.raul", text = "Yara me contou numa terça. Perguntei se a passarela era segura. Ela disse que era. Foi a única pergunta que eu fiz.", years = 14.3, pos = 0.10, neg = 0.86, importance = 0.92, about = ["vit.yara", "vit.ivo"], tags = ["amor", "traicao", "segredo"], cat = "traicao", object = "a passarela", basis = "Ramo YI-A", invented = true },
+  { id = "yia.yara_contou", who = "vit.yara", text = "Contei a Raul com a mala pronta. Ele desfez a mala, guardou as blusas por cor e nunca mais tocou no assunto. Eu preferia que tocasse.", years = 14.3, pos = 0.34, neg = 0.60, importance = 0.88, about = ["vit.raul"], tags = ["amor", "verdade", "culpa"], cat = "perdao", object = "a mala pequena", basis = "Ramo YI-A", invented = true },
+]
+event = [ { id = "h.yia_confissao", years = 14.3, who = ["vit.raul", "vit.yara"], line = "B", status = "provisional", public = false, title = "Uma pergunta só", text = "Yara conta a Raul o que houve na passarela. Ele pergunta se a obra é segura." } ]
+[[branch]]
+id = "YI-B"
+line = "B"
+title = "Raul desconfia"
+kind = "ramo"
+question = "O que uma dúvida de quinze anos faz com quem tem vergonha de perguntar?"
+changes = "Raul refez os horários daquela obra e a soma sobrou. Nunca disse nada. Continua sem certeza."
+drivers = "Ciúme, medo de saber, orgulho."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "médio"
+excludes = ["YI-A", "YI-C"]
+know = [ { vit = "vit.raul", fact = "caso.ivo.yara", p = 0.38, how = "indicio", settled = false } ]
+bond = [ { from = "vit.raul", to = "vit.yara", jealousy = 0.22, trust = 0.56 }, { from = "vit.raul", to = "vit.ivo", resentment = 0.26, trust = 0.10 } ]
+memory = [ { id = "yib.horas", who = "vit.raul", text = "Refiz as horas daquela obra num guardanapo. Sobraram quarenta e duas. Dobrei o guardanapo e pedi a conta.", years = 13, pos = 0.0, neg = 0.58, importance = 0.70, about = ["vit.yara", "vit.ivo"], tags = ["ciume", "segredo"], cat = "", object = "um guardanapo", basis = "Ramo YI-B", invented = true } ]
+[[branch]]
+id = "YI-C"
+line = "B"
+title = "Raul descobre durante o jogo"
+kind = "ramo"
+question = "O que acontece quando quinze anos chegam numa tarde só?"
+changes = "Há uma folha de anotações de Ivo dentro da caixa de plantas da passarela, no armário da cobertura. Quem abrir a caixa entende. Quando Raul abre, ninguém decidiu antes."
+drivers = "Choque, ciúme, vontade de revide, medo de perder."
+clash = "Nenhuma. Raul não sabe de nada até abrir a caixa."
+chance = "médio: a caixa ficou quinze anos no mesmo armário."
+sameness = "médio"
+excludes = ["YI-A", "YI-B"]
+clue = [ { fact = "caso.ivo.yara", what = "planta", place = "casa.varela", strength = 0.95, holder = "vit.yara", text = "Dentro da caixa de plantas da passarela havia uma folha com a letra de Ivo Salles. As contas estavam certas. O resto da folha não era conta.", only = ["vit.raul"] } ]
+[[branch]]
+id = "YI-D"
+line = "B"
+title = "Marta sabe e escolheu calar"
+kind = "ramo"
+question = "O que uma vereadora faz com uma informação que não quer usar?"
+changes = "Marta achou um canhoto de almoço para dois no bolso do paletó. Guardou a data, mandou o paletó para a lavanderia e votou pelo silêncio. Ivo não sabe que ela sabe."
+drivers = "Cicatriz, cálculo político, lealdade à própria decisão."
+clash = "A ficha de Marta diz que ela registra tudo. Aqui há um item fora da ata."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["YI-E"]
+know = [ { vit = "vit.marta", fact = "caso.ivo.yara", level = "sabe", how = "prova", settled = true } ]
+bond = [
+  { from = "vit.marta", to = "vit.ivo", scar = 0.38, peak = 0.62, resentment = 0.28, trust = 0.34, disclosure = 0.36 },
+  { from = "vit.marta", to = "vit.yara", affection = -0.10, trust = -0.24, resentment = 0.42, respect = 0.48 },
+]
+drop_memory = [ { id = "marta.obra" } ]
+memory = [
+  { id = "yid.canhoto", who = "vit.marta", text = "Achei um canhoto de almoço para dois no paletó de Ivo. Anotei a data, pus de volta e mandei o paletó para a lavanderia. A votação foi secreta, um a zero.", years = 15.1, pos = 0.12, neg = 0.72, importance = 0.88, about = ["vit.ivo", "vit.yara"], tags = ["traicao", "segredo", "silencio"], cat = "traicao", object = "um canhoto de almoço", basis = "Ramo YI-D", invented = true },
+]
+event = [ { id = "h.yid_canhoto", years = 15.1, who = ["vit.marta", "vit.ivo"], line = "B", status = "provisional", public = false, title = "Almoço para dois", text = "Marta acha o canhoto e decide não abrir a sessão." } ]
+[[branch]]
+id = "YI-E"
+line = "B"
+title = "Marta não faz ideia"
+kind = "ramo"
+question = "O que a confiança de um faz com a culpa do outro?"
+changes = "Marta confia em Ivo e já agradeceu a ele por aquela época. A frase ficou com ele."
+drivers = "Culpa, medo de perder, confiança."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["YI-D"]
+bond = [ { from = "vit.marta", to = "vit.ivo", trust = 0.72 } ]
+memory = [ { id = "yie.obrigada", who = "vit.ivo", text = "Marta me agradeceu por ter segurado a casa no ano da passarela. Anotei a frase com data e margem de erro. A margem é toda minha.", years = 13.5, pos = 0.20, neg = 0.66, importance = 0.80, about = ["vit.marta", "vit.yara"], tags = ["culpa", "segredo"], cat = "segredo_a_dois", object = "um caderno de campo", basis = "Ramo YI-E", invented = true } ]
+[[branch]]
+id = "YI-F"
+line = "B"
+title = "Para Yara não terminou de todo"
+kind = "ramo"
+question = "O que uma admiração antiga ainda consegue mover?"
+changes = "Yara ainda sente por Ivo algo que não cabe em saudade de trabalho. Não pretende fazer nada com isso."
+drivers = "Admiração, desejo de ser vista, lealdade."
+clash = "Yara trabalha com Ivo no laudo. A conversa técnica fica mais longa do que a técnica pede."
+chance = "baixo"
+sameness = "médio"
+excludes = ["YI-G"]
+bond = [ { from = "vit.yara", to = "vit.ivo", attraction = 0.46, attachment = 0.56, desire = 0.30, hope = 0.28, admiration = 0.70, novelty = 0.36 } ]
+tie = [ { a = "vit.ivo", b = "vit.yara", thread = 0.30, thaw = 0.35 } ]
+memory = [ { id = "yif.caneta", who = "vit.yara", text = "Ivo ainda usa a caneta que eu esqueci na mesa dele. Vi na reunião do laudo. Não pedi de volta.", days = 70, pos = 0.58, neg = 0.30, importance = 0.68, about = ["vit.ivo"], tags = ["amor", "passado", "segredo"], cat = "", object = "uma caneta", basis = "Ramo YI-F", invented = true } ]
+[[branch]]
+id = "YI-G"
+line = "B"
+title = "Acabou, mas serve de alavanca"
+kind = "ramo"
+question = "Um caso encerrado ainda pode assinar um documento?"
+changes = "Nada resta entre os dois além do que um poderia contar do outro. O silêncio sobre a estação deixa de ser só prudência técnica."
+drivers = "Culpa, exposição, ressentimento."
+clash = "Dá ao laudo da ala norte um motivo pessoal. Helen precisa decidir se quer isso."
+chance = "médio: amarra a história de amor à trama da estação."
+sameness = "baixo"
+excludes = ["YI-F"]
+bond = [
+  { from = "vit.yara", to = "vit.ivo", attraction = 0.05, attachment = 0.18, desire = 0.0, hope = 0.05, resentment = 0.26, trust = 0.16 },
+  { from = "vit.ivo", to = "vit.yara", attraction = 0.06, attachment = 0.18, desire = 0.0, hope = 0.05, resentment = 0.32, trust = 0.14 },
+]
+tie = [ { a = "vit.ivo", b = "vit.yara", issues = [ { topic = "passado", who = "vit.yara", load = 0.52, text = "um laudo que os dois conhecem e nenhum dos dois leu em voz alta" }, { topic = "passado", who = "vit.ivo", load = 0.46, text = "uma sobrancelha levantada na hora da assinatura" } ] } ]
+memory = [
+  { id = "yig.sobrancelha", who = "vit.yara", text = "Quando eu disse que o laudo podia esperar, Ivo não levantou a voz. Levantou uma sobrancelha de quinze anos.", days = 45, pos = 0.0, neg = 0.56, importance = 0.72, about = ["vit.ivo"], tags = ["segredo", "laudo", "medo"], cat = "", object = "o laudo", basis = "Ramo YI-G", invented = true },
+  { id = "yig.assinatura", who = "vit.ivo", text = "Yara pediu tempo para o laudo. Pensei em lembrá-la do que sei. Lembrei a mim mesmo que ela sabe o mesmo.", days = 45, pos = 0.0, neg = 0.52, importance = 0.70, about = ["vit.yara"], tags = ["segredo", "laudo", "culpa"], cat = "", object = "o laudo", basis = "Ramo YI-G", invented = true },
+]
+
+# ================================================================ D. SAÍDA DUPLA
+# Nenhum destes ramos é explicado pelo que aconteceu no plantão. São configurações de temperamento e de apoio, testadas à parte.
+[[branch]]
+id = "IR-A"
+line = "D"
+title = "Mais controle"
+kind = "ramo"
+question = "Quanto custa a uma pessoa não derramar nada?"
+changes = "Íris aperta as rotinas. Fala menos de si, recusa convites, organiza armários por validade."
+drivers = "Autocontrole, medo de perder o controle, competência."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "médio: a resposta mais frequente dela vira o silêncio."
+excludes = ["IR-B"]
+person = [ { who = "vit.iris", traits = { conscientiousness = 0.92, impulsivity = 0.08, extraversion = 0.24 }, drives = { security = 0.70 }, why = "Ramo IR-A: controle emocional reforçado.", basis = "Diretriz V0.3, seção 07" } ]
+bond = [ { from = "vit.iris", to = "vit.ada", disclosure = 0.22, hope = 0.26 }, { from = "vit.iris", to = "vit.raul", trust = 0.04, novelty = 0.60 } ]
+memory = [ { id = "ira.validade", who = "vit.iris", text = "Organizei o armário de remédios por data de validade. Depois organizei os que não vencem.", days = 20, pos = 0.42, neg = 0.24, importance = 0.50, about = [], tags = ["trabalho", "controle"], basis = "Ramo IR-A", invented = true } ]
+[[branch]]
+id = "IR-B"
+line = "D"
+title = "Risco e validação"
+kind = "ramo"
+question = "E se a pessoa mais prudente da cidade quisesse, por uma vez, ser imprudente?"
+changes = "Íris busca novidade, gosta de ser olhada e aceita correr riscos calculados. Continua boa médica. Nada disto é apresentado como consequência obrigatória do que viveu."
+drivers = "Novidade, reconhecimento, desejo, autonomia."
+clash = "Afasta-se da ficha pública dela. A contradição é o assunto do ramo."
+chance = "baixo"
+sameness = "médio"
+excludes = ["IR-A", "IR-F"]
+person = [ { who = "vit.iris", traits = { impulsivity = 0.42, risk_tolerance = 0.52 }, drives = { recognition = 0.56, romance = 0.60, adventure = 0.48, comfort = 0.44 }, why = "Ramo IR-B: hipótese de temperamento. Orientação, desejo e risco são variáveis separadas de saúde mental.", basis = "Diretriz V0.3, seção 07" } ]
+bond = [ { from = "vit.iris", to = "vit.raul", attraction = 0.46, novelty = 0.88, hope = 0.22, admiration = 0.42, desire = 0.16 } ]
+memory = [
+  { id = "irb.vestido", who = "vit.iris", text = "Comprei um vestido verde e usei para ir ao mercado. Um homem segurou a porta. Agradeci e percebi que eu tinha contado os segundos.", days = 33, pos = 0.70, neg = 0.14, importance = 0.62, about = [], tags = ["elogio", "liberdade"], cat = "", object = "um vestido verde", basis = "Ramo IR-B", invented = true },
+]
+[[branch]]
+id = "IR-C"
+line = "D"
+title = "Apego crescente a Raul"
+kind = "ramo"
+question = "O que ela procura nele que não é dinheiro?"
+changes = "Já houve conversas longas depois das reuniões. Íris sabe que ele é casado, sabe a idade dele e sabe o que a cidade diria. Continua atendendo o telefone. Ela tem salário e não precisa dele para viver."
+drivers = "Atenção, segurança emocional, novidade, autonomia em conflito com dependência."
+clash = "Começa além da linha de partida aprovada, em que só ele reparou."
+chance = "baixo"
+sameness = "alto: aproxima a história do romance entre homem rico e mulher jovem. O que a separa disso são a profissão, a recusa e a voz dela."
+excludes = ["IR-E"]
+bond = [
+  { from = "vit.iris", to = "vit.raul", affection = 0.34, trust = 0.30, attraction = 0.48, admiration = 0.44, respect = 0.40, attachment = 0.30, desire = 0.28, hope = 0.34, disclosure = 0.30, familiarity = 0.34 },
+  { from = "vit.raul", to = "vit.iris", affection = 0.38, trust = 0.46, attachment = 0.32, desire = 0.42, hope = 0.44, disclosure = 0.28, familiarity = 0.34 },
+]
+tie = [ { a = "vit.iris", b = "vit.raul", rung = 3, days = 70, last_days = 3 } ]
+memory = [
+  { id = "irc.telefone", who = "vit.iris", text = "Raul ligou para falar do contrato do térreo. O contrato durou quatro minutos. O telefone, uma hora.", days = 26, pos = 0.60, neg = 0.32, importance = 0.70, about = ["vit.raul"], tags = ["segredo", "convite"], cat = "segredo_a_dois", object = "o telefone do ambulatório", basis = "Ramo IR-C", invented = true },
+  { id = "irc.motorista", who = "vit.raul", text = "Dispensei o motorista e fui a pé até a estação. Cheguei com o sapato sujo. Íris olhou o sapato e sorriu.", days = 18, pos = 0.80, neg = 0.16, importance = 0.70, about = ["vit.iris"], tags = ["amor", "segredo"], cat = "segredo_a_dois", object = "um par de sapatos", basis = "Ramo IR-C", invented = true },
+]
+[[branch]]
+id = "IR-D"
+line = "E"
+title = "Íris e Ada"
+kind = "ramo"
+question = "O que muda quando alguém segura a lanterna do outro?"
+changes = "Depois da primeira conversa houve outras. As duas já saíram para caminhar e nenhuma chamou aquilo de encontro."
+drivers = "Solidão partilhada, respeito, segurança, atração."
+clash = "Nenhuma: acelera o que a 0.1 já dizia."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["IR-E"]
+bond = [
+  { from = "vit.iris", to = "vit.ada", attraction = 0.64, attachment = 0.38, desire = 0.44, hope = 0.52, trust = 0.66, disclosure = 0.52 },
+  { from = "vit.ada", to = "vit.iris", attraction = 0.62, attachment = 0.36, desire = 0.42, hope = 0.50, trust = 0.62, disclosure = 0.52 },
+]
+tie = [ { a = "vit.ada", b = "vit.iris", rung = 4, last_days = 3 } ]
+memory = [ { id = "ird.lanterna", who = "vit.iris", text = "Ada me emprestou a lanterna da cabine para eu atravessar o pátio. Atravessei devagar para a luz durar.", days = 12, pos = 0.88, neg = 0.04, importance = 0.70, about = ["vit.ada"], tags = ["amor", "cuidado"], cat = "apoio", object = "a lanterna da cabine", basis = "Ramo IR-D", invented = true } ]
+[[branch]]
+id = "IR-E"
+line = "D"
+title = "Recolhimento"
+kind = "ramo"
+question = "E se, por enquanto, a resposta dela a todo mundo for não?"
+changes = "Íris se recolhe. Não procura romance. Trabalha, dorme mal, devolve ligações dois dias depois."
+drivers = "Cansaço, cautela, necessidade de espaço."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "alto: poucos acontecimentos por escolha."
+excludes = ["IR-C", "IR-D"]
+person = [ { who = "vit.iris", traits = { extraversion = 0.18 }, drives = { romance = 0.12, belonging = 0.24, affection = 0.30 }, why = "Ramo IR-E: afastamento emocional por um período.", basis = "Diretriz V0.3, seção 07" } ]
+bond = [ { from = "vit.iris", to = "vit.ada", hope = 0.16, desire = 0.12, disclosure = 0.26 }, { from = "vit.iris", to = "vit.raul", novelty = 0.40, attraction = 0.08 } ]
+memory = [ { id = "ire.telefone", who = "vit.iris", text = "O telefone tocou até parar. Fiquei ao lado dele, de casaco, como quem espera um ônibus.", days = 9, pos = 0.16, neg = 0.44, importance = 0.55, about = [], tags = ["solidao", "silencio"], basis = "Ramo IR-E", invented = true } ]
+[[branch]]
+id = "IR-F"
+line = "D"
+title = "Limites e recuperação"
+kind = "ramo"
+question = "Como se comporta quem voltou a escolher onde sentar?"
+changes = "Íris fala, uma vez por semana, com uma colega de outra cidade que não pergunta mais do que ela quer dizer. Contou uma parte a Luca. Diz não sem explicar e sim sem conferir a porta. Isto não é cura nem prazo: é uma fase com apoio."
+drivers = "Apoio, limites, confiança escolhida."
+clash = "Luca passa a saber que a irmã carrega alguma coisa. Não sabe o quê."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["IR-B"]
+person = [ { who = "vit.iris", traits = { assertiveness = 0.70, emotionality = 0.44 }, drives = { autonomy = 0.70, affection = 0.56 }, why = "Ramo IR-F: rede de apoio e limites. Sem promessa de resultado.", basis = "Diretriz V0.3, seção 07" } ]
+bond = [ { from = "vit.iris", to = "vit.ada", hope = 0.46, disclosure = 0.46, trust = 0.64 }, { from = "vit.iris", to = "vit.luca", trust = 0.80, affection = 0.80 } ]
+memory = [
+  { id = "irf.quarta", who = "vit.iris", text = "Às quartas, às sete, falo com uma colega de outra cidade. Ela não pergunta o que eu não quero dizer. Outro dia eu quis.", days = 21, pos = 0.80, neg = 0.14, importance = 0.78, about = [], tags = ["apoio", "verdade"], cat = "apoio", basis = "Ramo IR-F", invented = true },
+  { id = "irf.luca", who = "vit.iris", text = "Contei a Luca que tenho dias ruins. Ele não perguntou por quê. Trouxe o violão e tocou mal de propósito até eu reclamar.", days = 14, pos = 0.88, neg = 0.06, importance = 0.76, about = ["vit.luca"], tags = ["apoio", "familia", "riso"], cat = "apoio", object = "o violão", basis = "Ramo IR-F", invented = true },
+]
+
+# ================================================================ F. A OITAVA PONTA
+[[branch]]
+id = "NG-A"
+line = "F"
+title = "Havia outra pessoa"
+kind = "ramo"
+question = "O que Noa sente quando entende que a promessa tinha concorrência?"
+changes = "Enquanto prometia assumir Noa, Gael mantinha outra relação, sem nome nesta história. Noa desconfiou tarde."
+drivers = "Promessa quebrada, orgulho, medo de repetir."
+clash = "Convive mal com NG-B: numa a outra pessoa é desconhecida, na outra é a mãe de Lua."
+chance = "baixo"
+sameness = "alto: repete o padrão que Noa já teme com Tomás."
+excludes = ["NG-B"]
+fact = [ { fact_id = "outra.gael", line = "F", title = "Quem mais Gael prometia ver", canon_status = "provisional", authorial_source = "Ramo NG-A, proposta da equipe a partir da diretriz", involved_characters = ["vit.gael"], actual_truth = "Na época de Noa, Gael mantinha outra relação e não contou a nenhuma das duas.", publicly_known = false, known_by = [ { vit = "vit.gael", how = "viveu" } ], suspected_by = [ { vit = "vit.noa", p = 0.40, how = "indicio" } ], believed_by = [], evidence = "Um recibo de hotel em outra cidade, no mês errado.", discovery_conditions = "Noa pergunta, ou Gael cansa de ser perguntado.", historical_timestamp = "há dez anos", possible_consequences = "Noa revê a própria memória dele, e a de Tomás vai junto.", kind = "familia", blame = ["vit.gael"], hurts = { "vit.noa" = 0.6 }, felt = { "vit.noa" = "Eu achava que tinha sido trocada pela carreira. Era mais simples." }, short = "Gael tinha outra quando prometeu coisas a Noa", years_ago = 10, secrecy = 0.85, adult = true } ]
+bond = [ { from = "vit.noa", to = "vit.gael", trust = -0.55, resentment = 0.70 } ]
+memory = [ { id = "nga.recibo", who = "vit.noa", text = "Achei um recibo de hotel no carro de Gael, de um fim de semana em que ele estava com o pai. Guardei. Foi o primeiro da minha coleção.", years = 9.95, pos = 0.0, neg = 0.72, importance = 0.78, about = ["vit.gael"], tags = ["traicao", "promessa", "recibo"], cat = "promessa_quebrada", object = "um recibo de hotel", basis = "Ramo NG-A", invented = true } ]
+[[branch]]
+id = "NG-B"
+line = "F"
+title = "Ele já tinha dado a palavra à mãe de Lua"
+kind = "ramo"
+question = "O que Gael deve a cada uma das filhas, e a cada uma das mães?"
+changes = "Gael já estava comprometido com a mãe de Lua quando se envolveu com Noa. Noa soube quando Lua já andava."
+drivers = "Culpa, vergonha, lealdade às duas meninas."
+clash = "É o ramo que melhor combina com as idades: Lua tem dez anos e Sol tem nove."
+chance = "baixo"
+sameness = "médio"
+excludes = ["NG-A"]
+fact = [ { fact_id = "mae_lua.gael", line = "F", title = "A quem Gael já tinha prometido", canon_status = "provisional", authorial_source = "Ramo NG-B, proposta da equipe a partir da diretriz", involved_characters = ["vit.gael", "vit.noa"], actual_truth = "Gael já vivia com a mãe de Lua quando se envolveu com Noa.", publicly_known = false, known_by = [ { vit = "vit.gael", how = "viveu" }, { vit = "vit.noa", how = "deduziu" }, { vit = "vit.teo", p = 0.5, how = "indicio" } ], suspected_by = [], believed_by = [], evidence = "A conta que qualquer pessoa pode fazer com dois aniversários.", discovery_conditions = "Alguém soma as idades das meninas em voz alta.", historical_timestamp = "há dez anos", possible_consequences = "Bia e Íris reveem o irmão que tiveram como exemplo de pai.", kind = "familia", blame = ["vit.gael"], hurts = { "vit.bia" = 0.35, "vit.iris" = 0.25 }, short = "Gael já tinha compromisso quando andou com Noa", years_ago = 10, secrecy = 0.8, adult = true } ]
+memory = [
+  { id = "ngb.andador", who = "vit.noa", text = "Vi Gael na feira com um bebê que já andava. Fiz a conta na hora. Eu trabalho com contas.", years = 9.2, pos = 0.0, neg = 0.84, importance = 0.86, about = ["vit.gael", "vit.lua"], tags = ["traicao", "promessa"], cat = "promessa_quebrada", basis = "Ramo NG-B", invented = true },
+  { id = "ngb.dois_nomes", who = "vit.gael", text = "Em dez meses aprendi dois nomes de menina. Um eu registrei. O outro eu decorei.", years = 9, pos = 0.24, neg = 0.74, importance = 0.88, about = ["vit.lua", "vit.sol"], tags = ["familia", "culpa"], cat = "", basis = "Ramo NG-B", invented = true },
+]
+[[branch]]
+id = "NG-C"
+line = "F"
+title = "Raul sabe tudo"
+kind = "ramo"
+question = "Por que um homem que sabe financia a campanha do pai da neta?"
+changes = "Noa contou ao pai quem era. Raul escolheu a reputação da família e, anos depois, o candidato."
+drivers = "Controle, proteção, cálculo."
+clash = "Dá sentido novo ao dinheiro que Raul põe na campanha de Gael."
+chance = "médio: explica de uma vez duas histórias que nasceram separadas."
+sameness = "médio"
+excludes = ["NG-D"]
+know = [ { vit = "vit.raul", fact = "pai.sol", level = "sabe", how = "confissao", from = "vit.noa", settled = true } ]
+bond = [ { from = "vit.raul", to = "vit.gael", trust = 0.10, resentment = 0.44 } ]
+memory = [ { id = "ngc.escolha", who = "vit.raul", text = "Noa disse o nome. Eu disse que nome não se dá em cartório antes de se dar em casa. Achei a frase boa. Ela não.", years = 9, pos = 0.10, neg = 0.62, importance = 0.82, about = ["vit.noa", "vit.gael"], tags = ["familia", "segredo"], cat = "decepcao_familiar", basis = "Ramo NG-C", invented = true } ]
+[[branch]]
+id = "NG-D"
+line = "F"
+title = "Raul sabe uma parte"
+kind = "ramo"
+question = "O que um homem acostumado a comprar respostas faz com meia resposta?"
+changes = "Raul sabe que o pai de Sol é da cidade e desconfia de quem seja. Nunca pediu confirmação."
+drivers = "Curiosidade, orgulho, medo de ter errado."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["NG-C"]
+know = [ { vit = "vit.raul", fact = "pai.sol", p = 0.42, how = "indicio", settled = false } ]
+memory = [ { id = "ngd.orelha", who = "vit.raul", text = "Num almoço de campanha, Gael coçou a orelha. A mesma orelha dobrada. Pedi mais arroz.", days = 200, pos = 0.0, neg = 0.46, importance = 0.66, about = ["vit.gael", "vit.sol"], tags = ["familia", "segredo"], cat = "descoberta", basis = "Ramo NG-D", invented = true } ]
+[[branch]]
+id = "NG-E"
+line = "F"
+title = "Vera viu nos registros"
+kind = "ramo"
+question = "O que uma bancária faz com o que o sigilo a proíbe de dizer?"
+changes = "No arquivo morto do banco há um depósito de Gael para Noa, de dez anos atrás, com a palavra enxoval. Vera leu porque era o trabalho dela. O sigilo também é."
+drivers = "Ética profissional, discrição, proteção de Davi e da própria casa."
+clash = "Nenhuma. Ela não pode usar o que sabe, e o motor respeita isso: a discrição dela é a mais alta da cidade."
+chance = "baixo"
+sameness = "baixo"
+know = [ { vit = "vit.vera", fact = "pai.sol", p = 0.74, how = "deduziu", settled = true } ]
+memory = [ { id = "nge.enxoval", who = "vit.vera", text = "No arquivo morto achei um depósito de Gael Prado para Noa Varela, de dez anos atrás. No histórico alguém escreveu enxoval. Carimbei e devolvi à caixa.", days = 260, pos = 0.0, neg = 0.30, importance = 0.64, about = ["vit.gael", "vit.noa"], tags = ["trabalho", "segredo"], cat = "descoberta", object = "uma caixa do arquivo morto", basis = "Ramo NG-E", invented = true } ]
+[[branch]]
+id = "NG-F"
+line = "F"
+title = "O depósito do dia cinco"
+kind = "ramo"
+question = "Ajuda sem assinatura é cuidado ou covardia?"
+changes = "Todo mês Gael tenta decidir se deixa dinheiro para Sol sem dizer que foi ele. Noa sabe de onde vem e nunca agradeceu."
+drivers = "Culpa, afeto, medo de exposição."
+clash = "Gael deve a Raul mais do que declarou. O dinheiro que dá a Sol faz falta em outro lugar."
+chance = "baixo"
+sameness = "baixo"
+bond = [ { from = "vit.noa", to = "vit.gael", resentment = 0.52, trust = -0.30 } ]
+memory = [ { id = "ngf.envelope", who = "vit.noa", text = "Todo dia cinco aparece um envelope sem remetente. Anoto o valor numa folha separada. A folha tem o nome dele no verso.", days = 30, pos = 0.22, neg = 0.44, importance = 0.70, about = ["vit.gael"], tags = ["dinheiro", "recibo", "segredo"], cat = "generosidade", object = "um envelope sem remetente", basis = "Ramo NG-F", invented = true } ]
+[[branch]]
+id = "CF-NG0"
+line = "F"
+title = "E se Noa e Gael nunca tivessem se envolvido"
+kind = "contrafactual"
+question = "Quanto da desconfiança de Noa por Tomás foi escrita por outra pessoa?"
+changes = "Sol tem outro pai, que Noa nomeia sem baixar a voz. Não houve promessa quebrada, linha em branco nem silêncio na família. Sol e Lua deixam de ser irmãs só neste cenário."
+drivers = "O que sobra da cautela de Noa quando se tira o abandono."
+clash = "Desfaz fatos aprovados. Existe só para comparar Noa com Noa."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["NG-A", "NG-B", "NG-C", "NG-D", "NG-E", "NG-F"]
+fact = [
+  { fact_id = "pai.sol", canon_status = "provisional", true = false, known_by = [], hurts = {}, actual_truth = "Neste cenário o pai de Sol é alguém de fora, que Noa nomeia sem segredo.", authorial_source = "Contrafactual CF-NG0" },
+  { fact_id = "irmas.sol_lua", canon_status = "provisional", true = false, known_by = [], actual_truth = "Neste cenário Sol e Lua não são irmãs.", authorial_source = "Contrafactual CF-NG0" },
+  { fact_id = "promessa.gael_noa", canon_status = "provisional", true = false, known_by = [], actual_truth = "Neste cenário a promessa não existiu.", authorial_source = "Contrafactual CF-NG0" },
+  { fact_id = "silencio.raul_sol", canon_status = "provisional", true = false, known_by = [], suspected_by = [], hurts = {}, actual_truth = "Neste cenário não houve pergunta a evitar.", authorial_source = "Contrafactual CF-NG0" },
+]
+drop_tie = [ { a = "vit.gael", b = "vit.noa" } ]
+drop_memory = [ { id = "noa.promessa_gael" }, { id = "noa.registro" }, { id = "raul.registro" }, { id = "gael.promessa_noa" }, { id = "gael.sol_feira" } ]
+bond = [
+  { from = "vit.noa", to = "vit.gael", affection = 0.08, trust = 0.08, attraction = 0.05, admiration = 0.16, respect = 0.20, resentment = 0.04, familiarity = 0.28, attachment = 0.02, novelty = 0.40, hope = 0.05, scar = 0.0, peak = 0.0, disclosure = 0.08 },
+  { from = "vit.gael", to = "vit.noa", affection = 0.10, trust = 0.24, attraction = 0.10, admiration = 0.40, respect = 0.46, resentment = 0.0, familiarity = 0.28, attachment = 0.02, novelty = 0.40, hope = 0.05, scar = 0.0, disclosure = 0.08 },
+  { from = "vit.gael", to = "vit.sol", affection = 0.14, trust = 0.24 },
+  { from = "vit.noa", to = "vit.tomas", scar = 0.16, peak = 0.24, trust = 0.30, resentment = 0.24 },
+]
+
+# ================================================================ G. A CONTADORA
+[[branch]]
+id = "CF-G1"
+line = "G"
+title = "E se não houvesse dívida"
+kind = "contrafactual"
+question = "Sem o dinheiro, sobra um casal ou some o assunto?"
+changes = "A primeira Vitcoin foi comprada com dinheiro de Tomás. Não há recibo. A atração, a falta de nome e o resto continuam."
+drivers = "Atração, esperança, vergonha sem número."
+clash = "Contraria a ficha da 0.1. Existe só para medir o peso da dívida."
+chance = "baixo"
+sameness = "médio"
+drop_debt = [ { debtor = "vit.tomas", creditor = "vit.noa" } ]
+bond = [ { from = "vit.noa", to = "vit.tomas", trust = 0.26, resentment = 0.30 } ]
+tie = [ { a = "vit.noa", b = "vit.tomas", issues = [
+  { topic = "futuro", who = "vit.noa", load = 0.52, text = "a palavra contadora, dita diante do bule sem tampa" },
+  { topic = "liberdade", who = "vit.tomas", load = 0.60, text = "a palavra namorada, que ele treina e não usa" },
+] } ]
+[[branch]]
+id = "CT-G3"
+line = "G"
+title = "Apresentada pelo nome"
+kind = "controle"
+question = "O que muda em Noa quando ninguém mais precisa adivinhar?"
+changes = "No domingo anterior ao primeiro dia, Tomás apresentou Noa à avó como namorada. Usou a palavra. Errou o sobrenome e corrigiu."
+drivers = "Reconhecimento, confiança em construção, medo de Tomás de ter falado demais."
+clash = "Começa depois do passo que a história aprovada deixa em aberto."
+chance = "baixo"
+sameness = "médio"
+fact = [ { fact_id = "caso.noa.tomas", publicly_known = true } ]
+tie = [ { a = "vit.noa", b = "vit.tomas", kind = "namoro", rung = 7, public = true, climate = "parceria", climate_days = 6 } ]
+bond = [ { from = "vit.noa", to = "vit.tomas", trust = 0.30, hope = 0.62, scar = 0.30, commitment = 0.44 }, { from = "vit.tomas", to = "vit.noa", commitment = 0.30, hope = 0.58 } ]
+memory = [
+  { id = "g3.noa", who = "vit.noa", text = "Tomás disse à avó: esta é a Noa, minha namorada. Dona Amália me serviu chá na xícara boa. Procurei a pegadinha no pires.", days = 6, pos = 0.90, neg = 0.12, importance = 0.86, about = ["vit.tomas", "vit.amalia"], tags = ["publico", "orgulho", "amor"], cat = "reconhecimento", object = "a xícara boa", basis = "Controle CT-G3", invented = true },
+  { id = "g3.tomas", who = "vit.tomas", text = "Eu disse a palavra na frente da vovó. A sala não caiu. Fiquei esperando.", days = 6, pos = 0.62, neg = 0.36, importance = 0.74, about = ["vit.noa", "vit.amalia"], tags = ["publico", "amor"], cat = "reconhecimento", basis = "Controle CT-G3", invented = true },
+]
+
+# ================================================================ H. DOM OTÁRIO
+[[branch]]
+id = "T-A"
+line = "H"
+title = "Dora volta"
+kind = "ramo"
+question = "O que ele faz diante de alguém que já conhece o truque?"
+changes = "Dora, 25 anos, ex-namorada de Tomás, passa pela cidade para assinar um documento. Existe só neste cenário."
+drivers = "Nostalgia, vaidade, vergonha."
+clash = "Acrescenta uma pessoa ao elenco. Precisa de aprovação para existir fora daqui."
+chance = "médio: ela chega na mesma semana em que Noa pede uma definição."
+sameness = "médio"
+external = [ "vit.dora" ]
+tie = [ { a = "vit.dora", b = "vit.tomas", kind = "passado", years = 3.2, ended_years = 1.4, rung = 7, public = true, thread = 0.1, haunt = "lugar.orla", basis = "Ramo T-A", issues = [ { topic = "exclusividade", who = "vit.dora", load = 0.62, text = "a outra, que ela descobriu por um excesso de carinho" } ] } ]
+bond = [
+  { from = "vit.dora", to = "vit.tomas", affection = 0.30, trust = -0.10, attraction = 0.44, admiration = 0.24, respect = 0.20, resentment = 0.34, familiarity = 0.66, attachment = 0.34, novelty = 0.24, desire = 0.12, hope = 0.10, scar = 0.46, peak = 0.66, disclosure = 0.60 },
+  { from = "vit.tomas", to = "vit.dora", affection = 0.40, trust = 0.46, attraction = 0.58, admiration = 0.44, respect = 0.44, resentment = 0.06, familiarity = 0.66, attachment = 0.42, novelty = 0.40, desire = 0.24, hope = 0.24, scar = 0.10, disclosure = 0.46 },
+]
+memory = [ { id = "ta.navio", who = "vit.tomas", text = "Dobrei um navio de papel para Dora com o nome do nosso futuro. O nome era bom. O papel era uma multa.", years = 2, pos = 0.66, neg = 0.34, importance = 0.62, about = ["vit.dora"], tags = ["amor", "promessa", "passado"], cat = "", object = "um navio de papel", basis = "Ramo T-A", invented = true } ]
+[[branch]]
+id = "T-B"
+line = "H"
+title = "Sílvia e o elevador"
+kind = "ramo"
+question = "Quem conquista quem, quando ela paga a conta?"
+changes = "Sílvia, 42 anos, divorciada, vem do meio em que Tomás gostaria de ter nascido. Convida, escolhe a mesa e vai embora cedo. Existe só neste cenário."
+drivers = "Ascensão social, vaidade, curiosidade."
+clash = "Diferença de dezoito anos entre dois adultos. Sai do limite habitual da simulação por autorização escrita no próprio cenário."
+chance = "baixo"
+sameness = "médio"
+external = [ "vit.silvia" ]
+bond = [
+  { from = "vit.silvia", to = "vit.tomas", affection = 0.10, trust = 0.10, attraction = 0.46, admiration = 0.18, respect = 0.18, familiarity = 0.12, novelty = 0.88, desire = 0.16, hope = 0.20 },
+  { from = "vit.tomas", to = "vit.silvia", affection = 0.12, trust = 0.34, attraction = 0.60, admiration = 0.72, respect = 0.56, familiarity = 0.12, novelty = 0.95, desire = 0.24, hope = 0.40 },
+]
+[[branch]]
+id = "T-C"
+line = "H"
+title = "Olga diz não"
+kind = "ramo"
+question = "O que acontece com o conquistador quando nada do que ele sabe fazer funciona?"
+changes = "Olga, 29 anos, engenheira em vistoria, responde o que lhe perguntam e nada além. Mantém limites, não se ofende e não acha graça por educação. Existe só neste cenário."
+drivers = "Orgulho, admiração, frustração, curiosidade sobre si mesmo."
+clash = "Nenhuma. Não há reciprocidade escrita, e nenhuma transformação está garantida."
+chance = "baixo"
+sameness = "baixo"
+external = [ "vit.olga" ]
+bond = [
+  { from = "vit.olga", to = "vit.tomas", affection = 0.02, trust = 0.10, attraction = 0.10, admiration = 0.06, respect = 0.14, familiarity = 0.08, novelty = 0.60, hope = 0.05 },
+  { from = "vit.tomas", to = "vit.olga", affection = 0.10, trust = 0.40, attraction = 0.62, admiration = 0.56, respect = 0.54, familiarity = 0.08, novelty = 1.0, desire = 0.22, hope = 0.42 },
+]
+[[branch]]
+id = "CF-T1"
+line = "H"
+title = "E se ele admirasse mais e procurasse menos"
+kind = "contrafactual"
+question = "Menos fome de novidade basta, ou é a admiração que segura?"
+changes = "Tomás começa com mais admiração e respeito por Noa e com menos busca de novidade. O resto da ficha não muda."
+drivers = "Admiração, respeito, impulso menor."
+clash = "Afasta-se do arquétipo aprovado. Serve de comparação."
+chance = "baixo"
+sameness = "médio"
+person = [ { who = "vit.tomas", traits = { impulsivity = 0.54, openness = 0.50, risk_tolerance = 0.56 }, drives = { adventure = 0.46, romance = 0.66 }, why = "Contrafactual CF-T1: menos busca de novidade.", basis = "Diretriz V0.3, seção 26" } ]
+bond = [ { from = "vit.tomas", to = "vit.noa", admiration = 0.80, respect = 0.72 } ]
+
+# ================================================================ I. CONSELHO FISCAL
+[[branch]]
+id = "N-A"
+line = "I"
+title = "Gael veio antes do não"
+kind = "ramo"
+question = "O não a Luca foi só por causa de Luca?"
+changes = "Nina já tinha reparado em Gael quando Luca ajoelhou na feira. Não fez nada com isso. Sabe que reparou."
+drivers = "Fascínio, culpa, ambição."
+clash = "Muda o sentido da recusa que a 0.1 conta."
+chance = "baixo"
+sameness = "médio"
+excludes = ["N-B"]
+bond = [
+  { from = "vit.nina", to = "vit.gael", attraction = 0.42, admiration = 0.34, trust = 0.04, novelty = 0.70, hope = 0.22, desire = 0.14 },
+  { from = "vit.nina", to = "vit.luca", hope = 0.12 },
+]
+tie = [ { a = "vit.gael", b = "vit.nina", kind = "aproximacao", days = 190, last_days = 9, rung = 2, public = false, basis = "Ramo N-A" } ]
+memory = [ { id = "na.frase", who = "vit.nina", text = "Três semanas antes do pedido de Luca, Gael me fez rir numa fila de banco. Não foi por isso que eu disse não. Foi também.", days = 131, pos = 0.46, neg = 0.42, importance = 0.74, about = ["vit.gael", "vit.luca"], tags = ["segredo", "culpa", "amor"], cat = "segredo_a_dois", basis = "Ramo N-A", invented = true } ]
+[[branch]]
+id = "N-B"
+line = "I"
+title = "Gael veio depois"
+kind = "ramo"
+question = "O que cresce primeiro: a atração ou a oportunidade?"
+changes = "Nina não pensava em Gael. Depois da conversa no coreto passou a reparar quando ele chega, e não gosta de reparar."
+drivers = "Novidade, mobilidade, desconfiança."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "médio"
+excludes = ["N-A"]
+bond = [ { from = "vit.nina", to = "vit.gael", attraction = 0.32, novelty = 0.92, hope = 0.18, admiration = 0.30, trust = 0.02 } ]
+tie = [ { a = "vit.gael", b = "vit.nina", kind = "aproximacao", days = 9, last_days = 9, rung = 1, public = false, basis = "Ramo N-B" } ]
+[[branch]]
+id = "N-C"
+line = "I"
+title = "Cauê, aos poucos"
+kind = "ramo"
+question = "Compatibilidade também é romance?"
+changes = "Nina e Cauê já trabalham juntos de madrugada, duas vezes por semana. Ela começou a chegar antes da hora."
+drivers = "Compatibilidade, respeito, projeto comum."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "médio"
+excludes = ["N-E"]
+bond = [
+  { from = "vit.nina", to = "vit.caue", attraction = 0.48, admiration = 0.62, trust = 0.66, attachment = 0.26, desire = 0.24, hope = 0.44, disclosure = 0.38 },
+  { from = "vit.caue", to = "vit.nina", attraction = 0.52, attachment = 0.28, desire = 0.28, hope = 0.42, disclosure = 0.34 },
+]
+tie = [ { a = "vit.caue", b = "vit.nina", kind = "aproximacao", days = 95, last_days = 2, rung = 3, public = false, haunt = "lugar.orla", basis = "Ramo N-C" } ]
+memory = [ { id = "nc.fermento", who = "vit.nina", text = "Cauê alimentou a minha massa-mãe quando fiquei gripada. Deixou um bilhete com os horários, como quem cuida de criança.", days = 40, pos = 0.86, neg = 0.04, importance = 0.66, about = ["vit.caue"], tags = ["cuidado", "trabalho"], cat = "apoio", object = "a massa-mãe", basis = "Ramo N-C", invented = true } ]
+[[branch]]
+id = "N-D"
+line = "I"
+title = "Luca aprende a perguntar"
+kind = "ramo"
+question = "Alguém muda por causa de um não?"
+changes = "Luca entendeu que pediu diante de todo mundo porque tinha medo de perguntar em particular. Pediu desculpa sem pedir nada junto."
+drivers = "Admiração, arrependimento, familiaridade."
+clash = "Antecipa uma mudança que Luca ainda não teve na história aprovada."
+chance = "baixo"
+sameness = "médio: é o final que o leitor espera."
+excludes = ["N-E"]
+person = [ { who = "vit.luca", traits = { assertiveness = 0.50, conscientiousness = 0.50 }, why = "Ramo N-D: Luca aprendeu a perguntar antes de anunciar.", basis = "Diretriz V0.3, seção 13" } ]
+bond = [ { from = "vit.nina", to = "vit.luca", hope = 0.42, respect = 0.60, resentment = 0.02 } ]
+tie = [ { a = "vit.luca", b = "vit.nina", thaw = 0.35, issues = [ { topic = "liberdade", who = "vit.nina", load = 0.34, text = "um pedido feito diante de todo mundo" }, { topic = "futuro", who = "vit.luca", load = 0.20, text = "um não dito no corredor" } ] } ]
+memory = [ { id = "nd.desculpa", who = "vit.nina", text = "Luca pediu desculpa pelo tamanho da plateia. Esperei o resto da frase. Não tinha.", days = 25, pos = 0.78, neg = 0.12, importance = 0.76, about = ["vit.luca"], tags = ["perdao", "amor"], cat = "perdao", basis = "Ramo N-D", invented = true } ]
+[[branch]]
+id = "N-E"
+line = "I"
+title = "Nenhum dos três"
+kind = "ramo"
+question = "E se a proposta mais interessante for o aluguel da loja?"
+changes = "Nina decide que a próxima assinatura dela é num alvará. Não está triste nem à espera."
+drivers = "Autonomia, competência, projeto."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "médio"
+excludes = ["N-C", "N-D"]
+person = [ { who = "vit.nina", drives = { autonomy = 0.90, competence = 0.80, romance = 0.14 }, why = "Ramo N-E: prioridade ao próprio negócio. Ficar só é uma escolha, não uma falta.", basis = "Diretriz V0.3, seção 13" } ]
+bond = [ { from = "vit.nina", to = "vit.luca", hope = 0.08 }, { from = "vit.nina", to = "vit.caue", hope = 0.12, desire = 0.03 }, { from = "vit.nina", to = "vit.gael", hope = 0.02, novelty = 0.40 } ]
+memory = [ { id = "ne.trena", who = "vit.nina", text = "Medi a loja pela terceira vez. Cabe o forno, cabe a fila e cabe eu. Não medi mais ninguém.", days = 5, pos = 0.88, neg = 0.06, importance = 0.76, about = [], tags = ["trabalho", "autonomia", "orgulho"], cat = "aspiracao", object = "uma trena", basis = "Ramo N-E", invented = true } ]
+[[branch]]
+id = "N-F"
+line = "I"
+title = "O dinheiro chega antes"
+kind = "ramo"
+question = "Quem ela escolhe quando não precisa de ninguém para pagar o forno?"
+changes = "Um pedido grande de um hotel rendeu a Nina o valor de seis meses de feira. Quem a ajudava com a conta deixou de ser necessário para a conta."
+drivers = "Autonomia, liberdade de escolha, desconfiança de quem chega depois."
+clash = "Encurta o conflito econômico da ficha dela."
+chance = "médio"
+sameness = "baixo"
+person = [ { who = "vit.nina", wallet = 2600, why = "Ramo N-F: sucesso financeiro antes da escolha.", basis = "Diretriz V0.3, seção 13" } ]
+memory = [ { id = "nf.hotel", who = "vit.nina", text = "O hotel pagou adiantado. Contei as notas duas vezes e depois contei quem tinha acreditado antes. Deu menos trabalho.", days = 12, pos = 0.90, neg = 0.06, importance = 0.80, about = [], tags = ["dinheiro", "orgulho", "autonomia"], cat = "aspiracao", object = "um envelope do hotel", basis = "Ramo N-F", invented = true } ]
+[[branch]]
+id = "N-G"
+line = "I"
+title = "Nina e Íris"
+kind = "ramo"
+question = "O que acontece quando a quarta possibilidade não estava na lista?"
+changes = "Nina também se interessa por mulheres e começou a levar pão ao ambulatório no fim do turno de Íris. Continua hipótese: não apaga nem substitui Luca, Cauê e Gael."
+drivers = "Curiosidade, admiração, calma."
+clash = "Íris já sente atração por Ada. O ramo soma uma possibilidade, não troca uma pela outra."
+chance = "médio: junta duas histórias que ainda não se tocavam."
+sameness = "baixo"
+orientation = [ { who = "vit.nina", to = ["m", "f"], canon = "provisional", basis = "Ramo N-G, a decidir por Helen" } ]
+bond = [
+  { from = "vit.nina", to = "vit.iris", affection = 0.36, trust = 0.46, attraction = 0.42, admiration = 0.62, respect = 0.66, familiarity = 0.30, novelty = 0.80, desire = 0.16, hope = 0.28 },
+  { from = "vit.iris", to = "vit.nina", affection = 0.32, trust = 0.44, attraction = 0.32, admiration = 0.50, respect = 0.56, familiarity = 0.30, novelty = 0.80, desire = 0.10, hope = 0.24 },
+]
+tie = [ { a = "vit.iris", b = "vit.nina", kind = "aproximacao", days = 20, last_days = 3, rung = 2, public = false, haunt = "lugar.cafe", basis = "Ramo N-G" } ]
+memory = [ { id = "ng.pao", who = "vit.nina", text = "Levei pão ao ambulatório às oito da noite. Íris comeu em pé e disse que era a primeira coisa quente do dia. Fiquei para ver a segunda fatia.", days = 11, pos = 0.80, neg = 0.06, importance = 0.62, about = ["vit.iris"], tags = ["cuidado", "convite"], cat = "", object = "um pão embrulhado", basis = "Ramo N-G", invented = true } ]
+[[branch]]
+id = "CF-N0"
+line = "I"
+title = "E se ela já tivesse a loja"
+kind = "contrafactual"
+question = "O não era para Luca ou para a vida que vinha com o sim?"
+changes = "Nina já era financeiramente independente quando Luca pediu. Ela disse que a resposta também teria prazo. O medo de se perder no projeto do outro pesa menos."
+drivers = "Afeto, autonomia já garantida."
+clash = "Reescreve o motivo da recusa. Existe só para comparação."
+chance = "baixo"
+sameness = "médio"
+excludes = ["N-F"]
+person = [ { who = "vit.nina", wallet = 2600, why = "Contrafactual CF-N0.", basis = "Diretriz V0.3, seção 26" } ]
+drop_memory = [ { id = "nina.pedido" } ]
+bond = [ { from = "vit.nina", to = "vit.luca", hope = 0.44, commitment = 0.24, resentment = 0.02 } ]
+tie = [ { a = "vit.luca", b = "vit.nina", thaw = 0.30, issues = [ { topic = "liberdade", who = "vit.nina", load = 0.26, text = "uma resposta que ela pôs no calendário" }, { topic = "futuro", who = "vit.luca", load = 0.30, text = "um prazo no lugar de um sim" } ] } ]
+memory = [ { id = "n0.prazo", who = "vit.nina", text = "Luca ajoelhou no meio da feira. Eu tinha o alvará no bolso. Disse que a resposta também ia ter prazo, e ele riu antes de entender.", days = 110, pos = 0.46, neg = 0.32, importance = 0.86, about = ["vit.luca"], tags = ["amor", "publico", "autonomia"], cat = "", object = "um alvará", basis = "Contrafactual CF-N0", invented = true } ]
+
+# ================================================================ J. IDA E VOLTA
+[[branch]]
+id = "AT-A"
+line = "J"
+title = "Presos um ao outro, cada um na sua calçada"
+kind = "ramo"
+question = "O que mantém separadas duas pessoas que já não têm quem as separe?"
+changes = "O afeto é grande e o hábito da distância é maior. Os dois acham que já é tarde para dar trabalho."
+drivers = "Apego, orgulho, costume."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "médio"
+excludes = ["AT-E", "AT-F"]
+bond = [
+  { from = "vit.amalia", to = "vit.teo", attachment = 0.82, hope = 0.08, scar = 0.40, peak = 0.62 },
+  { from = "vit.teo", to = "vit.amalia", attachment = 0.86, hope = 0.12, scar = 0.34, peak = 0.52 },
+]
+tie = [ { a = "vit.amalia", b = "vit.teo", issues = [ { topic = "familia", who = "vit.amalia", load = 0.72, text = "o que Otávio diria, e o que ela diria a Otávio" }, { topic = "familia", who = "vit.teo", load = 0.60, text = "a porta de serviço, onde ele aprendeu a esperar" } ] } ]
+[[branch]]
+id = "AT-B"
+line = "J"
+title = "Cartas durante décadas"
+kind = "ramo"
+question = "Pode existir um casamento inteiro dentro de envelopes?"
+changes = "Eles nunca pararam de escrever. Uma carta por estação do ano, entregue em mãos por ninguém. Ninguém da família sabe, e as cartas existem."
+drivers = "Intimidade antiga, hábito, risco de serem achados."
+clash = "Obriga a rever o que os dois disseram aos próprios casamentos."
+chance = "baixo"
+sameness = "baixo"
+bond = [
+  { from = "vit.amalia", to = "vit.teo", disclosure = 0.90, attachment = 0.80, trust = 0.76, hope = 0.36 },
+  { from = "vit.teo", to = "vit.amalia", disclosure = 0.88, attachment = 0.84, trust = 0.76, hope = 0.44 },
+]
+tie = [ { a = "vit.amalia", b = "vit.teo", thread = 0.55, thaw = 0.50 } ]
+clue = [ { fact = "amor.amalia_teo", what = "carta", place = "casa.valenca", strength = 0.52, holder = "vit.amalia", text = "No fundo da caixa de partituras havia envelopes com selo da ferrovia, um por estação do ano, em ordem." } ]
+memory = [
+  { id = "atb.partituras", who = "vit.amalia", text = "As cartas de Téo ficam entre as partituras que ninguém toca. Uma por estação. Releio a do outono e finjo que estudo.", days = 80, pos = 0.88, neg = 0.22, importance = 0.86, about = ["vit.teo"], tags = ["amor", "segredo", "passado"], cat = "segredo_a_dois", object = "uma caixa de partituras", basis = "Ramo AT-B", invented = true },
+  { id = "atb.lanterna", who = "vit.teo", text = "Escrevo a Amália na sala de sinalização. A lanterna tem três cores. Uso a verde, que quer dizer siga.", days = 85, pos = 0.90, neg = 0.14, importance = 0.86, about = ["vit.amalia"], tags = ["amor", "segredo", "trem"], cat = "segredo_a_dois", object = "a lanterna de sinais", basis = "Ramo AT-B", invented = true },
+]
+[[branch]]
+id = "AT-C"
+line = "J"
+title = "Alguém de casa sabia"
+kind = "ramo"
+question = "O que se deve a quem soube e não disse?"
+changes = "O marido de Amália sabia. Deixava a janela da frente aberta às terças e nunca explicou. Ela só entendeu depois do enterro."
+drivers = "Gratidão, culpa, ternura por três pessoas."
+clash = "O marido de Amália nunca foi descrito. Este ramo lhe dá um gesto."
+chance = "baixo"
+sameness = "baixo"
+memory = [ { id = "atc.janela", who = "vit.amalia", text = "Meu marido abria a janela da frente todas as terças, com chuva ou sem. Só depois que ele morreu eu soube que não era por causa do ar.", years = 12, pos = 0.60, neg = 0.55, importance = 0.90, about = ["vit.teo"], tags = ["amor", "passado", "culpa"], cat = "sacrificio", object = "a janela da frente", basis = "Ramo AT-C", invented = true } ]
+bond = [ { from = "vit.amalia", to = "vit.teo", scar = 0.24, peak = 0.50, hope = 0.30 } ]
+[[branch]]
+id = "AT-D"
+line = "J"
+title = "A chave foi guardada de propósito"
+kind = "ramo"
+question = "Proteger alguém sem contar é proteger ou mandar?"
+changes = "Naquela noite Amália tirou a chave do bolso de Téo e a escondeu no piano, para que os papéis dos ferroviários não caíssem na mão errada. Nunca contou a ele. Ele se culpa há quarenta e um anos."
+drivers = "Culpa, medo, cuidado."
+clash = "Responde a um mistério que Helen pediu para preservar. Vale só dentro deste ramo."
+chance = "baixo"
+sameness = "baixo"
+fact = [ { fact_id = "chave.amalia", canon_status = "provisional", authorial_source = "Ramo AT-D, hipótese da diretriz", actual_truth = "Neste ramo, Amália escondeu a chave no piano para proteger os papéis dos ferroviários e nunca contou a Téo.", known_by = [ { vit = "vit.amalia", how = "viveu" } ], believed_by = [], suspected_by = [], short = "dona Amália escondeu a chave que Téo procurou a vida toda", kind = "familia", blame = ["vit.amalia"], hurts = { "vit.teo" = 0.55, "vit.celia" = 0.2 }, felt = { "vit.teo" = "Procurei no chão por quarenta e um anos uma coisa que ela tinha posto a salvo." }, years_ago = 41, secrecy = 0.95, silent = false } ]
+memory = [ { id = "atd.piano", who = "vit.amalia", text = "Tirei a chave do bolso dele enquanto ele falava. Pus dentro do piano e toquei por cima, para ninguém ouvir cair.", years = 41, pos = 0.26, neg = 0.76, importance = 0.95, about = ["vit.teo"], tags = ["segredo", "culpa", "chave"], cat = "sacrificio", object = "a chave", basis = "Ramo AT-D", invented = true } ]
+[[branch]]
+id = "AT-E"
+line = "J"
+title = "Uma segunda estação"
+kind = "ramo"
+question = "Como se começa de novo aos setenta e seis?"
+changes = "Os dois já voltaram a conversar na orla, às claras, e nenhum tem pressa nem plano de fingir que não quer."
+drivers = "Ternura, coragem, tempo contado."
+clash = "Nenhuma."
+chance = "baixo"
+sameness = "médio: é o reencontro que o leitor torce para ver."
+excludes = ["AT-A", "AT-F"]
+bond = [
+  { from = "vit.amalia", to = "vit.teo", hope = 0.56, desire = 0.24, attraction = 0.44, scar = 0.22, peak = 0.60 },
+  { from = "vit.teo", to = "vit.amalia", hope = 0.64, desire = 0.28, attraction = 0.48, scar = 0.18, peak = 0.50 },
+]
+tie = [ { a = "vit.amalia", b = "vit.teo", thaw = 0.65 } ]
+memory = [ { id = "ate.banco", who = "vit.amalia", text = "Sentei no mesmo banco que Téo e não inventei um motivo. O banco não caiu. A cidade também não.", days = 15, pos = 0.90, neg = 0.10, importance = 0.76, about = ["vit.teo"], tags = ["amor", "publico"], cat = "", object = "um banco da orla", basis = "Ramo AT-E", invented = true } ]
+[[branch]]
+id = "AT-F"
+line = "J"
+title = "Amigos, enfim"
+kind = "ramo"
+question = "Um grande amor pode terminar em amizade sem virar derrota?"
+changes = "O romance acabou no lugar certo. O que os dois querem agora é companhia e a versão um do outro."
+drivers = "Afeto, curiosidade, paz com o passado."
+clash = "Nenhuma. Não quer dizer que pessoas mais velhas não amem: é outro final possível."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["AT-A", "AT-E"]
+person = [ { who = "vit.amalia", drives = { romance = 0.10 }, why = "Ramo AT-F.", basis = "Diretriz V0.3, seção 14" }, { who = "vit.teo", drives = { romance = 0.10 }, why = "Ramo AT-F.", basis = "Diretriz V0.3, seção 14" } ]
+bond = [
+  { from = "vit.amalia", to = "vit.teo", affection = 0.70, attraction = 0.08, desire = 0.0, scar = 0.16, peak = 0.60, hope = 0.40 },
+  { from = "vit.teo", to = "vit.amalia", affection = 0.76, attraction = 0.10, desire = 0.0, scar = 0.14, peak = 0.50, hope = 0.44 },
+]
+[[branch]]
+id = "AT-G"
+line = "J"
+title = "Um dos dois não chega a contar"
+kind = "ramo"
+question = "O que fica de uma pergunta quando a única pessoa que sabia a resposta morre?"
+changes = "No quadragésimo dia Téo morre dormindo. O que ele e Amália não tiverem dito até lá não será dito."
+drivers = "Perda, arrependimento, urgência que só o leitor conhece."
+clash = "Tira da cidade uma pessoa do elenco. Só existe aqui."
+chance = "baixo"
+sameness = "baixo"
+departure = [ { who = "vit.teo", day = 40, hour = 5.5, text = "Téo Prado morreu dormindo, aos setenta e quatro anos. No bolso do casaco havia um bilhete de ida e volta com a volta por usar." } ]
+[[branch]]
+id = "CF-AT0"
+line = "J"
+title = "E se Téo achasse as cartas dela"
+kind = "contrafactual"
+question = "O que muda quando o silêncio do outro vem com data?"
+changes = "Há vinte dias Lia pediu a Téo que consertasse a tampa do banco do piano. Dentro havia sete cartas para ele, escritas por Amália e nunca enviadas. Ele leu, fechou e consertou a tampa."
+drivers = "Esperança, dor, delicadeza."
+clash = "Inventa cartas que a ficha de Amália não menciona."
+chance = "médio"
+sameness = "baixo"
+fact = [ { fact_id = "cartas.amalia", line = "J", title = "Sete cartas sem selo", canon_status = "provisional", authorial_source = "Contrafactual CF-AT0, proposta da equipe a partir da diretriz", involved_characters = ["vit.amalia", "vit.teo"], actual_truth = "Amália escreveu sete cartas a Téo ao longo da vida e não enviou nenhuma. Ele as encontrou.", publicly_known = false, known_by = [ { vit = "vit.amalia", how = "viveu" }, { vit = "vit.teo", how = "prova" } ], suspected_by = [], believed_by = [], evidence = "Sete envelopes no banco do piano.", discovery_conditions = "Téo conta que leu.", historical_timestamp = "escritas entre cinquenta e doze anos atrás", possible_consequences = "Ele sabe uma coisa que ela pensa que ninguém sabe.", silent = true, secrecy = 0.9 } ]
+bond = [ { from = "vit.teo", to = "vit.amalia", hope = 0.66, scar = 0.10, peak = 0.50, attachment = 0.84, disclosure = 0.74, desire = 0.26 } ]
+tie = [ { a = "vit.amalia", b = "vit.teo", thaw = 0.30 } ]
+memory = [ { id = "at0.sete", who = "vit.teo", text = "Consertei a tampa do banco do piano. Dentro havia sete cartas com o meu nome e nenhum selo. Li as sete em pé. Depois lixei a dobradiça.", days = 20, pos = 0.90, neg = 0.46, importance = 0.95, about = ["vit.amalia"], tags = ["amor", "segredo", "passado"], cat = "descoberta", object = "sete cartas", basis = "Contrafactual CF-AT0", invented = true } ]
+
+# ================================================================ K. A TERCEIRA GAVETA
+[[branch]]
+id = "K1"
+line = "K"
+title = "A reserva secreta"
+kind = "ramo"
+question = "Guardar uma saída é egoísmo quando a casa toda está no vermelho?"
+changes = "Beatriz separou comissões durante oito anos. O dinheiro resolveria o telhado. Ela não conta porque aquele dinheiro não é dinheiro, é uma porta."
+drivers = "Autonomia, medo de depender, culpa."
+clash = "Muda a leitura da venda da prataria: ela vendeu tendo com que pagar."
+chance = "baixo"
+sameness = "baixo"
+person = [ { who = "vit.beatriz", wallet = 2800, why = "Ramo K1: reserva própria, guardada de comissões.", basis = "Diretriz V0.3, seção 15" } ]
+fact = [ { fact_id = "reserva.beatriz", line = "K", title = "A terceira gaveta", canon_status = "provisional", authorial_source = "Ramo K1, hipótese da diretriz", involved_characters = ["vit.beatriz"], actual_truth = "Beatriz tem uma reserva própria e não contou à família, que está endividada.", publicly_known = false, known_by = [ { vit = "vit.beatriz", how = "viveu" } ], suspected_by = [ { vit = "vit.vera", p = 0.5, how = "indicio" } ], believed_by = [], evidence = "Uma caderneta na terceira gaveta, embaixo de luvas de leilão.", discovery_conditions = "Alguém da casa procura outra coisa na terceira gaveta.", historical_timestamp = "de oito anos para cá", possible_consequences = "A família descobre que tinha telhado o tempo todo. Beatriz descobre o que pensam dela.", kind = "dinheiro", blame = ["vit.beatriz"], hurts = { "vit.otavio" = 0.55, "vit.amalia" = 0.40, "vit.ines" = 0.25, "vit.tomas" = 0.35 }, felt = { "vit.otavio" = "Minha irmã tinha o dinheiro do telhado e me deixou fazer discurso sobre goteira.", "vit.amalia" = "Beatriz juntou uma saída. Fiquei contente antes de ficar magoada.", "vit.ines" = "A tia guardou dinheiro e recibo de cada nota. É a única da família que arquiva direito.", "vit.tomas" = "A tia tinha capital. E eu explicando fluxo de caixa a ela." }, short = "Beatriz tem dinheiro guardado e deixou a casa no aperto", secrecy = 0.9 } ]
+clue = [ { fact = "reserva.beatriz", what = "caderneta", place = "casa.valenca", strength = 0.62, holder = "vit.beatriz", text = "Na terceira gaveta, embaixo das luvas de leilão, havia uma caderneta com o nome dela, e só o dela.", only = ["vit.otavio", "vit.ines", "vit.tomas"] } ]
+memory = [ { id = "k1.gaveta", who = "vit.beatriz", text = "Pus a primeira comissão na terceira gaveta na semana em que voltei. Não era para gastar. Era para poder ir embora de qualquer lugar.", years = 7.9, pos = 0.74, neg = 0.36, importance = 0.86, about = [], tags = ["dinheiro", "autonomia", "segredo"], cat = "aspiracao", object = "a terceira gaveta", basis = "Ramo K1", invented = true } ]
+[[branch]]
+id = "K2"
+line = "K"
+title = "O homem que ela não escolheu"
+kind = "ramo"
+question = "O que se sente por alguém que ficou bem sem nós?"
+changes = "Jonas, afinador de pianos, volta para um trabalho de algumas semanas. Está casado e é feliz. Beatriz o deixou por um casamento respeitável. Ele existe só neste cenário."
+drivers = "Arrependimento, afeto, dignidade."
+clash = "Acrescenta uma pessoa ao elenco. O piano dos Valença ganha uma segunda história."
+chance = "médio: o piano já guarda a chave de Amália."
+sameness = "baixo"
+external = [ "vit.jonas" ]
+tie = [ { a = "vit.beatriz", b = "vit.jonas", kind = "passado", years = 17.5, ended_years = 14.4, rung = 6, public = false, thread = 0.05, haunt = "lugar.salao", basis = "Ramo K2", issues = [ { topic = "familia", who = "vit.beatriz", load = 0.60, text = "a porta de serviço, por onde ele entrava" }, { topic = "passado", who = "vit.jonas", load = 0.30, text = "um convite de casamento em papel grosso" } ] } ]
+bond = [
+  { from = "vit.beatriz", to = "vit.jonas", affection = 0.56, trust = 0.62, attraction = 0.40, admiration = 0.60, respect = 0.68, resentment = 0.06, familiarity = 0.60, attachment = 0.52, commitment = 0.04, novelty = 0.36, desire = 0.14, hope = 0.12, scar = 0.30, peak = 0.46, disclosure = 0.66 },
+  { from = "vit.jonas", to = "vit.beatriz", affection = 0.44, trust = 0.46, attraction = 0.24, admiration = 0.56, respect = 0.60, resentment = 0.14, familiarity = 0.60, attachment = 0.26, commitment = 0.0, novelty = 0.30, desire = 0.04, hope = 0.06, scar = 0.34, peak = 0.62, disclosure = 0.56 },
+]
+memory = [ { id = "k2.biblioteca", who = "vit.beatriz", text = "Jonas afinava o piano e eu levava os processos para o degrau da biblioteca azul. Ele perguntava como tinha sido o meu dia e ficava com a mão parada na tecla até eu responder.", years = 17, pos = 0.90, neg = 0.30, importance = 0.88, about = ["vit.jonas"], tags = ["amor", "passado", "musica"], cat = "aspiracao", object = "um diapasão", basis = "Ramo K2", invented = true } ]
+[[branch]]
+id = "K3"
+line = "K"
+title = "Orgulho e coisa mais feia"
+kind = "ramo"
+question = "Como se dá a uma filha a liberdade que não se teve, sem mandar na liberdade?"
+changes = "Beatriz ama Lia e entra em conflito quando a vê livre. Alterna incentivo e controle, percebe, pede desculpa e repete menos. Lia tem onze anos: o ramo trata de limites, escuta e autorização de passeio."
+drivers = "Amor, medo, comparação com a própria infância."
+clash = "Nenhuma. Bem-estar de Lia protegido: nenhuma cena a põe como confidente da mãe."
+chance = "baixo"
+sameness = "baixo"
+bond = [ { from = "vit.beatriz", to = "vit.lia", resentment = 0.08 } ]
+memory = [ { id = "k3.formulario", who = "vit.beatriz", text = "Assinei a autorização do passeio de Lia e pedi de volta para conferir. Conferi quatro vezes. Era meu nome. Era só um passeio.", days = 60, pos = 0.46, neg = 0.50, importance = 0.70, about = ["vit.lia"], tags = ["familia", "medo", "orgulho"], cat = "", object = "uma autorização", basis = "Ramo K3", invented = true } ]
+flag = [ "beatriz_ambivalente" ]
+
+# ================================================================ L. O TERCEIRO LUGAR
+[[branch]]
+id = "L1"
+line = "L"
+title = "Era Otávio"
+kind = "ramo"
+question = "O que Vera faz quando o sobrenome daquele homem entra em casa pela mão do sobrinho?"
+changes = "O homem que prometeu era Otávio Valença. Ele dizia que o casamento estava no fim. Inês tinha três anos e Tomás ia nascer. Vera nunca contou. Hoje o sobrinho dela ama a filha dele."
+drivers = "Privacidade, medo por Davi, raiva antiga, dignidade."
+clash = "Vera tinha 22 anos e Otávio 28. Vera e Otávio trabalham com cartório e banco na mesma cidade há décadas sem que ninguém tenha notado nada."
+chance = "alto: liga por sangue e por acaso duas famílias que já estavam ligadas por Inês e Davi. Precisa de uma cidade pequena para ser crível, e esta é."
+sameness = "baixo"
+excludes = ["L2"]
+fact = [ { fact_id = "promessa.otavio_vera", line = "L", title = "Quem era ele", canon_status = "provisional", authorial_source = "Ramo L1, hipótese da diretriz", involved_characters = ["vit.vera", "vit.otavio"], actual_truth = "Neste ramo, o homem que prometeu a Vera era Otávio, casado na época.", publicly_known = false, known_by = [ { vit = "vit.vera", how = "viveu" }, { vit = "vit.otavio", how = "viveu" } ], suspected_by = [ { vit = "vit.lidia", p = 0.34, how = "indicio" } ], believed_by = [], evidence = "Uma agenda com a palavra quando, e a letra dele num cartão de floricultura.", discovery_conditions = "Vera conta, Otávio tropeça na própria versão, ou alguém reconhece uma letra.", historical_timestamp = "há vinte e quatro anos", possible_consequences = "Inês e Davi passam a ter um assunto que não escolheram.", kind = "caso", pair = ["vit.otavio", "vit.vera"], hurts = { "vit.ines" = 0.60, "vit.tomas" = 0.50, "vit.davi" = 0.45, "vit.rosa" = 0.30, "vit.lidia" = 0.35 }, felt = { "vit.ines" = "Meu pai e a tia de Davi. Arquivei a frase e ela não coube em pasta nenhuma.", "vit.tomas" = "Papai também prometia. Eu achava que tinha inventado.", "vit.davi" = "A tia sabia de quem era a mão que eu segurava, e me deixou segurar.", "vit.lidia" = "Costurei a bainha de um vestido para um homem que eu cumprimentava." }, short = "Vera teve uma história com Otávio Valença quando ele era casado", years_ago = 24, ongoing = false, secrecy = 0.96 } ]
+tie = [ { a = "vit.otavio", b = "vit.vera", kind = "passado", years = 24.6, ended_years = 23.9, rung = 6, public = false, fact = "promessa.otavio_vera", basis = "Ramo L1", issues = [ { topic = "passado", who = "vit.vera", load = 0.74, text = "a palavra quando, anotada numa agenda" } ] } ]
+bond = [
+  { from = "vit.vera", to = "vit.otavio", affection = -0.22, trust = -0.60, attraction = 0.02, admiration = 0.04, respect = 0.06, resentment = 0.62, familiarity = 0.50, attachment = 0.10, novelty = 0.10, hope = 0.0, scar = 0.64, peak = 0.86, disclosure = 0.54 },
+  { from = "vit.otavio", to = "vit.vera", affection = 0.08, trust = 0.16, attraction = 0.08, admiration = 0.28, respect = 0.30, resentment = 0.14, familiarity = 0.50, attachment = 0.08, novelty = 0.16, hope = 0.02, scar = 0.10, disclosure = 0.40 },
+]
+memory = [
+  { id = "l1.vera_ines", who = "vit.vera", text = "Davi me mostrou uma fotografia de Inês. Tem o queixo dele. Eu disse que ela parecia séria.", days = 210, pos = 0.10, neg = 0.70, importance = 0.86, about = ["vit.davi", "vit.ines", "vit.otavio"], tags = ["segredo", "medo", "familia"], cat = "descoberta", object = "uma fotografia", basis = "Ramo L1", invented = true },
+  { id = "l1.otavio_versao", who = "vit.otavio", text = "Expliquei a Vera que um nome é uma responsabilidade. Ela perguntou de quem. Considerei a conversa encerrada com dignidade.", years = 23.9, pos = 0.24, neg = 0.44, importance = 0.70, about = ["vit.vera"], tags = ["orgulho", "passado", "segredo"], cat = "segredo_a_dois", basis = "Ramo L1", invented = true },
+]
+event = [ { id = "h.l1", years = 24.6, who = ["vit.vera", "vit.otavio"], line = "L", status = "provisional", public = false, title = "Quando, nunca se", text = "Vera acredita em Otávio Valença durante oito meses. Ele volta para casa. Ela resolve sozinha o que era dela para resolver." } ]
+[[branch]]
+id = "L2"
+line = "L"
+title = "Era alguém de fora"
+kind = "ramo"
+question = "A história de Vera precisa de um rosto conhecido para importar?"
+changes = "O homem se chamava Álvaro, armador, hoje com 54 anos. Volta à cidade por causa de um cais. Existe só neste cenário."
+drivers = "Dignidade, curiosidade, desconfiança."
+clash = "Acrescenta uma pessoa ao elenco."
+chance = "médio: ele chega quando ela acaba de abrir a terceira poupança."
+sameness = "médio"
+excludes = ["L1"]
+external = [ "vit.alvaro" ]
+tie = [ { a = "vit.alvaro", b = "vit.vera", kind = "passado", years = 24.5, ended_years = 23.9, rung = 6, public = false, basis = "Ramo L2", issues = [ { topic = "passado", who = "vit.vera", load = 0.74, text = "a palavra quando, anotada numa agenda" } ] } ]
+bond = [
+  { from = "vit.vera", to = "vit.alvaro", affection = -0.06, trust = -0.50, attraction = 0.10, admiration = 0.10, respect = 0.12, resentment = 0.50, familiarity = 0.46, attachment = 0.16, novelty = 0.24, hope = 0.02, scar = 0.58, peak = 0.84, disclosure = 0.54 },
+  { from = "vit.alvaro", to = "vit.vera", affection = 0.38, trust = 0.42, attraction = 0.42, admiration = 0.56, respect = 0.54, resentment = 0.02, familiarity = 0.46, attachment = 0.30, novelty = 0.40, desire = 0.16, hope = 0.28, scar = 0.12, disclosure = 0.40 },
+]
+[[branch]]
+id = "L3"
+line = "L"
+title = "Uma das certezas está errada"
+kind = "ramo"
+question = "O que fazer com uma carta que chega vinte e quatro anos depois?"
+changes = "Vera acredita que ele nunca escreveu. Escreveu uma vez. Lídia recebeu, leu o remetente e guardou para poupar a filha. A promessa continua quebrada. Só o silêncio não era dele."
+drivers = "Raiva deslocada, alívio parcial, amor de mãe."
+clash = "Dá a Lídia uma culpa que a ficha não menciona."
+chance = "médio"
+sameness = "baixo"
+fact = [ { fact_id = "carta.vera", line = "L", title = "A carta que não foi entregue", canon_status = "provisional", authorial_source = "Ramo L3, hipótese da diretriz com detalhe proposto pela equipe", involved_characters = ["vit.vera", "vit.lidia"], actual_truth = "Neste ramo ele escreveu uma vez. Lídia guardou a carta e nunca contou.", publicly_known = false, known_by = [ { vit = "vit.lidia", how = "viveu" } ], suspected_by = [], believed_by = [], evidence = "Um envelope costurado no forro da caixa de botões.", discovery_conditions = "Alguém precisa de um botão daquela cor, ou Lídia cansa.", historical_timestamp = "há vinte e três anos e meio", possible_consequences = "Vera precisa decidir com quem está zangada.", kind = "familia", blame = ["vit.lidia"], hurts = { "vit.vera" = 0.62 }, felt = { "vit.vera" = "Ele escreveu. Mamãe guardou. Passei vinte e três anos com raiva da pessoa certa pelo motivo errado." }, short = "Lídia guardou uma carta que era de Vera", years_ago = 23.5, secrecy = 0.95 } ]
+clue = [ { fact = "carta.vera", what = "carta", place = "casa.monteiro", strength = 0.92, holder = "vit.lidia", text = "No forro da caixa de botões de Lídia havia um envelope com o meu nome, aberto e fechado de novo com linha.", only = ["vit.vera"], days = 100000 } ]
+memory = [ { id = "l3.botoes", who = "vit.lidia", text = "A carta chegou numa quinta. Li o remetente e costurei no forro da caixa de botões. Mãe faz bainha até no destino dos outros.", years = 23.5, pos = 0.14, neg = 0.70, importance = 0.88, about = ["vit.vera"], tags = ["familia", "segredo", "culpa"], cat = "sacrificio", object = "a caixa de botões", basis = "Ramo L3", invented = true } ]
+
+# ================================================================ M. SEM ASPAS
+[[branch]]
+id = "O-A"
+line = "M"
+title = "Ela descobriu a história com Vera"
+kind = "ramo"
+question = "Quem saiu de casa e quem foi posto para fora da história?"
+changes = "Doze anos atrás a mulher de Otávio achou a prova de uma promessa que ele tinha feito a outra. Pediu a verdade. Ele deu uma versão, e deu a mesma versão à praça."
+drivers = "Reputação, autojustificação, vergonha."
+clash = "Depende de L1. Entre o caso e a descoberta passaram doze anos."
+chance = "alto: soma-se à coincidência de L1."
+sameness = "médio"
+requires = ["L1"]
+excludes = ["O-B"]
+fact = [ { fact_id = "versao.otavio", canon_status = "provisional", authorial_source = "Ramo O-A, hipótese da diretriz", actual_truth = "Neste ramo a mulher de Otávio saiu ao descobrir a história dele com Vera. Ele disse à cidade e aos filhos que ela era instável." } ]
+memory = [ { id = "oa.cartao", who = "vit.otavio", text = "Ela pôs o cartão da floricultura no meu prato, como sobremesa. Falei do estado dos nervos dela. Funcionou por doze anos.", years = 12, pos = 0.0, neg = 0.66, importance = 0.82, about = ["vit.vera"], tags = ["segredo", "vergonha", "passado"], cat = "humilhacao", object = "um cartão de floricultura", basis = "Ramo O-A", invented = true } ]
+[[branch]]
+id = "O-B"
+line = "M"
+title = "A assinatura dela"
+kind = "ramo"
+question = "Uma traição sem amante é mais fácil de contar?"
+changes = "Otávio usou a assinatura da mulher para hipotecar a prancheta e a parte dela da casa, e chamou de gestão. Quando ela descobriu, ele falou de nervos."
+drivers = "Status, controle da narrativa, medo da ruína."
+clash = "Nenhuma. Liga-se às dívidas dos Valença."
+chance = "baixo"
+sameness = "baixo"
+excludes = ["O-A"]
+fact = [ { fact_id = "versao.otavio", canon_status = "provisional", authorial_source = "Ramo O-B, hipótese da diretriz com detalhe proposto pela equipe", actual_truth = "Neste ramo a mulher de Otávio saiu ao descobrir que ele tinha usado a assinatura dela numa hipoteca. Ele disse à cidade e aos filhos que ela era instável." } ]
+memory = [ { id = "ob.assinatura", who = "vit.otavio", text = "Assinei por ela. A letra dela é fácil. Era para salvar a casa. Quem salva uma casa pode usar a letra que for preciso.", years = 12.3, pos = 0.12, neg = 0.54, importance = 0.78, about = [], tags = ["dinheiro", "segredo", "vergonha"], cat = "", object = "uma escritura", basis = "Ramo O-B", invented = true } ]
+[[branch]]
+id = "O-C"
+line = "M"
+title = "Cecília volta"
+kind = "ramo"
+question = "O que dois filhos adultos fazem com a mãe que lhes contaram?"
+changes = "A mãe de Inês e Tomás se chama Cecília neste cenário. Volta com cópias, em papel carbono, de tudo o que escreveu. Existe só aqui."
+drivers = "Verdade, reparação, lealdade dividida."
+clash = "A 0.2 diz que a mãe não foi declarada morta. O nome é proposta da equipe."
+chance = "baixo"
+sameness = "baixo"
+external = [ "vit.cecilia" ]
+know = [ { vit = "vit.cecilia", fact = "versao.otavio", level = "sabe", how = "viveu" } ]
+tie = [ { a = "vit.cecilia", b = "vit.otavio", kind = "passado", years = 28.5, ended_years = 12, rung = 7, public = true, thread = 0.0, basis = "Ramo O-C", issues = [ { topic = "passado", who = "vit.cecilia", load = 0.86, text = "quarenta e duas cartas entregues e não lidas" }, { topic = "reconhecimento", who = "vit.otavio", load = 0.60, text = "a versão que ele contou primeiro" } ] } ]
+bond = [
+  { from = "vit.cecilia", to = "vit.otavio", affection = -0.14, trust = -0.56, attraction = 0.02, respect = 0.10, resentment = 0.62, familiarity = 0.82, attachment = 0.14, scar = 0.70, peak = 0.90, disclosure = 0.60 },
+  { from = "vit.otavio", to = "vit.cecilia", affection = 0.06, trust = -0.10, attraction = 0.12, admiration = 0.30, respect = 0.26, resentment = 0.50, familiarity = 0.82, attachment = 0.24, scar = 0.30, disclosure = 0.40 },
+  { from = "vit.cecilia", to = "vit.ines", affection = 0.86, trust = 0.60, admiration = 0.60, respect = 0.70, familiarity = 0.60, attachment = 0.80 },
+  { from = "vit.cecilia", to = "vit.tomas", affection = 0.84, trust = 0.50, admiration = 0.40, respect = 0.50, familiarity = 0.56, attachment = 0.80 },
+  { from = "vit.ines", to = "vit.cecilia", affection = 0.30, trust = 0.10, admiration = 0.20, respect = 0.30, resentment = 0.42, familiarity = 0.60, attachment = 0.46, scar = 0.44, peak = 0.66 },
+  { from = "vit.tomas", to = "vit.cecilia", affection = 0.26, trust = 0.0, admiration = 0.10, respect = 0.16, resentment = 0.52, familiarity = 0.56, attachment = 0.50, scar = 0.52, peak = 0.74 },
+]
+[[branch]]
+id = "O-D"
+line = "M"
+title = "O professor de cadeiras"
+kind = "ramo"
+question = "O que ele condena em Tomás que não reconhece em si?"
+changes = "Ao longo dos anos Otávio se aproximou de mulheres adultas bem mais novas do que ele, sempre como mestre de alguma coisa. Ele chama isso de formação."
+drivers = "Admiração, vaidade, medo de envelhecer."
+clash = "Nenhuma. A simulação não cria relação nova com diferença de idade fora do limite: o ramo trata do que ele fez e de como o conta."
+chance = "baixo"
+sameness = "alto: repete no pai o padrão do filho, que é o ponto."
+person = [ { who = "vit.otavio", drives = { romance = 0.44, recognition = 0.94 }, why = "Ramo O-D.", basis = "Diretriz V0.3, seção 17" } ]
+fact = [ { fact_id = "discipulas.otavio", line = "M", title = "As discípulas", canon_status = "provisional", authorial_source = "Ramo O-D, hipótese da diretriz", involved_characters = ["vit.otavio"], actual_truth = "Neste ramo Otávio teve relações com mulheres adultas muito mais novas, apresentando-se como mestre, e critica Tomás pelo mesmo.", publicly_known = false, known_by = [ { vit = "vit.otavio", how = "viveu" } ], suspected_by = [ { vit = "vit.beatriz", p = 0.46, how = "indicio" }, { vit = "vit.tomas", p = 0.30, how = "indicio" } ], believed_by = [], evidence = "Três dedicatórias em livros de marcenaria.", discovery_conditions = "Tomás abre um dos livros.", historical_timestamp = "nos últimos quinze anos", possible_consequences = "Tomás descobre que herdou mais do que o queixo.", kind = "familia", blame = ["vit.otavio"], hurts = { "vit.ines" = 0.35, "vit.tomas" = 0.30 }, felt = { "vit.tomas" = "Li a dedicatória. A frase era minha. O livro era de antes de eu nascer para isso." }, short = "Otávio gosta de ensinar marcenaria a moças que não pediram aula", years_ago = 5, secrecy = 0.7, adult = true } ]
+memory = [ { id = "od.dedicatoria", who = "vit.otavio", text = "Dei um livro de marcenaria a uma aluna de vinte e três anos. Escrevi: ao futuro. Ela casou com um dentista.", years = 5, pos = 0.40, neg = 0.42, importance = 0.62, about = [], tags = ["orgulho", "elogio", "passado"], cat = "rejeicao", object = "um livro de marcenaria", basis = "Ramo O-D", invented = true } ]
+[[branch]]
+id = "O-E"
+line = "M"
+title = "O verniz e a outra garrafa"
+kind = "ramo"
+question = "Quem protege um segredo que todos já sentiram pelo cheiro?"
+changes = "Otávio bebe escondido na oficina. O problema é tratado como saúde e como segredo de família, com vergonha, tentativas e recaídas. Não explica o caráter dele nem as mentiras."
+drivers = "Vergonha, medo de exposição, cansaço."
+clash = "Nenhuma ficha fala disso. É hipótese de saúde, não de moral."
+chance = "baixo"
+sameness = "médio"
+fact = [ { fact_id = "garrafa.otavio", line = "M", title = "A garrafa atrás do verniz", canon_status = "provisional", authorial_source = "Ramo O-E, hipótese da diretriz", involved_characters = ["vit.otavio"], actual_truth = "Neste ramo Otávio tem um problema com álcool e esconde.", publicly_known = false, known_by = [ { vit = "vit.otavio", how = "viveu" } ], suspected_by = [ { vit = "vit.ines", p = 0.44, how = "indicio" }, { vit = "vit.beatriz", p = 0.50, how = "indicio" } ], believed_by = [], evidence = "Uma garrafa sem rótulo entre os vidros de verniz.", discovery_conditions = "Alguém procura verniz.", historical_timestamp = "nos últimos anos", possible_consequences = "A família pode ajudar, fingir ou cobrar.", kind = "familia", blame = [], hurts = { "vit.ines" = 0.45, "vit.amalia" = 0.40, "vit.tomas" = 0.30 }, felt = { "vit.ines" = "Achei a garrafa atrás do verniz. Ele tinha posto etiqueta, em latim." }, short = "Otávio anda bebendo na oficina", secrecy = 0.85 } ]
+clue = [ { fact = "garrafa.otavio", what = "garrafa", place = "casa.valenca", strength = 0.60, holder = "vit.otavio", text = "Entre os vidros de verniz da oficina havia uma garrafa sem rótulo e com menos poeira que as outras.", only = ["vit.ines", "vit.beatriz", "vit.tomas"] } ]
+memory = [ { id = "oe.colagem", who = "vit.otavio", text = "A cola demora vinte e quatro horas. Aprendi a esperar com um copo. Depois aprendi a chamar o copo de cola.", days = 120, pos = 0.12, neg = 0.60, importance = 0.70, about = [], tags = ["segredo", "vergonha"], cat = "", object = "uma garrafa sem rótulo", basis = "Ramo O-E", invented = true } ]
+[[branch]]
+id = "O-F"
+line = "M"
+title = "Um amigo de ateliê"
+kind = "ramo"
+question = "O que ele perdeu quando decidiu quem era?"
+changes = "Na juventude Otávio e Renato viveram uma relação importante, que Otávio chama de amizade. Renato, 53 anos, passa pela cidade para montar um cenário. A orientação de Otávio não tem relação com mentira, álcool ou vaidade: é outra coisa que ele nunca disse em voz alta."
+drivers = "Afeto, autoimagem, saudade, medo do que os filhos pensariam."
+clash = "Continua hipótese. Acrescenta uma pessoa ao elenco."
+chance = "médio"
+sameness = "baixo"
+external = [ "vit.renato" ]
+orientation = [ { who = "vit.otavio", to = ["f", "m"], canon = "provisional", basis = "Ramo O-F, a decidir por Helen" } ]
+fact = [ { fact_id = "atelie.otavio_renato", line = "M", title = "O chão do ateliê", canon_status = "provisional", authorial_source = "Ramo O-F, hipótese da diretriz", involved_characters = ["vit.otavio", "vit.renato"], actual_truth = "Neste ramo Otávio e Renato se amaram na juventude. Otávio terminou e casou.", publicly_known = false, known_by = [ { vit = "vit.otavio", how = "viveu" }, { vit = "vit.renato", how = "viveu" } ], suspected_by = [ { vit = "vit.amalia", p = 0.5, how = "indicio" } ], believed_by = [], evidence = "Um colete que ficou com Renato.", discovery_conditions = "Só um dos dois pode contar.", historical_timestamp = "há vinte e nove anos", possible_consequences = "Otávio pode ganhar um amigo de volta, e uma palavra.", silent = true, secrecy = 1.0 } ]
+tie = [ { a = "vit.otavio", b = "vit.renato", kind = "passado", years = 30, ended_years = 27.8, rung = 6, public = false, thread = 0.04, fact = "atelie.otavio_renato", haunt = "lugar.salao", basis = "Ramo O-F", issues = [ { topic = "reconhecimento", who = "vit.otavio", load = 0.78, text = "a palavra amigo, dita um pouco alto demais" }, { topic = "passado", who = "vit.renato", load = 0.44, text = "um cenário de festa pintado a pedido" } ] } ]
+bond = [
+  { from = "vit.otavio", to = "vit.renato", affection = 0.50, trust = 0.50, attraction = 0.40, admiration = 0.62, respect = 0.56, resentment = 0.12, familiarity = 0.62, attachment = 0.50, commitment = 0.02, novelty = 0.34, desire = 0.14, hope = 0.08, scar = 0.40, peak = 0.62, disclosure = 0.70 },
+  { from = "vit.renato", to = "vit.otavio", affection = 0.54, trust = 0.30, attraction = 0.38, admiration = 0.44, respect = 0.34, resentment = 0.22, familiarity = 0.62, attachment = 0.46, commitment = 0.02, novelty = 0.34, desire = 0.14, hope = 0.16, scar = 0.44, peak = 0.70, disclosure = 0.74 },
+]
+memory = [ { id = "of.chao", who = "vit.otavio", text = "Renato e eu dividíamos um ateliê e uma enciclopédia. Dormi no chão uma noite para a cadeira dele secar em pé. Conto a história pela cadeira.", years = 29, pos = 0.84, neg = 0.44, importance = 0.88, about = ["vit.renato"], tags = ["amor", "amizade", "passado", "segredo"], cat = "primeiro_amor", object = "uma cadeira torta", basis = "Ramo O-F", invented = true } ]
+
+# ================================================================ GRUPO DE CONTROLE: UMA RELAÇÃO SAUDÁVEL
+[[branch]]
+id = "CT-R1"
+line = "G"
+title = "Inês e Davi às claras"
+kind = "controle"
+question = "Um casal que se dá bem também rende história?"
+changes = "Inês e Davi assumiram o namoro na semana seguinte à greve. As duas famílias já disseram tudo o que tinham para dizer. A mão que ela soltou foi conversada."
+drivers = "Admiração, confiança, desacordo com respeito."
+clash = "Adianta onze meses de uma relação que a história aprovada mantém em segredo."
+chance = "baixo"
+sameness = "médio: o risco de um casal feliz é a repetição, e é isso que se mede."
+tie = [ { a = "vit.davi", b = "vit.ines", kind = "namoro", days = 330, last_days = 1, rung = 7, public = true, climate = "parceria", climate_days = 200, issues = [ { topic = "familia", who = "vit.davi", load = 0.22, text = "o jeito como Otávio pronuncia a palavra sindicato" }, { topic = "ausencia", who = "vit.ines", load = 0.20, text = "reuniões que terminam depois do último bonde" } ] } ]
+bond = [
+  { from = "vit.ines", to = "vit.davi", affection = 0.80, trust = 0.80, admiration = 0.70, respect = 0.78, attachment = 0.62, commitment = 0.62, hope = 0.66, scar = 0.02, disclosure = 0.70 },
+  { from = "vit.davi", to = "vit.ines", affection = 0.80, trust = 0.78, admiration = 0.76, respect = 0.80, resentment = 0.02, attachment = 0.64, commitment = 0.62, hope = 0.66, scar = 0.04, peak = 0.20, disclosure = 0.70 },
+]
+memory = [
+  { id = "r1.ines", who = "vit.ines", text = "Expliquei a Davi por que soltei a mão dele. Ele ouviu até o fim e pediu para eu avisar da próxima vez. Não houve próxima vez.", days = 320, pos = 0.86, neg = 0.12, importance = 0.82, about = ["vit.davi"], tags = ["amor", "verdade", "perdao"], cat = "reconciliacao", basis = "Controle CT-R1", invented = true },
+  { id = "r1.davi", who = "vit.davi", text = "Jantei com os Valença. Otávio perguntou o que eu lia. Respondi. Discutimos até a sobremesa e ele me passou o arroz.", days = 180, pos = 0.66, neg = 0.20, importance = 0.70, about = ["vit.ines", "vit.otavio"], tags = ["familia", "publico"], cat = "reconhecimento", basis = "Controle CT-R1", invented = true },
+]
