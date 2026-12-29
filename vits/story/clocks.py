@@ -50,7 +50,13 @@ def _threshold(w, vid: str, k: str) -> float:
 # -- whom ----------------------------------------------------------------------------------------------------
 def possible(w, v, x) -> bool:
     """Adults, unrelated by blood (known or not), inside the city and not under a boundary."""
-    return v.id not in w.story["away"] and x.id not in w.story["away"] and w.story["wait"].get(f"{v.id}>{x.id}", 0) <= w.time and relations.can_romance(w, v, x)
+    return v.id not in w.story["away"] and x.id not in w.story["away"] and w.story["wait"].get(f"{v.id}>{x.id}", 0) <= w.time and may(w, v, x)
+
+
+def may(w, v, x) -> bool:
+    """Eligible for romance, seen from v: rules of the author plus v's own orientation."""
+    from .hooks import drawn
+    return relations.can_romance(w, v, x) and drawn(w, v, x)
 
 
 def prospects(w, v) -> list[str]:
@@ -118,12 +124,12 @@ def covariates(w, v) -> dict[str, dict[str, float]]:
         pull = max(v.rel[o][V.ATTRACTION] * (0.5 + 0.5 * feel(w, v.id, o, T.NOVELTY)) for o in pool)
         out[T.COURT] = {
             "busca de novidade": 1.9 * (me["novelty_seeking"] - 0.5), "vontade de ser admirado": 1.0 * (dr[2] - 0.45) + 0.8 * (dr[7] - 0.4), "tédio": 1.5 * (e[7] - base[7]),
-            "atração disponível": 1.6 * (pull - 0.35), "recusa recente": -1.9 * max(0.0, e[8] - base[8]), "orgulho ferido": 1.3 * max(0.0, base[4] - e[4]),
+            "atração disponível": 2.2 * (pull - 0.35), "recusa recente": -1.9 * max(0.0, e[8] - base[8]), "orgulho ferido": 1.3 * max(0.0, base[4] - e[4]),
             "autocontrole": -1.2 * (v._cache.control - 0.5), "medo do que vão dizer": -0.6 * (secrets.voice(w, v.id)["fear"] - 0.35), "consequências que já sofreu": -0.8 * echo.recall(w, v, "", "segredo").neg,
             "sossego": -1.6 * quiet(w, v.id)}
         if m:
-            out[T.COURT] |= {"compromisso": -1.3 * feel(w, v.id, m, T.COMMITMENT), "apego a quem já está": -0.7 * feel(w, v.id, m, T.ATTACHMENT), "insatisfação em casa": 1.7 * (0.5 - bonds.satisfaction(w, v.id, m)),
-                             "admiração por quem já está": -0.6 * v.rel_to(m)[V.ADMIRATION], "vontade de revide": 1.5 * retaliation(w, v, m)}
+            out[T.COURT] |= {"compromisso": -1.1 * feel(w, v.id, m, T.COMMITMENT), "apego a quem já está": -0.4 * feel(w, v.id, m, T.ATTACHMENT), "insatisfação em casa": 1.7 * (0.5 - bonds.satisfaction(w, v.id, m)),
+                             "admiração por quem já está": -0.3 * v.rel_to(m)[V.ADMIRATION], "vontade de revide": 1.5 * retaliation(w, v, m)}
     if m and m not in w.story["away"]:
         t = tie(w, v.id, m)
         out[T.CARE] = {"satisfação": 1.0 * (bonds.satisfaction(w, v.id, m) - 0.5), "culpa": 1.4 * guilt(w, v, m), "amabilidade": 0.9 * (tr[3] - 0.5), "ressentimento": -1.1 * v.rel_to(m)[V.RESENTMENT],

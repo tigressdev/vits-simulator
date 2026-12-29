@@ -29,7 +29,7 @@ PEAK = 8
 
 def blank() -> dict:
     return {"bond": {}, "tie": {}, "know": {}, "fact": {}, "log": [], "path": [], "clock": {}, "urge": {}, "wait": {}, "date": {}, "flow": {}, "clue": [],
-            "away": {}, "count": {}, "told": {}, "open": {}, "flags": [], "said": {}, "days": None}
+            "away": {}, "count": {}, "told": {}, "open": {}, "flags": [], "said": {}, "often": {}, "level": {}, "days": None}
 
 
 # -- bonds -----------------------------------------------------------------------------------------------
@@ -119,7 +119,8 @@ def years(w, t: dict | None) -> float:
 
 def make_tie(w, a: str, b: str, kind: str, cause: str, rung: int = 0, since: int | None = None, **more) -> dict:
     t = {"a": min(a, b), "b": max(a, b), "kind": kind, "climate": T.STABLE, "rung": rung, "since": w.time if since is None else since, "public": kind in (T.MARRIAGE, T.DATING),
-         "entered": w.time, "last": -10 ** 9, "issues": [], "preserved": False, "tension": 0.0, "warmth": 0.0, "history": [], "repairs": 0, "apart": 0, "fact": "", "gap": 0.0, "thread": 0.0}
+         "entered": w.time, "last": -10 ** 9, "issues": [], "preserved": False, "tension": 0.0, "warmth": 0.0, "history": [], "repairs": 0, "apart": 0, "fact": "", "gap": 0.0, "thread": 0.0,
+         "stepped": w.time, "thaw": 0.0, "rough": 1.0}
     t.update(more)
     w.story["tie"][T.pair(a, b)] = t
     w.ties_by = None
@@ -147,19 +148,22 @@ def climb(w, a: str, b: str, rung: int, cause: str, kind: str = "") -> dict:
     t = tie(w, a, b) or make_tie(w, a, b, kind or T.COURTSHIP, cause)
     if rung > t["rung"]:
         t["history"].append([w.time, "passo", t["rung"], rung, cause])
-        t["rung"] = rung
+        t["rung"], t["stepped"] = rung, w.time
         log(w, "passo", [a, b], cause, rung=rung)
     if kind and kind != t["kind"]:
         t["history"].append([w.time, "vinculo", t["kind"], kind, cause])
         log(w, "vinculo", [a, b], cause, frm=t["kind"], to=kind)
+        t["stepped"] = w.time
         if over(t):  # the years apart do not count as life in common, except for the thread that never broke
+            if w.time - t["entered"] > 2 * 365 * DAY and kind != T.PAST:  # intimacy of another age has to be learned again
+                t["rung"] = max(rung, T.PERSONAL)
             t["gap"] = round(t["gap"] + (1 - t["thread"]) * (w.time - t["entered"]) / DAY / 365.25, 4)
         t["kind"], t["entered"] = kind, w.time
         if kind in (T.MARRIAGE, T.DATING):
             t["public"], t["climate"] = True, T.STABLE
         elif t["climate"] == T.ENDED:
-            t["climate"] = T.THAWING
-            t["history"].append([w.time, "clima", T.ENDED, T.THAWING, cause])
+            t["climate"] = T.THAWING if t["rung"] >= T.KISS or kind == T.AFFAIR else T.STABLE
+            t["history"].append([w.time, "clima", T.ENDED, t["climate"], cause])
     return t
 
 
@@ -217,7 +221,8 @@ def open_story(w) -> None:
         ended = "ended_years" in x
         t = make_tie(w, x["a"], x["b"], x["kind"], x.get("basis", "história anterior"), x.get("rung", T.OPEN if x["kind"] == T.MARRIAGE else T.PERSONAL), since,
                      climate=x.get("climate", T.ENDED if ended else T.STABLE), public=x.get("public", x["kind"] in (T.MARRIAGE, T.DATING)),
-                     issues=[dict(i) for i in x.get("issues", ())], preserved=bool(x.get("preserved")), fact=x.get("fact", ""), haunt=x.get("haunt", ""), thread=x.get("thread", 0.0))
+                     issues=[dict(i, root=round(0.85 * i["load"], 3)) for i in x.get("issues", ())], preserved=bool(x.get("preserved")), fact=x.get("fact", ""), haunt=x.get("haunt", ""), thread=x.get("thread", 0.0), thaw=x.get("thaw", 0.0),
+                     stepped=START - round(x.get("stepped_days", 14) * DAY), rough=x.get("rough", 1.0))
         t["entered"] = START - round(x.get("ended_years", x.get("climate_days", 30) / 365.25) * 365.25) * DAY
         t["last"] = t["entered"] if ended or x["kind"] == T.PAST else START - round(x.get("last_days", 1) * DAY)
         for one, two in ((t["a"], t["b"]), (t["b"], t["a"])):

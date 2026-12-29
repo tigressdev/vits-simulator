@@ -270,7 +270,7 @@ on = "passo.3"
 text = ["Entre {a} e {b}, a conversa mudou de temperatura."]
 [[line]]
 on = "passo.4"
-text = ["{a} e {b} marcaram hora um com o outro, e os dois foram."]
+text = ["{a} e {b} já tinham um passeio que era só dos dois.", "{a} e {b} passaram a ter uma hora do dia em comum."]
 [[line]]
 on = "passo.5"
 text = ["{a} e {b} passaram do ponto em que ainda se diz que não foi nada."]

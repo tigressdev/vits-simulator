@@ -2,6 +2,7 @@
 # [[tie]]: o laço como fato entre dois. [[bond]]: o que um sente pelo outro, numa direção só.
 # Valores de Raul por Yara e por Íris, e de Noa e Tomás, seguem as faixas sugeridas por Helen. Os demais são calibração da equipe.
 # thread: quanto cada ano depois do fim ainda contou como vida em comum (cartas, trabalho, encontros breves).
+# rough: quanto o cotidiano deste casal é mais áspero que o de um casal comum (1 = comum).
 # rung: 0 conhecidos, 1 reparou, 2 conversa pessoal, 3 flerte, 4 encontro, 5 beijo, 6 intimidade, 7 relação assumida.
 
 # Só existe para duas pessoas adultas, com mais de 21 anos, sem parentesco, que a autora nomeou.
@@ -43,6 +44,7 @@ years = 34
 climate = "equilibrio_inquieto"
 climate_days = 160
 rung = 7
+rough = 1.7
 preserved = true
 haunt = "lugar.orla"
 basis = "Fichas da 0.1; diretriz V0.3, seção 04"
@@ -310,6 +312,7 @@ basis = "Fichas da 0.1; diretriz V0.3, seção 10"
 issues = [
   { topic = "futuro", who = "vit.noa", load = 0.52, text = "a palavra contadora, dita diante do bule sem tampa" },
   { topic = "dinheiro", who = "vit.noa", load = 0.36, text = "um recibo dobrado em quatro" },
+  { topic = "liberdade", who = "vit.tomas", load = 0.60, text = "a palavra namorada, que ele treina e não usa" },
 ]
 [[bond]]
 from = "vit.noa"
@@ -378,6 +381,10 @@ rung = 7
 public = true
 haunt = "lugar.salao"
 basis = "Diretriz V0.3, seção 13"
+issues = [
+  { topic = "liberdade", who = "vit.nina", load = 0.74, text = "um pedido feito diante de todo mundo" },
+  { topic = "futuro", who = "vit.luca", load = 0.40, text = "um não dito no corredor" },
+]
 [[bond]]
 from = "vit.luca"
 to = "vit.nina"

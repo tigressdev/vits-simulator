@@ -39,7 +39,8 @@ def situation(t: dict | None) -> set[str]:
     if t["kind"] == T.AFFAIR:
         return {"caso"}
     if t["kind"] == T.COURTSHIP:
-        return {"novo"}
+        out = {"novo", "enrolado"} if t["rung"] >= T.KISS else {"novo"}
+        return out | {"crise"} if t["climate"] in (T.CONFLICT, T.DISTANT) else out
     out = {"casal"} if t["kind"] == T.MARRIAGE else {"casal", "namoro"}
     return out | {"crise"} if t["climate"] in (T.CONFLICT, T.DISTANT) else out
 
@@ -49,7 +50,7 @@ def hidden(w, a: str, b: str) -> bool:
     t = tie(w, a, b)
     if t is not None and t["public"]:
         return False
-    return any(m and m not in (a, b) for m in (mate(w, a), mate(w, b))) or t is not None and t["kind"] == T.AFFAIR
+    return any(m and m not in (a, b) for m in (mate(w, a), mate(w, b))) or t is not None and t["kind"] == T.AFFAIR or any(w.content.vits[z].get("spouse") for z in (a, b))
 
 
 def present(w, place: str, but=()) -> list:
@@ -81,7 +82,7 @@ WHEN = {
     "perguntar_passado": lambda w, v, x, m, t, near, u: near and feel(w, x.id, v.id, T.DISCLOSURE) < 0.6,
     "declarar_se": lambda w, v, x, m, t, near, u: near and (feel(w, v.id, x.id, T.DESIRE) >= 0.4 or feel(w, v.id, x.id, T.ATTACHMENT) >= 0.4) and bool(u) and _discreet(w, v, x, near),
     "falar_do_que_somos": lambda w, v, x, m, t, near, u: near and (T.DECIDE in u or feel(w, v.id, x.id, T.HOPE) < 0.4),
-    "combinar_exclusividade": lambda w, v, x, m, t, near, u: near and not mate(w, v.id) and not mate(w, x.id) and feel(w, v.id, x.id, T.ATTACHMENT) >= 0.3,
+    "combinar_exclusividade": lambda w, v, x, m, t, near, u: near and mate(w, v.id) in ("", x.id) and mate(w, x.id) in ("", v.id) and relations.agreement(w, v.id, x.id) is None and feel(w, v.id, x.id, T.ATTACHMENT) >= 0.3,
     "assumir_em_publico": lambda w, v, x, m, t, near, u: near and t is not None and not t["public"] and not mate(w, v.id) and not mate(w, x.id) and len(present(w, v.place, (v.id, x.id))) > 0,
     "beijar": lambda w, v, x, m, t, near, u: near and v.rel_to(x.id)[V.ATTRACTION] >= 0.3 and (x.id == mate(w, v.id) or _interested(w, v, x, u)) and _alone(w, v, x),
     "noite_juntos": lambda w, v, x, m, t, near, u: near and v.place == v.home == x.home and x.id == mate(w, v.id) and (m.hour >= 20.5 or m.hour < 0.5) and t["climate"] not in (T.CONFLICT, T.APART),
@@ -152,7 +153,7 @@ def _towards(w, v, x, m, place: str, urges: set[str], near: bool) -> list[Option
     S, t = w.story, tie(w, v.id, x.id)
     kinds, rung = situation(t), t["rung"] if t else (T.NOTICED if v.rel_to(x.id)[V.ATTRACTION] >= 0.3 else T.KNOWN)
     closed = S["wait"].get(f"{v.id}>{x.id}", 0) > w.time
-    romance = relations.can_romance(w, v, x)
+    romance = clocks.may(w, v, x)
     lite, out = w.mode == "lite", []
     for aid, s in w.content.story.moves.items():
         a = w.content.actions[aid]
@@ -163,12 +164,13 @@ def _towards(w, v, x, m, place: str, urges: set[str], near: bool) -> list[Option
         if a.adult and (closed or not romance) or a.cost > 0.5 * m.purse:
             continue
         last = v.last.get(f"{aid}>{x.id}")
-        if last is not None and m.t - last < max(a.cooldown, 45) or a.pace and m.t - v.last.get(aid, -a.pace) < a.pace:
+        rest = a.cooldown * (2.0 if "casal" in kinds and a.group == "romance" else 1.0)
+        if last is not None and m.t - last < max(rest, 45) or a.pace and m.t - v.last.get(aid, -a.pace) < a.pace:
             continue
         if aid in FOLLOW_UP and v.home != x.home or v.last.get(f"não>{aid}>{x.id}", -DAY) > m.t - DAY:
             continue
         distant = not near
-        if distant and not (a.remote and v.phone and x.phone and 7.5 <= m.hour <= 22.5 and not m.in_shift):
+        if distant and not (a.remote and v.phone and x.phone and 7.5 <= m.hour <= 22.5 and not m.in_shift and not at_work(x, m.t)):
             continue
         if not WHEN[aid](w, v, x, m, t, near, urges):
             continue
@@ -180,9 +182,21 @@ def _towards(w, v, x, m, place: str, urges: set[str], near: bool) -> list[Option
     return out
 
 
+def at_work(x, t: int) -> bool:
+    """Working hours are public knowledge: nobody sends a personal message expecting an answer from a counter."""
+    s = schedule.shift_on(x, t)
+    return bool(s and s[0] <= t <= s[1])
+
+
 def _visit(w, v, x, m, t, kinds, rung, urges, romance) -> list[Option]:
     """Walk to where the other person probably is, with something to say."""
-    aid = "tentar_reconciliacao" if kinds & {"separados", "passado"} and T.LONGING in urges else "puxar_assunto" if romance and kinds & {"novo", "passado"} else ""
+    aid = ""
+    if kinds & {"separados", "passado", "crise"} and T.LONGING in urges:
+        aid = "tentar_reconciliacao"
+    elif T.DECIDE in urges and rung >= T.DATE and kinds & {"novo", "caso"}:
+        aid = "terminar" if bonds.satisfaction(w, v.id, x.id) < 0.30 and feel(w, v.id, x.id, T.HOPE) < 0.34 else "falar_do_que_somos"
+    elif romance and kinds & {"novo", "passado"}:
+        aid = "puxar_assunto"
     if not aid or m.t - v.last.get(f"porta>{x.id}", -DAY) < 0.6 * DAY:
         return []
     a, s = w.content.actions[aid], w.content.story.moves[aid]
@@ -268,13 +282,76 @@ def build(w, v, x, a, s: dict, m, t: dict | None, urges: set[str], place: str, i
         extra.append(("relation", "O que ainda funciona entre os dois", -1.6 * bonds.satisfaction(w, v.id, x.id)))
     elif a.id in ("tentar_reconciliacao", "perdoar"):
         extra.append(("fear", f"Medo de perder {name}", 0.8 * p.loss_weight * bonds.fear_of_loss(w, v.id, x.id)))
+    if t is not None and (a.id in NAMING or a.id == "tentar_reconciliacao" and over(t)):
+        why = own_reason(t, v.id)
+        if why:
+            extra.append(("relation", "O motivo do fim" if over(t) else "Quanto de si quer entregar", -3.4 * why))
+        z = said_at_home(w, v, x)
+        if z and a.id in NAMING:
+            extra.append(("fear", "O que vão dizer em casa", z))
     if a.adult and s.get("breach", 0) > 0:
         extra += scruples(w, v, x, s["breach"], near=v.place == x.place)
+    if a.adult:
+        why, z = haste(w, v, x, a.id, s)
+        if z:
+            extra.append(("fear", why, z))
     if a.id in ("contar_boato", "confidenciar") and info:
         extra.append(("context", "Uma história que pede para ser contada", 1.1 * (secrets.urge_to_tell(w, v, x, info["fato"]) if a.id == "contar_boato" else 0.6)))
     if a.id == "contar_a_verdade":
         extra.append(("fear", f"Medo de perder {name}", -0.55 * p.loss_weight * bonds.fear_of_loss(w, v.id, x.id)))
     return Option(a, "lugar.orla" if a.id == "sair_juntos" else place, target=x.id, info=info, scale=1.0 if a.grudge else guess(w, v, x, a), extra=tuple(extra), story=s)
+
+
+def said_at_home(w, v, x) -> float:
+    """What it costs v to name x in front of the family, in utils (zero or negative).
+
+    Built from what the adults of the house feel about x and about the family of x, weighed by
+    how much v cares for each of them. Whoever lives alone answers only to the neighbours.
+    """
+    worst = 0.0
+    theirs = [o for o in w.houses[x.home].residents if o != x.id and w.vits[o].age >= 18] if x.home != v.home else []
+    for h in w.houses[v.home].residents:
+        if h in (v.id, x.id) or w.vits[h].age < 18:
+            continue
+        r = w.vits[h].rel_to(x.id)
+        fond = max(0.0, r[V.AFFECTION])
+        z = max([r[V.RESENTMENT] - 0.5 * fond, *(0.7 * w.vits[h].rel_to(o)[V.RESENTMENT] - 0.4 * fond for o in theirs)])
+        worst = max(worst, z * (0.4 + 0.6 * max(0.0, v.rel_to(h)[V.AFFECTION])))
+    return -2.8 * worst * (0.6 + 0.8 * v.drives[10]) - 1.2 * secrets.voice(w, v.id)["fear"]
+
+
+def own_reason(t: dict, who: str) -> float:
+    """Weight of the subject that made ``who`` leave, or that keeps ``who`` from giving it a name."""
+    return max((i["load"] for i in t["issues"] if i["who"] == who and (i["topic"] == "liberdade" or over(t))), default=0.0)
+
+
+def caution(v) -> float:
+    """How slowly somebody lets things happen, 0..1."""
+    return min(1.0, max(0.0, 0.55 * (1 - v.traits[6]) + 0.30 * (1 - v.traits[7]) + 0.25 * v.traits[4] - 0.05))
+
+
+def haste(w, v, x, aid: str, s: dict) -> tuple[str, float]:
+    """How early a further step feels to v, in utils (zero or negative), and the name of that feeling.
+
+    A step that was already taken costs nothing. A new one gets easier as the days go by since
+    the last one, and more slowly for careful people. Two people who had parted need to grow used
+    to each other again first: every good contact thaws a part of the distance.
+    """
+    t, goal = tie(w, v.id, x.id), AIMS.get(aid, s.get("reach", 0))
+    if t is None or goal < T.FLIRT:
+        return "", 0.0
+    if over(t):
+        k = (1.0 - t["thaw"]) * (0.75 + 0.9 * feel(w, v.id, x.id, T.SCAR))
+        return "Ainda é estranho estar perto", -1.5 * w.p.pace_weight * max(0.0, k)
+    if goal <= t["rung"] and not (aid in NAMING and t["kind"] not in (T.DATING, T.MARRIAGE)):
+        return "", 0.0
+    days = (w.time - t["stepped"]) / DAY
+    jump = 1.0 + 0.35 * max(0, goal - t["rung"] - 1)
+    return "Ainda é cedo", -w.p.pace_weight * jump * math.exp(-days / (4.0 + 17.0 * caution(v)))
+
+
+NAMING = frozenset(("combinar_exclusividade", "assumir_em_publico"))
+AIMS = {"convidar_cafe": T.DATE, "convidar_jantar": T.DATE, "combinar_exclusividade": T.OPEN, "assumir_em_publico": T.OPEN, "noite_juntos": T.INTIMATE, "tentar_reconciliacao": T.DATE}
 
 
 def scruples(w, v, x, breach: float, near: bool) -> list[tuple[str, str, float]]:
@@ -289,6 +366,12 @@ def scruples(w, v, x, breach: float, near: bool) -> list[tuple[str, str, float]]
         if n:
             out.append(("fear", "Tem gente olhando", -breach * min(1.8, 0.7 * n) * (0.5 + secrets.voice(w, v.id)["fear"])))
     return out
+
+
+def away_spouse(w, v, breach: float) -> float:
+    """A visitor may have somebody waiting in another city. The number is the commitment, 0..1."""
+    k = w.content.vits[v.id].get("spouse", 0.0)
+    return -w.p.fidelity_weight * breach * (0.55 + 1.2 * v.traits[5] + 1.5 * k) if k else 0.0
 
 
 def fidelity(w, v, to: str, breach: float) -> float:
@@ -325,13 +408,26 @@ def answer(w, x, v, a, s: dict) -> list[tuple[str, float]]:
         pos, neg, reading = echo.appraise(w, x, v.id, theme)
         out.append((reading["sense"], 1.5 * pos - 1.9 * neg))
     if a.adult:
-        out.append(("compromisso com outra pessoa", fidelity(w, x, v.id, s.get("breach", 0.0))))
+        from .hooks import drawn
+        if not drawn(w, x, v) and s.get("breach", 0.0) >= 0.35:
+            out.append(("não é por aí", -99.0))
+        out.append(("compromisso com outra pessoa", fidelity(w, x, v.id, s.get("breach", 0.0)) + away_spouse(w, x, s.get("breach", 0.0))))
         out += [(label, 0.9 * z) for _, label, z in scruples(w, x, v, s.get("breach", 0.0), near=x.place == v.place)]
+        why, z = haste(w, x, v, a.id, s)
+        if z:
+            out.append((why.lower(), 0.8 * z))
     t = tie(w, x.id, v.id)
     if t is not None and a.group in ("romance", "cuidado"):
         z = {T.CONFLICT: -1.7, T.APART: -0.8, T.SUSPICIOUS: -0.8, T.DISTANT: -0.5, T.RECONCILED: 0.7}.get(t["climate"], 0.0)
         if z:
             out.append((f"o clima entre os dois: {T.CLIMATE_PT[t['climate']].lower()}", z * (1.0 if a.id != "tentar_reconciliacao" else 0.35)))
+    if t is not None and (a.id in NAMING or a.id == "tentar_reconciliacao" and over(t)):
+        # what ended it, or what keeps it without a name, is still there until somebody talks about it
+        why = own_reason(t, x.id)
+        if why:
+            out.append(("o motivo do fim" if over(t) else "quanto de si quer entregar", -3.8 * why))
+        if a.id in NAMING:
+            out.append(("o que vão dizer em casa", said_at_home(w, x, v)))
     if a.id == "tentar_reconciliacao":
         out.append(("vontade de reatar", 3.0 * bonds.wish_to_reconcile(w, x.id, v.id) - 0.6))
         out.append(("medo de perder", 0.6 * p.loss_weight * bonds.fear_of_loss(w, x.id, v.id)))
@@ -341,13 +437,19 @@ def answer(w, x, v, a, s: dict) -> list[tuple[str, float]]:
 def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
     """A no is a no: a pause that grows with each refusal and with how clear it was."""
     key = f"{v.id}>{x.id}"
+    if reply is None:  # nobody said no: the telephone rang in an empty room
+        w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(0.4 * DAY))
+        log(w, "recusa", [v.id, x.id], "não atendeu", act=a.id, p=None, place=v.place or v.home, far=True, unanswered=True)
+        count(w, "sem_resposta")
+        bonds.surprise(w, v.id, x.id, 0.25)
+        return
     if a.adult:
         n = w.story["count"][f"nao:{key}"] = w.story["count"].get(f"nao:{key}", 0) + 1
-        clear = 1.0 - (reply["p"] if reply else 0.5)
+        clear = 1.0 - reply["p"]
         days = min(45.0, (0.8 + 1.1 * (n - 1)) * (0.6 + 2.2 * clear))
         w.story["wait"][key] = w.time + round(days * DAY)
-    why = min((z for z in reply["terms"]), key=lambda z: z[1])[0] if reply else "não atendeu"
-    log(w, "recusa", [v.id, x.id], why, act=a.id, p=reply["p"] if reply else None, place=v.place or v.home, far=v.place != x.place, unanswered=reply is None)
+    why = min((z for z in reply["terms"]), key=lambda z: z[1])[0]
+    log(w, "recusa", [v.id, x.id], why, act=a.id, p=reply["p"], place=v.place or v.home, far=v.place != x.place)
     count(w, f"recusa_{a.id}")
     b = ensure(w, v.id, x.id)
     bonds.surprise(w, v.id, x.id, 0.12)
@@ -378,17 +480,24 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
             far="remoto" in act.info, clima=before["climate"] if before else "", tie=before["kind"] if before else "", rung=before["rung"] if before else 0, secret=hidden(w, v.id, x.id))
     colour(w, e, a.id, s, v, x)
     count(w, f"acao_{a.id}")
+    if a.id in ("convidar_cafe", "convidar_jantar") and clocks.strength(w, v.id, T.DECIDE, x.id) > 0:
+        e["talk"] = True  # the invitation comes with a subject
     for k in s.get("clock", ()):
         if clocks.strength(w, v.id, k, x.id) > 0:
             clocks.spend(w, v.id, k)
     if done < 0.4:
         e["cut"] = True
         return e
+    if max(q.values()) > 0:
+        k = T.pair(v.id, x.id)
+        w.story["often"][k] = w.story["often"].get(k, 0.0) + done
     for me, o in ((v, x), (x, v)):
         bonds.meet(w, me.id, o.id, q[me.id], done, warm)
     if warm < 0.05:
         bonds.surprise(w, x.id, v.id, s.get("signal", 0.5))
     both = q[v.id] > 0 and q[x.id] > 0
+    if before is not None and over(before):
+        before["thaw"] = min(1.0, before["thaw"] + (w.p.thaw_rate * (1 - before["thaw"]) if both else -0.05)) if before["thaw"] or both else 0.0
     if a.adult and both:
         reach(w, v, x, s.get("reach", 0), f"{v.name} {a.past.format(alvo=x.name)}", warm)
     if a.adult and warm >= 0.3 and "remoto" not in act.info:
@@ -443,8 +552,8 @@ def reach(w, v, x, rung: int, cause: str, warm: float) -> None:
     kind = ""
     if t is None or t["kind"] in (T.PAST, T.COURTSHIP) or t["climate"] == T.ENDED:
         kind = T.AFFAIR if rung >= T.KISS and committed else T.COURTSHIP if t is None else ""
-    if t is None and rung < T.FLIRT and warm < 0.2 and rung < T.PERSONAL:
-        return
+    if t is None and (rung < T.PERSONAL or not (clocks.may(w, v, x) and clocks.may(w, x, v))):
+        return  # a friendly talk between people who could never be a couple is just that
     climb(w, v.id, x.id, rung, cause, kind)
 
 
@@ -493,6 +602,8 @@ def _ask_out(kind: str):
     def effect(w, v, x, act, q, both, others, e):
         from . import dates
         e["date"] = dates.plan(w, v, x, kind)
+        if e["date"] and e.get("talk"):
+            w.story["date"][e["date"]]["talk"] = v.id
     return effect
 
 
@@ -560,6 +671,7 @@ def _define(w, v, x, act, q, both, others, e):
         shift(w, x.id, v.id, {"commitment": 0.08})
         if t is not None:
             t["promised"] = {"by": x.id, "t": w.time, "kept": False}
+            count(w, "promessas")
     else:
         bonds.wound(w, v.id, x.id, 0.10)
         if t is not None:
@@ -568,7 +680,7 @@ def _define(w, v, x, act, q, both, others, e):
 
 
 def _agree(w, v, x, act, q, both, others, e):
-    if not both or mate(w, v.id) or mate(w, x.id):
+    if not both or mate(w, v.id) not in ("", x.id) or mate(w, x.id) not in ("", v.id):
         return
     def settled(z):
         return 0.5 * z.drives[10] + 0.3 * z.drives[12] + 0.3 * z.drives[0] + 0.3 * z.traits[5] - 0.6 * z.drives[4] - 0.3 * z.drives[14]
@@ -585,6 +697,10 @@ def _agree(w, v, x, act, q, both, others, e):
 def _public(w, v, x, act, q, both, others, e):
     """Being introduced as who one is. For somebody who was hidden before, this weighs double."""
     t = tie(w, v.id, x.id) or climb(w, v.id, x.id, T.DATE, "aproximação")
+    if not both:  # said aloud, and it did not sound right
+        bonds.wound(w, x.id, v.id, 0.05)
+        return
+    climb(w, v.id, x.id, T.OPEN, f"{v.name} apresentou {x.name} como quem é", T.DATING if not mate(w, v.id) and not mate(w, x.id) else "")
     t["public"] = True
     old = echo.recall(w, x, "", "publico")
     bonds.surprise(w, x.id, v.id, 1.0)
@@ -623,7 +739,7 @@ def _care(w, v, x, act, q, both, others, e):
     if both:
         bonds.mend(w, x.id, v.id, 0.03)
         for one, two in ((v.id, x.id), (x.id, v.id)):
-            shift(w, one, two, {"attachment": 0.012, "commitment": 0.01})
+            shift(w, one, two, {"attachment": 0.012, "commitment": 0.01}, scale=1.0 / (1.0 + w.p.habit * w.story["often"].get(T.pair(v.id, x.id), 0.0)))
 
 
 def _frank(w, v, x, act, q, both, others, e):
@@ -634,7 +750,10 @@ def _frank(w, v, x, act, q, both, others, e):
         return
     i = pool[0]
     e["topic"], e["text"], e["whose"] = i["topic"], i.get("text", couples.TOPICS.get(i["topic"], "")), i["who"]
-    i["load"] = min(1.0, max(0.0, i["load"] * (1 - 0.40 * (q[v.id] + q[x.id]) / 2) if both else i["load"] + 0.10 * (1 - i["load"])))
+    heard = max(0.0, (q[v.id] + q[x.id]) / 2)
+    i["load"] = min(1.0, max(0.0, i["load"] * (1 - 0.45 * heard) if both else i["load"] + 0.10 * (1 - i["load"])))
+    if both and "root" in i:  # what the subject is made of changes less than how much it weighs today
+        i["root"] = round(i["root"] * (1 - 0.18 * heard), 3)
     if both:
         for one, two in ((v.id, x.id), (x.id, v.id)):
             bonds.mend(w, one, two, 0.06)
@@ -728,9 +847,9 @@ def _again(w, v, x, act, q, both, others, e):
     t = tie(w, v.id, x.id)
     cause = f"{v.name} pediu e {x.name} aceitou"
     if t["kind"] == T.PAST or t["climate"] == T.ENDED:
-        if mate(w, v.id) or mate(w, x.id):
-            climb(w, v.id, x.id, max(t["rung"], T.PERSONAL), cause, T.COURTSHIP)
-            t["climate"] = T.STABLE
+        if mate(w, v.id) or mate(w, x.id) or w.time - t["entered"] > 2 * 365 * DAY:  # too long ago to be taken up where it stopped
+            climb(w, v.id, x.id, T.PERSONAL, cause, T.COURTSHIP)
+            e["again"] = True
             return
         climb(w, v.id, x.id, T.OPEN, cause, T.DATING)
         relations.agree(w, v.id, x.id, "exclusivo")
@@ -799,7 +918,7 @@ def _letter(w, v, m, a):
         x = w.vits[o]
         if o in w.story["away"] or x.home == v.home or v.phone and x.phone or feel(w, v.id, o, T.ATTACHMENT) < 0.3:
             continue
-        if w.story["wait"].get(f"{v.id}>{o}", 0) > w.time or m.t - v.last.get(f"carta>{o}", -9 * DAY) < 5 * DAY:
+        if w.story["wait"].get(f"{v.id}>{o}", 0) > w.time or m.t - v.last.get(f"carta>{o}", -99 * DAY) < w.p.letter_days * DAY:
             continue
         k = clocks.strength(w, v.id, T.LONGING, o)
         if k or v.last.get(f"recebeu>{o}", 0) > v.last.get(f"carta>{o}", 0):
@@ -861,6 +980,6 @@ def deliver(w, data: dict) -> None:
     e = log(w, "carta", [v.id, x.id], "chegou", sent=False, text=m["text"] if m else "")
     echo.keep(w, x, secrets.phrase(w, "carta", x.id, v.id, {}), 0.35 + 0.45 * warm, 0.15 + 0.3 * feel(w, x.id, v.id, T.SCAR), 0.6, [v.id], ["amor"], "primeiro_amor" if warm > 0.6 else "", "carta", "carta", event=e["id"])
     t = tie(w, v.id, x.id)
-    if t is not None and t["fact"] and not secrets.is_public(w, t["fact"]):  # paper stays in the house
+    if t is not None and t["fact"] and not secrets.is_public(w, t["fact"]) and w.rng.uniform("guardou", x.id) < 0.4:  # paper stays in the house
         secrets.drop_clue(w, t["fact"], "carta", x.home, 0.34 + 0.40 * w.rng.uniform("rastro.forca", x.id), x.id, w.content.story.templates["rastros"]["carta"].format(nome=x.name, alvo=v.name))
         count(w, "rastros")

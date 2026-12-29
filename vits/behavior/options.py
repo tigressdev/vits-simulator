@@ -528,6 +528,8 @@ def social(w, v, m, blocked: list) -> list[Option]:
 def _pairings(w, v, x, m, place, travel, here, lite, only=None) -> list[Option]:
     r = v.rel_to(x.id)
     romance = None
+    if w.story is not None:
+        from ..story import hooks
     guess = 0.62 + 0.30 * r[AFFECTION] + 0.16 * r[FAMILIARITY] - 0.35 * r[RESENTMENT]
     if here and x.act is not None and w.acts[x.act].key in BUSY:
         guess -= 0.22
@@ -537,7 +539,8 @@ def _pairings(w, v, x, m, place, travel, here, lite, only=None) -> list[Option]:
         if a.remote or lite and not a.lite or v.age < a.min_age or (only is not None and a.id not in only):
             continue
         last = v.last.get(f"{a.id}>{x.id}")
-        if last is not None and m.t - last < max(a.cooldown, 45):
+        rest = a.cooldown if w.story is None or not a.grudge else a.cooldown * hooks.pause(w, v.id, x.id, a.id)
+        if last is not None and m.t - last < max(rest, 45):
             continue
         if a.pace and m.t - v.last.get(a.id, -a.pace) < a.pace:
             continue

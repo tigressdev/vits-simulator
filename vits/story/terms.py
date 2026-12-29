@@ -34,10 +34,26 @@ TOGETHER = frozenset((STABLE, WORN, SUSPICIOUS, DISTANT, CONFLICT, THAWING, RECO
 MARRIAGE, DATING, AFFAIR, COURTSHIP, PAST, NONE = "casamento", "namoro", "caso", "aproximacao", "passado", ""
 TIE_PT = {MARRIAGE: "Casamento", DATING: "Namoro", AFFAIR: "Caso", COURTSHIP: "Aproximação", PAST: "História passada", NONE: "Sem vínculo amoroso"}
 COUPLE = frozenset((MARRIAGE, DATING, AFFAIR))
+NAMELESS = "Sem nome"   # how a courtship past the first kiss is called when nobody says what it is
 
 # Steps of intimacy. An action that needs step k is not even imagined before k has been reached.
 RUNGS = ("conhecidos", "um reparou no outro", "conversa pessoal", "flerte", "encontro a dois", "beijo", "intimidade", "relação assumida")
 KNOWN, NOTICED, PERSONAL, FLIRT, DATE, KISS, INTIMATE, OPEN = range(8)
+
+
+def bound(t: dict) -> bool:
+    """Two people whose days already affect each other, with or without a name for it."""
+    return t["kind"] in COUPLE or t["kind"] == COURTSHIP and t["rung"] >= KISS
+
+
+def phase(t: dict) -> str:
+    """Readable name of where two people stand."""
+    if t["kind"] == PAST:
+        return TIE_PT[PAST]
+    if t["kind"] == COURTSHIP and t["climate"] == STABLE:
+        return NAMELESS if t["rung"] >= KISS else TIE_PT[COURTSHIP]
+    return CLIMATE_PT[t["climate"]]
+
 
 # -- knowing and believing ----------------------------------------------------------------------------
 UNAWARE, SUSPECTS, BELIEVES, KNOWS = "desconhece", "suspeita", "acredita", "sabe"

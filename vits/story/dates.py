@@ -32,7 +32,7 @@ def plan(w, v, x, kind: str) -> str:
     """First moment in the next days that suits both diaries. Returns the date id, or '' when there is none."""
     from ..narrative.director import cast_free
     t = tie(w, v.id, x.id)
-    spot = (t or {}).get("haunt") or PLACE[kind]
+    spot = (t or {}).get("haunt") or PLACE[kind] if kind != "jantar" else PLACE[kind]
     if moves.hidden(w, v.id, x.id) and kind == "jantar" and t is not None and t["rung"] >= T.KISS:
         spot = ROOM
     for d in range(0, 5):
@@ -125,15 +125,17 @@ def went(w, v, x, d: dict) -> None:
             clima=t["climate"] if t else "", tie=t["kind"] if t else "", rung=t["rung"] if t else 0)
     moves.colour(w, e, "encontro", {"theme": "convite"}, v, x)
     count(w, "encontros")
+    from .hooks import fresh as novelty_of
+    fresh = 0.35 + 0.65 * novelty_of(w, v.id, x.id)  # an evening out is not one more gesture
     for me, o in ((v, x), (x, v)):
         z = q[me.id]
-        size = w.p.relation_step * (0.4 + 1.8 * abs(z)) * (w.p.negativity if z < 0 else 1.0)
+        size = w.p.relation_step * (0.4 + 1.8 * abs(z)) * (w.p.negativity if z < 0 else fresh)
         relations.change(w, me, o.id, a.good if z >= 0 else a.bad, size)
         relations.touch(w, me, o.id)
         bonds.meet(w, me.id, o.id, z, 1.0, 1.0)
         emotions.feel(w, me, {"satisfaction": 0.4 * z, "loneliness": -0.35, "hope": 0.2 * z, "boredom": -0.3} if z > 0 else {"frustration": -0.35 * z, "loneliness": -0.1, "satisfaction": 0.3 * z})
         drives.satisfy(me, w.time, w.p, a.drives, 0.6 + 0.6 * max(0.0, z))
-        if z > 0.25:
+        if z > 0.25 and mate(w, me.id) != o.id:
             clocks.soothe(w, me.id)
         guilt = 0.55 * me.traits[5] if relations.breaches(w, me, o.id) else 0.0
         weight = 0.42 + 0.35 * abs(z) + 0.12 * guilt
@@ -145,8 +147,32 @@ def went(w, v, x, d: dict) -> None:
         moves.reach(w, v, x, T.DATE, f"{NAME[kind].lower()} {w.loc(place)}", 1.0)
     moves.expose(w, v, x, others, {"cafe": 0.36, "passeio": 0.42, "jantar": 0.55}[kind] if place != ROOM else 0.8, e, place)
     couples.after_contact(w, v.id, x.id, "encontro", q[x.id], e["id"])
+    if max(q.values()) > -0.3 and serious_talk(w, v, x, place, d.get("talk", "")):
+        return
     if q[v.id] > 0.05 and q[x.id] > 0.05:
         step_closer(w, v, x, "beijar", place, night=kind == "jantar" or place == ROOM)
+
+
+def serious_talk(w, v, x, place: str, asked: str = "") -> bool:
+    """Two people alone at a table, and one of them came with a question."""
+    t = tie(w, v.id, x.id)
+    if t is None or t["kind"] not in (T.COURTSHIP, T.AFFAIR) or t["rung"] < T.DATE:
+        return False
+    who = max((v, x), key=lambda p: (p.id == asked, clocks.strength(w, p.id, T.DECIDE, (x if p is v else v).id), p.id))
+    o = x if who is v else v
+    if who.id != asked and clocks.strength(w, who.id, T.DECIDE, o.id) <= 0:
+        return False
+    free = not mate(w, who.id) and not mate(w, o.id)
+    if bonds.satisfaction(w, who.id, o.id) < 0.30 and feel(w, who.id, o.id, T.HOPE) < 0.34:
+        aid = "terminar"
+    elif free and t["rung"] >= T.KISS and (t.get("promised") or {}).get("by") == o.id:
+        aid = "combinar_exclusividade"
+    else:
+        aid = "falar_do_que_somos"
+    a = w.content.actions[aid]
+    if w.time - who.last.get(f"{aid}>{o.id}", -10 ** 9) < a.cooldown:
+        return False
+    return step_closer(w, who, o, aid, place, first=who)
 
 
 def stood_up(w, me, gone, d: dict) -> None:
@@ -168,10 +194,10 @@ def nerve(w, v, edge: float) -> float:
     return 1 / (1 + math.exp(-max(-30.0, min(30.0, edge / (1.1 * noise)))))
 
 
-def step_closer(w, v, x, aid: str, place: str, night: bool = False) -> bool:
+def step_closer(w, v, x, aid: str, place: str, night: bool = False, first=None) -> bool:
     """Whoever wants it more may take the next step instead of saying good night. The other answers."""
     from ..society.encounters import approach
-    first, second = (v, x) if feel(w, v.id, x.id, T.DESIRE) + 0.3 * v.traits[8] >= feel(w, x.id, v.id, T.DESIRE) + 0.3 * x.traits[8] else (x, v)
+    first, second = (v, x) if first is v else (v, x) if feel(w, v.id, x.id, T.DESIRE) + 0.3 * v.traits[8] >= feel(w, x.id, v.id, T.DESIRE) + 0.3 * x.traits[8] else (x, v)
     if w.autonomy != "autonomous" and w.focus == first.id:
         return False  # the player decides this step from the menu
     a, s = w.content.actions[aid], w.content.story.moves[aid]
@@ -202,7 +228,7 @@ def after_kiss(w, v, x) -> None:
         return
     m = Moment(w, v)
     o = moves.build(w, v, x, a, s, m, t, set(), ROOM)
-    p = nerve(w, v, utility.score(w, v, m, o)[0] - REST - 1.0)
+    p = nerve(w, v, utility.score(w, v, m, o)[0] + moves.haste(w, v, x, a.id, s)[1] - REST - 1.0)
     if w.rng.uniform("iniciativa", v.id) >= p:
         return
     from ..society.encounters import consent, decline

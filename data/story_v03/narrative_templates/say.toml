@@ -23,6 +23,11 @@ confessou = [
   "Disse tudo a {alvo}. A frase tinha doze palavras. Ensaiei quarenta.",
   "{alvo} perguntou e eu respondi. Fazia tempo que as duas coisas não aconteciam na mesma conversa.",
 ]
+promessa = [
+  "{alvo} disse “em breve”. Eu guardei a palavra e ela venceu na prateleira.",
+  "Esperei {alvo} cumprir o que disse. Parei de esperar numa terça, sem cerimônia.",
+  "{alvo} prometeu com a mão no meu ombro. A mão foi embora. O ombro lembra.",
+]
 procurou = [
   "Abri uma gaveta de {alvo}. Só havia gaveta. Fechei com mais cuidado do que abri.",
   "Procurei e não achei. Arrumei tudo de volta melhor do que estava, que é como se descobre quem procura.",

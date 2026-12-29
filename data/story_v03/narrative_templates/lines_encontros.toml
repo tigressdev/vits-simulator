@@ -486,11 +486,25 @@ text = ["Tomás aceitou {valor} com a dignidade de quem faz um favor ao dinheiro
 on = "encontro.cafe"
 out = "good"
 text = [
+  "{b} chegou {b:adiantado/adiantada} e fingiu que não. {a} chegou na hora e fingiu que não viu.",
+  "{a} e {b} se encontraram {lugar} para falar sobre {tema}. Falaram também sobre {tema}.",
+  "{a} levou uma garrafa de café. {b} levou o açúcar, sem que ninguém tivesse combinado.",
+  "Conversaram {lugar} até alguém apagar a luz. Foi só então que repararam na luz.",
+]
+unless = ["antigo", "mesa"]
+[[line]]
+on = "encontro.cafe"
+if = ["mesa"]
+unless = ["antigo"]
+out = "good"
+text = [
   "{a} e {b} se encontraram {lugar}. O café esfriou nas duas xícaras.",
   "Pediram dois cafés e falaram sobre {tema}. Pediram mais dois para terminar o assunto. O assunto não terminou.",
   "{b} chegou {b:adiantado/adiantada} e fingiu que não. {a} chegou na hora e fingiu que não viu.",
+  "Ficaram até o café fechar. O garçom varreu em volta dos quatro pés.",
+  "{a} contou uma história comprida. {b} mexeu o café até a história acabar, e fazia tempo que não havia açúcar para mexer.",
+  "Dividiram uma fatia de bolo com dois garfos e muita diplomacia. O último pedaço ficou no prato.",
 ]
-unless = ["antigo"]
 [[line]]
 on = "encontro.cafe"
 if = ["antigo"]
@@ -499,7 +513,7 @@ text = ["{a} e {b} se sentaram frente a frente {lugar}. Fazia muito tempo que n�
 [[line]]
 on = "encontro.cafe"
 out = "bad"
-text = ["Encontraram-se {lugar}. O açúcar recebeu mais atenção do que merecia.", "{a} e {b} beberam o café quente demais, para acabar logo."]
+text = ["Encontraram-se {lugar}. Os dois olharam muito para as próprias mãos.", "{a} e {b} beberam o café quente demais, para acabar logo.", "Falaram sobre {tema} como quem lê uma placa."]
 [[line]]
 on = "encontro.cafe"
 out = "torn"
@@ -510,6 +524,11 @@ out = "good"
 text = [
   "Jantaram {lugar}. A conta chegou e ficou um tempo na mesa sem que ninguém olhasse para ela.",
   "{a} pediu o que sempre pede. {b} pediu o que nunca pediu. Trocaram os pratos na metade.",
+  "Falaram sobre {tema} durante a sopa e sobre outra coisa depois. A outra coisa foi melhor.",
+  "{b} derrubou o vinho. {a} disse que a toalha estava precisando. Riram mais do que a toalha merecia.",
+  "Foram os últimos a sair. Na calçada ainda havia assunto, e a calçada era estreita.",
+  "{a} contou uma história em que não se saía bem. {b} gostou mais dessa.",
+  "Combinaram de não falar de trabalho. Falaram de trabalho com os olhos em outra coisa.",
 ]
 [[line]]
 on = "encontro.jantar"
@@ -589,10 +608,21 @@ text = ["Caminharam {lugar}. {p:Um/Uma} queria chegar, {p:o outro/a outra} queri
 [[line]]
 on = "bolo"
 text = [
+  "{b} esperou {lugar}. {a} não veio. O tempo passou com muita clareza.",
+  "{a} não apareceu. {b} ensaiou uma desculpa por {a:ele/ela} e não gostou de nenhuma.",
+]
+[[line]]
+on = "bolo"
+if = ["mesa"]
+text = [
   "{b} esperou {lugar}. Às tantas o garçom tirou o segundo guardanapo, com delicadeza.",
   "{a} não apareceu. {b} pagou o próprio café e o de {a}, que tinha pedido com otimismo.",
   "{b} olhou a porta quarenta minutos. Entraram onze pessoas. Nenhuma era {a}.",
 ]
+[[line]]
+on = "bolo"
+if = ["ar_livre"]
+text = ["{b} esperou {lugar} até a sombra dar a volta no banco. {a} não veio.", "{a} não apareceu {lugar}. {b} fez companhia ao vento, que também não tinha marcado nada."]
 [[line]]
 on = "bolo"
 by = "vit.tomas"
@@ -620,3 +650,60 @@ text = [
 on = "quase"
 pair = ["vit.ada", "vit.iris"]
 text = ["Ada abriu a boca. O apito de um trem de carga falou primeiro.", "Íris pensou numa frase com quatro palavras. Contou as saídas da frase e não achou nenhuma."]
+
+# ------------------------------------------------------------------ mensagem ou convite sem resposta: {a} procurou, {b} não atendeu
+[[line]]
+on = "recusa"
+is = { unanswered = true }
+text = [
+  "{a} ligou para {b}. Tocou até o fim. {a} ficou ouvindo o fim.",
+  "{a} procurou {b} e não encontrou. Anotou como acaso.",
+  "{b} não atendeu. {a} combinou consigo que era cedo para concluir alguma coisa, e concluiu.",
+  "A mensagem de {a} ficou sem resposta até a noite. {a} releu e achou um erro de português, que não era o problema.",
+]
+[[line]]
+on = "recusa.mensagem"
+is = { unanswered = true }
+text = [
+  "{a} escreveu a {b}. A resposta não veio. O telefone, consultado, não quis comentar.",
+  "{a} mandou uma mensagem curta e passou a tarde comprido.",
+  "{a} escreveu “tudo bem?”. {b} não respondeu, o que era uma resposta, ou não.",
+]
+[[line]]
+on = "recusa.mensagem"
+by = "vit.raul"
+to = "vit.iris"
+is = { unanswered = true }
+text = [
+  "Raul mandou uma mensagem a Íris sobre o prédio do ambulatório. Assinou com nome e sobrenome. Ela não respondeu.",
+  "Raul escreveu a Íris: “Precisando.” Faltava o resto da frase, e ele sabia qual era.",
+]
+[[line]]
+on = "recusa.mensagem"
+by = "vit.tomas"
+to = "vit.noa"
+is = { unanswered = true }
+text = ["Tomás escreveu a Noa que estava com saudade. Noa respondeu no dia seguinte, com o número da parcela."]
+
+# ------------------------------------------------------------------ convite com assunto marcado
+[[line]]
+on = "convidar_cafe"
+is = { talk = true }
+text = [
+  "{a} convidou {b} para um café e usou o verbo “conversar”. {b} aceitou o café.",
+  "{a} disse que precisavam falar. {b} perguntou se podia ser com bolo.",
+  "Um café, propôs {a}, sem dizer que levaria uma pergunta. {b} reparou no sem dizer.",
+]
+[[line]]
+on = "convidar_jantar"
+is = { talk = true }
+text = [
+  "{a} marcou um jantar com {b} e ensaiou a primeira frase até ela ficar natural, o que levou dois dias.",
+  "{a} convidou {b} para jantar. No convite havia uma vírgula onde costumava haver um beijo.",
+]
+[[line]]
+on = "convidar_cafe"
+by = "vit.noa"
+to = "vit.tomas"
+is = { talk = true }
+text = ["Noa convidou Tomás para um café e avisou que levaria a pauta. Tomás perguntou se era traje social."]

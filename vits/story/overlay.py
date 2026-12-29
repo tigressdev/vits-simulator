@@ -27,7 +27,7 @@ FOLDERS = ("canon", "approved", "scenarios", "relationships", "memories", "secre
 KINDS = {"ramo": "Ramo experimental", "contrafactual": "Contrafactual", "controle": "Condição de controle"}
 FACT_FIELDS = ("canon_status", "authorial_source", "involved_characters", "actual_truth", "publicly_known", "known_by", "suspected_by", "believed_by",
                "evidence", "discovery_conditions", "historical_timestamp", "possible_consequences")
-PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "drop_memory", "drop_tie", "drop_debt", "drop_clue")
+PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "orientation", "drop_memory", "drop_tie", "drop_debt", "drop_clue")
 
 
 class Story:
@@ -54,6 +54,7 @@ class Story:
         self.gossip: dict[str, dict] = {}
         self.pairs: set[str] = set()              # adult pairs the author allows beyond the usual age gap
         self.biology: dict[str, list[str]] = {}   # biological parents, known or not
+        self.drawn: dict[str, dict] = {}          # orientation: whom each adult can feel attracted to
         self.templates: dict[str, dict] = {}
         self.styles: dict[str, dict] = {}
         self.lines_by: dict[str, list[dict]] = {}  # sentences of the narrator, by the kind of entry they tell
@@ -157,7 +158,7 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
         _fact(s, f, base)
     chosen = [dict(s.catalogue[b]) for b in branches]
     for group, folder in (("tie", "relationships"), ("bond", "relationships"), ("memory", "memories"), ("person", "approved"), ("event", "historical_events"),
-                          ("know", "secrets"), ("clue", "secrets")):
+                          ("know", "secrets"), ("clue", "secrets"), ("orientation", "relationships")):
         for x in gather(raw, group, folder):
             _apply(c, s, group, x)
     pool = {x["id"]: x for x in gather(raw, "external", "scenarios")}
@@ -252,12 +253,16 @@ def _apply(c: Content, s: Story, group: str, x, pool: dict | None = None) -> Non
         s.clues = [k for k in s.clues if k["fact"] != x["fact"]]
     elif group == "drop_debt":
         c.personal_debts = [d for d in c.personal_debts if (d["debtor"], d["creditor"]) != (x["debtor"], x["creditor"])]
+    elif group == "orientation":
+        s.drawn[x["who"]] = {**s.drawn.get(x["who"], {}), **x}
     elif group == "departure":
         s.departures.append(x)
     elif group == "flag":
         s.flags.append(x)
     elif group == "external":
-        s.externals[x if isinstance(x, str) else x["id"]] = {**pool[x if isinstance(x, str) else x["id"]], **(x if isinstance(x, dict) else {})}
+        x = {**pool[x if isinstance(x, str) else x["id"]], **(x if isinstance(x, dict) else {})}
+        s.externals[x["id"]] = x
+        s.drawn[x["id"]] = {"who": x["id"], "to": x.get("drawn_to", []), "canon": "provisional", "basis": "Pessoa de fora, só neste cenário"}
     elif group == "params":
         for k, v in x.items():
             c.param_meta[k] = dict(c.param_meta[k], value=v)
@@ -337,6 +342,9 @@ def inspect(c: Content) -> list[str]:
                 person(fid, k["vit"])
         if f.get("canon_status") in ("original", "approved") and "proposta" in str(f.get("authorial_source", "")).lower():
             bad.append(f"{fid}: proposta da equipe marcada como {f['canon_status']}")
+    for vid, v in vits.items():
+        if v["age"] >= 18 and not set(s.drawn.get(vid, {"to": ["?"]})["to"]) <= {"f", "m"}:
+            bad.append(f"{vid}: falta dizer a orientação, ou dizer que ela não foi declarada")
     for k in s.know:
         person("conhecimento", k["vit"])
         if k["fact"] not in s.facts:

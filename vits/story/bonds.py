@@ -54,8 +54,9 @@ def daily(w) -> None:
             x[T.SCAR] = floor + (x[T.SCAR] - floor) * keep_scar
         # attachment: fed by living together, eroded by absence down to what the shared past sustains
         root = 0.75 * shared_years(w, a, b)
-        if near and r[AFF] > 0:
-            x[T.ATTACHMENT] += 0.004 * r[AFF] * (1 - x[T.ATTACHMENT])
+        if near and t is not None and t["kind"] in T.COUPLE:
+            goal = min(1.0, 0.55 + 0.40 * root + 0.30 * (satisfaction(w, a, b) - 0.40))
+            x[T.ATTACHMENT] += 0.010 * (goal - x[T.ATTACHMENT])
         elif gap > 3 and x[T.ATTACHMENT] > root:
             x[T.ATTACHMENT] = root + (x[T.ATTACHMENT] - root) * keep_attachment
         # novelty: daily life wears it down, distance brings part of it back
@@ -72,12 +73,38 @@ def daily(w) -> None:
         x[T.COMMITMENT] += p.commitment_rate * (stay(w, a, b, t) - x[T.COMMITMENT])
         for i in range(8):
             x[i] = min(1.0, max(0.0, x[i]))
+        settle(w, key, r, x)
+    often, less = w.story["often"], math.exp(-1 / 5.0)
+    for k in sorted(often):
+        often[k] *= less
+        if often[k] < 0.02:
+            del often[k]
     fade = math.exp(-1 / FLOW_DAYS)
     flow = w.story["flow"]
     for k in sorted(flow):
         flow[k] *= fade
         if flow[k] < 5:
             del flow[k]
+
+
+def settle(w, key: str, r: list, x: list) -> None:
+    """Adaptation: people get used to each other, for better and for worse.
+
+    Affection, trust, attraction, admiration and respect are pulled back to a usual level, and the
+    usual level follows them much more slowly. After a wound the way back up is slower and the
+    usual level sinks faster, so the same kindness no longer brings the couple to the same place.
+    """
+    p, level = w.p, w.story["level"].get(key)
+    if level is None:
+        level = w.story["level"][key] = [round(z, 6) for z in r[:5]]
+    for i in range(5):
+        gap = r[i] - level[i]
+        if gap < 0:
+            level[i] += gap / p.level_days * (1.0 + 6.0 * x[T.SCAR])
+            r[i] -= gap / p.adapt_days * (1.0 - x[T.SCAR]) ** 2
+        else:
+            level[i] += gap / p.level_days
+            r[i] -= gap / p.adapt_days
 
 
 def grounds(w, a: str, b: str, t: dict | None) -> float:
@@ -90,7 +117,7 @@ def grounds(w, a: str, b: str, t: dict | None) -> float:
 
 def stay(w, a: str, b: str, t: dict | None) -> float:
     """Where commitment is heading (Rusbult's investment model, with the weights of this project)."""
-    base = {T.MARRIAGE: 0.34, T.DATING: 0.22, T.AFFAIR: 0.04, T.COURTSHIP: 0.0}.get(t["kind"], 0.0) if t is not None and t["climate"] != T.ENDED else 0.0
+    base = {T.MARRIAGE: 0.24, T.DATING: 0.16, T.AFFAIR: 0.04, T.COURTSHIP: 0.0}.get(t["kind"], 0.0) if t is not None and t["climate"] != T.ENDED else 0.0
     invested = shared_years(w, a, b) + KIN_CHILDREN * len(set(children(w, a)) & set(children(w, b)))
     x = base + 0.26 * satisfaction(w, a, b) + 0.22 * min(1.0, invested) + 0.24 * feel(w, a, b, T.ATTACHMENT) * w.p.attachment_weight - 0.30 * alternatives(w, a, b)
     return min(1.0, max(0.0, x))
@@ -236,7 +263,8 @@ def ceiling(w, a: str, b: str) -> float:
 def meet(w, a: str, b: str, q: float, done: float, romantic: float) -> None:
     """What one encounter leaves in a. ``romantic``: 0 for friendly contact, 1 for a date."""
     x, p = ensure(w, a, b), w.p
-    step = p.tie_step * done
+    from .hooks import fresh
+    step = p.tie_step * done * fresh(w, a, b)
     if q > 0:
         x[T.ATTACHMENT] += step * (0.25 + 0.75 * romantic) * q * (1 - x[T.ATTACHMENT])
         x[T.DISCLOSURE] += step * 0.6 * q * (1 - x[T.DISCLOSURE])

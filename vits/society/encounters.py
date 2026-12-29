@@ -261,12 +261,16 @@ def conclude(w, act, a, people, done: float) -> None:
     if done < 0.4:  # cut short: little happened
         q = {k: z * 0.4 for k, z in q.items()}
     p, detail = w.p, {}
+    if w.story is not None:
+        from ..story import hooks, narrator
     for me, other, first in ((v, x, True), (x, v, False)):
         z = q[me.id]
         account(me, a, w.time - act.start) if first else _count_received(me, a, w.time - act.start)
         size = p.relation_step * (0.2 + 1.5 * abs(z)) * (0.35 + 0.65 * done)
         if z < 0:
             size *= p.negativity
+        elif w.story is not None:
+            size *= hooks.fresh(w, v.id, x.id)
         if a.group == "cuidado":
             size *= 0.6 if first else 1.15
         detail[me.id] = relations.change(w, me, other.id, a.good if z >= 0 else a.bad, size)
@@ -290,7 +294,6 @@ def conclude(w, act, a, people, done: float) -> None:
         EFFECT[a.id](w, v, x, act, q, done, seen)
     told = None
     if w.story is not None:
-        from ..story import hooks, narrator
         told = hooks.after(w, act, a, v, x, q, done, seen)
     heat = max(abs(q[v.id]), abs(q[x.id]))
     weight = 0.10 + 0.38 * heat + (0.20 if a.group in ("romance", "conflito") else 0.0)

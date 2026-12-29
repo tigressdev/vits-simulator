@@ -97,13 +97,18 @@ def change(w, a, b: str, deltas, scale: float) -> list[tuple[str, float]]:
     full = w.on["relations"]
     top = 1.0  # what a scar still allows somebody to trust
     if w.story is not None:
+        from ..story import hooks
         from ..story.state import ceiling
         top = ceiling(w, a.id, b)
     out = []
     for i, x in deltas:
         if not full and i not in (AFFECTION, FAMILIARITY):
             continue
+        if i == ATTRACTION and x > 0 and w.story is not None and not hooks.drawn(w, a, w.vits[b]):
+            continue
         d = x * scale
+        if d < 0 and i <= TRUST and w.story is not None:  # a shared life absorbs part of a bad day
+            d *= 1.0 - (0.65 if i == AFFECTION else 0.35) * hooks.root(w, a.id, b)
         lo = -1.0 if SIGNED[i] else 0.0
         room = (1.0 - r[i]) if d > 0 else (r[i] - lo)
         new = clamp(r[i] + d * min(1.0, room), lo, 1.0)
@@ -124,6 +129,11 @@ def touch(w, a, b: str) -> None:
         m[0], m[1] = w.time, m[1] + 1
 
 
+def _drawn(w, v, o) -> bool:
+    from ..story import hooks
+    return hooks.drawn(w, v, o)
+
+
 def drift(w, v) -> None:
     """Once a day: resentment cools, unattended familiarity fades, chemistry grows with contact."""
     if not w.on["relations"]:
@@ -137,7 +147,7 @@ def drift(w, v) -> None:
             r[FAMILIARITY] *= 0.996
         if r[ATTRACTION] > 0 or r[FAMILIARITY] > 0.35:
             o = w.vits[other]
-            if can_romance(w, v, o):
+            if can_romance(w, v, o) and (w.story is None or _drawn(w, v, o)):
                 goal = max(r[ATTRACTION] * (1.0 - 0.4 * r[RESENTMENT]), chemistry(w, v.id, other) * (0.4 + 0.6 * r[FAMILIARITY]) * (0.5 + 0.5 * max(0.0, r[AFFECTION])))
                 r[ATTRACTION] += 0.05 * (goal - r[ATTRACTION])
 

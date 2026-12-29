@@ -3,6 +3,7 @@
 
 [[external]]
 id = "vit.dora"
+drawn_to = ["m"]
 name = "Dora"
 gender = "f"
 age = 25
@@ -24,6 +25,7 @@ past = [
 ]
 [[external]]
 id = "vit.silvia"
+drawn_to = ["m"]
 name = "Sílvia"
 gender = "f"
 age = 42
@@ -45,6 +47,7 @@ past = [
 ]
 [[external]]
 id = "vit.olga"
+drawn_to = ["m"]
 name = "Olga"
 gender = "f"
 age = 29
@@ -66,6 +69,7 @@ past = [
 ]
 [[external]]
 id = "vit.jonas"
+drawn_to = ["f"]
 name = "Jonas"
 gender = "m"
 age = 51
@@ -88,6 +92,7 @@ past = [
 ]
 [[external]]
 id = "vit.alvaro"
+drawn_to = ["f"]
 name = "Álvaro"
 gender = "m"
 age = 54
@@ -109,6 +114,7 @@ past = [
 ]
 [[external]]
 id = "vit.cecilia"
+drawn_to = ["m"]
 name = "Cecília"
 gender = "f"
 age = 50
@@ -130,6 +136,7 @@ past = [
 ]
 [[external]]
 id = "vit.renato"
+drawn_to = ["m"]
 name = "Renato"
 gender = "m"
 age = 53

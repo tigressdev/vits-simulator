@@ -108,8 +108,13 @@ def facts_of(w, e: dict) -> set[str]:
             out.add("mesma_casa")
         if e.get("place") == x.home:
             out.add("em_casa")
-    if e.get("place", "") in ("lugar.pensao",):
+    spot = e.get("place", "")
+    if spot == "lugar.pensao":
         out.add("quarto")
+    if spot in ("lugar.pensao", "lugar.cafe"):
+        out.add("mesa")
+    elif spot in ("lugar.orla", "lugar.praca", "lugar.feira", "lugar.estacao"):
+        out.add("ar_livre")
     return out
 
 

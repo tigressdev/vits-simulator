@@ -485,3 +485,162 @@ on = "perdoar"
 by = "vit.yara"
 to = "vit.raul"
 text = ["Yara disse que estava cansada de ter razão sozinha. Raul entendeu que era um perdão e teve o cuidado de não comemorar."]
+
+# ------------------------------------------------------------------ atrito do cotidiano: {a} é quem se incomodou
+[[line]]
+on = "atrito"
+text = [
+  "Não foi nada, disse {a}. Era isto: {assunto}.",
+  "{a} engoliu uma frase no jantar. A frase era: {assunto}.",
+  "{a} fechou uma gaveta com mais força do que a gaveta merecia. O assunto, de novo: {assunto}.",
+]
+[[line]]
+on = "atrito"
+is = { topic = "ausencia" }
+text = [
+  "Moravam na mesma casa e o dia passou sem que {a} e {b} se encontrassem. {a} reparou.",
+  "{a} pôs dois pratos e guardou um. O forno ficou com {b}.",
+  "{a} contou uma novidade à geladeira, que era quem estava.",
+]
+[[line]]
+on = "atrito"
+is = { topic = "ambicao" }
+text = [
+  "{b} falou do trabalho da sopa ao café. {a} contou as vezes em que apareceu na história: nenhuma.",
+  "{a} esperou {b} acabar de falar de negócios para dizer uma coisa. Esqueceu a coisa.",
+]
+[[line]]
+on = "atrito"
+is = { topic = "reconhecimento" }
+text = [
+  "{a} consertou uma coisa que ninguém tinha visto quebrada. Ninguém viu consertada também.",
+  "{a} contou uma vitória. {b} corrigiu a data.",
+]
+[[line]]
+on = "atrito"
+is = { topic = "dinheiro" }
+text = [
+  "Discutiram uma conta de luz como se fosse um tratado. {a} perdeu nos dois lados da conta.",
+  "{a} achou um papel com um número. {b} chamou o número de detalhe.",
+]
+[[line]]
+on = "atrito"
+is = { topic = "passado" }
+text = ["Um nome antigo passou pela conversa e ninguém o cumprimentou. {a} ficou olhando por onde ele saiu."]
+[[line]]
+on = "atrito"
+is = { topic = "futuro" }
+text = ["{a} disse “um dia”. {b} disse “claro”. Os dois sabiam que era a mesma palavra para coisas diferentes."]
+[[line]]
+on = "atrito"
+is = { topic = "suspeita" }
+text = ["{a} fez uma pergunta sobre o tempo e prestou atenção demais na resposta."]
+[[line]]
+on = "atrito"
+is = { topic = "filhos" }
+text = ["Discordaram sobre um filho como se fossem de partidos contrários. {a} ficou com a última palavra e sem apetite."]
+[[line]]
+on = "atrito"
+is = { topic = "familia" }
+text = ["A família entrou na conversa sem bater. {a} ofereceu cadeira a contragosto."]
+[[line]]
+on = "atrito"
+is = { topic = "exclusividade" }
+text = ["{a} lembrou uma regra. {b} lembrou a exceção."]
+[[line]]
+on = "atrito"
+pair = ["vit.ivo", "vit.marta"]
+text = [
+  "Marta registrou a ausência de Ivo no jantar e a leu em voz alta quando ele chegou. Ivo pediu para constar que a fenda também não tinha jantado.",
+  "Ivo reclamou do telefone à mesa. Marta pôs o telefone debaixo do pano de prato. O pano de prato tocou.",
+]
+[[line]]
+on = "atrito"
+by = "vit.yara"
+to = "vit.raul"
+is = { topic = "ambicao" }
+text = [
+  "Raul abriu a agenda na mesa do jantar. Yara procurou a linha com o nome dela. Havia uma reunião com cimento.",
+  "Yara disse que a laje do quarto fazia barulho. Raul disse que mandaria alguém. Ela não estava falando da laje.",
+]
+[[line]]
+on = "atrito"
+by = "vit.raul"
+to = "vit.yara"
+is = { topic = "reconhecimento" }
+text = [
+  "Raul mostrou a fotografia da inauguração. Yara elogiou o vão livre.",
+  "Raul esperou que Yara dissesse alguma coisa sobre o prédio novo. Ela disse: “Está no prumo.” Ele não dormiu bem.",
+]
+
+# ------------------------------------------------------------------ espera: {a} esperou notícia de {b}, que não veio
+[[line]]
+on = "espera"
+text = [
+  "{a} olhou o telefone três vezes. Na quarta, olhou o relógio, para ter a quem culpar.",
+  "Nenhuma notícia de {b}. {a} arrumou uma gaveta que já estava arrumada.",
+  "{a} escreveu uma mensagem para {b}, tirou a vírgula, tirou a mensagem.",
+  "O telefone tocou. Era engano. {a} conversou um pouco com o engano.",
+]
+[[line]]
+on = "espera"
+by = "vit.noa"
+to = "vit.tomas"
+text = [
+  "Noa conferiu o extrato pela terceira vez. O extrato respondia mais do que Tomás.",
+  "Noa fez a conta dos dias sem notícia. Não arredondou.",
+  "Noa pôs o recibo em cima da mesa, só para ter com quem ficar calada.",
+]
+[[line]]
+on = "espera"
+by = "vit.tomas"
+to = "vit.noa"
+text = [
+  "Tomás esperou Noa ligar. Concluiu que o silêncio era uma forma de admiração.",
+  "Tomás ensaiou uma mensagem casual. Ficou com três parágrafos e nenhum acaso.",
+]
+[[line]]
+on = "espera"
+by = "vit.raul"
+to = "vit.iris"
+text = [
+  "Raul mandou o motorista passar pela estação. O motorista não perguntou o que era para ver.",
+  "Raul verificou se o telefone estava com linha. Estava.",
+]
+[[line]]
+on = "espera"
+by = "vit.iris"
+to = "vit.ada"
+text = ["Íris ouviu o trem das duas e quarenta passar. Contou os toques. Foram dois, curtos, para o corredor inteiro."]
+[[line]]
+on = "espera"
+by = "vit.ada"
+to = "vit.iris"
+text = ["Ada procurou a janela do ambulatório ao passar. Apagada. Acendeu as luzes dos vagões assim mesmo."]
+[[line]]
+on = "atrito"
+is = { topic = "liberdade" }
+text = ["{b} disse “nós” numa frase em que {a} tinha dito “eu”. Ninguém corrigiu.", "{a} pediu uma hora sozinha com a própria agenda. {b} perguntou se tinha feito alguma coisa. Tinha perguntado."]
+[[line]]
+on = "atrito"
+is = { topic = "liberdade" }
+by = "vit.nina"
+to = "vit.luca"
+text = ["Luca marcou dois lugares para um festival em março. Nina perguntou quem seriam as duas pessoas.", "Luca tocou a valsa inteira e olhou para Nina no fim. Ela aplaudiu a valsa."]
+
+# ------------------------------------------------------------------ promessa vencida: {a} prometeu, {b} esperou
+[[line]]
+on = "promessa"
+text = [
+  "{a} tinha dito “em breve”. Breve completou três semanas. {b} não mandou parabéns.",
+  "O prazo passou. {b} foi a única pessoa que reparou, porque era a única que sabia que havia um prazo.",
+  "{b} riscou um dia no calendário. Era o dia em que {a} ia resolver aquilo.",
+]
+[[line]]
+on = "promessa"
+by = "vit.tomas"
+to = "vit.noa"
+text = [
+  "Tomás tinha prometido apresentar Noa direito, com a palavra certa. Noa deu nota ao silêncio: quatro vírgula cinco.",
+  "A promessa de Tomás fez vinte e um dias. Noa a dobrou em quatro e guardou com o recibo.",
+]

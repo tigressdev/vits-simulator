@@ -183,7 +183,7 @@ theme = "convite"
 breach = 0.45
 signal = 0.68
 heat = 0.10
-clock = ["corte", "saudade"]
+clock = ["corte", "saudade", "decisao"]
 [[move]]
 id = "convidar_jantar"
 label = "Convidar {alvo} para jantar"
@@ -213,7 +213,7 @@ theme = "convite"
 breach = 0.70
 signal = 0.75
 heat = 0.10
-clock = ["corte", "vinculo", "saudade"]
+clock = ["corte", "vinculo", "saudade", "decisao"]
 [[move]]
 id = "sair_juntos"
 lite = true
@@ -424,7 +424,7 @@ image = { courage = 0.5, honesty = 0.5 }
 fears = ["rejeicao", "dependencia"]
 cooldown_h = 200
 adult = true
-with = ["novo", "caso"]
+with = ["novo", "caso", "namoro"]
 step = 5
 reach = 7
 pull = { attachment = 1.2, hope = 0.8, commitment = 1.2 }
@@ -449,7 +449,7 @@ needs = { social = 10, fun = 4 }
 drives = { affection = 0.7, recognition = 0.1, family = 0.3 }
 traits = { honesty = 0.6, assertiveness = 0.4 }
 bond = { affection = 1.6, admiration = 1.2, attraction = 0.4 }
-accept = { base = -0.2, affection = 1.4, trust = 1.0, resentment = -1.4 }
+accept = { base = -0.9, affection = 1.4, trust = 1.0, resentment = -1.4 }
 good = { trust = 1.8, affection = 1.4, admiration = 0.6, resentment = -1.4 }
 bad = { affection = -0.3 }
 image = { courage = 0.6, honesty = 0.6 }
@@ -545,7 +545,7 @@ good = { affection = 0.9, trust = 0.7, respect = 0.3, resentment = -0.5 }
 bad = { affection = -0.2 }
 image = { generosity = 0.5 }
 cooldown_h = 20
-with = ["casal", "separados"]
+with = ["casal", "separados", "enrolado", "caso"]
 step = 0
 reach = 0
 pull = { attachment = 1.2, commitment = 0.8, scar = -0.5 }
@@ -577,7 +577,7 @@ bad = { trust = -0.6, resentment = 0.9, affection = -0.4 }
 image = { honesty = 0.5, courage = 0.4 }
 fears = ["conflito", "conflito_familiar"]
 cooldown_h = 90
-with = ["casal"]
+with = ["casal", "enrolado", "caso"]
 step = 0
 reach = 0
 pull = { attachment = 1.0, commitment = 1.0 }
@@ -866,7 +866,7 @@ with = ["separados", "passado", "crise"]
 step = 0
 reach = 0
 pull = { attachment = 2.0, commitment = 0.8, scar = -0.8 }
-answer = { attachment = 2.0, commitment = 0.9, scar = -1.8 }
+answer = { attachment = 0.4, scar = -1.0 }
 theme = "desculpa"
 breach = 0.8
 signal = 0.85
@@ -892,7 +892,7 @@ good = { trust = 1.2, affection = 1.0, resentment = -2.0 }
 bad = { resentment = 0.2 }
 image = { generosity = 0.6 }
 cooldown_h = 400
-with = ["casal", "separados", "passado"]
+with = ["casal", "separados", "passado", "enrolado", "caso"]
 step = 0
 reach = 0
 pull = { attachment = 1.4, commitment = 0.6, scar = -1.0 }
@@ -946,7 +946,7 @@ minutes = 20
 needs = { fun = 4 }
 drives = { affection = 0.5, tradition = 0.3, spirituality = 0.2 }
 traits = { emotionality = 0.4, openness = 0.2 }
-cooldown_h = 60
+cooldown_h = 200
 min_age = 18
 requires = ["never"]
 [[move]]

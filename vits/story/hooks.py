@@ -37,6 +37,26 @@ def allowed_gap(w, a, b) -> bool:
     return min(a.age, b.age) >= 21 and T.pair(a.id, b.id) in w.content.story.pairs
 
 
+def drawn(w, v, x) -> bool:
+    """Can v feel attracted to somebody like x? Used for attraction only, never to judge anybody."""
+    return x.card["gender"] in w.content.story.drawn.get(v.id, {}).get("to", ())
+
+
+def root(w, a: str, b: str) -> float:
+    """Attachment, as the part of a bond that a single quarrel does not reach."""
+    return feel(w, a, b, T.ATTACHMENT) * w.p.attachment_weight if w.p.attachment_weight <= 1 else min(1.0, feel(w, a, b, T.ATTACHMENT) * w.p.attachment_weight)
+
+
+def pause(w, a: str, b: str, act: str) -> float:
+    """People who share a tie do not have the same argument every day."""
+    return 2.6 if act in ("discutir", "confrontar") and tie(w, a, b) is not None else 1.0
+
+
+def fresh(w, a: str, b: str) -> float:
+    """The tenth kind gesture of the week says less than the first one."""
+    return 1.0 / (1.0 + w.p.habit * w.story["often"].get(T.pair(a, b), 0.0))
+
+
 # -- decisions --------------------------------------------------------------------------------------------------
 def options(w, v, m, blocked: list) -> list:
     return moves.options(w, v, m, blocked)
@@ -145,6 +165,10 @@ def problems(w) -> list[str]:
                 out.append(f"{vid}: criança com informação sobre relação de adultos ({fid})")
             if k["how"] in secrets.HEARSAY and k["p"] > w.p.rumour_ceiling + 1e-9:
                 out.append(f"{vid} sobre {fid}: boato virou certeza")
+    for key in S["tie"]:
+        a, b = (w.vits[x] for x in key.split("|"))
+        if S["tie"][key]["rung"] >= T.KISS and not (drawn(w, a, b) and drawn(w, b, a)):
+            out.append(f"{key}: intimidade fora da orientação de alguém")
     if any(x < 0 for x in S["flow"].values()):
         out.append("fluxo de dinheiro negativo")
     for vid in S["away"]:
@@ -153,5 +177,5 @@ def problems(w) -> list[str]:
     return out
 
 
-__all__ = ["open_story", "begin", "options", "commitment", "answer", "declined", "after", "scope", "daily", "context", "HANDLERS", "problems", "blood", "allowed_gap", "relations", "feel", "tie", "scenes",
+__all__ = ["open_story", "begin", "options", "commitment", "answer", "declined", "after", "scope", "daily", "context", "HANDLERS", "problems", "blood", "allowed_gap", "drawn", "fresh", "root", "pause", "relations", "feel", "tie", "scenes",
            "dates", "V"]

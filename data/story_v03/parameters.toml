@@ -91,6 +91,55 @@ range = [1.0, 12.0]
 unit = "dias"
 meaning = "Tempo em que o ciúme cede quando nada o alimenta."
 
+[[param]]
+id = "promise_days"
+name = "prazo de uma promessa"
+group = "relações"
+value = 21.0
+range = [7.0, 90.0]
+unit = "dias"
+meaning = "Tempo até que uma promessa sobre o futuro dos dois, não cumprida, passe a contar como quebrada."
+[[param]]
+id = "letter_days"
+name = "intervalo entre cartas"
+group = "relações"
+value = 12.0
+range = [2.0, 60.0]
+unit = "dias"
+meaning = "Menor intervalo entre duas cartas da mesma pessoa para a mesma pessoa."
+[[param]]
+id = "thaw_rate"
+name = "degelo por conversa"
+group = "relações"
+value = 0.05
+range = [0.01, 0.20]
+unit = "fração por contato bom"
+meaning = "Quanto cada bom contato diminui a estranheza entre duas pessoas que já tinham terminado."
+[[param]]
+id = "adapt_days"
+name = "volta ao costume"
+group = "relações"
+value = 14.0
+range = [8.0, 90.0]
+unit = "dias"
+meaning = "Tempo em que afeto, confiança, atração, admiração e respeito voltam ao nível de costume depois de uma fase melhor ou pior."
+[[param]]
+id = "level_days"
+name = "mudança do costume"
+group = "relações"
+value = 150.0
+range = [40.0, 400.0]
+unit = "dias"
+meaning = "Tempo em que o próprio nível de costume acompanha o que a relação virou."
+[[param]]
+id = "habit"
+name = "gasto da repetição"
+group = "relações"
+value = 0.45
+range = [0.0, 1.0]
+unit = "fração por gesto recente"
+meaning = "Quanto cada gesto bom dos últimos dias diminui o efeito do próximo. Zero faz o décimo valer o mesmo que o primeiro."
+
 # ---------------------------------------------------------------- histerese
 [[param]]
 id = "scar_days"
@@ -198,6 +247,14 @@ value = 0.7
 range = [0.4, 1.5]
 unit = "k de Weibull"
 meaning = "Abaixo de 1, a vontade de voltar é mais provável logo depois da separação e vai rareando."
+[[param]]
+id = "pace_weight"
+name = "peso do cedo demais"
+group = "relógios"
+value = 2.2
+range = [0.0, 5.0]
+unit = "utils"
+meaning = "Quanto um passo novo de intimidade parece cedo logo depois do anterior, e quanto custa voltar a se aproximar de alguém do passado. Zero tira o freio."
 [[param]]
 id = "satisfied_days"
 name = "sossego depois de um encontro"
