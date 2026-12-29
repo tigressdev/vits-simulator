@@ -14,6 +14,7 @@ build/
 dist/
 !frontend/dist/
 # local state
+.cache/
 saves/*.json
 exports/
 .env
@@ -21,3 +22,6 @@ exports/
 .vite/
 *.tsbuildinfo
 *.log
+
+# Pacotes compactados ficam fora do histórico
+*.zip

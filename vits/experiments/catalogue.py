@@ -11,13 +11,15 @@ import random
 import time
 from collections import Counter
 from dataclasses import dataclass
+from importlib.util import find_spec
 from pathlib import Path
 from typing import Callable
 
 from .. import __version__, vocab as V
+from ..compute.backend import Unavailable
 from ..content import load
 from ..society.cooperation import RoofGame, nash_pure, optimum_workers
-from . import metrics
+from . import batched as B, metrics
 from .charts import HUES, REST, chart, draw, number
 from .designs import PATHS, work
 from .runner import Pool
@@ -43,6 +45,7 @@ class Spec:
     jobs: Callable[[int, bool], list[dict]]
     read: Callable[[list[dict], list[dict], int], dict]
     design: str = ""  # experiments with the same design share their runs
+    needs: tuple[str, ...] = ()  # optional libraries, checked before anything runs
 
 
 # -- words ---------------------------------------------------------------------------------------
@@ -540,6 +543,8 @@ def read_morris(jobs, results, n) -> dict:
                          note="Efeito elementar médio em valor absoluto (Morris), em desvios-padrão da medida, para um passo do tamanho da faixa inteira.")]}
 
 
+ARRAYS = "Precisa do NumPy e do SciPy, e usa a placa NVIDIA só quando ela termina antes."
+LIBRARIES = ("numpy", "scipy")
 SPECS = (
     Spec("EXP-01", "Cinco temperamentos, a mesma vida", "Personalidades diferentes se comportam de forma diferente nas mesmas circunstâncias?",
          "Cinco adultos de 22 a 31 anos, um por família. O temperamento e as motivações de cada um são colocados na vida de cada um dos cinco: 25 combinações, 7 dias, mesmas sementes. Casa, trabalho, corpo, vínculos e lembranças ficam com a vida.",
@@ -558,6 +563,21 @@ SPECS = (
          "No dia 3, uma conta de 60 coroas chega a uma das casas. A comparação é com a mesma cidade sem a conta, por 21 dias. A desigualdade de longo prazo é medida em cidades geradas com 60 pessoas por 60 dias.", "sementes", 100, 3, 8, money_jobs, read_money),
     Spec("EXP-09", "Cama, barulho e sono leve", "Objetos e predisposições mudam o descanso?", "Doze noites possíveis para a mesma pessoa: duas camas, dois tipos de sono e três ruas. Sete noites cada, com as mesmas sementes.", "sementes", 100, 6, 16, sleep_jobs, read_sleep),
     Spec("EXP-10", "Seis meses em Porto da Lua", "A cidade se sustenta no longo prazo?", "Cidades completas por 180 dias, medidas em janelas de 30 dias.", "cidades", 20, 2, 4, long_jobs, read_long),
+    Spec("EXP-11", "A sorte do dia da votação", "Quanto do futuro da estação se decide só no dia de votar?",
+         "O motor vive a campanha até a manhã da votação. Dali em diante cada adulto tem uma chance de comparecer e uma chance de marcar cada proposta. Esse dia é sorteado de novo milhares de vezes para cada campanha. " + ARRAYS,
+         "campanhas", 200, 8, 24, B.ballot_jobs, B.read_ballots, needs=LIBRARIES),
+    Spec("EXP-12", "O que pesa na hora de escolher", "Que razões mandam na escolha do minuto, sozinhas e combinadas?",
+         "Decisões gravadas do motor são refeitas com milhares de combinações de pesos, todos mudando ao mesmo tempo dentro das faixas do EXP-S. Os índices de Sobol repartem a variação entre os pesos. A situação fica congelada: só o efeito imediato entra. " + ARRAYS,
+         "cidades gravadas", 8, 1, 4, B.choice_jobs, B.read_choices, needs=LIBRARIES),
+    Spec("EXP-13", "A mesma situação, outra pessoa", "Dois Vits escolheriam igual se estivessem no lugar um do outro?",
+         "Cada decisão gravada é refeita pelas 30 pessoas da cidade. Só mudam temperamento, motivações e imprevisibilidade pessoal. Todo o resto continua como estava. " + ARRAYS, "cidades gravadas", 8, 1, 4, B.cast_jobs, B.read_cast, needs=LIBRARIES),
+    Spec("EXP-14", "A mesma vida, outra sorte", "O que decide quando um impulso aparece: a vida ou o acaso?",
+         "Uma semana de cada pessoa é gravada com tudo o que acelera ou freia seus impulsos. A mesma semana é repetida com outros sorteios dos relógios de Weibull. " + ARRAYS, "semanas gravadas", 24, 2, 8, B.luck_jobs, B.read_luck, needs=LIBRARIES),
+    Spec("EXP-15", "Quando a cooperação cede", "A partir de que custo os vizinhos param de ajudar?",
+         "O jogo do telhado do EXP-06 em 81 combinações de custo e disposição para cooperar, sempre com as mesmas vizinhanças e os mesmos sorteios. Mais 18 combinações testam a confiança inicial. " + ARRAYS, "vizinhanças por combinação", 2000, 100, 400, B.map_jobs, B.read_map, needs=LIBRARIES),
+    Spec("EXP-16", "Quantos dias pagam a conta", "Quanto tempo de vida comum cobre um imprevisto?",
+         "Semanas inteiras de entradas e saídas de cada casa são observadas no motor e coladas ao acaso, até meio ano. Mede-se o primeiro dia em que o saldo acumulado cobre a conta. Ninguém reage à conta: isso é o EXP-08. " + ARRAYS,
+         "cidades gravadas", 40, 3, 10, B.saving_jobs, B.read_savings, needs=LIBRARIES),
     Spec("EXP-S", "Sensibilidade dos parâmetros", "Quais hipóteses de desenho mais mudam os resultados?",
          "Método de Morris: trajetórias que mexem em um parâmetro por vez, com duas sementes por ponto e 8 dias. A versão ao vivo usa só oito parâmetros.", "trajetórias", 12, 2, 4, morris_jobs, read_morris),
 )
@@ -566,6 +586,9 @@ BY_ID = {s.id: s for s in SPECS}
 
 def run(spec: Spec, n: int, live: bool = True, progress=None, runs: dict | None = None, pool: Pool | None = None) -> dict:
     """Execute one experiment. ``runs`` caches results of designs shared by two experiments."""
+    missing = [x for x in spec.needs if find_spec(x) is None]
+    if missing:
+        raise Unavailable(f"Este experimento precisa de {' e '.join({'numpy': 'NumPy', 'scipy': 'SciPy'}[x] for x in missing)}. O README explica como instalar o extra opcional.")
     jobs = spec.jobs(n, live)
     key = (spec.design or spec.id, n, live)
     t0 = time.perf_counter()
@@ -580,9 +603,12 @@ def run(spec: Spec, n: int, live: bool = True, progress=None, runs: dict | None 
         seconds = round(time.perf_counter() - t0, 1)
         if runs is not None:
             runs[key] = (results, seconds)
+    t0 = time.perf_counter()
     out = spec.read(jobs, results, n)
+    if spec.needs:  # here the reading is most of the work
+        seconds = round(seconds + time.perf_counter() - t0, 1)
     broken = [p for r in results for p in r.get("problems", ())]
-    return {"id": spec.id, "n": n, "unit": spec.unit, "runs": len(jobs), "seconds": seconds, "live": live, "integrity": len(broken), "charts": [draw(c) for c in out["charts"]] if live else out["charts"],
+    return {"id": spec.id, "n": n, "unit": spec.unit, "runs": out.get("runs", len(jobs)), "seconds": seconds, "live": live, "integrity": len(broken), "charts": [draw(c) for c in out["charts"]] if live else out["charts"],
             **{k: out[k] for k in ("answer", "findings", "numbers")}}
 
 

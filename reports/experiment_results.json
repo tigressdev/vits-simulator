@@ -1,0 +1,5615 @@
+{
+ "made_with": {
+  "engine": "0.2.0",
+  "content": "0b55082df7fb86a8",
+  "python": "3.14.6",
+  "system": "Windows 11"
+ },
+ "date": "2026-12-29",
+ "command": "python -m vits experiment todos",
+ "experiments": {
+  "EXP-01": {
+   "id": "EXP-01",
+   "n": 100,
+   "unit": "sementes",
+   "runs": 2500,
+   "seconds": 1013.6,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "grid",
+     "title": "O que cada temperamento faz com o mesmo tempo livre",
+     "columns": [
+      "Tomás",
+      "Cauê",
+      "Nina",
+      "Nilo",
+      "Íris"
+     ],
+     "rows": [
+      "Conversa",
+      "Cuidado",
+      "Romance",
+      "Cidade",
+      "Fé",
+      "Criar",
+      "Lazer"
+     ],
+     "cells": [
+      [
+       169.7858,
+       128.308,
+       124.0364,
+       88.1976,
+       93.7164
+      ],
+      [
+       48.4468,
+       90.7942,
+       83.606,
+       71.4524,
+       105.0928
+      ],
+      [
+       17.3088,
+       9.8016,
+       13.5046,
+       11.3778,
+       12.0018
+      ],
+      [
+       41.5358,
+       62.1702,
+       46.5342,
+       55.253,
+       50.8708
+      ],
+      [
+       6.8922,
+       21.7144,
+       13.2834,
+       11.7326,
+       11.7382
+      ],
+      [
+       33.055,
+       96.244,
+       113.666,
+       147.8382,
+       109.4598
+      ],
+      [
+       143.9194,
+       64.9382,
+       65.9548,
+       108.9802,
+       68.3
+      ]
+     ],
+     "digits": 0,
+     "by_row": true,
+     "corner": "min/dia",
+     "note": "Cada coluna é um temperamento, na média das mesmas cinco vidas. A cor compara dentro de cada linha."
+    },
+    {
+     "kind": "bars",
+     "title": "Temperamento reconhecido só pelas ações, em cada vida",
+     "rows": [
+      {
+       "label": "Vida de Tomás",
+       "value": 100.0,
+       "lo": 99.237566,
+       "hi": 100.0,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Vida de Cauê",
+       "value": 100.0,
+       "lo": 99.237566,
+       "hi": 100.0,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Vida de Nina",
+       "value": 100.0,
+       "lo": 99.237566,
+       "hi": 100.0,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Vida de Nilo",
+       "value": 99.8,
+       "lo": 98.875929,
+       "hi": 99.964686,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Vida de Íris",
+       "value": 100.0,
+       "lo": 99.237566,
+       "hi": 100.0,
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "% de acertos",
+     "digits": 0,
+     "top": 100,
+     "reference": [
+      "acaso",
+      20
+     ]
+    }
+   ],
+   "answer": "Sim. Vivendo a mesma vida, os cinco temperamentos são reconhecidos pelo que fazem em 100% das vezes. O acaso acertaria 20%.",
+   "findings": [
+    "O reconhecimento usa só a lista de atividades livres de 7 dias, sem olhar para os traços: 100% (IC 95%: 100 a 100), em 2.500 tentativas.",
+    "A maior diferença está em criar: 148 minutos por dia com o temperamento de Nilo e 33 com o de Tomás, na média das mesmas cinco vidas.",
+    "O temperamento sozinho explica 46% da variação nas atividades escolhidas. A vida que se leva explica 17%."
+   ],
+   "numbers": {
+    "recognition": {
+     "value": 0.9996,
+     "lo": 0.997738,
+     "hi": 0.999929,
+     "n": 2500
+    },
+    "by_life": {
+     "vit.tomas": {
+      "accuracy": 1.0,
+      "ci": [
+       0.992376,
+       1.0
+      ],
+      "trials": 500
+     },
+     "vit.caue": {
+      "accuracy": 1.0,
+      "ci": [
+       0.992376,
+       1.0
+      ],
+      "trials": 500
+     },
+     "vit.nina": {
+      "accuracy": 1.0,
+      "ci": [
+       0.992376,
+       1.0
+      ],
+      "trials": 500
+     },
+     "vit.nilo": {
+      "accuracy": 0.998,
+      "ci": [
+       0.988759,
+       0.999647
+      ],
+      "trials": 500
+     },
+     "vit.iris": {
+      "accuracy": 1.0,
+      "ci": [
+       0.992376,
+       1.0
+      ],
+      "trials": 500
+     }
+    },
+    "minutes": {
+     "vit.tomas": {
+      "social": 169.7858,
+      "cuidado": 48.4468,
+      "romance": 17.3088,
+      "cívico": 41.5358,
+      "espírito": 6.8922,
+      "criação": 33.055,
+      "lazer": 143.9194
+     },
+     "vit.caue": {
+      "social": 128.308,
+      "cuidado": 90.7942,
+      "romance": 9.8016,
+      "cívico": 62.1702,
+      "espírito": 21.7144,
+      "criação": 96.244,
+      "lazer": 64.9382
+     },
+     "vit.nina": {
+      "social": 124.0364,
+      "cuidado": 83.606,
+      "romance": 13.5046,
+      "cívico": 46.5342,
+      "espírito": 13.2834,
+      "criação": 113.666,
+      "lazer": 65.9548
+     },
+     "vit.nilo": {
+      "social": 88.1976,
+      "cuidado": 71.4524,
+      "romance": 11.3778,
+      "cívico": 55.253,
+      "espírito": 11.7326,
+      "criação": 147.8382,
+      "lazer": 108.9802
+     },
+     "vit.iris": {
+      "social": 93.7164,
+      "cuidado": 105.0928,
+      "romance": 12.0018,
+      "cívico": 50.8708,
+      "espírito": 11.7382,
+      "criação": 109.4598,
+      "lazer": 68.3
+     }
+    },
+    "variance": [
+     {
+      "label": "Que atividades escolhe",
+      "shares": {
+       "a": 0.462466,
+       "b": 0.168402,
+       "ab": 0.058592,
+       "chance": 0.31054
+      },
+      "se": {
+       "a": 0.001109,
+       "b": 0.001418,
+       "ab": 0.000403,
+       "chance": 0.001829
+      }
+     },
+     {
+      "label": "Tempo com pessoas",
+      "shares": {
+       "a": 0.234586,
+       "b": 0.440118,
+       "ab": 0.066472,
+       "chance": 0.258824
+      },
+      "se": {
+       "a": 0.008753,
+       "b": 0.014899,
+       "ab": 0.007685,
+       "chance": 0.010691
+      }
+     },
+     {
+      "label": "Tempo criando ou se divertindo",
+      "shares": {
+       "a": 0.380208,
+       "b": 0.378731,
+       "ab": 0.111539,
+       "chance": 0.129522
+      },
+      "se": {
+       "a": 0.008334,
+       "b": 0.004866,
+       "ab": 0.005257,
+       "chance": 0.005413
+      }
+     },
+     {
+      "label": "Dinheiro ganho",
+      "shares": {
+       "a": 0.009505,
+       "b": 0.954198,
+       "ab": 0.021091,
+       "chance": 0.015206
+      },
+      "se": {
+       "a": 0.000509,
+       "b": 0.00156,
+       "ab": 0.001021,
+       "chance": 0.000551
+      }
+     },
+     {
+      "label": "Necessidades atendidas",
+      "shares": {
+       "a": 0.023208,
+       "b": 0.864159,
+       "ab": 0.019768,
+       "chance": 0.092866
+      },
+      "se": {
+       "a": 0.001427,
+       "b": 0.002636,
+       "ab": 0.001334,
+       "chance": 0.001269
+      }
+     }
+    ]
+   }
+  },
+  "EXP-02": {
+   "id": "EXP-02",
+   "n": 100,
+   "unit": "sementes",
+   "runs": 2500,
+   "seconds": 1013.6,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "shares",
+     "title": "De onde vem a diferença entre comportamentos",
+     "rows": [
+      {
+       "label": "Que atividades escolhe",
+       "values": {
+        "a": 0.462466,
+        "b": 0.168402,
+        "ab": 0.058592,
+        "chance": 0.31054
+       }
+      },
+      {
+       "label": "Tempo com pessoas",
+       "values": {
+        "a": 0.234586,
+        "b": 0.440118,
+        "ab": 0.066472,
+        "chance": 0.258824
+       }
+      },
+      {
+       "label": "Tempo criando ou se divertindo",
+       "values": {
+        "a": 0.380208,
+        "b": 0.378731,
+        "ab": 0.111539,
+        "chance": 0.129522
+       }
+      },
+      {
+       "label": "Dinheiro ganho",
+       "values": {
+        "a": 0.009505,
+        "b": 0.954198,
+        "ab": 0.021091,
+        "chance": 0.015206
+       }
+      },
+      {
+       "label": "Necessidades atendidas",
+       "values": {
+        "a": 0.023208,
+        "b": 0.864159,
+        "ab": 0.019768,
+        "chance": 0.092866
+       }
+      }
+     ],
+     "parts": [
+      [
+       "a",
+       "Temperamento",
+       "#008a72"
+      ],
+      [
+       "b",
+       "Vida",
+       "#c24a2c"
+      ],
+      [
+       "ab",
+       "Combinação",
+       "#cc9417"
+      ],
+      [
+       "chance",
+       "Acaso",
+       "#b9b09c"
+      ]
+     ],
+     "counts": false,
+     "note": "Partes da variância em 25 combinações de temperamento e vida, já descontado o que o acaso produziria."
+    },
+    {
+     "kind": "grid",
+     "title": "O que cada vida faz com os mesmos temperamentos",
+     "columns": [
+      "Tomás",
+      "Cauê",
+      "Nina",
+      "Nilo",
+      "Íris"
+     ],
+     "rows": [
+      "Conversa",
+      "Cuidado",
+      "Romance",
+      "Cidade",
+      "Fé",
+      "Criar",
+      "Lazer"
+     ],
+     "cells": [
+      [
+       125.696,
+       124.0546,
+       106.64,
+       125.6966,
+       121.957
+      ],
+      [
+       128.6006,
+       64.7128,
+       68.1088,
+       86.7166,
+       51.2534
+      ],
+      [
+       10.1394,
+       3.6486,
+       33.2838,
+       12.1724,
+       4.7504
+      ],
+      [
+       48.0346,
+       43.2458,
+       44.1318,
+       77.6908,
+       43.261
+      ],
+      [
+       14.5006,
+       19.8016,
+       12.5506,
+       12.8578,
+       5.6502
+      ],
+      [
+       155.8492,
+       76.2526,
+       101.2928,
+       98.2832,
+       68.5852
+      ],
+      [
+       93.59,
+       94.8026,
+       82.846,
+       100.6078,
+       80.2462
+      ]
+     ],
+     "digits": 0,
+     "by_row": true,
+     "corner": "min/dia",
+     "note": "Cada coluna é uma vida, na média dos mesmos cinco temperamentos. A cor compara dentro de cada linha."
+    }
+   ],
+   "answer": "Os três contam. Nas atividades escolhidas, o temperamento explica 46% da variação, a vida que se leva explica 17% e o acaso fica com 31%.",
+   "findings": [
+    "Com o mesmo temperamento, a vida em que a pessoa foi colocada é reconhecida pelas ações em 91% (IC 95%: 90 a 92) dos casos. O acaso acertaria 20%.",
+    "O dinheiro ganho depende quase só da vida: 95% da variação. O temperamento responde por 1%.",
+    "A combinação entre temperamento e vida responde por 6% nas atividades: o mesmo jeito se expressa de forma diferente conforme casa, trabalho e vínculos."
+   ],
+   "numbers": {
+    "recognition": {
+     "value": 0.9116,
+     "lo": 0.899831,
+     "hi": 0.922106,
+     "n": 2500
+    },
+    "variance": [
+     {
+      "label": "Que atividades escolhe",
+      "shares": {
+       "a": 0.462466,
+       "b": 0.168402,
+       "ab": 0.058592,
+       "chance": 0.31054
+      },
+      "se": {
+       "a": 0.001109,
+       "b": 0.001418,
+       "ab": 0.000403,
+       "chance": 0.001829
+      }
+     },
+     {
+      "label": "Tempo com pessoas",
+      "shares": {
+       "a": 0.234586,
+       "b": 0.440118,
+       "ab": 0.066472,
+       "chance": 0.258824
+      },
+      "se": {
+       "a": 0.008753,
+       "b": 0.014899,
+       "ab": 0.007685,
+       "chance": 0.010691
+      }
+     },
+     {
+      "label": "Tempo criando ou se divertindo",
+      "shares": {
+       "a": 0.380208,
+       "b": 0.378731,
+       "ab": 0.111539,
+       "chance": 0.129522
+      },
+      "se": {
+       "a": 0.008334,
+       "b": 0.004866,
+       "ab": 0.005257,
+       "chance": 0.005413
+      }
+     },
+     {
+      "label": "Dinheiro ganho",
+      "shares": {
+       "a": 0.009505,
+       "b": 0.954198,
+       "ab": 0.021091,
+       "chance": 0.015206
+      },
+      "se": {
+       "a": 0.000509,
+       "b": 0.00156,
+       "ab": 0.001021,
+       "chance": 0.000551
+      }
+     },
+     {
+      "label": "Necessidades atendidas",
+      "shares": {
+       "a": 0.023208,
+       "b": 0.864159,
+       "ab": 0.019768,
+       "chance": 0.092866
+      },
+      "se": {
+       "a": 0.001427,
+       "b": 0.002636,
+       "ab": 0.001334,
+       "chance": 0.001269
+      }
+     }
+    ],
+    "minutes": {
+     "vit.tomas": {
+      "social": 125.696,
+      "cuidado": 128.6006,
+      "romance": 10.1394,
+      "cívico": 48.0346,
+      "espírito": 14.5006,
+      "criação": 155.8492,
+      "lazer": 93.59
+     },
+     "vit.caue": {
+      "social": 124.0546,
+      "cuidado": 64.7128,
+      "romance": 3.6486,
+      "cívico": 43.2458,
+      "espírito": 19.8016,
+      "criação": 76.2526,
+      "lazer": 94.8026
+     },
+     "vit.nina": {
+      "social": 106.64,
+      "cuidado": 68.1088,
+      "romance": 33.2838,
+      "cívico": 44.1318,
+      "espírito": 12.5506,
+      "criação": 101.2928,
+      "lazer": 82.846
+     },
+     "vit.nilo": {
+      "social": 125.6966,
+      "cuidado": 86.7166,
+      "romance": 12.1724,
+      "cívico": 77.6908,
+      "espírito": 12.8578,
+      "criação": 98.2832,
+      "lazer": 100.6078
+     },
+     "vit.iris": {
+      "social": 121.957,
+      "cuidado": 51.2534,
+      "romance": 4.7504,
+      "cívico": 43.261,
+      "espírito": 5.6502,
+      "criação": 68.5852,
+      "lazer": 80.2462
+     }
+    }
+   }
+  },
+  "EXP-03": {
+   "id": "EXP-03",
+   "n": 100,
+   "unit": "pares de cidades",
+   "runs": 200,
+   "seconds": 293.6,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "intervals",
+     "title": "Chance de procurar a mesma pessoa em até cinco dias",
+     "rows": [
+      {
+       "label": "Com memória, após encontro bom",
+       "value": 80.819406,
+       "lo": 80.534053,
+       "hi": 81.092307,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Com memória, após encontro ruim",
+       "value": 72.0494,
+       "lo": 68.506664,
+       "hi": 75.183946,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Sem memória, após encontro bom",
+       "value": 75.331781,
+       "lo": 75.020286,
+       "hi": 75.619739,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Sem memória, após encontro ruim",
+       "value": 74.461978,
+       "lo": 71.731863,
+       "hi": 76.852872,
+       "hue": "#c24a2c"
+      }
+     ],
+     "unit": "% dos encontros",
+     "digits": 1
+    },
+    {
+     "kind": "bars",
+     "title": "Escolhas que mudariam se uma razão fosse ignorada",
+     "rows": [
+      {
+       "label": "Situação",
+       "value": 54.036006,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Repetição",
+       "value": 38.926611,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Necessidades",
+       "value": 34.340216,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Motivações",
+       "value": 25.155435,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Tempo",
+       "value": 20.688818,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Jeito de ser",
+       "value": 20.363589,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Compromisso",
+       "value": 17.68588,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Experiência",
+       "value": 15.741207,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Lembranças",
+       "value": 14.63296,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Estado de espírito",
+       "value": 14.459241,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Vínculo",
+       "value": 11.361799,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Desejo atual",
+       "value": 9.25692,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Esforço",
+       "value": 8.412386,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Dinheiro",
+       "value": 4.074517,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Atropela compromisso",
+       "value": 1.335869,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Impulso",
+       "value": 1.150458,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Medo",
+       "value": 0.989127,
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "% das escolhas",
+     "digits": 1
+    },
+    {
+     "kind": "intervals",
+     "title": "Mudança na cidade quando as lembranças contam",
+     "rows": [
+      {
+       "label": "Encontros por pessoa e dia",
+       "value": 8.113347,
+       "lo": 7.802251,
+       "hi": 8.420805,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Atos de cuidado por dia",
+       "value": 14.889144,
+       "lo": 14.211427,
+       "hi": 15.579428,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Variedade de atividades",
+       "value": 2.680677,
+       "lo": 2.298493,
+       "hi": 3.081205,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Imprevisibilidade das escolhas",
+       "value": -3.25137,
+       "lo": -3.594217,
+       "hi": -2.922008,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Distância entre pessoas",
+       "value": 1.666026,
+       "lo": 1.394077,
+       "hi": 1.932389,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Afeto médio nos vínculos",
+       "value": 2.973652,
+       "lo": 2.138421,
+       "hi": 3.787335,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Vínculos com mágoa",
+       "value": -18.078307,
+       "lo": -23.691256,
+       "hi": -12.186476,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Necessidades atendidas",
+       "value": 0.232792,
+       "lo": 0.16879,
+       "hi": 0.300821,
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "% em relação à cidade sem memória",
+     "digits": 1,
+     "zero": true,
+     "sign": true
+    }
+   ],
+   "answer": "Sim. Um encontro ruim afasta mais quando é lembrado: a diferença entre voltar depois de um encontro bom e de um ruim é de 8,8 pontos com lembranças e 0,9 sem elas.",
+   "findings": [
+    "Efeito próprio da memória sobre essa diferença, na mesma semente: +7,9 pontos (IC 95%: +4,4 a +11,4). Sem lembranças sobra parte do efeito, porque o encontro também muda o vínculo.",
+    "Retirar as lembranças do cálculo mudaria a melhor opção em 14,6% das escolhas examinadas (381.253 ao todo). É a 9ª razão mais decisiva entre 18.",
+    "Na cidade inteira, com memória, a imprevisibilidade cai e a proporção de vínculos com mágoa cai."
+   ],
+   "numbers": {
+    "gap_on": {
+     "value": 0.0877,
+     "lo": 0.055996,
+     "hi": 0.122866,
+     "sd": 0.170841,
+     "n": 100
+    },
+    "gap_off": {
+     "value": 0.008698,
+     "lo": -0.01516,
+     "hi": 0.036468,
+     "sd": 0.131958,
+     "n": 100
+    },
+    "own_effect": {
+     "value": 0.079002,
+     "lo": 0.044438,
+     "hi": 0.114221,
+     "sd": 0.177706,
+     "n": 100,
+     "dz": 0.444566,
+     "up": 0.67
+    },
+    "flips": {
+     "context": 0.54036,
+     "repeat": 0.389266,
+     "needs": 0.343402,
+     "drives": 0.251554,
+     "time": 0.206888,
+     "personality": 0.203636,
+     "duty": 0.176859,
+     "habit": 0.157412,
+     "memory": 0.14633,
+     "emotion": 0.144592,
+     "relation": 0.113618,
+     "want": 0.092569,
+     "effort": 0.084124,
+     "money": 0.040745,
+     "overlap": 0.013359,
+     "impulse": 0.011505,
+     "fear": 0.009891,
+     "commitment": 0.0
+    },
+    "city_change_percent": {
+     "met": {
+      "value": 8.113347,
+      "lo": 7.802251,
+      "hi": 8.420805,
+      "sd": 0.052362,
+      "n": 100,
+      "dz": 5.036142,
+      "up": 1.0
+     },
+     "help": {
+      "value": 14.889144,
+      "lo": 14.211427,
+      "hi": 15.579428,
+      "sd": 0.0436,
+      "n": 100,
+      "dz": 4.182375,
+      "up": 1.0
+     },
+     "variety": {
+      "value": 2.680677,
+      "lo": 2.298493,
+      "hi": 3.081205,
+      "sd": 0.25994,
+      "n": 100,
+      "dz": 1.321998,
+      "up": 0.91
+     },
+     "entropy": {
+      "value": -3.25137,
+      "lo": -3.594217,
+      "hi": -2.922008,
+      "sd": 0.018671,
+      "n": 100,
+      "dz": -1.894624,
+      "up": 0.04
+     },
+     "between": {
+      "value": 1.666026,
+      "lo": 1.394077,
+      "hi": 1.932389,
+      "sd": 0.007654,
+      "n": 100,
+      "dz": 1.172694,
+      "up": 0.91
+     },
+     "affection": {
+      "value": 2.973652,
+      "lo": 2.138421,
+      "hi": 3.787335,
+      "sd": 0.011943,
+      "n": 100,
+      "dz": 0.698807,
+      "up": 0.76
+     },
+     "resentful": {
+      "value": -18.078307,
+      "lo": -23.691256,
+      "hi": -12.186476,
+      "sd": 0.005562,
+      "n": 100,
+      "dz": -0.605131,
+      "up": 0.3
+     },
+     "need_mean": {
+      "value": 0.232792,
+      "lo": 0.16879,
+      "hi": 0.300821,
+      "sd": 0.244003,
+      "n": 100,
+      "dz": 0.686917,
+      "up": 0.81
+     }
+    },
+    "examined": 381253
+   }
+  },
+  "EXP-04": {
+   "id": "EXP-04",
+   "n": 100,
+   "unit": "pares de cidades",
+   "runs": 200,
+   "seconds": 122.7,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "intervals",
+     "title": "O que muda do Lite para o Deep",
+     "rows": [
+      {
+       "label": "Encontros por pessoa e dia",
+       "value": -12.552925,
+       "lo": -12.884647,
+       "hi": -12.221732,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Atos de cuidado por dia",
+       "value": 59.042355,
+       "lo": 58.101763,
+       "hi": 59.979119,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Variedade de atividades",
+       "value": 125.289047,
+       "lo": 124.389138,
+       "hi": 126.154501,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Imprevisibilidade das escolhas",
+       "value": 224.453994,
+       "lo": 223.431519,
+       "hi": 225.450756,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Distância entre pessoas",
+       "value": 16.529386,
+       "lo": 16.222036,
+       "hi": 16.817,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Afeto médio nos vínculos",
+       "value": -0.992148,
+       "lo": -1.961085,
+       "hi": -0.009125,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Vínculos com mágoa",
+       "value": 48.919876,
+       "lo": 44.006755,
+       "hi": 53.711256,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Necessidades atendidas",
+       "value": -5.444118,
+       "lo": -5.519612,
+       "hi": -5.369646,
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "% em relação ao Lite",
+     "digits": 0,
+     "zero": true,
+     "sign": true
+    },
+    {
+     "kind": "bars",
+     "title": "Vits reconhecidos só pelas ações",
+     "rows": [
+      {
+       "label": "0.1 Lite",
+       "value": 26.67,
+       "lo": 24.49,
+       "hi": 28.96,
+       "hue": "#b9b09c"
+      },
+      {
+       "label": "0.1 Deep",
+       "value": 28.87,
+       "lo": 26.63,
+       "hi": 31.21,
+       "hue": "#b9b09c"
+      },
+      {
+       "label": "0.2 Lite",
+       "value": 94.166667,
+       "lo": 93.270143,
+       "hi": 94.950225,
+       "hue": "#cc9417"
+      },
+      {
+       "label": "0.2 Deep",
+       "value": 98.433333,
+       "lo": 97.923008,
+       "hi": 98.819781,
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "% de acertos em 30 pessoas",
+     "digits": 0,
+     "top": 100,
+     "reference": [
+      "acaso",
+      3.333333
+     ]
+    }
+   ],
+   "answer": "O Deep deixa as pessoas menos previsíveis e mais variadas: a imprevisibilidade vai de 0,32 para 1,05 nats e a variedade, de 5,7 para 12,8 atividades. O Lite calcula um dia em 47% do tempo.",
+   "findings": [
+    "Cada um dos 30 Vits é reconhecido pelas ações em 98% das vezes no Deep e 94% no Lite. O acaso acertaria 3%.",
+    "Na 0.1, com a mesma técnica e os mesmos 14 dias, o acerto era de 27% no Lite e 29% no Deep. A régua não é idêntica: a 0.1 tinha uma decisão por dia e cinco ações.",
+    "As necessidades ficam atendidas nos dois modos: 75 de 100 no Lite e 71 no Deep."
+   ],
+   "numbers": {
+    "change_percent": {
+     "met": {
+      "value": -12.552925,
+      "lo": -12.884647,
+      "hi": -12.221732,
+      "sd": 0.066546,
+      "n": 100,
+      "dz": -7.38242,
+      "up": 0.0
+     },
+     "help": {
+      "value": 59.042355,
+      "lo": 58.101763,
+      "hi": 59.979119,
+      "sd": 0.041331,
+      "n": 100,
+      "dz": 11.902245,
+      "up": 1.0
+     },
+     "variety": {
+      "value": 125.289047,
+      "lo": 124.389138,
+      "hi": 126.154501,
+      "sd": 0.250528,
+      "n": 100,
+      "dz": 28.500261,
+      "up": 1.0
+     },
+     "entropy": {
+      "value": 224.453994,
+      "lo": 223.431519,
+      "hi": 225.450756,
+      "sd": 0.017646,
+      "n": 100,
+      "dz": 41.233415,
+      "up": 1.0
+     },
+     "between": {
+      "value": 16.529386,
+      "lo": 16.222036,
+      "hi": 16.817,
+      "sd": 0.007711,
+      "n": 100,
+      "dz": 10.316753,
+      "up": 1.0
+     },
+     "affection": {
+      "value": -0.992148,
+      "lo": -1.961085,
+      "hi": -0.009125,
+      "sd": 0.015847,
+      "n": 100,
+      "dz": -0.191766,
+      "up": 0.48
+     },
+     "resentful": {
+      "value": 48.919876,
+      "lo": 44.006755,
+      "hi": 53.711256,
+      "sd": 0.003339,
+      "n": 100,
+      "dz": 2.027924,
+      "up": 1.0
+     },
+     "need_mean": {
+      "value": -5.444118,
+      "lo": -5.519612,
+      "hi": -5.369646,
+      "sd": 0.291809,
+      "n": 100,
+      "dz": -14.067921,
+      "up": 0.0
+     }
+    },
+    "recognition": {
+     "lite": {
+      "accuracy": 0.941667,
+      "ci": [
+       0.932701,
+       0.949502
+      ],
+      "chance": 0.033333,
+      "trials": 3000
+     },
+     "deep": {
+      "accuracy": 0.984333,
+      "ci": [
+       0.97923,
+       0.988198
+      ],
+      "chance": 0.033333,
+      "trials": 3000
+     }
+    },
+    "confused": {
+     "lite": [
+      [
+       "vit.marta",
+       "vit.noa",
+       23
+      ],
+      [
+       "vit.nina",
+       "vit.eva",
+       15
+      ],
+      [
+       "vit.noa",
+       "vit.marta",
+       14
+      ],
+      [
+       "vit.noa",
+       "vit.raul",
+       9
+      ],
+      [
+       "vit.eva",
+       "vit.nina",
+       8
+      ],
+      [
+       "vit.raul",
+       "vit.noa",
+       8
+      ]
+     ],
+     "deep": [
+      [
+       "vit.lua",
+       "vit.sol",
+       10
+      ],
+      [
+       "vit.sol",
+       "vit.lua",
+       10
+      ],
+      [
+       "vit.bento",
+       "vit.lua",
+       5
+      ],
+      [
+       "vit.ivo",
+       "vit.yara",
+       5
+      ],
+      [
+       "vit.lua",
+       "vit.bento",
+       4
+      ],
+      [
+       "vit.teo",
+       "vit.bia",
+       4
+      ]
+     ]
+    },
+    "ms_per_day": {
+     "lite": 266.739471,
+     "deep": 563.851152
+    },
+    "snapshot_bytes": {
+     "lite": 1099977.78,
+     "deep": 1473673.31
+    },
+    "results": {
+     "lite": {
+      "cooperativa": 79,
+      "concessao": 16,
+      "adiamento": 5
+     },
+     "deep": {
+      "concessao": 41,
+      "cooperativa": 51,
+      "adiamento": 8
+     }
+    },
+    "means": {
+     "lite": {
+      "met": 3.91359,
+      "help": 0.83319,
+      "variety": 5.69891,
+      "entropy": 0.324172,
+      "between": 0.481252,
+      "affection": 0.306305,
+      "resentful": 0.013841,
+      "need_mean": 75.40505
+     },
+     "deep": {
+      "met": 3.42232,
+      "help": 1.325125,
+      "variety": 12.83902,
+      "entropy": 1.051789,
+      "between": 0.5608,
+      "affection": 0.303266,
+      "resentful": 0.020612,
+      "need_mean": 71.29991
+     }
+    }
+   }
+  },
+  "EXP-05": {
+   "id": "EXP-05",
+   "n": 100,
+   "unit": "sementes",
+   "runs": 200,
+   "seconds": 126.8,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "lines",
+     "title": "Variabilidade da população ao longo das gerações",
+     "x": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "series": [
+      {
+       "label": "Regra da 0.2",
+       "y": [
+        100.0,
+        99.919303,
+        99.756273,
+        99.669455,
+        99.536143,
+        100.180705,
+        100.033583
+       ],
+       "hue": "#008a72"
+      },
+      {
+       "label": "0.1, um ascendente",
+       "y": [
+        100.0,
+        125.296443,
+        143.280632,
+        156.719368,
+        167.391304,
+        176.679842,
+        184.980237
+       ],
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "0.1, dois ascendentes",
+       "y": [
+        100.0,
+        82.235529,
+        73.652695,
+        68.063872,
+        66.666667,
+        66.467066,
+        67.46507
+       ],
+       "hue": "#3f5da3"
+      }
+     ],
+     "unit": "% da variância inicial",
+     "x_name": "Geração",
+     "digits": 0,
+     "floor": 0
+    },
+    {
+     "kind": "intervals",
+     "title": "Do corpo ao comportamento",
+     "rows": [
+      {
+       "label": "Sono leve e noites interrompidas",
+       "value": 0.415195,
+       "lo": 0.39253,
+       "hi": 0.438144,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Recuperação e horas de sono",
+       "value": -0.418678,
+       "lo": -0.443444,
+       "hi": -0.393093,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Apetite e refeições",
+       "value": 0.400302,
+       "lo": 0.378311,
+       "hi": 0.421475,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Atividade e banhos",
+       "value": 0.273888,
+       "lo": 0.245443,
+       "hi": 0.300807,
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "correlação entre as pessoas da cidade",
+     "zero": true
+    },
+    {
+     "kind": "intervals",
+     "title": "Semelhança entre filhos e pais",
+     "rows": [
+      {
+       "label": "Sono leve: corpo",
+       "value": 0.508739,
+       "lo": 0.466153,
+       "hi": 0.546791,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Recuperação no sono: corpo",
+       "value": 0.491663,
+       "lo": 0.456321,
+       "hi": 0.525345,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Apetite: corpo",
+       "value": 0.496965,
+       "lo": 0.461432,
+       "hi": 0.530666,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Atividade de base: corpo",
+       "value": 0.494566,
+       "lo": 0.459431,
+       "hi": 0.529259,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Noites interrompidas: hábito",
+       "value": 0.197176,
+       "lo": 0.148374,
+       "hi": 0.242653,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Horas de sono: hábito",
+       "value": 0.379965,
+       "lo": 0.345267,
+       "hi": 0.416891,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Refeições: hábito",
+       "value": 0.172564,
+       "lo": 0.127757,
+       "hi": 0.219892,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Banhos: hábito",
+       "value": 0.163317,
+       "lo": 0.115063,
+       "hi": 0.21079,
+       "hue": "#c24a2c"
+      }
+     ],
+     "unit": "correlação",
+     "zero": true
+    }
+   ],
+   "answer": "Filhos puxam aos pais sem repeti-los. Na regra pura, a correlação entre irmãos é 0,50. Na cidade simulada, o corpo dos filhos se parece com o dos pais (r = 0,50), e os hábitos bem menos (r = 0,23).",
+   "findings": [
+    "Cada ponto a mais na média dos pais aparece como 1,00 (IC 95%: 1,00 a 1,01) nos filhos, em média. A teoria prevê 1, com um sorteio próprio para cada filho.",
+    "A variabilidade da população se mantém: depois de 6 gerações fica em 100% da inicial. Na regra da 0.1 ia para 185% com um ascendente e 67% com dois.",
+    "Predisposição não é destino: sono leve e noites interrompidas têm correlação de 0,42, porque o barulho da casa também decide."
+   ],
+   "numbers": {
+    "rule": {
+     "slope": {
+      "value": 1.000912,
+      "lo": 0.996328,
+      "hi": 1.005726,
+      "sd": 0.024723,
+      "n": 100
+     },
+     "parent_child": {
+      "value": 0.706041,
+      "lo": 0.703751,
+      "hi": 0.708342,
+      "sd": 0.011623,
+      "n": 100
+     },
+     "siblings": {
+      "value": 0.500043,
+      "lo": 0.496705,
+      "hi": 0.503423,
+      "sd": 0.016508,
+      "n": 100
+     },
+     "apart": {
+      "value": 0.618352,
+      "lo": 0.616514,
+      "hi": 0.620222,
+      "sd": 0.009556,
+      "n": 100
+     }
+    },
+    "variance_percent": [
+     100.0,
+     99.919303,
+     99.756273,
+     99.669455,
+     99.536143,
+     100.180705,
+     100.033583,
+     99.870551,
+     99.896484
+    ],
+    "city": {
+     "noise_sensitivity": {
+      "value": 0.415195,
+      "lo": 0.39253,
+      "hi": 0.438144,
+      "sd": 0.115947,
+      "n": 100
+     },
+     "noise_sensitivity>family": {
+      "value": 0.508739,
+      "lo": 0.466153,
+      "hi": 0.546791,
+      "sd": 0.209845,
+      "n": 100
+     },
+     "woken>family": {
+      "value": 0.197176,
+      "lo": 0.148374,
+      "hi": 0.242653,
+      "sd": 0.251605,
+      "n": 100
+     },
+     "sleep_recovery": {
+      "value": -0.418678,
+      "lo": -0.443444,
+      "hi": -0.393093,
+      "sd": 0.130191,
+      "n": 100
+     },
+     "sleep_recovery>family": {
+      "value": 0.491663,
+      "lo": 0.456321,
+      "hi": 0.525345,
+      "sd": 0.178539,
+      "n": 100
+     },
+     "sleep_h>family": {
+      "value": 0.379965,
+      "lo": 0.345267,
+      "hi": 0.416891,
+      "sd": 0.193019,
+      "n": 100
+     },
+     "appetite": {
+      "value": 0.400302,
+      "lo": 0.378311,
+      "hi": 0.421475,
+      "sd": 0.111056,
+      "n": 100
+     },
+     "appetite>family": {
+      "value": 0.496965,
+      "lo": 0.461432,
+      "hi": 0.530666,
+      "sd": 0.181325,
+      "n": 100
+     },
+     "meals>family": {
+      "value": 0.172564,
+      "lo": 0.127757,
+      "hi": 0.219892,
+      "sd": 0.234357,
+      "n": 100
+     },
+     "activity": {
+      "value": 0.273888,
+      "lo": 0.245443,
+      "hi": 0.300807,
+      "sd": 0.133992,
+      "n": 100
+     },
+     "activity>family": {
+      "value": 0.494566,
+      "lo": 0.459431,
+      "hi": 0.529259,
+      "sd": 0.180111,
+      "n": 100
+     },
+     "washes>family": {
+      "value": 0.163317,
+      "lo": 0.115063,
+      "hi": 0.21079,
+      "sd": 0.247368,
+      "n": 100
+     }
+    },
+    "people": 60,
+    "children": 25.83
+   }
+  },
+  "EXP-06": {
+   "id": "EXP-06",
+   "n": 200,
+   "unit": "repetições por formação",
+   "runs": 21,
+   "seconds": 1.5,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "grid",
+     "title": "Participação por estratégia e custo do trabalho",
+     "columns": [
+      "custo 0,6",
+      "custo 1,0",
+      "custo 1,6"
+     ],
+     "rows": [
+      "Todos sempre ajudam",
+      "Ninguém ajuda",
+      "Ajudam se os outros ajudam",
+      "Cinco condicionais e um caronista",
+      "Reciprocidade com memória",
+      "Reciprocidade e um caronista",
+      "Vizinhos da cidade"
+     ],
+     "cells": [
+      [
+       100.0,
+       100.0,
+       100.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       99.598611,
+       99.598611,
+       99.598611
+      ],
+      [
+       80.893056,
+       80.893056,
+       80.893056
+      ],
+      [
+       53.831944,
+       53.831944,
+       53.831944
+      ],
+      [
+       12.423611,
+       12.423611,
+       12.423611
+      ],
+      [
+       64.672222,
+       55.625,
+       26.130556
+      ]
+     ],
+     "digits": 0,
+     "lo": 0,
+     "hi": 100,
+     "note": "Percentual de vizinhos que trabalham em cada rodada."
+    },
+    {
+     "kind": "lines",
+     "title": "Estado do telhado com custo 1",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ],
+     "series": [
+      {
+       "label": "Condicionais",
+       "y": [
+        68.96,
+        92.825,
+        99.705,
+        99.69,
+        99.675,
+        99.66,
+        99.645,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635,
+        99.635
+       ],
+       "hue": "#008a72"
+      },
+      {
+       "label": "Reciprocidade",
+       "y": [
+        49.25,
+        48.7,
+        49.055,
+        50.91,
+        52.795,
+        53.245,
+        54.435,
+        56.135,
+        56.29,
+        56.96,
+        56.46,
+        57.35,
+        57.36,
+        57.675,
+        57.38,
+        58.115,
+        58.605,
+        58.385,
+        57.705,
+        56.64,
+        56.51,
+        57.45,
+        58.24,
+        57.87,
+        58.735,
+        58.87,
+        57.795,
+        57.62,
+        57.33,
+        57.795,
+        56.895,
+        56.56,
+        57.24,
+        56.875,
+        55.99,
+        56.785,
+        56.19,
+        56.73,
+        56.02,
+        56.42,
+        56.575,
+        57.235,
+        56.74,
+        57.31,
+        58.3,
+        58.055,
+        57.705,
+        58.005,
+        57.705,
+        57.165,
+        57.12,
+        57.755,
+        57.875,
+        57.25,
+        57.995,
+        57.965,
+        57.27,
+        57.61,
+        57.32,
+        56.185
+       ],
+       "hue": "#3f5da3"
+      },
+      {
+       "label": "Vizinhos da cidade",
+       "y": [
+        52.445,
+        56.28,
+        60.8,
+        63.265,
+        64.915,
+        66.655,
+        67.475,
+        67.62,
+        67.075,
+        68.075,
+        68.185,
+        69.145,
+        68.43,
+        68.84,
+        68.92,
+        69.625,
+        69.87,
+        70.33,
+        68.66,
+        66.56,
+        65.575,
+        66.58,
+        66.665,
+        67.85,
+        68.82,
+        68.945,
+        68.65,
+        67.23,
+        66.32,
+        66.14,
+        65.31,
+        66.32,
+        66.31,
+        65.64,
+        65.53,
+        67.19,
+        67.99,
+        68.935,
+        68.85,
+        69.08,
+        69.325,
+        69.945,
+        69.85,
+        69.055,
+        70.86,
+        70.56,
+        68.875,
+        67.96,
+        68.015,
+        67.61,
+        67.035,
+        67.52,
+        67.48,
+        66.535,
+        66.65,
+        66.96,
+        66.27,
+        67.22,
+        67.295,
+        66.94
+       ],
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Ninguém ajuda",
+       "y": [
+        20.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "hue": "#b9b09c"
+      }
+     ],
+     "unit": "0 (caindo) a 100 (inteiro)",
+     "x_name": "Rodada",
+     "digits": 0,
+     "floor": 0,
+     "ceiling": 100
+    }
+   ],
+   "answer": "A cooperação sobrevive sem ser ótima. Vizinhos com a personalidade dos Vits ajudam em 56% das rodadas, entre o equilíbrio de quem só pensa em si (0 de 6) e o melhor para todos (6 de 6).",
+   "findings": [
+    "O jogo é um dilema: cada trabalho custa 1 e devolve 0,45 a quem trabalha, mas 2,70 ao grupo. O único equilíbrio de Nash em uma rodada é ninguém ajudar.",
+    "Se o conserto exigir pelo menos 4 pessoas, o jogo vira coordenação e passa a ter 16 equilíbrios: ninguém, ou exatamente quatro. Nesse desenho confiar vale a pena.",
+    "Um caronista entre cinco condicionais muda a participação de 100% para 81%.",
+    "O custo pesa: entre os vizinhos da cidade, a participação vai de 65% com trabalho barato a 26% com trabalho caro."
+   ],
+   "numbers": {
+    "nash_one_round": [
+     "000000"
+    ],
+    "nash_threshold_4": 16,
+    "best_workers": 6,
+    "cooperation": {
+     "Todos sempre ajudam | custo 0.6": {
+      "value": 1.0,
+      "lo": 1.0,
+      "hi": 1.0,
+      "sd": 0.0,
+      "n": 200
+     },
+     "Todos sempre ajudam | custo 1.0": {
+      "value": 1.0,
+      "lo": 1.0,
+      "hi": 1.0,
+      "sd": 0.0,
+      "n": 200
+     },
+     "Todos sempre ajudam | custo 1.6": {
+      "value": 1.0,
+      "lo": 1.0,
+      "hi": 1.0,
+      "sd": 0.0,
+      "n": 200
+     },
+     "Ninguém ajuda | custo 0.6": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "sd": 0.0,
+      "n": 200
+     },
+     "Ninguém ajuda | custo 1.0": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "sd": 0.0,
+      "n": 200
+     },
+     "Ninguém ajuda | custo 1.6": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "sd": 0.0,
+      "n": 200
+     },
+     "Ajudam se os outros ajudam | custo 0.6": {
+      "value": 0.995986,
+      "lo": 0.990833,
+      "hi": 0.998694,
+      "sd": 0.035298,
+      "n": 200
+     },
+     "Ajudam se os outros ajudam | custo 1.0": {
+      "value": 0.995986,
+      "lo": 0.990833,
+      "hi": 0.998694,
+      "sd": 0.035298,
+      "n": 200
+     },
+     "Ajudam se os outros ajudam | custo 1.6": {
+      "value": 0.995986,
+      "lo": 0.990833,
+      "hi": 0.998694,
+      "sd": 0.035298,
+      "n": 200
+     },
+     "Cinco condicionais e um caronista | custo 0.6": {
+      "value": 0.808931,
+      "lo": 0.789733,
+      "hi": 0.824542,
+      "sd": 0.123323,
+      "n": 200
+     },
+     "Cinco condicionais e um caronista | custo 1.0": {
+      "value": 0.808931,
+      "lo": 0.789733,
+      "hi": 0.824542,
+      "sd": 0.123323,
+      "n": 200
+     },
+     "Cinco condicionais e um caronista | custo 1.6": {
+      "value": 0.808931,
+      "lo": 0.789733,
+      "hi": 0.824542,
+      "sd": 0.123323,
+      "n": 200
+     },
+     "Reciprocidade com memória | custo 0.6": {
+      "value": 0.538319,
+      "lo": 0.499455,
+      "hi": 0.575153,
+      "sd": 0.286503,
+      "n": 200
+     },
+     "Reciprocidade com memória | custo 1.0": {
+      "value": 0.538319,
+      "lo": 0.499455,
+      "hi": 0.575153,
+      "sd": 0.286503,
+      "n": 200
+     },
+     "Reciprocidade com memória | custo 1.6": {
+      "value": 0.538319,
+      "lo": 0.499455,
+      "hi": 0.575153,
+      "sd": 0.286503,
+      "n": 200
+     },
+     "Reciprocidade e um caronista | custo 0.6": {
+      "value": 0.124236,
+      "lo": 0.114916,
+      "hi": 0.133793,
+      "sd": 0.069976,
+      "n": 200
+     },
+     "Reciprocidade e um caronista | custo 1.0": {
+      "value": 0.124236,
+      "lo": 0.114916,
+      "hi": 0.133793,
+      "sd": 0.069976,
+      "n": 200
+     },
+     "Reciprocidade e um caronista | custo 1.6": {
+      "value": 0.124236,
+      "lo": 0.114916,
+      "hi": 0.133793,
+      "sd": 0.069976,
+      "n": 200
+     },
+     "Vizinhos da cidade | custo 0.6": {
+      "value": 0.646722,
+      "lo": 0.642139,
+      "hi": 0.650974,
+      "sd": 0.032222,
+      "n": 200
+     },
+     "Vizinhos da cidade | custo 1.0": {
+      "value": 0.55625,
+      "lo": 0.551931,
+      "hi": 0.560292,
+      "sd": 0.030472,
+      "n": 200
+     },
+     "Vizinhos da cidade | custo 1.6": {
+      "value": 0.261306,
+      "lo": 0.250522,
+      "hi": 0.272181,
+      "sd": 0.080423,
+      "n": 200
+     }
+    },
+    "payoff": {
+     "Todos sempre ajudam | custo 0.6": 4.376667,
+     "Todos sempre ajudam | custo 1.0": 3.976667,
+     "Todos sempre ajudam | custo 1.6": 3.376667,
+     "Ninguém ajuda | custo 0.6": 0.016667,
+     "Ninguém ajuda | custo 1.0": 0.016667,
+     "Ninguém ajuda | custo 1.6": 0.016667,
+     "Ajudam se os outros ajudam | custo 0.6": 4.353088,
+     "Ajudam se os outros ajudam | custo 1.0": 3.954693,
+     "Ajudam se os outros ajudam | custo 1.6": 3.357101,
+     "Cinco condicionais e um caronista | custo 0.6": 4.285054,
+     "Cinco condicionais e um caronista | custo 1.0": 3.961482,
+     "Cinco condicionais e um caronista | custo 1.6": 3.476124,
+     "Reciprocidade com memória | custo 0.6": 2.507433,
+     "Reciprocidade com memória | custo 1.0": 2.292106,
+     "Reciprocidade com memória | custo 1.6": 1.969114,
+     "Reciprocidade e um caronista | custo 0.6": 0.347954,
+     "Reciprocidade e um caronista | custo 1.0": 0.29826,
+     "Reciprocidade e um caronista | custo 1.6": 0.223718,
+     "Vizinhos da cidade | custo 0.6": 4.280679,
+     "Vizinhos da cidade | custo 1.0": 2.8013,
+     "Vizinhos da cidade | custo 1.6": 0.354986
+    }
+   }
+  },
+  "EXP-07": {
+   "id": "EXP-07",
+   "n": 200,
+   "unit": "cidades por braço",
+   "runs": 600,
+   "seconds": 204.0,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "shares",
+     "title": "Decisão sobre a estação",
+     "rows": [
+      {
+       "label": "Versão 0.1, Lite",
+       "values": {
+        "cooperativa": 47,
+        "concessao": 0,
+        "adiamento": 3
+       }
+      },
+      {
+       "label": "Versão 0.1, Deep",
+       "values": {
+        "cooperativa": 17,
+        "concessao": 20,
+        "adiamento": 13
+       }
+      },
+      {
+       "label": "Versão 0.1, se todos votassem",
+       "values": {
+        "cooperativa": 0,
+        "concessao": 50,
+        "adiamento": 0
+       }
+      },
+      {
+       "label": "Versão 0.2, Deep",
+       "values": {
+        "concessao": 88,
+        "cooperativa": 94,
+        "adiamento": 18
+       }
+      },
+      {
+       "label": "Versão 0.2, Lite",
+       "values": {
+        "cooperativa": 143,
+        "concessao": 44,
+        "adiamento": 13
+       }
+      },
+      {
+       "label": "Versão 0.2, Deep sem influência social",
+       "values": {
+        "cooperativa": 131,
+        "concessao": 48,
+        "adiamento": 21
+       }
+      },
+      {
+       "label": "Versão 0.2, Deep, se todos votassem",
+       "values": {
+        "adiamento": 29,
+        "concessao": 108,
+        "cooperativa": 63
+       }
+      }
+     ],
+     "parts": [
+      [
+       "cooperativa",
+       "Cooperativa",
+       "#008a72"
+      ],
+      [
+       "concessao",
+       "Concessão",
+       "#c24a2c"
+      ],
+      [
+       "adiamento",
+       "Adiamento ou empate",
+       "#b9b09c"
+      ]
+     ]
+    },
+    {
+     "kind": "spread",
+     "title": "Vantagem da cooperativa sobre a concessão",
+     "groups": [
+      {
+       "label": "Deep",
+       "values": [
+        -3,
+        -4,
+        4,
+        -8,
+        5,
+        -1,
+        -1,
+        -2,
+        6,
+        -1,
+        5,
+        -4,
+        6,
+        5,
+        0,
+        2,
+        -11,
+        8,
+        -3,
+        -5,
+        3,
+        -5,
+        2,
+        2,
+        3,
+        2,
+        5,
+        -3,
+        3,
+        -1,
+        5,
+        -1,
+        3,
+        2,
+        2,
+        -1,
+        -6,
+        3,
+        -4,
+        1,
+        3,
+        4,
+        -3,
+        1,
+        4,
+        -1,
+        -1,
+        1,
+        -1,
+        0,
+        -5,
+        -2,
+        6,
+        -5,
+        1,
+        0,
+        1,
+        -2,
+        4,
+        0,
+        1,
+        -9,
+        7,
+        -7,
+        3,
+        -2,
+        -1,
+        0,
+        4,
+        2,
+        1,
+        -2,
+        -5,
+        3,
+        1,
+        -1,
+        7,
+        6,
+        -1,
+        8,
+        -2,
+        4,
+        2,
+        0,
+        3,
+        -1,
+        1,
+        -4,
+        0,
+        0,
+        3,
+        7,
+        -3,
+        -3,
+        1,
+        -2,
+        -10,
+        2,
+        4,
+        3,
+        3,
+        0,
+        2,
+        7,
+        1,
+        1,
+        -4,
+        -3,
+        -2,
+        2,
+        -6,
+        -1,
+        -2,
+        5,
+        -1,
+        6,
+        4,
+        4,
+        0,
+        5,
+        2,
+        5,
+        -1,
+        -6,
+        0,
+        1,
+        -1,
+        1,
+        2,
+        5,
+        3,
+        0,
+        -3,
+        4,
+        -6,
+        -2,
+        3,
+        -6,
+        4,
+        2,
+        1,
+        2,
+        -1,
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        -5,
+        3,
+        -3,
+        9,
+        2,
+        -1,
+        -3,
+        -8,
+        2,
+        -1,
+        -2,
+        2,
+        -5,
+        -1,
+        1,
+        -3,
+        -1,
+        -1,
+        2,
+        -1,
+        3,
+        -4,
+        0,
+        2,
+        0,
+        -2,
+        3,
+        2,
+        -3,
+        -6,
+        1,
+        -2,
+        -2,
+        -2,
+        -1,
+        -1,
+        -6,
+        3,
+        0,
+        -2,
+        0,
+        -3,
+        6,
+        2,
+        -3,
+        2,
+        -5,
+        2,
+        0,
+        -2,
+        -1,
+        -3
+       ],
+       "hue": "#008a72"
+      },
+      {
+       "label": "Lite",
+       "values": [
+        6,
+        -3,
+        1,
+        -3,
+        5,
+        4,
+        1,
+        2,
+        6,
+        0,
+        3,
+        1,
+        8,
+        5,
+        1,
+        3,
+        -4,
+        5,
+        3,
+        -1,
+        6,
+        2,
+        4,
+        4,
+        -3,
+        1,
+        5,
+        3,
+        4,
+        2,
+        4,
+        -2,
+        2,
+        1,
+        3,
+        3,
+        6,
+        1,
+        1,
+        0,
+        3,
+        3,
+        -1,
+        3,
+        1,
+        1,
+        1,
+        6,
+        7,
+        3,
+        3,
+        6,
+        6,
+        4,
+        1,
+        4,
+        5,
+        -2,
+        4,
+        0,
+        2,
+        6,
+        6,
+        5,
+        7,
+        1,
+        3,
+        2,
+        4,
+        -1,
+        1,
+        2,
+        -2,
+        6,
+        3,
+        0,
+        0,
+        7,
+        -3,
+        9,
+        -1,
+        4,
+        1,
+        -2,
+        4,
+        2,
+        1,
+        1,
+        2,
+        -1,
+        2,
+        5,
+        -4,
+        3,
+        2,
+        3,
+        -10,
+        1,
+        9,
+        5,
+        5,
+        5,
+        2,
+        -1,
+        2,
+        1,
+        0,
+        -1,
+        1,
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0,
+        5,
+        4,
+        8,
+        4,
+        1,
+        3,
+        2,
+        -4,
+        1,
+        1,
+        2,
+        3,
+        1,
+        3,
+        3,
+        5,
+        -1,
+        4,
+        2,
+        -3,
+        3,
+        -2,
+        3,
+        5,
+        6,
+        8,
+        5,
+        4,
+        2,
+        3,
+        1,
+        -1,
+        0,
+        -1,
+        -2,
+        6,
+        5,
+        0,
+        -2,
+        -1,
+        0,
+        -3,
+        -2,
+        2,
+        -1,
+        1,
+        3,
+        2,
+        3,
+        -4,
+        4,
+        4,
+        3,
+        0,
+        0,
+        3,
+        -1,
+        1,
+        -5,
+        4,
+        -2,
+        -7,
+        7,
+        0,
+        -2,
+        -1,
+        5,
+        2,
+        -4,
+        -1,
+        8,
+        -2,
+        2,
+        -1,
+        3,
+        4,
+        1,
+        -2,
+        3,
+        6,
+        1,
+        -3,
+        1,
+        -1
+       ],
+       "hue": "#cc9417"
+      },
+      {
+       "label": "Deep sem influência social",
+       "values": [
+        3,
+        -2,
+        1,
+        -3,
+        3,
+        0,
+        2,
+        3,
+        6,
+        0,
+        7,
+        1,
+        6,
+        5,
+        1,
+        -2,
+        -2,
+        8,
+        1,
+        -3,
+        6,
+        -2,
+        4,
+        2,
+        2,
+        4,
+        5,
+        5,
+        -1,
+        2,
+        4,
+        -2,
+        2,
+        1,
+        5,
+        0,
+        1,
+        2,
+        0,
+        1,
+        4,
+        5,
+        0,
+        2,
+        -4,
+        -1,
+        -1,
+        6,
+        7,
+        4,
+        3,
+        6,
+        8,
+        4,
+        2,
+        3,
+        2,
+        0,
+        1,
+        8,
+        2,
+        0,
+        6,
+        6,
+        9,
+        -2,
+        2,
+        2,
+        5,
+        -2,
+        1,
+        1,
+        -4,
+        5,
+        1,
+        0,
+        8,
+        7,
+        -1,
+        3,
+        -2,
+        4,
+        0,
+        2,
+        3,
+        0,
+        1,
+        0,
+        1,
+        -3,
+        3,
+        8,
+        -6,
+        0,
+        5,
+        3,
+        -7,
+        1,
+        11,
+        5,
+        5,
+        2,
+        2,
+        0,
+        1,
+        1,
+        -3,
+        -1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        7,
+        2,
+        5,
+        4,
+        4,
+        8,
+        4,
+        3,
+        2,
+        4,
+        -1,
+        -4,
+        -3,
+        2,
+        5,
+        1,
+        4,
+        2,
+        3,
+        -3,
+        3,
+        1,
+        0,
+        5,
+        -2,
+        5,
+        -7,
+        6,
+        5,
+        5,
+        3,
+        0,
+        2,
+        0,
+        1,
+        2,
+        1,
+        -3,
+        6,
+        5,
+        0,
+        -3,
+        -1,
+        0,
+        -1,
+        -4,
+        -3,
+        2,
+        1,
+        3,
+        -3,
+        3,
+        -5,
+        4,
+        5,
+        3,
+        2,
+        3,
+        2,
+        -2,
+        1,
+        -4,
+        -2,
+        0,
+        -7,
+        4,
+        1,
+        -3,
+        -2,
+        0,
+        2,
+        -2,
+        1,
+        -2,
+        -3,
+        3,
+        1,
+        5,
+        1,
+        3,
+        -2,
+        -1,
+        3,
+        -1,
+        -3,
+        0,
+        2
+       ],
+       "hue": "#3f5da3"
+      }
+     ],
+     "unit": "votos de diferença (negativo: concessão na frente)",
+     "digits": 0
+    }
+   ],
+   "answer": "Nenhum resultado é garantido. Em 200 sementes no Deep: cooperativa 94, concessão 88, adiamento 18. Na 0.1, no Lite, eram 47, 0 e 3 em 50.",
+   "findings": [
+    "O resultado mais comum no Deep é cooperativa, em 47% das cidades (IC 95%: 40% a 54%).",
+    "Comparecem 75% (IC 95%: 74 a 76) dos adultos no Deep e 77% (IC 95%: 76 a 78) no Lite.",
+    "Quem falta decide: se todos votassem, o resultado seria outro em 38% das cidades.",
+    "Quem mais comparece: Davi, Eva, Gael. Quem mais falta: Vera, Tomás, Luca."
+   ],
+   "numbers": {
+    "results": {
+     "Deep": {
+      "concessao": 88,
+      "cooperativa": 94,
+      "adiamento": 18
+     },
+     "Lite": {
+      "cooperativa": 143,
+      "concessao": 44,
+      "adiamento": 13
+     },
+     "Deep sem influência social": {
+      "cooperativa": 131,
+      "concessao": 48,
+      "adiamento": 21
+     }
+    },
+    "if_everybody_voted": {
+     "adiamento": 29,
+     "concessao": 108,
+     "cooperativa": 63
+    },
+    "changed_by_absence": {
+     "value": 0.38,
+     "ci": [
+      0.31559,
+      0.448933
+     ]
+    },
+    "turnout": {
+     "Deep": {
+      "value": 0.7508,
+      "lo": 0.739795,
+      "hi": 0.7614,
+      "sd": 0.078448,
+      "n": 200
+     },
+     "Lite": {
+      "value": 0.7746,
+      "lo": 0.764,
+      "hi": 0.7848,
+      "sd": 0.07684,
+      "n": 200
+     },
+     "Deep sem influência social": {
+      "value": 0.7642,
+      "lo": 0.753595,
+      "hi": 0.7744,
+      "sd": 0.076758,
+      "n": 200
+     }
+    },
+    "margin": {
+     "Deep": {
+      "value": 0.16,
+      "lo": -0.33,
+      "hi": 0.670125,
+      "sd": 3.581696,
+      "n": 200
+     },
+     "Lite": {
+      "value": 1.87,
+      "lo": 1.444875,
+      "hi": 2.275,
+      "sd": 3.052818,
+      "n": 200
+     },
+     "Deep sem influência social": {
+      "value": 1.575,
+      "lo": 1.125,
+      "hi": 2.0,
+      "sd": 3.25227,
+      "n": 200
+     }
+    },
+    "people": {
+     "vit.ada": {
+      "concessao": 5,
+      "cooperativa": 144,
+      "faltou": 46,
+      "adiamento": 5
+     },
+     "vit.amalia": {
+      "adiamento": 11,
+      "concessao": 100,
+      "faltou": 71,
+      "cooperativa": 18
+     },
+     "vit.beatriz": {
+      "concessao": 142,
+      "faltou": 57,
+      "cooperativa": 1
+     },
+     "vit.bia": {
+      "cooperativa": 116,
+      "faltou": 53,
+      "concessao": 14,
+      "adiamento": 17
+     },
+     "vit.caue": {
+      "cooperativa": 117,
+      "adiamento": 10,
+      "faltou": 68,
+      "concessao": 5
+     },
+     "vit.celia": {
+      "faltou": 43,
+      "concessao": 34,
+      "cooperativa": 102,
+      "adiamento": 21
+     },
+     "vit.davi": {
+      "cooperativa": 186,
+      "faltou": 13,
+      "adiamento": 1
+     },
+     "vit.eva": {
+      "cooperativa": 166,
+      "faltou": 22,
+      "adiamento": 12
+     },
+     "vit.gael": {
+      "concessao": 177,
+      "faltou": 22,
+      "adiamento": 1
+     },
+     "vit.ines": {
+      "cooperativa": 161,
+      "faltou": 32,
+      "adiamento": 7
+     },
+     "vit.iris": {
+      "concessao": 132,
+      "faltou": 54,
+      "cooperativa": 14
+     },
+     "vit.ivo": {
+      "concessao": 170,
+      "faltou": 29,
+      "cooperativa": 1
+     },
+     "vit.lidia": {
+      "faltou": 40,
+      "cooperativa": 148,
+      "adiamento": 10,
+      "concessao": 2
+     },
+     "vit.luca": {
+      "concessao": 22,
+      "faltou": 130,
+      "adiamento": 9,
+      "cooperativa": 39
+     },
+     "vit.marta": {
+      "concessao": 95,
+      "cooperativa": 68,
+      "adiamento": 13,
+      "faltou": 24
+     },
+     "vit.nilo": {
+      "cooperativa": 138,
+      "faltou": 45,
+      "concessao": 6,
+      "adiamento": 11
+     },
+     "vit.nina": {
+      "faltou": 60,
+      "concessao": 116,
+      "cooperativa": 12,
+      "adiamento": 12
+     },
+     "vit.noa": {
+      "faltou": 53,
+      "concessao": 147
+     },
+     "vit.otavio": {
+      "concessao": 62,
+      "adiamento": 58,
+      "faltou": 58,
+      "cooperativa": 22
+     },
+     "vit.raul": {
+      "concessao": 173,
+      "faltou": 27
+     },
+     "vit.rosa": {
+      "faltou": 39,
+      "cooperativa": 150,
+      "concessao": 3,
+      "adiamento": 8
+     },
+     "vit.teo": {
+      "cooperativa": 159,
+      "faltou": 29,
+      "adiamento": 9,
+      "concessao": 3
+     },
+     "vit.tomas": {
+      "faltou": 117,
+      "concessao": 79,
+      "adiamento": 2,
+      "cooperativa": 2
+     },
+     "vit.vera": {
+      "concessao": 103,
+      "faltou": 74,
+      "cooperativa": 18,
+      "adiamento": 5
+     },
+     "vit.yara": {
+      "faltou": 40,
+      "concessao": 160
+     }
+    },
+    "assembly": {
+     "value": 12.3825,
+     "lo": 12.1875,
+     "hi": 12.575,
+     "sd": 1.497047,
+     "n": 200
+    }
+   }
+  },
+  "EXP-08": {
+   "id": "EXP-08",
+   "n": 100,
+   "unit": "sementes",
+   "runs": 625,
+   "seconds": 1103.1,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "lines",
+     "title": "Dívida a mais depois da conta inesperada",
+     "x": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ],
+     "series": [
+      {
+       "label": "Valença",
+       "y": [
+        58.1916,
+        58.5467,
+        56.7689,
+        54.737,
+        54.5415,
+        51.1796,
+        47.1006,
+        45.7068,
+        42.8054,
+        38.9093,
+        36.0755,
+        33.4663,
+        31.3499,
+        30.2586,
+        29.253,
+        26.8884,
+        23.9131,
+        23.0066,
+        20.7513,
+        19.4221,
+        18.4131
+       ],
+       "hue": "#008a72"
+      },
+      {
+       "label": "Varela",
+       "y": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Monteiro",
+       "y": [
+        27.5452,
+        19.7223,
+        11.3633,
+        13.3607,
+        19.3105,
+        6.0298,
+        1.271,
+        0.2725,
+        0.1678,
+        0.0,
+        0.1817,
+        1.9788,
+        1.3971,
+        0.4349,
+        0.0477,
+        0.0406,
+        0.0,
+        0.0474,
+        0.472,
+        0.3177,
+        0.3435
+       ],
+       "hue": "#3f5da3"
+      },
+      {
+       "label": "Salles",
+       "y": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.008,
+        0.0177,
+        0.1292,
+        0.1292,
+        0.009,
+        0.0,
+        0.1421,
+        0.5634,
+        0.3651,
+        0.239,
+        0.1731,
+        0.1821,
+        0.0064,
+        0.2361,
+        2.2751,
+        1.5868,
+        0.8657
+       ],
+       "hue": "#cc9417"
+      },
+      {
+       "label": "Prado",
+       "y": [
+        9.8186,
+        5.1977,
+        3.0539,
+        2.7672,
+        4.2215,
+        2.1635,
+        0.5557,
+        0.2316,
+        0.0624,
+        0.0164,
+        0.0236,
+        0.236,
+        0.2992,
+        0.2454,
+        0.1688,
+        0.0232,
+        0.0,
+        0.0,
+        0.0489,
+        0.1257,
+        0.0952
+       ],
+       "hue": "#8a3a72"
+      }
+     ],
+     "unit": "coroas acima da mesma cidade sem a conta",
+     "x_name": "Dias depois",
+     "digits": 0
+    },
+    {
+     "kind": "intervals",
+     "title": "Dias de dívida a mais",
+     "rows": [
+      {
+       "label": "Valença",
+       "value": 19.89,
+       "lo": 19.41,
+       "hi": 20.29,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Varela",
+       "value": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Monteiro",
+       "value": 6.95,
+       "lo": 6.59,
+       "hi": 7.34025,
+       "hue": "#3f5da3"
+      },
+      {
+       "label": "Salles",
+       "value": 0.85,
+       "lo": 0.53,
+       "hi": 1.23,
+       "hue": "#cc9417"
+      },
+      {
+       "label": "Prado",
+       "value": 4.27,
+       "lo": 3.79,
+       "hi": 4.74,
+       "hue": "#8a3a72"
+      }
+     ],
+     "unit": "dias",
+     "digits": 1,
+     "zero": true
+    },
+    {
+     "kind": "shares",
+     "title": "O que a crise ensinou",
+     "rows": [
+      {
+       "label": "Valença",
+       "values": {
+        "cooperation": 74,
+        "security": 6,
+        "autonomy": 12
+       }
+      },
+      {
+       "label": "Monteiro",
+       "values": {
+        "security": 53,
+        "cooperation": 24
+       }
+      },
+      {
+       "label": "Salles",
+       "values": {
+        "autonomy": 8
+       }
+      },
+      {
+       "label": "Prado",
+       "values": {
+        "autonomy": 2,
+        "cooperation": 5
+       }
+      }
+     ],
+     "parts": [
+      [
+       "security",
+       "Mais segurança",
+       "#3f5da3"
+      ],
+      [
+       "autonomy",
+       "Mais autonomia",
+       "#cc9417"
+      ],
+      [
+       "cooperation",
+       "Mais cooperação",
+       "#008a72"
+      ]
+     ],
+     "note": "Mudanças de motivação registradas nas casas que receberam a conta."
+    },
+    {
+     "kind": "lines",
+     "title": "Desigualdade em cidades geradas",
+     "x": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60
+     ],
+     "series": [
+      {
+       "label": "Gini",
+       "y": [
+        0.421774,
+        0.436991,
+        0.469561,
+        0.516433,
+        0.554896,
+        0.571709,
+        0.595057,
+        0.635501,
+        0.642121,
+        0.650827,
+        0.674054,
+        0.690165,
+        0.68418
+       ],
+       "lo": [
+        0.403484,
+        0.419648,
+        0.450247,
+        0.497216,
+        0.534364,
+        0.550283,
+        0.569785,
+        0.609919,
+        0.618496,
+        0.625992,
+        0.651496,
+        0.668795,
+        0.661784
+       ],
+       "hi": [
+        0.439123,
+        0.45349,
+        0.48832,
+        0.5352,
+        0.575919,
+        0.592348,
+        0.618355,
+        0.659429,
+        0.663698,
+        0.674264,
+        0.695116,
+        0.711013,
+        0.705082
+       ],
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "0 (todos iguais) a 1",
+     "digits": 2,
+     "floor": 0,
+     "ceiling": 1
+    }
+   ],
+   "answer": "A mesma conta de 60 coroas deixa os Valença 19,9 dias a mais no vermelho e os Varela, 0,0.",
+   "findings": [
+    "O sentimento de segurança cai na casa mais atingida: −0,031 (IC 95%: −0,041 a −0,022) em uma escala de 0 a 1.",
+    "A mesma crise ensina coisas diferentes. Nas casas atingidas houve 184 mudanças de motivação: 59 por mais segurança, 22 por mais autonomia, 103 por mais cooperação.",
+    "Em cidades geradas com 60 pessoas, a desigualdade (Gini do patrimônio das casas) vai de 0,42 a 0,68 em 60 dias. A ordem das casas muda bastante: correlação de 0,01 entre a posição inicial e a final."
+   ],
+   "numbers": {
+    "extra_debt_days": {
+     "casa.valenca": {
+      "value": 19.89,
+      "lo": 19.41,
+      "hi": 20.29,
+      "sd": 2.308942,
+      "n": 100
+     },
+     "casa.varela": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "sd": 0.0,
+      "n": 100
+     },
+     "casa.monteiro": {
+      "value": 6.95,
+      "lo": 6.59,
+      "hi": 7.34025,
+      "sd": 1.986698,
+      "n": 100
+     },
+     "casa.salles": {
+      "value": 0.85,
+      "lo": 0.53,
+      "hi": 1.23,
+      "sd": 1.731322,
+      "n": 100
+     },
+     "casa.prado": {
+      "value": 4.27,
+      "lo": 3.79,
+      "hi": 4.74,
+      "sd": 2.343506,
+      "n": 100
+     }
+    },
+    "safety": {
+     "casa.valenca": {
+      "value": -0.031335,
+      "lo": -0.040769,
+      "hi": -0.021814,
+      "sd": 0.047829,
+      "n": 100,
+      "dz": -0.655144,
+      "up": 0.24
+     },
+     "casa.varela": {
+      "value": -1e-06,
+      "lo": -5e-06,
+      "hi": 3e-06,
+      "sd": 2.1e-05,
+      "n": 100,
+      "dz": -0.027036,
+      "up": 0.17
+     },
+     "casa.monteiro": {
+      "value": -0.004739,
+      "lo": -0.008047,
+      "hi": -0.002039,
+      "sd": 0.015372,
+      "n": 100,
+      "dz": -0.308301,
+      "up": 0.02
+     },
+     "casa.salles": {
+      "value": -0.009475,
+      "lo": -0.012815,
+      "hi": -0.006588,
+      "sd": 0.015791,
+      "n": 100,
+      "dz": -0.600033,
+      "up": 0.27
+     },
+     "casa.prado": {
+      "value": -0.001616,
+      "lo": -0.003217,
+      "hi": -0.000203,
+      "sd": 0.007746,
+      "n": 100,
+      "dz": -0.208641,
+      "up": 0.46
+     }
+    },
+    "lessons": {
+     "casa.valenca": {
+      "cooperation": 74,
+      "security": 6,
+      "autonomy": 12
+     },
+     "casa.varela": {},
+     "casa.monteiro": {
+      "security": 53,
+      "cooperation": 24
+     },
+     "casa.salles": {
+      "autonomy": 8
+     },
+     "casa.prado": {
+      "autonomy": 2,
+      "cooperation": 5
+     }
+    },
+    "gini_start": 0.421774,
+    "gini_end": 0.68418,
+    "rank": {
+     "value": 0.012097,
+     "lo": -0.078618,
+     "hi": 0.101549,
+     "sd": 0.231179,
+     "n": 25
+    },
+    "cities": 25,
+    "bill": 60,
+    "owing": 0.855172
+   }
+  },
+  "EXP-09": {
+   "id": "EXP-09",
+   "n": 100,
+   "unit": "sementes",
+   "runs": 1200,
+   "seconds": 547.0,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "grid",
+     "title": "Qualidade do sono de Inês",
+     "columns": [
+      "rua quieta",
+      "rua média",
+      "rua barulhenta"
+     ],
+     "rows": [
+      "Cama básica, sono pesado",
+      "Cama básica, sono leve",
+      "Cama premium, sono pesado",
+      "Cama premium, sono leve"
+     ],
+     "cells": [
+      [
+       88.7955,
+       87.9482,
+       87.0613
+      ],
+      [
+       86.584,
+       81.8544,
+       77.0191
+      ],
+      [
+       120.2001,
+       119.4945,
+       118.6568
+      ],
+      [
+       118.2223,
+       113.8683,
+       109.5607
+      ]
+     ],
+     "digits": 0,
+     "note": "Média de 7 noites. 100 é a recuperação de referência do modelo: cama básica, silêncio e calma. Tudo o mais é igual."
+    },
+    {
+     "kind": "intervals",
+     "title": "Horas de sono poupadas pela cama premium",
+     "rows": [
+      {
+       "label": "Sono pesado, quieta",
+       "value": 1.08989,
+       "lo": 1.019254,
+       "hi": 1.156642,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Sono pesado, média",
+       "value": 1.0036,
+       "lo": 0.919049,
+       "hi": 1.084685,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Sono pesado, barulhenta",
+       "value": 1.04537,
+       "lo": 0.970274,
+       "hi": 1.113093,
+       "hue": "#008a72"
+      },
+      {
+       "label": "Sono leve, quieta",
+       "value": 0.97301,
+       "lo": 0.904389,
+       "hi": 1.041551,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Sono leve, média",
+       "value": 0.99589,
+       "lo": 0.927779,
+       "hi": 1.062844,
+       "hue": "#c24a2c"
+      },
+      {
+       "label": "Sono leve, barulhenta",
+       "value": 0.99359,
+       "lo": 0.918129,
+       "hi": 1.064897,
+       "hue": "#c24a2c"
+      }
+     ],
+     "unit": "horas por noite",
+     "digits": 2,
+     "zero": true
+    }
+   ],
+   "answer": "Mudam. Com a cama premium a pessoa se recupera antes e dorme 61 minutos a menos por noite. A rua barulhenta tira 9,6 pontos do sono leve e 1,7 do pesado.",
+   "findings": [
+    "Da rua quieta à barulhenta, a qualidade do sono muda −9,6 pontos (IC 95%: −9,9 a −9,2) com sono leve e −1,7 pontos (IC 95%: −1,8 a −1,6) com sono pesado.",
+    "Horas de sono com a cama premium em vez da básica: −1,02 h (IC 95%: −1,05 a −0,98). Tempo livre: +0,76 h (IC 95%: +0,72 a +0,80) por dia.",
+    "A energia ao acordar sobe com a cama premium para quem tem sono leve em rua barulhenta: +4,2 pontos (IC 95%: +4,0 a +4,4). O despertador do corpo compensa parte da diferença dormindo mais."
+   ],
+   "numbers": {
+    "quality": {
+     "Cama básica, sono pesado": [
+      88.7955,
+      87.9482,
+      87.0613
+     ],
+     "Cama básica, sono leve": [
+      86.584,
+      81.8544,
+      77.0191
+     ],
+     "Cama premium, sono pesado": [
+      120.2001,
+      119.4945,
+      118.6568
+     ],
+     "Cama premium, sono leve": [
+      118.2223,
+      113.8683,
+      109.5607
+     ]
+    },
+    "noise_effect": {
+     "0.15": {
+      "value": -0.017342,
+      "lo": -0.01838,
+      "hi": -0.016327,
+      "sd": 0.005321,
+      "n": 100,
+      "dz": -3.258992,
+      "up": 0.0
+     },
+     "0.85": {
+      "value": -0.095649,
+      "lo": -0.099209,
+      "hi": -0.092338,
+      "sd": 0.01771,
+      "n": 100,
+      "dz": -5.400857,
+      "up": 0.0
+     }
+    },
+    "hours_gain": {
+     "value": -1.016892,
+     "lo": -1.048582,
+     "hi": -0.982748,
+     "sd": 0.169831,
+     "n": 100,
+     "dz": -5.987677,
+     "up": 0.0
+    },
+    "free_gain": {
+     "value": 0.759903,
+     "lo": 0.720289,
+     "hi": 0.803177,
+     "sd": 0.213273,
+     "n": 100,
+     "dz": 3.563052,
+     "up": 1.0
+    },
+    "bed_gain": {
+     "0.15|0.1|energy": {
+      "value": 1.9214,
+      "lo": 1.7069,
+      "hi": 2.14071,
+      "sd": 1.081371,
+      "n": 100,
+      "dz": 1.776818,
+      "up": 0.97
+     },
+     "0.15|0.1|hours": {
+      "value": -1.08989,
+      "lo": -1.156642,
+      "hi": -1.019254,
+      "sd": 0.350687,
+      "n": 100,
+      "dz": -3.107867,
+      "up": 0.02
+     },
+     "0.15|0.1|free": {
+      "value": 0.8261,
+      "lo": 0.734481,
+      "hi": 0.917105,
+      "sd": 0.467059,
+      "n": 100,
+      "dz": 1.768725,
+      "up": 0.99
+     },
+     "0.15|0.5|energy": {
+      "value": 2.1587,
+      "lo": 1.940648,
+      "hi": 2.381703,
+      "sd": 1.067945,
+      "n": 100,
+      "dz": 2.021359,
+      "up": 0.97
+     },
+     "0.15|0.5|hours": {
+      "value": -1.0036,
+      "lo": -1.084685,
+      "hi": -0.919049,
+      "sd": 0.42184,
+      "n": 100,
+      "dz": -2.379099,
+      "up": 0.0
+     },
+     "0.15|0.5|free": {
+      "value": 0.7247,
+      "lo": 0.631076,
+      "hi": 0.818253,
+      "sd": 0.475357,
+      "n": 100,
+      "dz": 1.524539,
+      "up": 0.95
+     },
+     "0.15|0.9|energy": {
+      "value": 2.1732,
+      "lo": 1.974688,
+      "hi": 2.395353,
+      "sd": 1.07062,
+      "n": 100,
+      "dz": 2.029851,
+      "up": 0.97
+     },
+     "0.15|0.9|hours": {
+      "value": -1.04537,
+      "lo": -1.113093,
+      "hi": -0.970274,
+      "sd": 0.371286,
+      "n": 100,
+      "dz": -2.815535,
+      "up": 0.0
+     },
+     "0.15|0.9|free": {
+      "value": 0.871817,
+      "lo": 0.785282,
+      "hi": 0.956872,
+      "sd": 0.449531,
+      "n": 100,
+      "dz": 1.939389,
+      "up": 0.96
+     },
+     "0.85|0.1|energy": {
+      "value": 2.9911,
+      "lo": 2.629892,
+      "hi": 3.27642,
+      "sd": 1.687045,
+      "n": 100,
+      "dz": 1.772982,
+      "up": 0.99
+     },
+     "0.85|0.1|hours": {
+      "value": -0.97301,
+      "lo": -1.041551,
+      "hi": -0.904389,
+      "sd": 0.352485,
+      "n": 100,
+      "dz": -2.760426,
+      "up": 0.0
+     },
+     "0.85|0.1|free": {
+      "value": 0.662633,
+      "lo": 0.568064,
+      "hi": 0.755657,
+      "sd": 0.475706,
+      "n": 100,
+      "dz": 1.392948,
+      "up": 0.93
+     },
+     "0.85|0.5|energy": {
+      "value": 3.6187,
+      "lo": 3.441058,
+      "hi": 3.791527,
+      "sd": 0.913969,
+      "n": 100,
+      "dz": 3.959326,
+      "up": 1.0
+     },
+     "0.85|0.5|hours": {
+      "value": -0.99589,
+      "lo": -1.062844,
+      "hi": -0.927779,
+      "sd": 0.345985,
+      "n": 100,
+      "dz": -2.87842,
+      "up": 0.0
+     },
+     "0.85|0.5|free": {
+      "value": 0.720833,
+      "lo": 0.647291,
+      "hi": 0.802125,
+      "sd": 0.400469,
+      "n": 100,
+      "dz": 1.799975,
+      "up": 0.95
+     },
+     "0.85|0.9|energy": {
+      "value": 4.1814,
+      "lo": 3.985898,
+      "hi": 4.374023,
+      "sd": 0.980261,
+      "n": 100,
+      "dz": 4.2656,
+      "up": 1.0
+     },
+     "0.85|0.9|hours": {
+      "value": -0.99359,
+      "lo": -1.064897,
+      "hi": -0.918129,
+      "sd": 0.361432,
+      "n": 100,
+      "dz": -2.749036,
+      "up": 0.0
+     },
+     "0.85|0.9|free": {
+      "value": 0.753333,
+      "lo": 0.66125,
+      "hi": 0.843387,
+      "sd": 0.466273,
+      "n": 100,
+      "dz": 1.615648,
+      "up": 0.93
+     }
+    },
+    "woken": {
+     "cama_basica|0.15|0.1": 0.142857,
+     "cama_basica|0.15|0.5": 0.154286,
+     "cama_basica|0.15|0.9": 0.154286,
+     "cama_basica|0.85|0.1": 0.305714,
+     "cama_basica|0.85|0.5": 0.312857,
+     "cama_basica|0.85|0.9": 0.312857,
+     "cama_premium|0.15|0.1": 0.095714,
+     "cama_premium|0.15|0.5": 0.107143,
+     "cama_premium|0.15|0.9": 0.107143,
+     "cama_premium|0.85|0.1": 0.231429,
+     "cama_premium|0.85|0.5": 0.238571,
+     "cama_premium|0.85|0.9": 0.238571
+    }
+   }
+  },
+  "EXP-10": {
+   "id": "EXP-10",
+   "n": 20,
+   "unit": "cidades",
+   "runs": 20,
+   "seconds": 271.1,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "lines",
+     "title": "Necessidades atendidas",
+     "x": [
+      30,
+      60,
+      90,
+      120,
+      150,
+      180
+     ],
+     "series": [
+      {
+       "label": "Média",
+       "y": [
+        72.21905,
+        73.1697,
+        73.5438,
+        73.9032,
+        73.6779,
+        73.78555
+       ],
+       "lo": [
+        72.117589,
+        73.045848,
+        73.460675,
+        73.816699,
+        73.560781,
+        73.683691
+       ],
+       "hi": [
+        72.301902,
+        73.292961,
+        73.636205,
+        73.983593,
+        73.789409,
+        73.881467
+       ],
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "0 a 100",
+     "digits": 1,
+     "floor": 0,
+     "ceiling": 100
+    },
+    {
+     "kind": "lines",
+     "title": "Distância entre o comportamento das pessoas",
+     "x": [
+      30,
+      60,
+      90,
+      120,
+      150,
+      180
+     ],
+     "series": [
+      {
+       "label": "Distância",
+       "y": [
+        0.54951,
+        0.554175,
+        0.548195,
+        0.54274,
+        0.54451,
+        0.540325
+       ],
+       "lo": [
+        0.547679,
+        0.552375,
+        0.54593,
+        0.540504,
+        0.54158,
+        0.53821
+       ],
+       "hi": [
+        0.551545,
+        0.55588,
+        0.550545,
+        0.545185,
+        0.547675,
+        0.542485
+       ],
+       "hue": "#008a72"
+      }
+     ],
+     "unit": "0 (iguais) a 1 (nada em comum)",
+     "digits": 2,
+     "floor": 0,
+     "ceiling": 1
+    },
+    {
+     "kind": "lines",
+     "title": "Vínculos com mágoa",
+     "x": [
+      30,
+      60,
+      90,
+      120,
+      150,
+      180
+     ],
+     "series": [
+      {
+       "label": "Com mágoa",
+       "y": [
+        1.499,
+        1.408,
+        1.371,
+        1.3085,
+        1.2975,
+        1.271
+       ],
+       "lo": [
+        1.3085,
+        1.202,
+        1.2135,
+        1.136988,
+        1.130987,
+        1.11245
+       ],
+       "hi": [
+        1.686012,
+        1.61855,
+        1.535,
+        1.479025,
+        1.459013,
+        1.424025
+       ],
+       "hue": "#c24a2c"
+      }
+     ],
+     "unit": "% de todos os vínculos",
+     "digits": 1,
+     "floor": 0
+    },
+    {
+     "kind": "lines",
+     "title": "Tamanho do arquivo salvo",
+     "x": [
+      30,
+      60,
+      90,
+      120,
+      150,
+      180
+     ],
+     "series": [
+      {
+       "label": "KB",
+       "y": [
+        1436.503857,
+        1559.294189,
+        1584.612012,
+        1630.963037,
+        1632.822754,
+        1659.853223
+       ],
+       "lo": [
+        1406.462253,
+        1534.732997,
+        1562.349965,
+        1611.100349,
+        1616.370909,
+        1639.629421
+       ],
+       "hi": [
+        1472.947041,
+        1584.389744,
+        1606.472185,
+        1650.194799,
+        1650.045509,
+        1682.046729
+       ],
+       "hue": "#3f5da3"
+      }
+     ],
+     "unit": "KB",
+     "digits": 0,
+     "floor": 0
+    }
+   ],
+   "answer": "A cidade se mantém de pé por 180 dias em 20 de 20 sementes, sem conta quebrada nem estado inválido.",
+   "findings": [
+    "As necessidades ficam estáveis: 72,2 de 100 no primeiro mês e 73,8 no último.",
+    "As pessoas continuam diferentes entre si: a distância média de comportamento vai de 0,55 a 0,54.",
+    "O temperamento muda devagar: 0,017 de distância média depois de 180 dias, em uma escala de 0 a 1.",
+    "O arquivo salvo cresce 16% entre o primeiro e o último mês, e um dia simulado passa de 652 a 798 ms. A obra da estação terminou em 20 de 20 cidades."
+   ],
+   "numbers": {
+    "need_mean": {
+     "y": [
+      72.21905,
+      73.1697,
+      73.5438,
+      73.9032,
+      73.6779,
+      73.78555
+     ],
+     "lo": [
+      72.117589,
+      73.045848,
+      73.460675,
+      73.816699,
+      73.560781,
+      73.683691
+     ],
+     "hi": [
+      72.301902,
+      73.292961,
+      73.636205,
+      73.983593,
+      73.789409,
+      73.881467
+     ]
+    },
+    "between": {
+     "y": [
+      0.54951,
+      0.554175,
+      0.548195,
+      0.54274,
+      0.54451,
+      0.540325
+     ],
+     "lo": [
+      0.547679,
+      0.552375,
+      0.54593,
+      0.540504,
+      0.54158,
+      0.53821
+     ],
+     "hi": [
+      0.551545,
+      0.55588,
+      0.550545,
+      0.545185,
+      0.547675,
+      0.542485
+     ]
+    },
+    "entropy": {
+     "y": [
+      1.046055,
+      1.049945,
+      1.08517,
+      1.106015,
+      1.09891,
+      1.10924
+     ],
+     "lo": [
+      1.039309,
+      1.043965,
+      1.076935,
+      1.093568,
+      1.087384,
+      1.098398
+     ],
+     "hi": [
+      1.052631,
+      1.055835,
+      1.094115,
+      1.11731,
+      1.110446,
+      1.119517
+     ]
+    },
+    "resentful": {
+     "y": [
+      1.499,
+      1.408,
+      1.371,
+      1.3085,
+      1.2975,
+      1.271
+     ],
+     "lo": [
+      1.3085,
+      1.202,
+      1.2135,
+      1.136988,
+      1.130987,
+      1.11245
+     ],
+     "hi": [
+      1.686012,
+      1.61855,
+      1.535,
+      1.479025,
+      1.459013,
+      1.424025
+     ]
+    },
+    "affection": {
+     "y": [
+      0.28864,
+      0.28978,
+      0.30334,
+      0.319725,
+      0.337635,
+      0.353655
+     ],
+     "lo": [
+      0.28433,
+      0.2863,
+      0.299189,
+      0.31567,
+      0.33321,
+      0.349184
+     ],
+     "hi": [
+      0.292685,
+      0.29333,
+      0.307707,
+      0.324105,
+      0.342535,
+      0.358675
+     ]
+    },
+    "ms": {
+     "y": [
+      651.546926,
+      687.294706,
+      748.163775,
+      768.462224,
+      792.301316,
+      798.246424
+     ],
+     "lo": [
+      648.585551,
+      684.186075,
+      742.247859,
+      759.125227,
+      785.382626,
+      773.979408
+     ],
+     "hi": [
+      654.654041,
+      690.209923,
+      754.347834,
+      777.879047,
+      798.888999,
+      823.130386
+     ]
+    },
+    "bytes": {
+     "y": [
+      1436.503857,
+      1559.294189,
+      1584.612012,
+      1630.963037,
+      1632.822754,
+      1659.853223
+     ],
+     "lo": [
+      1406.462253,
+      1534.732997,
+      1562.349965,
+      1611.100349,
+      1616.370909,
+      1639.629421
+     ],
+     "hi": [
+      1472.947041,
+      1584.389744,
+      1606.472185,
+      1650.194799,
+      1650.045509,
+      1682.046729
+     ]
+    },
+    "money": {
+     "y": [
+      17515.7655,
+      19014.023,
+      20142.8665,
+      21526.0295,
+      22872.0345,
+      23735.0735
+     ],
+     "lo": [
+      17486.4951,
+      18979.817612,
+      20094.056075,
+      21442.57635,
+      22737.570263,
+      23533.560063
+     ],
+     "hi": [
+      17543.1963,
+      19048.407525,
+      20189.590475,
+      21610.353887,
+      23011.684375,
+      23938.718538
+     ]
+    },
+    "debt": {
+     "y": [
+      59.067,
+      53.7445,
+      66.1405,
+      98.938,
+      121.826,
+      143.988
+     ],
+     "lo": [
+      51.618263,
+      42.462,
+      51.321913,
+      74.526238,
+      87.370413,
+      101.390388
+     ],
+     "hi": [
+      66.495462,
+      64.478575,
+      80.788575,
+      122.58755,
+      159.769262,
+      190.967125
+     ]
+    },
+    "drift": {
+     "y": [
+      0.004407,
+      0.007552,
+      0.010614,
+      0.013042,
+      0.015144,
+      0.017104
+     ],
+     "lo": [
+      0.004272,
+      0.007339,
+      0.010329,
+      0.012712,
+      0.014817,
+      0.016753
+     ],
+     "hi": [
+      0.004548,
+      0.007751,
+      0.010897,
+      0.013354,
+      0.015442,
+      0.01744
+     ]
+    },
+    "memories": {
+     "y": [
+      36.2,
+      36.71665,
+      37.2668,
+      37.57,
+      37.79675,
+      37.93175
+     ],
+     "lo": [
+      36.2,
+      36.634949,
+      37.195199,
+      37.496648,
+      37.711611,
+      37.85675
+     ],
+     "hi": [
+      36.2,
+      36.7983,
+      37.336751,
+      37.6484,
+      37.88015,
+      38.003401
+     ]
+    },
+    "gini_cash": {
+     "y": [
+      0.422815,
+      0.449755,
+      0.4649,
+      0.455575,
+      0.4666,
+      0.486025
+     ],
+     "lo": [
+      0.407683,
+      0.432556,
+      0.445199,
+      0.435929,
+      0.450559,
+      0.465502
+     ],
+     "hi": [
+      0.438331,
+      0.467141,
+      0.485836,
+      0.475221,
+      0.48405,
+      0.507857
+     ]
+    },
+    "collapses": {
+     "y": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "lo": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "hi": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "problems": 0,
+    "repair_done": 20,
+    "lowest_institution_balance": 0.0,
+    "days": 180
+   }
+  },
+  "EXP-S": {
+   "id": "EXP-S",
+   "n": 12,
+   "unit": "trajetórias",
+   "runs": 648,
+   "seconds": 346.2,
+   "live": false,
+   "integrity": 0,
+   "charts": [
+    {
+     "kind": "grid",
+     "title": "Quanto cada parâmetro desloca cada medida",
+     "columns": [
+      "Necessidades",
+      "Imprevisibilidade",
+      "Diferença",
+      "Encontros",
+      "Mágoa",
+      "Comparecimento",
+      "Voto",
+      "Dívida"
+     ],
+     "rows": [
+      "variabilidade no Deep",
+      "passo dos vínculos",
+      "nível dos salários",
+      "peso das necessidades",
+      "peso dos princípios no voto",
+      "peso do que é ruim",
+      "peso das motivações",
+      "cansaço de repetir",
+      "peso do temperamento",
+      "tempo de recuperação do sono",
+      "peso dos vínculos",
+      "custo das casas",
+      "urgência das necessidades",
+      "peso das lembranças",
+      "costume com o que é bom",
+      "custo do tempo",
+      "peso dos impulsos",
+      "peso das emoções",
+      "peso da experiência",
+      "exploração",
+      "custo do dinheiro",
+      "contraste entre motivações",
+      "peso dos compromissos",
+      "peso dos conhecidos no voto",
+      "saciedade das motivações",
+      "peso do bolso no voto"
+     ],
+     "cells": [
+      [
+       0.657344,
+       2.572104,
+       1.587749,
+       0.379698,
+       0.750118,
+       0.581351,
+       1.173724,
+       0.492607
+      ],
+      [
+       0.110369,
+       0.041813,
+       0.238183,
+       0.25347,
+       2.338178,
+       0.542594,
+       0.870828,
+       0.517582
+      ],
+      [
+       0.187778,
+       0.03546,
+       0.14958,
+       0.143477,
+       0.597839,
+       0.736378,
+       1.098,
+       2.027083
+      ],
+      [
+       1.501811,
+       0.323533,
+       0.224649,
+       0.640677,
+       0.369016,
+       0.387567,
+       0.889759,
+       0.64165
+      ],
+      [
+       0.105352,
+       0.039616,
+       0.133115,
+       0.184268,
+       0.487456,
+       1.433999,
+       1.45769,
+       0.429707
+      ],
+      [
+       0.175563,
+       0.03186,
+       0.163393,
+       0.23135,
+       1.440614,
+       0.581351,
+       1.192655,
+       0.552062
+      ],
+      [
+       1.439259,
+       0.320052,
+       0.278508,
+       0.985266,
+       0.360959,
+       0.697621,
+       0.814035,
+       0.563297
+      ],
+      [
+       0.815627,
+       0.199113,
+       1.214218,
+       0.853559,
+       0.443948,
+       0.426324,
+       0.549,
+       0.454351
+      ],
+      [
+       0.408201,
+       0.182885,
+       1.200405,
+       0.340328,
+       0.523713,
+       0.620108,
+       0.681517,
+       0.530218
+      ],
+      [
+       1.191159,
+       0.063838,
+       0.423344,
+       1.040465,
+       0.632484,
+       0.387567,
+       0.946552,
+       0.311515
+      ],
+      [
+       0.33404,
+       0.0672,
+       0.176928,
+       0.837121,
+       0.652627,
+       0.387567,
+       1.173724,
+       0.557901
+      ],
+      [
+       0.103923,
+       0.051846,
+       0.175951,
+       0.210041,
+       0.48101,
+       0.503838,
+       0.889759,
+       1.158404
+      ],
+      [
+       1.13532,
+       0.271528,
+       0.234137,
+       0.725302,
+       0.530159,
+       0.542594,
+       1.098,
+       0.453301
+      ],
+      [
+       0.156369,
+       0.148934,
+       0.259392,
+       0.463106,
+       0.310199,
+       0.387567,
+       1.079069,
+       0.256664
+      ],
+      [
+       0.12113,
+       0.040238,
+       0.15237,
+       0.328557,
+       0.680021,
+       0.426324,
+       1.060138,
+       0.416519
+      ],
+      [
+       0.735286,
+       0.108193,
+       0.236927,
+       0.613889,
+       0.788793,
+       0.465081,
+       1.022276,
+       0.480045
+      ],
+      [
+       0.142118,
+       0.057988,
+       0.20637,
+       0.29142,
+       0.446365,
+       0.620108,
+       0.984414,
+       0.439395
+      ],
+      [
+       0.627655,
+       0.158451,
+       0.301392,
+       0.748031,
+       0.499542,
+       0.465081,
+       0.965483,
+       0.658154
+      ],
+      [
+       0.149679,
+       0.061681,
+       0.440786,
+       0.472238,
+       0.315034,
+       0.465081,
+       0.965483,
+       0.679574
+      ],
+      [
+       0.13824,
+       0.192217,
+       0.187951,
+       0.368739,
+       0.361765,
+       0.542594,
+       0.965483,
+       0.314756
+      ],
+      [
+       0.139404,
+       0.038253,
+       0.1673,
+       0.158901,
+       0.534187,
+       0.581351,
+       0.832966,
+       0.869415
+      ],
+      [
+       0.357985,
+       0.112402,
+       0.216277,
+       0.340328,
+       0.619593,
+       0.697621,
+       0.814035,
+       0.457114
+      ],
+      [
+       0.480908,
+       0.064368,
+       0.176649,
+       0.233988,
+       0.436696,
+       0.465081,
+       0.700448,
+       0.428326
+      ],
+      [
+       0.053488,
+       0.01955,
+       0.112324,
+       0.150377,
+       0.377879,
+       0.697621,
+       0.530069,
+       0.261361
+      ],
+      [
+       0.377349,
+       0.076638,
+       0.375763,
+       0.223435,
+       0.351291,
+       0.426324,
+       0.643655,
+       0.689613
+      ],
+      [
+       0.096894,
+       0.047664,
+       0.190184,
+       0.190153,
+       0.321479,
+       0.581351,
+       0.530069,
+       0.362332
+      ]
+     ],
+     "digits": 1,
+     "lo": 0,
+     "note": "Efeito elementar médio em valor absoluto (Morris), em desvios-padrão da medida, para um passo do tamanho da faixa inteira."
+    }
+   ],
+   "answer": "Os parâmetros que mais deslocam cada resultado: “peso das necessidades” nas necessidades, “variabilidade no Deep” na imprevisibilidade, “variabilidade no Deep” na diferença entre pessoas e “peso dos princípios no voto” no voto.",
+   "findings": [
+    "Parâmetros com menor efeito em todas as medidas: peso do bolso no voto, saciedade das motivações, peso dos conhecidos no voto, peso dos compromissos.",
+    "No voto, o parâmetro mais forte desloca 1,5 desvios-padrão, com dispersão de 1,7. Quanto maior a dispersão, mais o sentido do efeito depende dos outros parâmetros e do acaso.",
+    "Os intervalos testados são hipóteses de desenho, e não faixas medidas em pessoas."
+   ],
+   "numbers": {
+    "mu_star": {
+     "need_weight": {
+      "need_mean": 1.501811,
+      "entropy": 0.323533,
+      "between": 0.224649,
+      "met": 0.640677,
+      "resentful": 0.369016,
+      "turnout": 0.387567,
+      "margin": 0.889759,
+      "debt": 0.64165
+     },
+     "need_curve": {
+      "need_mean": 1.13532,
+      "entropy": 0.271528,
+      "between": 0.234137,
+      "met": 0.725302,
+      "resentful": 0.530159,
+      "turnout": 0.542594,
+      "margin": 1.098,
+      "debt": 0.453301
+     },
+     "drive_weight": {
+      "need_mean": 1.439259,
+      "entropy": 0.320052,
+      "between": 0.278508,
+      "met": 0.985266,
+      "resentful": 0.360959,
+      "turnout": 0.697621,
+      "margin": 0.814035,
+      "debt": 0.563297
+     },
+     "drive_contrast": {
+      "need_mean": 0.357985,
+      "entropy": 0.112402,
+      "between": 0.216277,
+      "met": 0.340328,
+      "resentful": 0.619593,
+      "turnout": 0.697621,
+      "margin": 0.814035,
+      "debt": 0.457114
+     },
+     "drive_satiation": {
+      "need_mean": 0.377349,
+      "entropy": 0.076638,
+      "between": 0.375763,
+      "met": 0.223435,
+      "resentful": 0.351291,
+      "turnout": 0.426324,
+      "margin": 0.643655,
+      "debt": 0.689613
+     },
+     "personality_weight": {
+      "need_mean": 0.408201,
+      "entropy": 0.182885,
+      "between": 1.200405,
+      "met": 0.340328,
+      "resentful": 0.523713,
+      "turnout": 0.620108,
+      "margin": 0.681517,
+      "debt": 0.530218
+     },
+     "emotion_weight": {
+      "need_mean": 0.627655,
+      "entropy": 0.158451,
+      "between": 0.301392,
+      "met": 0.748031,
+      "resentful": 0.499542,
+      "turnout": 0.465081,
+      "margin": 0.965483,
+      "debt": 0.658154
+     },
+     "hedonic_adaptation": {
+      "need_mean": 0.12113,
+      "entropy": 0.040238,
+      "between": 0.15237,
+      "met": 0.328557,
+      "resentful": 0.680021,
+      "turnout": 0.426324,
+      "margin": 1.060138,
+      "debt": 0.416519
+     },
+     "relation_weight": {
+      "need_mean": 0.33404,
+      "entropy": 0.0672,
+      "between": 0.176928,
+      "met": 0.837121,
+      "resentful": 0.652627,
+      "turnout": 0.387567,
+      "margin": 1.173724,
+      "debt": 0.557901
+     },
+     "memory_weight": {
+      "need_mean": 0.156369,
+      "entropy": 0.148934,
+      "between": 0.259392,
+      "met": 0.463106,
+      "resentful": 0.310199,
+      "turnout": 0.387567,
+      "margin": 1.079069,
+      "debt": 0.256664
+     },
+     "impulse_weight": {
+      "need_mean": 0.142118,
+      "entropy": 0.057988,
+      "between": 0.20637,
+      "met": 0.29142,
+      "resentful": 0.446365,
+      "turnout": 0.620108,
+      "margin": 0.984414,
+      "debt": 0.439395
+     },
+     "habit_weight": {
+      "need_mean": 0.149679,
+      "entropy": 0.061681,
+      "between": 0.440786,
+      "met": 0.472238,
+      "resentful": 0.315034,
+      "turnout": 0.465081,
+      "margin": 0.965483,
+      "debt": 0.679574
+     },
+     "duty_weight": {
+      "need_mean": 0.480908,
+      "entropy": 0.064368,
+      "between": 0.176649,
+      "met": 0.233988,
+      "resentful": 0.436696,
+      "turnout": 0.465081,
+      "margin": 0.700448,
+      "debt": 0.428326
+     },
+     "time_cost": {
+      "need_mean": 0.735286,
+      "entropy": 0.108193,
+      "between": 0.236927,
+      "met": 0.613889,
+      "resentful": 0.788793,
+      "turnout": 0.465081,
+      "margin": 1.022276,
+      "debt": 0.480045
+     },
+     "money_cost": {
+      "need_mean": 0.139404,
+      "entropy": 0.038253,
+      "between": 0.1673,
+      "met": 0.158901,
+      "resentful": 0.534187,
+      "turnout": 0.581351,
+      "margin": 0.832966,
+      "debt": 0.869415
+     },
+     "repeat_weight": {
+      "need_mean": 0.815627,
+      "entropy": 0.199113,
+      "between": 1.214218,
+      "met": 0.853559,
+      "resentful": 0.443948,
+      "turnout": 0.426324,
+      "margin": 0.549,
+      "debt": 0.454351
+     },
+     "temperature_deep": {
+      "need_mean": 0.657344,
+      "entropy": 2.572104,
+      "between": 1.587749,
+      "met": 0.379698,
+      "resentful": 0.750118,
+      "turnout": 0.581351,
+      "margin": 1.173724,
+      "debt": 0.492607
+     },
+     "explore_rate": {
+      "need_mean": 0.13824,
+      "entropy": 0.192217,
+      "between": 0.187951,
+      "met": 0.368739,
+      "resentful": 0.361765,
+      "turnout": 0.542594,
+      "margin": 0.965483,
+      "debt": 0.314756
+     },
+     "negativity": {
+      "need_mean": 0.175563,
+      "entropy": 0.03186,
+      "between": 0.163393,
+      "met": 0.23135,
+      "resentful": 1.440614,
+      "turnout": 0.581351,
+      "margin": 1.192655,
+      "debt": 0.552062
+     },
+     "relation_step": {
+      "need_mean": 0.110369,
+      "entropy": 0.041813,
+      "between": 0.238183,
+      "met": 0.25347,
+      "resentful": 2.338178,
+      "turnout": 0.542594,
+      "margin": 0.870828,
+      "debt": 0.517582
+     },
+     "sleep_tau_h": {
+      "need_mean": 1.191159,
+      "entropy": 0.063838,
+      "between": 0.423344,
+      "met": 1.040465,
+      "resentful": 0.632484,
+      "turnout": 0.387567,
+      "margin": 0.946552,
+      "debt": 0.311515
+     },
+     "wage_scale": {
+      "need_mean": 0.187778,
+      "entropy": 0.03546,
+      "between": 0.14958,
+      "met": 0.143477,
+      "resentful": 0.597839,
+      "turnout": 0.736378,
+      "margin": 1.098,
+      "debt": 2.027083
+     },
+     "house_cost_scale": {
+      "need_mean": 0.103923,
+      "entropy": 0.051846,
+      "between": 0.175951,
+      "met": 0.210041,
+      "resentful": 0.48101,
+      "turnout": 0.503838,
+      "margin": 0.889759,
+      "debt": 1.158404
+     },
+     "vote_material": {
+      "need_mean": 0.096894,
+      "entropy": 0.047664,
+      "between": 0.190184,
+      "met": 0.190153,
+      "resentful": 0.321479,
+      "turnout": 0.581351,
+      "margin": 0.530069,
+      "debt": 0.362332
+     },
+     "vote_values": {
+      "need_mean": 0.105352,
+      "entropy": 0.039616,
+      "between": 0.133115,
+      "met": 0.184268,
+      "resentful": 0.487456,
+      "turnout": 1.433999,
+      "margin": 1.45769,
+      "debt": 0.429707
+     },
+     "vote_social": {
+      "need_mean": 0.053488,
+      "entropy": 0.01955,
+      "between": 0.112324,
+      "met": 0.150377,
+      "resentful": 0.377879,
+      "turnout": 0.697621,
+      "margin": 0.530069,
+      "debt": 0.261361
+     }
+    },
+    "mu": {
+     "need_weight": {
+      "need_mean": 1.501811,
+      "entropy": -0.323533,
+      "between": 0.142324,
+      "met": -0.640677,
+      "resentful": -0.138583,
+      "turnout": 0.310054,
+      "margin": -0.435414,
+      "debt": 0.564881
+     },
+     "need_curve": {
+      "need_mean": -1.13532,
+      "entropy": 0.264142,
+      "between": -0.143998,
+      "met": 0.725302,
+      "resentful": -0.172422,
+      "turnout": 0.0,
+      "margin": -0.643655,
+      "debt": -0.332364
+     },
+     "drive_weight": {
+      "need_mean": -1.439259,
+      "entropy": -0.320052,
+      "between": 0.030418,
+      "met": -0.965784,
+      "resentful": 0.119245,
+      "turnout": 0.23254,
+      "margin": -0.056793,
+      "debt": 0.322455
+     },
+     "drive_contrast": {
+      "need_mean": -0.348775,
+      "entropy": -0.106684,
+      "between": 0.188649,
+      "met": -0.043632,
+      "resentful": -0.234462,
+      "turnout": 0.23254,
+      "margin": 0.094655,
+      "debt": 0.246147
+     },
+     "drive_satiation": {
+      "need_mean": 0.216134,
+      "entropy": 0.057631,
+      "between": -0.319392,
+      "met": 0.119125,
+      "resentful": -0.051566,
+      "turnout": -0.271297,
+      "margin": -0.151448,
+      "debt": 0.11974
+     },
+     "personality_weight": {
+      "need_mean": -0.398265,
+      "entropy": -0.182461,
+      "between": 1.200405,
+      "met": -0.201518,
+      "resentful": 0.156308,
+      "turnout": -0.542594,
+      "margin": 0.0,
+      "debt": 0.320061
+     },
+     "emotion_weight": {
+      "need_mean": -0.627655,
+      "entropy": -0.158451,
+      "between": 0.059999,
+      "met": -0.720431,
+      "resentful": -0.025783,
+      "turnout": -0.155027,
+      "margin": -0.473276,
+      "debt": -0.175364
+     },
+     "hedonic_adaptation": {
+      "need_mean": 0.040377,
+      "entropy": 0.016095,
+      "between": -0.065023,
+      "met": -0.30664,
+      "resentful": 0.264274,
+      "turnout": 0.193784,
+      "margin": 0.378621,
+      "debt": -0.264823
+     },
+     "relation_weight": {
+      "need_mean": 0.33404,
+      "entropy": -0.0672,
+      "between": 0.006698,
+      "met": 0.837121,
+      "resentful": 0.322285,
+      "turnout": -0.077513,
+      "margin": -0.227172,
+      "debt": 0.100676
+     },
+     "memory_weight": {
+      "need_mean": -0.06151,
+      "entropy": -0.148934,
+      "between": 0.152789,
+      "met": 0.377466,
+      "resentful": -0.029811,
+      "turnout": 0.23254,
+      "margin": 0.549,
+      "debt": -0.028604
+     },
+     "impulse_weight": {
+      "need_mean": -0.041685,
+      "entropy": -0.057035,
+      "between": -0.143022,
+      "met": 0.053982,
+      "resentful": -0.153085,
+      "turnout": 0.077513,
+      "margin": 0.454345,
+      "debt": 0.060966
+     },
+     "habit_weight": {
+      "need_mean": 0.084486,
+      "entropy": 0.012389,
+      "between": 0.403949,
+      "met": 0.326528,
+      "resentful": -0.087823,
+      "turnout": 0.23254,
+      "margin": -0.624724,
+      "debt": 0.201205
+     },
+     "duty_weight": {
+      "need_mean": -0.480908,
+      "entropy": -0.051793,
+      "between": -0.079534,
+      "met": -0.233988,
+      "resentful": -0.053177,
+      "turnout": -0.0,
+      "margin": -0.435414,
+      "debt": 0.040392
+     },
+     "time_cost": {
+      "need_mean": 0.735286,
+      "entropy": 0.066525,
+      "between": 0.181672,
+      "met": 0.613889,
+      "resentful": 0.448782,
+      "turnout": 0.155027,
+      "margin": 0.302897,
+      "debt": 0.006723
+     },
+     "money_cost": {
+      "need_mean": -0.135477,
+      "entropy": -0.00683,
+      "between": -0.089441,
+      "met": 0.017656,
+      "resentful": 0.024977,
+      "turnout": 0.11627,
+      "margin": 0.340759,
+      "debt": -0.641614
+     },
+     "repeat_weight": {
+      "need_mean": 0.815627,
+      "entropy": -0.144182,
+      "between": -1.214218,
+      "met": 0.853559,
+      "resentful": -0.007251,
+      "turnout": -0.11627,
+      "margin": -0.056793,
+      "debt": -0.214982
+     },
+     "temperature_deep": {
+      "need_mean": -0.657344,
+      "entropy": 2.572104,
+      "between": -1.587749,
+      "met": 0.323281,
+      "resentful": -0.273137,
+      "turnout": -0.11627,
+      "margin": -0.90869,
+      "debt": -0.118487
+     },
+     "explore_rate": {
+      "need_mean": -0.021037,
+      "entropy": 0.116373,
+      "between": -0.078836,
+      "met": 0.154842,
+      "resentful": 0.078154,
+      "turnout": 0.387567,
+      "margin": -0.473276,
+      "debt": -0.146815
+     },
+     "negativity": {
+      "need_mean": -0.09733,
+      "entropy": 0.004196,
+      "between": -0.035023,
+      "met": 0.045458,
+      "resentful": 1.440614,
+      "turnout": -0.193784,
+      "margin": 0.094655,
+      "debt": 0.039876
+     },
+     "relation_step": {
+      "need_mean": 0.038292,
+      "entropy": -0.023018,
+      "between": 0.112603,
+      "met": 0.133736,
+      "resentful": 2.338178,
+      "turnout": 0.387567,
+      "margin": -0.340759,
+      "debt": 0.378006
+     },
+     "sleep_tau_h": {
+      "need_mean": -1.191159,
+      "entropy": -0.021588,
+      "between": 0.423344,
+      "met": -1.040465,
+      "resentful": -0.535799,
+      "turnout": -0.23254,
+      "margin": 0.18931,
+      "debt": -0.092517
+     },
+     "wage_scale": {
+      "need_mean": 0.143863,
+      "entropy": 0.021774,
+      "between": 0.014232,
+      "met": 0.066767,
+      "resentful": 0.388353,
+      "turnout": 0.038757,
+      "margin": 0.302897,
+      "debt": -2.027083
+     },
+     "house_cost_scale": {
+      "need_mean": 0.004314,
+      "entropy": -0.002131,
+      "between": -0.026372,
+      "met": -0.025367,
+      "resentful": 0.240908,
+      "turnout": 0.11627,
+      "margin": -0.473276,
+      "debt": 1.158404
+     },
+     "vote_material": {
+      "need_mean": -0.035772,
+      "entropy": -0.010258,
+      "between": 0.015209,
+      "met": -0.035108,
+      "resentful": 0.002417,
+      "turnout": 0.581351,
+      "margin": 0.037862,
+      "debt": -0.018492
+     },
+     "vote_values": {
+      "need_mean": -0.064685,
+      "entropy": -0.016056,
+      "between": -0.060557,
+      "met": -0.039776,
+      "resentful": -0.203845,
+      "turnout": 1.433999,
+      "margin": 0.700448,
+      "debt": 0.143518
+     },
+     "vote_social": {
+      "need_mean": 0.008361,
+      "entropy": 0.015658,
+      "between": 0.024697,
+      "met": 0.001421,
+      "resentful": 0.218348,
+      "turnout": -0.620108,
+      "margin": 0.18931,
+      "debt": -0.111322
+     }
+    },
+    "sigma": {
+     "need_weight": {
+      "need_mean": 0.403325,
+      "entropy": 0.17474,
+      "between": 0.234539,
+      "met": 0.40386,
+      "resentful": 0.479674,
+      "turnout": 0.45798,
+      "margin": 1.00414,
+      "debt": 0.502386
+     },
+     "need_curve": {
+      "need_mean": 0.426038,
+      "entropy": 0.196331,
+      "between": 0.286815,
+      "met": 0.361004,
+      "resentful": 0.67399,
+      "turnout": 0.886874,
+      "margin": 1.455688,
+      "debt": 0.426467
+     },
+     "drive_weight": {
+      "need_mean": 0.323795,
+      "entropy": 0.181043,
+      "between": 0.41295,
+      "met": 0.847967,
+      "resentful": 0.406191,
+      "turnout": 0.961349,
+      "margin": 1.150738,
+      "debt": 0.566196
+     },
+     "drive_contrast": {
+      "need_mean": 0.278381,
+      "entropy": 0.123799,
+      "between": 0.204195,
+      "met": 0.439929,
+      "resentful": 0.737443,
+      "turnout": 0.829595,
+      "margin": 1.049823,
+      "debt": 0.569007
+     },
+     "drive_satiation": {
+      "need_mean": 0.390722,
+      "entropy": 0.089074,
+      "between": 0.384709,
+      "met": 0.285323,
+      "resentful": 0.410209,
+      "turnout": 0.671286,
+      "margin": 0.910409,
+      "debt": 0.843075
+     },
+     "personality_weight": {
+      "need_mean": 0.217503,
+      "entropy": 0.124094,
+      "between": 0.464497,
+      "met": 0.405782,
+      "resentful": 0.651003,
+      "turnout": 0.478967,
+      "margin": 0.958931,
+      "debt": 0.594175
+     },
+     "emotion_weight": {
+      "need_mean": 0.199803,
+      "entropy": 0.058985,
+      "between": 0.354401,
+      "met": 0.558298,
+      "resentful": 0.696237,
+      "turnout": 0.667615,
+      "margin": 1.127398,
+      "debt": 0.813592
+     },
+     "hedonic_adaptation": {
+      "need_mean": 0.16412,
+      "entropy": 0.06214,
+      "between": 0.20997,
+      "met": 0.312638,
+      "resentful": 0.834427,
+      "turnout": 0.576753,
+      "margin": 1.353825,
+      "debt": 0.583399
+     },
+     "relation_weight": {
+      "need_mean": 0.176595,
+      "entropy": 0.032854,
+      "between": 0.248777,
+      "met": 0.194553,
+      "resentful": 0.866905,
+      "turnout": 0.518398,
+      "margin": 1.440026,
+      "debt": 0.610428
+     },
+     "memory_weight": {
+      "need_mean": 0.189434,
+      "entropy": 0.062989,
+      "between": 0.295151,
+      "met": 0.372648,
+      "resentful": 0.354682,
+      "turnout": 0.728642,
+      "margin": 1.385086,
+      "debt": 0.325278
+     },
+     "impulse_weight": {
+      "need_mean": 0.159209,
+      "entropy": 0.047739,
+      "between": 0.21473,
+      "met": 0.365863,
+      "resentful": 0.540619,
+      "turnout": 0.968143,
+      "margin": 1.213736,
+      "debt": 0.55378
+     },
+     "habit_weight": {
+      "need_mean": 0.170804,
+      "entropy": 0.087254,
+      "between": 0.381215,
+      "met": 0.496816,
+      "resentful": 0.376937,
+      "turnout": 0.701136,
+      "margin": 1.039344,
+      "debt": 0.821269
+     },
+     "duty_weight": {
+      "need_mean": 0.246209,
+      "entropy": 0.061396,
+      "between": 0.206023,
+      "met": 0.109217,
+      "resentful": 0.534544,
+      "turnout": 0.768056,
+      "margin": 0.86888,
+      "debt": 0.583888
+     },
+     "time_cost": {
+      "need_mean": 0.191092,
+      "entropy": 0.10928,
+      "between": 0.28378,
+      "met": 0.317031,
+      "resentful": 1.243592,
+      "turnout": 0.572475,
+      "margin": 1.367616,
+      "debt": 0.613813
+     },
+     "money_cost": {
+      "need_mean": 0.139135,
+      "entropy": 0.050945,
+      "between": 0.235262,
+      "met": 0.225034,
+      "resentful": 0.68524,
+      "turnout": 0.820658,
+      "margin": 1.135862,
+      "debt": 0.796708
+     },
+     "repeat_weight": {
+      "need_mean": 0.360386,
+      "entropy": 0.186401,
+      "between": 0.745858,
+      "met": 0.368828,
+      "resentful": 0.609518,
+      "turnout": 0.690539,
+      "margin": 0.744835,
+      "debt": 0.497288
+     },
+     "temperature_deep": {
+      "need_mean": 0.428737,
+      "entropy": 0.648099,
+      "between": 0.644513,
+      "met": 0.411032,
+      "resentful": 1.028642,
+      "turnout": 0.820658,
+      "margin": 1.125489,
+      "debt": 0.657507
+     },
+     "explore_rate": {
+      "need_mean": 0.174968,
+      "entropy": 0.302467,
+      "between": 0.245922,
+      "met": 0.405367,
+      "resentful": 0.407447,
+      "turnout": 0.555035,
+      "margin": 1.315599,
+      "debt": 0.508114
+     },
+     "negativity": {
+      "need_mean": 0.200025,
+      "entropy": 0.038696,
+      "between": 0.27778,
+      "met": 0.290715,
+      "resentful": 1.146929,
+      "turnout": 0.779702,
+      "margin": 1.473706,
+      "debt": 0.819759
+     },
+     "relation_step": {
+      "need_mean": 0.131201,
+      "entropy": 0.047826,
+      "between": 0.269488,
+      "met": 0.295801,
+      "resentful": 1.429988,
+      "turnout": 0.555035,
+      "margin": 1.004335,
+      "debt": 0.647281
+     },
+     "sleep_tau_h": {
+      "need_mean": 0.23458,
+      "entropy": 0.069372,
+      "between": 0.215291,
+      "met": 0.395334,
+      "resentful": 0.628469,
+      "turnout": 0.543097,
+      "margin": 1.17378,
+      "debt": 0.433621
+     },
+     "wage_scale": {
+      "need_mean": 0.162333,
+      "entropy": 0.039742,
+      "between": 0.198287,
+      "met": 0.188344,
+      "resentful": 0.668877,
+      "turnout": 0.91864,
+      "margin": 1.454076,
+      "debt": 0.982187
+     },
+     "house_cost_scale": {
+      "need_mean": 0.149349,
+      "entropy": 0.064526,
+      "between": 0.230626,
+      "met": 0.25645,
+      "resentful": 0.542387,
+      "turnout": 0.690539,
+      "margin": 0.941444,
+      "debt": 0.693116
+     },
+     "vote_material": {
+      "need_mean": 0.15357,
+      "entropy": 0.065706,
+      "between": 0.250257,
+      "met": 0.249416,
+      "resentful": 0.38703,
+      "turnout": 0.448946,
+      "margin": 0.626521,
+      "debt": 0.490805
+     },
+     "vote_values": {
+      "need_mean": 0.113152,
+      "entropy": 0.049794,
+      "between": 0.203117,
+      "met": 0.212289,
+      "resentful": 0.587225,
+      "turnout": 0.641325,
+      "margin": 1.739447,
+      "debt": 0.474119
+     },
+     "vote_social": {
+      "need_mean": 0.080749,
+      "entropy": 0.024532,
+      "between": 0.161674,
+      "met": 0.18051,
+      "resentful": 0.461399,
+      "turnout": 0.696446,
+      "margin": 0.641323,
+      "debt": 0.289127
+     }
+    },
+    "output_sd": {
+     "need_mean": 2.578844,
+     "entropy": 0.472189,
+     "between": 0.044792,
+     "met": 0.307975,
+     "resentful": 0.007757,
+     "turnout": 0.064505,
+     "margin": 3.301457,
+     "debt": 33.933003
+    },
+    "trajectories": 12
+   }
+  }
+ }
+}

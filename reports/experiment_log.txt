@@ -1,0 +1,71 @@
+
+EXP-01 Cinco temperamentos, a mesma vida: 2500 simulações em 1014 s
+  Sim. Vivendo a mesma vida, os cinco temperamentos são reconhecidos pelo que fazem em 100% das vezes. O acaso acertaria 20%.
+  - O reconhecimento usa só a lista de atividades livres de 7 dias, sem olhar para os traços: 100% (IC 95%: 100 a 100), em 2.500 tentativas.
+  - A maior diferença está em criar: 148 minutos por dia com o temperamento de Nilo e 33 com o de Tomás, na média das mesmas cinco vidas.
+  - O temperamento sozinho explica 46% da variação nas atividades escolhidas. A vida que se leva explica 17%.
+
+EXP-02 O mesmo temperamento, cinco vidas: 2500 simulações em 1014 s
+  Os três contam. Nas atividades escolhidas, o temperamento explica 46% da variação, a vida que se leva explica 17% e o acaso fica com 31%.
+  - Com o mesmo temperamento, a vida em que a pessoa foi colocada é reconhecida pelas ações em 91% (IC 95%: 90 a 92) dos casos. O acaso acertaria 20%.
+  - O dinheiro ganho depende quase só da vida: 95% da variação. O temperamento responde por 1%.
+  - A combinação entre temperamento e vida responde por 6% nas atividades: o mesmo jeito se expressa de forma diferente conforme casa, trabalho e vínculos.
+
+EXP-03 Com e sem lembranças: 200 simulações em 294 s
+  Sim. Um encontro ruim afasta mais quando é lembrado: a diferença entre voltar depois de um encontro bom e de um ruim é de 8,8 pontos com lembranças e 0,9 sem elas.
+  - Efeito próprio da memória sobre essa diferença, na mesma semente: +7,9 pontos (IC 95%: +4,4 a +11,4). Sem lembranças sobra parte do efeito, porque o encontro também muda o vínculo.
+  - Retirar as lembranças do cálculo mudaria a melhor opção em 14,6% das escolhas examinadas (381.253 ao todo). É a 9ª razão mais decisiva entre 18.
+  - Na cidade inteira, com memória, a imprevisibilidade cai e a proporção de vínculos com mágoa cai.
+
+EXP-04 Lite e Deep: 200 simulações em 123 s
+  O Deep deixa as pessoas menos previsíveis e mais variadas: a imprevisibilidade vai de 0,32 para 1,05 nats e a variedade, de 5,7 para 12,8 atividades. O Lite calcula um dia em 47% do tempo.
+  - Cada um dos 30 Vits é reconhecido pelas ações em 98% das vezes no Deep e 94% no Lite. O acaso acertaria 3%.
+  - Na 0.1, com a mesma técnica e os mesmos 14 dias, o acerto era de 27% no Lite e 29% no Deep. A régua não é idêntica: a 0.1 tinha uma decisão por dia e cinco ações.
+  - As necessidades ficam atendidas nos dois modos: 75 de 100 no Lite e 71 no Deep.
+
+EXP-05 Filhos não são cópias: 200 simulações em 127 s
+  Filhos puxam aos pais sem repeti-los. Na regra pura, a correlação entre irmãos é 0,50. Na cidade simulada, o corpo dos filhos se parece com o dos pais (r = 0,50), e os hábitos bem menos (r = 0,23).
+  - Cada ponto a mais na média dos pais aparece como 1,00 (IC 95%: 1,00 a 1,01) nos filhos, em média. A teoria prevê 1, com um sorteio próprio para cada filho.
+  - A variabilidade da população se mantém: depois de 6 gerações fica em 100% da inicial. Na regra da 0.1 ia para 185% com um ascendente e 67% com dois.
+  - Predisposição não é destino: sono leve e noites interrompidas têm correlação de 0,42, porque o barulho da casa também decide.
+
+EXP-06 O telhado de todo mundo: 21 simulações em 2 s
+  A cooperação sobrevive sem ser ótima. Vizinhos com a personalidade dos Vits ajudam em 56% das rodadas, entre o equilíbrio de quem só pensa em si (0 de 6) e o melhor para todos (6 de 6).
+  - O jogo é um dilema: cada trabalho custa 1 e devolve 0,45 a quem trabalha, mas 2,70 ao grupo. O único equilíbrio de Nash em uma rodada é ninguém ajudar.
+  - Se o conserto exigir pelo menos 4 pessoas, o jogo vira coordenação e passa a ter 16 equilíbrios: ninguém, ou exatamente quatro. Nesse desenho confiar vale a pena.
+  - Um caronista entre cinco condicionais muda a participação de 100% para 81%.
+  - O custo pesa: entre os vizinhos da cidade, a participação vai de 65% com trabalho barato a 26% com trabalho caro.
+
+EXP-07 Quem aparece para votar: 600 simulações em 204 s
+  Nenhum resultado é garantido. Em 200 sementes no Deep: cooperativa 94, concessão 88, adiamento 18. Na 0.1, no Lite, eram 47, 0 e 3 em 50.
+  - O resultado mais comum no Deep é cooperativa, em 47% das cidades (IC 95%: 40% a 54%).
+  - Comparecem 75% (IC 95%: 74 a 76) dos adultos no Deep e 77% (IC 95%: 76 a 78) no Lite.
+  - Quem falta decide: se todos votassem, o resultado seria outro em 38% das cidades.
+  - Quem mais comparece: Davi, Eva, Gael. Quem mais falta: Vera, Tomás, Luca.
+
+EXP-08 A mesma conta em cinco casas: 625 simulações em 1103 s
+  A mesma conta de 60 coroas deixa os Valença 19,9 dias a mais no vermelho e os Varela, 0,0.
+  - O sentimento de segurança cai na casa mais atingida: −0,031 (IC 95%: −0,041 a −0,022) em uma escala de 0 a 1.
+  - A mesma crise ensina coisas diferentes. Nas casas atingidas houve 184 mudanças de motivação: 59 por mais segurança, 22 por mais autonomia, 103 por mais cooperação.
+  - Em cidades geradas com 60 pessoas, a desigualdade (Gini do patrimônio das casas) vai de 0,42 a 0,68 em 60 dias. A ordem das casas muda bastante: correlação de 0,01 entre a posição inicial e a final.
+
+EXP-09 Cama, barulho e sono leve: 1200 simulações em 547 s
+  Mudam. Com a cama premium a pessoa se recupera antes e dorme 61 minutos a menos por noite. A rua barulhenta tira 9,6 pontos do sono leve e 1,7 do pesado.
+  - Da rua quieta à barulhenta, a qualidade do sono muda −9,6 pontos (IC 95%: −9,9 a −9,2) com sono leve e −1,7 pontos (IC 95%: −1,8 a −1,6) com sono pesado.
+  - Horas de sono com a cama premium em vez da básica: −1,02 h (IC 95%: −1,05 a −0,98). Tempo livre: +0,76 h (IC 95%: +0,72 a +0,80) por dia.
+  - A energia ao acordar sobe com a cama premium para quem tem sono leve em rua barulhenta: +4,2 pontos (IC 95%: +4,0 a +4,4). O despertador do corpo compensa parte da diferença dormindo mais.
+
+EXP-10 Seis meses em Porto da Lua: 20 simulações em 271 s
+  A cidade se mantém de pé por 180 dias em 20 de 20 sementes, sem conta quebrada nem estado inválido.
+  - As necessidades ficam estáveis: 72,2 de 100 no primeiro mês e 73,8 no último.
+  - As pessoas continuam diferentes entre si: a distância média de comportamento vai de 0,55 a 0,54.
+  - O temperamento muda devagar: 0,017 de distância média depois de 180 dias, em uma escala de 0 a 1.
+  - O arquivo salvo cresce 16% entre o primeiro e o último mês, e um dia simulado passa de 652 a 798 ms. A obra da estação terminou em 20 de 20 cidades.
+
+EXP-S Sensibilidade dos parâmetros: 648 simulações em 346 s
+  Os parâmetros que mais deslocam cada resultado: “peso das necessidades” nas necessidades, “variabilidade no Deep” na imprevisibilidade, “variabilidade no Deep” na diferença entre pessoas e “peso dos princípios no voto” no voto.
+  - Parâmetros com menor efeito em todas as medidas: peso do bolso no voto, saciedade das motivações, peso dos conhecidos no voto, peso dos compromissos.
+  - No voto, o parâmetro mais forte desloca 1,5 desvios-padrão, com dispersão de 1,7. Quanto maior a dispersão, mais o sentido do efeito depende dos outros parâmetros e do acaso.
+  - Os intervalos testados são hipóteses de desenho, e não faixas medidas em pessoas.
+
+Gravado em C:\Users\helen\AppData\Local\Temp\claude\s\443412397453\scratchpad\exp1\experiment_results.json e C:\Users\helen\AppData\Local\Temp\claude\s\443412397453\scratchpad\exp1\experiments.html

@@ -18,6 +18,7 @@ from pathlib import Path
 from .. import __version__, vocab as V
 from ..behavior.deciding import menu
 from ..content import ContentError
+from ..compute.backend import Unavailable
 from ..simulation import clock, control, engine, snapshot
 from ..simulation.scenario import build
 from . import views
@@ -70,7 +71,7 @@ class Jobs:
         except InterruptedError:
             pass
         except Exception as e:  # the message goes to the interface, the task never takes the server down
-            job.update(status="erro", error=f"{type(e).__name__}: {e}")
+            job.update(status="erro", error=str(e) if isinstance(e, Unavailable) else f"{type(e).__name__}: {e}")
         job["seconds"] = round(time.perf_counter() - t0, 1)
 
     def view(self, jid: int) -> dict:

@@ -25,7 +25,7 @@ def compare(seed: int, days: float, seeds: int, recipe: dict, state: dict | None
         jobs = [{"state": state, "mode": m, "days": days, "keep": 14} for m in ("lite", "deep")]
     else:
         jobs = [{"seed": seed + k, "mode": m, "days": days, "keep": 14 if k == 0 else 0, **recipe} for k in range(seeds) for m in ("lite", "deep")]
-    with Pool(len(jobs)) as pool:
+    with Pool(need=len(jobs)) as pool:
         runs = pool.map(branch, jobs, progress)
     lite, deep = runs[0::2], runs[1::2]
     who = [k for k in lite[0]["people"]]

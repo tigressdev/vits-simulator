@@ -266,7 +266,13 @@ def morris(job: dict) -> dict:
             "margin": wish.get("cooperativa", 0) - wish.get("concessao", 0), "debt": c["debt"] / 100, "problems": engine.problems(w)}
 
 
-WORK = {f.__name__: f for f in (cross, remembering, depth, lineage, heirs, roof, ballot, blow, fortunes, nights, seasons, morris)}
+def record(job: dict) -> dict:
+    """EXP-11 to EXP-16: the engine writes down situations that the batched kernels will repeat."""
+    from ..compute.record import record as write_down
+    return write_down(job)
+
+
+WORK = {f.__name__: f for f in (cross, remembering, depth, lineage, heirs, roof, ballot, blow, fortunes, nights, seasons, morris, record)}
 
 
 def work(job: dict) -> dict:

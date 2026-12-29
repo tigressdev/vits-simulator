@@ -1,0 +1,91 @@
+{
+ "platform": {
+  "system": "Windows",
+  "machine": "AMD64",
+  "python": "3.14",
+  "compiler": "MSC v.1944 64 bit (AMD64)"
+ },
+ "content": "0b55082df7fb86a8",
+ "runs": [
+  {
+   "seed": 0,
+   "mode": "deep",
+   "scenario": "porto_da_lua",
+   "days": 9,
+   "trace": 0,
+   "digest": "39bcc2c8deea6648"
+  },
+  {
+   "seed": 1,
+   "mode": "deep",
+   "scenario": "porto_da_lua",
+   "days": 9,
+   "trace": 0,
+   "digest": "afc30f1bd06275f9"
+  },
+  {
+   "seed": 2,
+   "mode": "deep",
+   "scenario": "porto_da_lua",
+   "days": 9,
+   "trace": 0,
+   "digest": "9f6ceaa0fa202954"
+  },
+  {
+   "seed": 3,
+   "mode": "deep",
+   "scenario": "porto_da_lua",
+   "days": 9,
+   "trace": 2,
+   "digest": "bdf0f939f71ac7a7"
+  },
+  {
+   "seed": 4,
+   "mode": "deep",
+   "scenario": "porto_da_lua",
+   "days": 9,
+   "trace": 1,
+   "digest": "43604c1cd3bc3a2d"
+  },
+  {
+   "seed": 0,
+   "mode": "lite",
+   "scenario": "porto_da_lua",
+   "days": 9,
+   "trace": 0,
+   "digest": "cfacac52e79a99af"
+  },
+  {
+   "seed": 5,
+   "mode": "lite",
+   "scenario": "porto_da_lua",
+   "days": 9,
+   "trace": 2,
+   "digest": "f81d84f73fb4bc2d"
+  },
+  {
+   "seed": 6,
+   "mode": "deep",
+   "scenario": "sintetica:60/4",
+   "days": 4,
+   "trace": 0,
+   "digest": "8feabcb7e1484625"
+  },
+  {
+   "seed": 6,
+   "mode": "lite",
+   "scenario": "sintetica:60/4",
+   "days": 4,
+   "trace": 0,
+   "digest": "f01e9fd4ad1eb021"
+  },
+  {
+   "seed": 7,
+   "mode": "deep",
+   "scenario": "porto_da_lua",
+   "days": 30,
+   "trace": 0,
+   "digest": "1928dfdb27e041b3"
+  }
+ ]
+}

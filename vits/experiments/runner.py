@@ -1,23 +1,19 @@
 """Runs many independent simulations at the same time and returns plain measurements.
 
 Every job is a dictionary, so it can be printed, stored next to its result and repeated alone.
-Parallelism never changes a result: a job depends only on its own fields (see tests).
+Parallelism never changes a result: a job depends only on its own fields (see tests). How many
+processes run, and with what priority, comes from the resource profile (vits/compute/profiles.py).
 """
 from __future__ import annotations
 
-import os
 import time
-from concurrent.futures import ProcessPoolExecutor, as_completed
+from collections import deque
+from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 
+from ..compute.profiles import Governor, Profile, active, settle, workers
 from ..simulation import engine, snapshot
 from ..simulation.scenario import build
 from . import metrics
-
-
-def workers(limit: int | None = None) -> int:
-    """Leave some of the machine to its owner."""
-    free = max(1, (os.cpu_count() or 2) - 4)
-    return max(1, min(limit or free, free, 16))
 
 
 def branch(job: dict) -> dict:
@@ -51,19 +47,39 @@ def branch(job: dict) -> dict:
 
 
 class Pool:
-    """A process pool that reports progress. Use as a context manager."""
+    """A polite process pool. Use as a context manager.
 
-    def __init__(self, jobs: int | None = None):
-        self.size = workers(jobs)
-        self._pool = ProcessPoolExecutor(self.size)
+    ``jobs`` is an explicit number of processes, ``need`` the most that could be useful. Jobs are
+    handed out one by one while the governor sees room, so a busy computer slows the batch down
+    instead of the other way round.
+    """
+
+    def __init__(self, jobs: int | None = None, need: int | None = None, profile: Profile | None = None):
+        self.profile = profile or active()
+        self.size = max(1, min(workers(jobs, self.profile), need or 10 ** 6))
+        self.governor = Governor(self.size, self.profile.ceiling)
+        self._pool = ProcessPoolExecutor(self.size, initializer=settle, initargs=(self.profile.priority,))
+
+    def stream(self, fn, items):
+        """(index, result) of each job as it finishes, so the parent can work on one while the others run."""
+        items = list(items)
+        queue, running = deque(range(len(items))), {}
+        while queue or running:
+            open_ = self.governor.slots()
+            room = open_ + (max(1, self.size // 4) if open_ == self.size else 0)  # one waiting job hides our own latency
+            while queue and len(running) < room:
+                i = queue.popleft()
+                running[self._pool.submit(fn, items[i])] = i
+            finished, _ = wait(running, timeout=1.0 if queue else None, return_when=FIRST_COMPLETED)
+            for f in finished:
+                yield running.pop(f), f.result()
 
     def map(self, fn, items, progress=None) -> list:
         """Ordered results of ``fn`` over ``items``. ``progress(done, total)`` is called as they finish."""
         items = list(items)
-        futures = {self._pool.submit(fn, x): i for i, x in enumerate(items)}
         out = [None] * len(items)
-        for done, f in enumerate(as_completed(futures), 1):
-            out[futures[f]] = f.result()
+        for done, (i, r) in enumerate(self.stream(fn, items), 1):
+            out[i] = r
             if progress:
                 progress(done, len(items))
         return out
@@ -76,3 +92,6 @@ class Pool:
 
     def __exit__(self, *_):
         self.close()
+
+
+__all__ = ["Pool", "branch", "workers"]
