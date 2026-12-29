@@ -112,8 +112,12 @@ def miss(w, sid: str, here: list[str], missing: list[str]) -> None:
 
 
 # -- choosing ---------------------------------------------------------------------------------------
-def weigh(w, v, stage: dict) -> list[dict]:
-    """Every alternative with its named reasons. Pure; also used by the interface."""
+def contributions(w, v, stage: dict) -> list[list[tuple[str, str, str, float]]]:
+    """What pulls each alternative, as numbers: (part, dimension, other person, utils). No words are built here.
+
+    Pure. The score comes from these numbers alone, so asking for an explanation, or not, can
+    never change what somebody chooses.
+    """
     p, on, t = w.p, w.on, w.time
     push = drives.push(v, t, p, on["drives"])
     emo, base = (emotions.at(v, t) if on["emotions"] else v._cache.baseline), v._cache.baseline
@@ -123,40 +127,63 @@ def weigh(w, v, stage: dict) -> list[dict]:
         person = recall(w, v)[0]
     out = []
     for c in stage["choice"]:
-        lines, image = [], c.get("image", {})
-
-        def add(part, label, value):
-            if abs(value) >= 0.005:
-                lines.append({"k": part, "label": label, "v": round(value, 3)})
-
-        add("context", c.get("base_why") or c["cost"].rstrip("."), c.get("base", 0.0))  # weight of the situation itself
-        for k, x in c.get("drives", {}).items():
-            add("drives", V.pt(k), push[V.DRIVE_IX[k]] * x)
-        for k, x in c.get("traits", {}).items():
-            add("personality", V.pt(k), p.personality_weight * x * (v.traits[V.TRAIT_IX[k]] - 0.5))
+        image, x = c.get("image", {}), [("context", "", "", c.get("base", 0.0))]  # weight of the situation itself
+        x += [("drives", k, "", push[V.DRIVE_IX[k]] * z) for k, z in c.get("drives", {}).items()]
+        x += [("personality", k, "", p.personality_weight * z * (v.traits[V.TRAIT_IX[k]] - 0.5)) for k, z in c.get("traits", {}).items()]
         for who, dims in c.get("bonds", {}).items():
-            r, name = v.rel_to(who), w.vits[who].name
-            for k, x in dims.items():
-                add("relation", f"{V.pt(k)} por {name}", 0.5 * p.relation_weight * x * r[V.REL_IX[k]])
+            r = v.rel_to(who)
+            x += [("relation", k, who, 0.5 * p.relation_weight * z * r[V.REL_IX[k]]) for k, z in dims.items()]
             if who in person:
-                add("memory", f"O que viveu com {name}", p.memory_weight * person[who] * (1 if sum(dims.values()) > 0 else -1))
+                x.append(("memory", "", who, p.memory_weight * person[who] * (1 if sum(dims.values()) > 0 else -1)))
         if on["wants"]:
             worst = max(((v._cache.fear.get(f, 0.0), f) for f in c.get("fears", ())), default=(0.0, ""))
             if worst[0]:
-                from ..behavior.utility import FEAR_PT
-                add("fear", f"Medo de {FEAR_PT[worst[1]]}", -p.fear_weight * worst[0] * (1 - 0.45 * v.traits[7] - 0.15 * v.traits[8]))
+                x.append(("fear", worst[1], "", -p.fear_weight * worst[0] * (1 - 0.45 * v.traits[7] - 0.15 * v.traits[8])))
         if on["self_image"]:
-            for k, x in image.items():
-                add("self", f"Quem acredita ser: {V.pt(k).lower()}", 1.1 * x * (v.self_image[V.IMAGE_IX[k]] - 0.5))
+            x += [("self", k, "", 1.1 * z * (v.self_image[V.IMAGE_IX[k]] - 0.5)) for k, z in image.items()]
         nerve = image.get("courage", 0.0)
         if on["emotions"] and nerve:
-            add("emotion", "Confiança em si hoje", p.emotion_weight * 0.8 * nerve * (emo[4] - base[4]))
-            add("emotion", "Estresse hoje", -p.emotion_weight * 0.6 * nerve * (emo[3] - base[3]))
-        lines.sort(key=lambda d: -abs(d["v"]))
-        ok = rules.holds(w, c.get("requires", []))
-        out.append({"id": c["id"], "label": c["label"], "cost": c["cost"], "score": round(sum(d["v"] for d in lines), 4), "why": lines,
-                    "blocked": "" if ok else "não tem como agora"})
+            x.append(("emotion", "confidence", "", p.emotion_weight * 0.8 * nerve * (emo[4] - base[4])))
+            x.append(("emotion", "stress", "", -p.emotion_weight * 0.6 * nerve * (emo[3] - base[3])))
+        out.append(x)
     return out
+
+
+def total(terms) -> float:
+    """Score of an alternative."""
+    seen = sorted((round(z[3], 3) for z in terms if abs(z[3]) >= 0.005), key=lambda z: -abs(z))
+    return round(sum(seen), 4)
+
+
+def _label(w, c: dict, part: str, key: str, who: str) -> str:
+    if part == "context":
+        return c.get("base_why") or c["cost"].rstrip(".")
+    if part == "relation":
+        return f"{V.pt(key)} por {w.vits[who].name}"
+    if part == "memory":
+        return f"O que viveu com {w.vits[who].name}"
+    if part == "fear":
+        from ..behavior.utility import FEAR_PT
+        return f"Medo de {FEAR_PT[key]}"
+    if part == "self":
+        return f"Quem acredita ser: {V.pt(key).lower()}"
+    if part == "emotion":
+        return {"confidence": "Confiança em si hoje", "stress": "Estresse hoje"}[key]
+    return V.pt(key)
+
+
+def reasons(w, c: dict, terms) -> list[dict]:
+    """The same numbers told as reasons, largest first."""
+    lines = [{"k": part, "label": _label(w, c, part, key, who), "v": round(z, 3)} for part, key, who, z in terms if abs(z) >= 0.005]
+    lines.sort(key=lambda d: -abs(d["v"]))
+    return lines
+
+
+def weigh(w, v, stage: dict) -> list[dict]:
+    """Every alternative with its score and its named reasons. Pure; also used by the interface."""
+    return [{"id": c["id"], "label": c["label"], "cost": c["cost"], "score": total(x), "why": reasons(w, c, x),
+             "blocked": "" if rules.holds(w, c.get("requires", [])) else "não tem como agora"}
+            for c, x in zip(stage["choice"], contributions(w, v, stage))]
 
 
 def run_stage(w, sid: str, k: str, alone: bool = False) -> None:

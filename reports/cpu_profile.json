@@ -1,0 +1,286 @@
+{
+ "made_with": {
+  "engine": "0.2.0",
+  "content": "0b55082df7fb86a8",
+  "python": "3.14.6",
+  "system": "Windows 11"
+ },
+ "date": "2026-12-29",
+ "method": "2212 amostras de 1 ms em 4 cidades de 30 pessoas, 4 dias cada, depois do primeiro dia. Sem registro de decisões, como nos experimentos.",
+ "samples": 2212,
+ "ms_per_day": 207.765794,
+ "distortion": 0.035698,
+ "components": [
+  {
+   "id": "opcoes",
+   "label": "Levantamento das opções possíveis",
+   "share": 0.325949,
+   "ms_per_day": 67.721129,
+   "calls_per_day": 124330,
+   "batch": "não",
+   "why": "Regras com muitos desvios sobre horários, objetos ocupados e pessoas presentes."
+  },
+  {
+   "id": "utilidade",
+   "label": "Pontuação de utilidade e escolha",
+   "share": 0.234177,
+   "ms_per_day": 48.654015,
+   "calls_per_day": 106719,
+   "batch": "sim, sobre decisões gravadas",
+   "why": "A soma de 18 parcelas vira um produto de matrizes. Dentro do motor não compensa: são poucas opções por decisão, e cada ida à placa custa mais que pontuá-las."
+  },
+  {
+   "id": "decisao",
+   "label": "Situação e execução da decisão",
+   "share": 0.099458,
+   "ms_per_day": 20.663867,
+   "calls_per_day": 28232,
+   "batch": "não",
+   "why": "Desvios e efeitos sobre o mundo."
+  },
+  {
+   "id": "aleatorio",
+   "label": "Números aleatórios e distribuições",
+   "share": 0.06736,
+   "ms_per_day": 13.995074,
+   "calls_per_day": 27093,
+   "batch": "sim, em lote",
+   "why": "O gerador é por contador: cada valor depende só da chave, do dia e da posição. Milhões saem de uma vez, com os mesmos bits."
+  },
+  {
+   "id": "corpo",
+   "label": "Corpo e sono",
+   "share": 0.054702,
+   "ms_per_day": 11.365127,
+   "calls_per_day": 43814,
+   "batch": "não",
+   "why": "Já está em forma fechada e pesa pouco."
+  },
+  {
+   "id": "casa",
+   "label": "Casa, objetos e dinheiro",
+   "share": 0.046564,
+   "ms_per_day": 9.674447,
+   "calls_per_day": 17436,
+   "batch": "não",
+   "why": "Livro-caixa em centavos inteiros, um lançamento de cada vez."
+  },
+  {
+   "id": "emocoes",
+   "label": "Emoções",
+   "share": 0.038879,
+   "ms_per_day": 8.077694,
+   "calls_per_day": 36616,
+   "batch": "não",
+   "why": "Poucas contas por evento, sempre na ordem do que aconteceu."
+  },
+  {
+   "id": "cidade",
+   "label": "Encontros, política e histórias",
+   "share": 0.038427,
+   "ms_per_day": 7.983767,
+   "calls_per_day": 10798,
+   "batch": "em parte",
+   "why": "Encontros não. Votações e o jogo do telhado, sim, quando repetidos muitas vezes."
+  },
+  {
+   "id": "agenda",
+   "label": "Agenda de eventos",
+   "share": 0.037071,
+   "ms_per_day": 7.701987,
+   "calls_per_day": 5727,
+   "batch": "não",
+   "why": "Uma fila ordenada é sequencial por natureza."
+  },
+  {
+   "id": "memoria",
+   "label": "Memória",
+   "share": 0.033002,
+   "ms_per_day": 6.856647,
+   "calls_per_day": 6269,
+   "batch": "não",
+   "why": "Listas de tamanhos diferentes, com texto e etiquetas."
+  },
+  {
+   "id": "relacoes",
+   "label": "Relações",
+   "share": 0.014919,
+   "ms_per_day": 3.09958,
+   "calls_per_day": 4058,
+   "batch": "não",
+   "why": "Mudam uma de cada vez, na ordem dos encontros."
+  },
+  {
+   "id": "weibull",
+   "label": "Riscos de Weibull",
+   "share": 0.007233,
+   "ms_per_day": 1.502827,
+   "calls_per_day": 11369,
+   "batch": "sim, em lote",
+   "why": "Forma fechada e independente entre relógios. Serve para repetir a mesma vida com outra sorte."
+  },
+  {
+   "id": "outros",
+   "label": "Outros",
+   "share": 0.00226,
+   "ms_per_day": 0.469633,
+   "calls_per_day": null
+  }
+ ],
+ "functions": [
+  {
+   "name": "behavior/utility.py:score",
+   "share": 0.121157
+  },
+  {
+   "name": "behavior/options.py:_pairings",
+   "share": 0.046112
+  },
+  {
+   "name": "behavior/options.py:solo",
+   "share": 0.039783
+  },
+  {
+   "name": "content.py:travel",
+   "share": 0.034358
+  },
+  {
+   "name": "behavior/options.py:key",
+   "share": 0.033002
+  },
+  {
+   "name": "behavior/options.py:__init__",
+   "share": 0.025769
+  },
+  {
+   "name": "economy/household.py:find_thing",
+   "share": 0.02396
+  },
+  {
+   "name": "biology/body.py:discomfort",
+   "share": 0.019439
+  },
+  {
+   "name": "behavior/options.py:social",
+   "share": 0.018987
+  },
+  {
+   "name": "simulation/rng.py:derive_key",
+   "share": 0.018535
+  },
+  {
+   "name": "behavior/options.py:generic",
+   "share": 0.018083
+  },
+  {
+   "name": "simulation/engine.py:advance",
+   "share": 0.018083
+  },
+  {
+   "name": "behavior/options.py:_social_ok",
+   "share": 0.017179
+  },
+  {
+   "name": "behavior/utility.py:_circadian",
+   "share": 0.016727
+  }
+ ],
+ "unit_costs": [
+  {
+   "id": "aleatorio",
+   "what": "um número aleatório",
+   "us": 0.54592,
+   "per_day": 2042,
+   "ms_per_day": 1.114769
+  },
+  {
+   "id": "aleatorio",
+   "what": "um valor de distribuição Beta",
+   "us": 23.205,
+   "per_day": null,
+   "ms_per_day": null
+  },
+  {
+   "id": "utilidade",
+   "what": "uma opção pontuada",
+   "us": 2.718333,
+   "per_day": 13725,
+   "ms_per_day": 37.309125
+  },
+  {
+   "id": "opcoes",
+   "what": "todas as opções de uma decisão",
+   "us": 83.148333,
+   "per_day": 638,
+   "ms_per_day": 53.048637
+  },
+  {
+   "id": "decisao",
+   "what": "a leitura da situação",
+   "us": 13.265667,
+   "per_day": 638,
+   "ms_per_day": 8.463495
+  },
+  {
+   "id": "weibull",
+   "what": "seis horas de impulsos de uma pessoa",
+   "us": 2.1276,
+   "per_day": 120,
+   "ms_per_day": 0.255312
+  },
+  {
+   "id": "emocoes",
+   "what": "estado emocional de agora",
+   "us": 0.125067,
+   "per_day": 1944,
+   "ms_per_day": 0.24313
+  },
+  {
+   "id": "memoria",
+   "what": "lembranças que pesam agora",
+   "us": 0.1291,
+   "per_day": 747,
+   "ms_per_day": 0.096438
+  },
+  {
+   "id": "relacoes",
+   "what": "acordos com alguém",
+   "us": 0.1807,
+   "per_day": 208,
+   "ms_per_day": 0.037586
+  },
+  {
+   "id": "agenda",
+   "what": "um evento marcado e retirado",
+   "us": 0.342595,
+   "per_day": 1374,
+   "ms_per_day": 0.470726
+  }
+ ],
+ "fast_cores_only": true,
+ "around": {
+  "world_init_ms": 6.5583,
+  "save_ms": 21.7233,
+  "load_ms": 13.1037,
+  "snapshot_kb": 505.287109,
+  "report_ms": 3.841,
+  "pool_start_ms": 290.5159,
+  "job_overhead_ms": 0.123749,
+  "megabyte_ms": 1.731842,
+  "bootstrap_ms": 14.252333,
+  "monte_carlo": {
+   "workers": 4,
+   "worlds": 16,
+   "seconds": 1.030262,
+   "simulating_seconds": 3.754,
+   "efficiency": 0.910934,
+   "days_per_second": 15.530033
+  }
+ },
+ "amdahl": {
+  "scoring_share": 0.121157,
+  "utility_component_share": 0.234177,
+  "most_if_scoring_were_free": 1.13786,
+  "most_if_component_were_free": 1.305785
+ }
+}

@@ -1,0 +1,4688 @@
+{
+ "o_que_e": "Vínculos dirigidos da 0.2. 'escritos' vêm dos arquivos de personagem; 'abertura' é a matriz completa do primeiro minuto, já com os padrões de parentesco.",
+ "dimensoes": [
+  "affection",
+  "trust",
+  "attraction",
+  "admiration",
+  "respect",
+  "resentment",
+  "familiarity"
+ ],
+ "escritos": [
+  {
+   "de": "vit.amalia",
+   "para": "vit.lidia",
+   "nota": "dívida de gratidão de quarenta e um anos",
+   "affection": 0.55,
+   "trust": 0.6,
+   "admiration": 0.55,
+   "respect": 0.7,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.amalia",
+   "para": "vit.otavio",
+   "nota": "",
+   "affection": 0.68,
+   "trust": 0.55,
+   "respect": 0.4,
+   "resentment": 0.1,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.amalia",
+   "para": "vit.beatriz",
+   "nota": "",
+   "affection": 0.6,
+   "trust": 0.42,
+   "respect": 0.5,
+   "resentment": 0.15,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.amalia",
+   "para": "vit.lia",
+   "nota": "",
+   "affection": 0.85,
+   "trust": 0.7,
+   "familiarity": 0.95
+  },
+  {
+   "de": "vit.amalia",
+   "para": "vit.ines",
+   "nota": "",
+   "affection": 0.66,
+   "trust": 0.62,
+   "respect": 0.55,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.amalia",
+   "para": "vit.tomas",
+   "nota": "",
+   "affection": 0.62,
+   "trust": 0.24,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.amalia",
+   "para": "vit.raul",
+   "nota": "novo-rico que ela resolveu suportar",
+   "affection": -0.1,
+   "trust": 0.05,
+   "respect": 0.1,
+   "familiarity": 0.3
+  },
+  {
+   "de": "vit.amalia",
+   "para": "vit.bia",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.55,
+   "respect": 0.6,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.otavio",
+   "para": "vit.celia",
+   "nota": "adversária preferida",
+   "affection": 0.22,
+   "trust": 0.3,
+   "admiration": 0.45,
+   "respect": 0.62,
+   "resentment": 0.3,
+   "familiarity": 0.75
+  },
+  {
+   "de": "vit.otavio",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.72,
+   "admiration": 0.7,
+   "respect": 0.85,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.otavio",
+   "para": "vit.beatriz",
+   "nota": "",
+   "affection": 0.48,
+   "trust": 0.46,
+   "respect": 0.36,
+   "resentment": 0.2,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.otavio",
+   "para": "vit.ines",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.56,
+   "admiration": 0.5,
+   "respect": 0.52,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.otavio",
+   "para": "vit.tomas",
+   "nota": "",
+   "affection": 0.58,
+   "trust": 0.22,
+   "respect": 0.18,
+   "resentment": 0.22,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.otavio",
+   "para": "vit.davi",
+   "nota": "culpa o rapaz pela greve e pela filha",
+   "affection": -0.35,
+   "trust": -0.2,
+   "respect": 0.12,
+   "resentment": 0.35,
+   "familiarity": 0.3
+  },
+  {
+   "de": "vit.otavio",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": -0.05,
+   "trust": 0.08,
+   "respect": 0.16,
+   "familiarity": 0.34
+  },
+  {
+   "de": "vit.beatriz",
+   "para": "vit.raul",
+   "nota": "guarda o segredo dela",
+   "affection": 0.02,
+   "trust": -0.1,
+   "respect": 0.4,
+   "resentment": 0.25,
+   "familiarity": 0.48
+  },
+  {
+   "de": "vit.beatriz",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.7,
+   "trust": 0.6,
+   "respect": 0.72,
+   "resentment": 0.12,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.beatriz",
+   "para": "vit.otavio",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.34,
+   "respect": 0.22,
+   "resentment": 0.34,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.beatriz",
+   "para": "vit.lia",
+   "nota": "",
+   "affection": 0.92,
+   "trust": 0.7,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.beatriz",
+   "para": "vit.ines",
+   "nota": "",
+   "affection": 0.52,
+   "trust": 0.6,
+   "respect": 0.58,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.beatriz",
+   "para": "vit.tomas",
+   "nota": "",
+   "affection": 0.46,
+   "trust": 0.08,
+   "resentment": 0.28,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.beatriz",
+   "para": "vit.vera",
+   "nota": "sabe do saldo e não comenta",
+   "affection": 0.34,
+   "trust": 0.5,
+   "respect": 0.62,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.davi",
+   "nota": "uma mão segurada, uma mão solta",
+   "affection": 0.58,
+   "trust": 0.62,
+   "attraction": 0.66,
+   "admiration": 0.6,
+   "respect": 0.66,
+   "familiarity": 0.62
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.otavio",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.48,
+   "admiration": 0.36,
+   "respect": 0.56,
+   "resentment": 0.12,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.72,
+   "trust": 0.66,
+   "respect": 0.76,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.tomas",
+   "nota": "",
+   "affection": 0.62,
+   "trust": 0.34,
+   "resentment": 0.14,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.beatriz",
+   "nota": "",
+   "affection": 0.48,
+   "trust": 0.5,
+   "respect": 0.62,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.lia",
+   "nota": "",
+   "affection": 0.68,
+   "trust": 0.7,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.nilo",
+   "nota": "",
+   "affection": 0.3,
+   "trust": 0.42,
+   "respect": 0.4,
+   "familiarity": 0.36
+  },
+  {
+   "de": "vit.ines",
+   "para": "vit.marta",
+   "nota": "despacha no andar de cima",
+   "affection": 0.1,
+   "trust": 0.26,
+   "respect": 0.48,
+   "familiarity": 0.44
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.noa",
+   "nota": "não sabe dizer o que são",
+   "affection": 0.48,
+   "trust": 0.5,
+   "attraction": 0.72,
+   "admiration": 0.56,
+   "respect": 0.5,
+   "familiarity": 0.7
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.otavio",
+   "nota": "",
+   "affection": 0.58,
+   "trust": 0.46,
+   "respect": 0.36,
+   "resentment": 0.16,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.62,
+   "respect": 0.64,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.ines",
+   "nota": "",
+   "affection": 0.66,
+   "trust": 0.7,
+   "admiration": 0.48,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.beatriz",
+   "nota": "",
+   "affection": 0.3,
+   "trust": 0.28,
+   "resentment": 0.24,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.lia",
+   "nota": "",
+   "affection": 0.7,
+   "trust": 0.6,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.luca",
+   "nota": "parceiro de madrugada",
+   "affection": 0.44,
+   "trust": 0.4,
+   "familiarity": 0.52
+  },
+  {
+   "de": "vit.tomas",
+   "para": "vit.vera",
+   "nota": "negou o crédito com educação",
+   "affection": -0.05,
+   "trust": 0.2,
+   "respect": 0.2,
+   "familiarity": 0.3
+  },
+  {
+   "de": "vit.lia",
+   "para": "vit.bento",
+   "nota": "melhor amigo",
+   "affection": 0.8,
+   "trust": 0.78,
+   "admiration": 0.5,
+   "familiarity": 0.8
+  },
+  {
+   "de": "vit.lia",
+   "para": "vit.beatriz",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.58,
+   "respect": 0.6,
+   "resentment": 0.14,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.lia",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.86,
+   "trust": 0.84,
+   "admiration": 0.6,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.lia",
+   "para": "vit.ines",
+   "nota": "",
+   "affection": 0.7,
+   "trust": 0.74,
+   "admiration": 0.6,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.lia",
+   "para": "vit.tomas",
+   "nota": "",
+   "affection": 0.68,
+   "trust": 0.46,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.lia",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.48,
+   "trust": 0.44,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.lia",
+   "para": "vit.sol",
+   "nota": "",
+   "affection": 0.42,
+   "trust": 0.46,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.yara",
+   "nota": "casados há trinta e quatro anos",
+   "affection": 0.7,
+   "trust": 0.72,
+   "attraction": 0.5,
+   "admiration": 0.72,
+   "respect": 0.78,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.noa",
+   "nota": "",
+   "affection": 0.7,
+   "trust": 0.66,
+   "admiration": 0.6,
+   "respect": 0.62,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.caue",
+   "nota": "não entende por que ele cozinha de graça",
+   "affection": 0.52,
+   "trust": 0.48,
+   "respect": 0.24,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.eva",
+   "nota": "",
+   "affection": 0.66,
+   "trust": 0.24,
+   "respect": 0.36,
+   "resentment": 0.3,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.sol",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.7,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.beatriz",
+   "nota": "",
+   "affection": 0.2,
+   "trust": 0.26,
+   "admiration": 0.36,
+   "respect": 0.52,
+   "familiarity": 0.48
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.05,
+   "trust": 0.1,
+   "admiration": 0.58,
+   "respect": 0.56,
+   "resentment": 0.2,
+   "familiarity": 0.34
+  },
+  {
+   "de": "vit.raul",
+   "para": "vit.gael",
+   "nota": "investimento político",
+   "affection": 0.24,
+   "trust": 0.22,
+   "respect": 0.3,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.yara",
+   "para": "vit.ivo",
+   "nota": "uma assinatura e um silêncio",
+   "affection": 0.24,
+   "trust": 0.46,
+   "admiration": 0.58,
+   "respect": 0.7,
+   "resentment": 0.1,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.yara",
+   "para": "vit.raul",
+   "nota": "casados há trinta e quatro anos",
+   "affection": 0.68,
+   "trust": 0.56,
+   "attraction": 0.44,
+   "admiration": 0.42,
+   "respect": 0.54,
+   "resentment": 0.16,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.yara",
+   "para": "vit.noa",
+   "nota": "",
+   "affection": 0.7,
+   "trust": 0.62,
+   "respect": 0.58,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.yara",
+   "para": "vit.caue",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.76,
+   "admiration": 0.46,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.yara",
+   "para": "vit.eva",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.6,
+   "admiration": 0.54,
+   "familiarity": 0.95
+  },
+  {
+   "de": "vit.yara",
+   "para": "vit.sol",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.8,
+   "admiration": 0.5,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.yara",
+   "para": "vit.iris",
+   "nota": "faz as perguntas certas",
+   "affection": 0.26,
+   "trust": 0.4,
+   "respect": 0.6,
+   "familiarity": 0.3
+  },
+  {
+   "de": "vit.noa",
+   "para": "vit.tomas",
+   "nota": "devedor e quase namorado",
+   "affection": 0.5,
+   "trust": 0.12,
+   "attraction": 0.7,
+   "admiration": 0.2,
+   "respect": 0.22,
+   "resentment": 0.42,
+   "familiarity": 0.7
+  },
+  {
+   "de": "vit.noa",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": 0.62,
+   "trust": 0.6,
+   "admiration": 0.56,
+   "respect": 0.62,
+   "resentment": 0.14,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.noa",
+   "para": "vit.yara",
+   "nota": "",
+   "affection": 0.72,
+   "trust": 0.74,
+   "admiration": 0.66,
+   "respect": 0.76,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.noa",
+   "para": "vit.caue",
+   "nota": "",
+   "affection": 0.56,
+   "trust": 0.62,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.noa",
+   "para": "vit.eva",
+   "nota": "",
+   "affection": 0.5,
+   "trust": 0.46,
+   "resentment": 0.18,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.noa",
+   "para": "vit.sol",
+   "nota": "",
+   "affection": 0.94,
+   "trust": 0.8,
+   "admiration": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.noa",
+   "para": "vit.vera",
+   "nota": "divide o balcão e uma lembrança ruim",
+   "affection": -0.1,
+   "trust": 0.1,
+   "respect": 0.36,
+   "familiarity": 0.44
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.rosa",
+   "nota": "quem lhe ensinou o que é servir",
+   "affection": 0.82,
+   "trust": 0.84,
+   "admiration": 0.86,
+   "respect": 0.84,
+   "familiarity": 0.78
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.36,
+   "respect": 0.4,
+   "resentment": 0.24,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.yara",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.72,
+   "respect": 0.72,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.eva",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.8,
+   "admiration": 0.52,
+   "familiarity": 0.95
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.noa",
+   "nota": "",
+   "affection": 0.58,
+   "trust": 0.6,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.sol",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.8,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.nina",
+   "nota": "prova os pães dela de olhos fechados",
+   "affection": 0.46,
+   "trust": 0.5,
+   "attraction": 0.38,
+   "admiration": 0.48,
+   "respect": 0.52,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.caue",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.46,
+   "respect": 0.44,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.eva",
+   "para": "vit.nilo",
+   "nota": "amigo que tem o vídeo",
+   "affection": 0.62,
+   "trust": 0.52,
+   "attraction": 0.3,
+   "admiration": 0.5,
+   "respect": 0.56,
+   "familiarity": 0.68
+  },
+  {
+   "de": "vit.eva",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": 0.46,
+   "trust": 0.12,
+   "respect": 0.2,
+   "resentment": 0.5,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.eva",
+   "para": "vit.yara",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.62,
+   "admiration": 0.46,
+   "resentment": 0.16,
+   "familiarity": 0.95
+  },
+  {
+   "de": "vit.eva",
+   "para": "vit.caue",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.86,
+   "admiration": 0.6,
+   "familiarity": 0.95
+  },
+  {
+   "de": "vit.eva",
+   "para": "vit.noa",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.4,
+   "resentment": 0.24,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.eva",
+   "para": "vit.sol",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.72,
+   "familiarity": 0.88
+  },
+  {
+   "de": "vit.eva",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.56,
+   "admiration": 0.6,
+   "respect": 0.64,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.malu",
+   "nota": "ídolo de catorze anos",
+   "affection": 0.78,
+   "trust": 0.7,
+   "admiration": 0.8,
+   "familiarity": 0.7
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.noa",
+   "nota": "",
+   "affection": 0.88,
+   "trust": 0.8,
+   "admiration": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.yara",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.84,
+   "admiration": 0.76,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.64,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.caue",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.8,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.eva",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.7,
+   "admiration": 0.6,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.lia",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.48,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.sol",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.46,
+   "trust": 0.48,
+   "familiarity": 0.48
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.amalia",
+   "nota": "um chá, um vestido e um segredo",
+   "affection": 0.44,
+   "trust": 0.42,
+   "admiration": 0.3,
+   "respect": 0.62,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.rosa",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.8,
+   "respect": 0.7,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.vera",
+   "nota": "",
+   "affection": 0.62,
+   "trust": 0.7,
+   "respect": 0.58,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.68,
+   "admiration": 0.56,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.nina",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.7,
+   "admiration": 0.5,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.bento",
+   "nota": "",
+   "affection": 0.88,
+   "trust": 0.8,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.teo",
+   "nota": "estava ao lado dela na fotografia",
+   "affection": 0.5,
+   "trust": 0.7,
+   "respect": 0.72,
+   "familiarity": 0.68
+  },
+  {
+   "de": "vit.lidia",
+   "para": "vit.celia",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.44,
+   "respect": 0.56,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.caue",
+   "nota": "filho emprestado",
+   "affection": 0.76,
+   "trust": 0.8,
+   "admiration": 0.56,
+   "respect": 0.62,
+   "familiarity": 0.76
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.lidia",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.84,
+   "respect": 0.82,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.vera",
+   "nota": "",
+   "affection": 0.6,
+   "trust": 0.62,
+   "respect": 0.56,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.9,
+   "trust": 0.72,
+   "admiration": 0.56,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.nina",
+   "nota": "",
+   "affection": 0.9,
+   "trust": 0.7,
+   "admiration": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.bento",
+   "nota": "",
+   "affection": 0.94,
+   "trust": 0.8,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.bia",
+   "nota": "contaram juntas os nomes da enchente",
+   "affection": 0.58,
+   "trust": 0.74,
+   "respect": 0.72,
+   "familiarity": 0.62
+  },
+  {
+   "de": "vit.rosa",
+   "para": "vit.luca",
+   "nota": "",
+   "affection": 0.3,
+   "trust": 0.3,
+   "familiarity": 0.4
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.ines",
+   "nota": "uma mão segurada, uma mão solta",
+   "affection": 0.6,
+   "trust": 0.56,
+   "attraction": 0.72,
+   "admiration": 0.7,
+   "respect": 0.74,
+   "resentment": 0.1,
+   "familiarity": 0.62
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.rosa",
+   "nota": "",
+   "affection": 0.88,
+   "trust": 0.8,
+   "admiration": 0.72,
+   "respect": 0.76,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.lidia",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.76,
+   "admiration": 0.72,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.nina",
+   "nota": "",
+   "affection": 0.62,
+   "trust": 0.54,
+   "respect": 0.44,
+   "resentment": 0.24,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.bento",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.7,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.vera",
+   "nota": "",
+   "affection": 0.42,
+   "trust": 0.44,
+   "respect": 0.4,
+   "resentment": 0.1,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.eva",
+   "nota": "",
+   "affection": 0.48,
+   "trust": 0.6,
+   "admiration": 0.54,
+   "respect": 0.58,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.ada",
+   "nota": "companheira de sindicato",
+   "affection": 0.46,
+   "trust": 0.62,
+   "respect": 0.66,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.gael",
+   "nota": "",
+   "affection": -0.3,
+   "trust": -0.35,
+   "respect": 0.1,
+   "resentment": 0.34,
+   "familiarity": 0.4
+  },
+  {
+   "de": "vit.davi",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": -0.25,
+   "trust": -0.2,
+   "respect": 0.16,
+   "resentment": 0.36,
+   "familiarity": 0.34
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.gael",
+   "nota": "oferta com validade",
+   "affection": -0.05,
+   "trust": -0.1,
+   "respect": 0.2,
+   "resentment": 0.16,
+   "familiarity": 0.44
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.luca",
+   "nota": "disse não ao pedido, sim ao dueto",
+   "affection": 0.52,
+   "trust": 0.56,
+   "attraction": 0.44,
+   "admiration": 0.56,
+   "respect": 0.48,
+   "familiarity": 0.72
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.rosa",
+   "nota": "",
+   "affection": 0.88,
+   "trust": 0.8,
+   "admiration": 0.66,
+   "respect": 0.76,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.lidia",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.8,
+   "admiration": 0.7,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.58,
+   "trust": 0.44,
+   "respect": 0.34,
+   "resentment": 0.34,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.bento",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.7,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.vera",
+   "nota": "a única que lê a planilha até o fim",
+   "affection": 0.5,
+   "trust": 0.64,
+   "respect": 0.66,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.nina",
+   "para": "vit.caue",
+   "nota": "",
+   "affection": 0.48,
+   "trust": 0.58,
+   "attraction": 0.26,
+   "admiration": 0.5,
+   "respect": 0.56,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.lia",
+   "nota": "melhor amiga",
+   "affection": 0.86,
+   "trust": 0.88,
+   "admiration": 0.7,
+   "familiarity": 0.8
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.rosa",
+   "nota": "",
+   "affection": 0.92,
+   "trust": 0.88,
+   "admiration": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.lidia",
+   "nota": "",
+   "affection": 0.86,
+   "trust": 0.84,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.nina",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.72,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.7,
+   "admiration": 0.66,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.vera",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.56,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.56,
+   "trust": 0.62,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.luca",
+   "nota": "professor por acaso",
+   "affection": 0.46,
+   "trust": 0.5,
+   "admiration": 0.72,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.bento",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.44,
+   "respect": 0.7,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.noa",
+   "nota": "um saque na véspera",
+   "affection": -0.1,
+   "trust": -0.25,
+   "respect": 0.4,
+   "resentment": 0.32,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.lidia",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.8,
+   "respect": 0.76,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.rosa",
+   "nota": "",
+   "affection": 0.68,
+   "trust": 0.7,
+   "resentment": 0.08,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.nina",
+   "nota": "",
+   "affection": 0.66,
+   "trust": 0.7,
+   "admiration": 0.6,
+   "respect": 0.62,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.48,
+   "trust": 0.36,
+   "respect": 0.3,
+   "resentment": 0.16,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.bento",
+   "nota": "",
+   "affection": 0.6,
+   "trust": 0.7,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.beatriz",
+   "nota": "",
+   "affection": 0.32,
+   "trust": 0.42,
+   "respect": 0.56,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.vera",
+   "para": "vit.iris",
+   "nota": "",
+   "affection": 0.34,
+   "trust": 0.56,
+   "respect": 0.62,
+   "familiarity": 0.4
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.otavio",
+   "nota": "melhor cliente, pior rei",
+   "affection": 0.3,
+   "trust": 0.24,
+   "admiration": 0.2,
+   "respect": 0.36,
+   "resentment": 0.08,
+   "familiarity": 0.76
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.ivo",
+   "nota": "",
+   "affection": 0.66,
+   "trust": 0.48,
+   "respect": 0.46,
+   "resentment": 0.18,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.ada",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.8,
+   "admiration": 0.66,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.marta",
+   "nota": "",
+   "affection": 0.3,
+   "trust": 0.26,
+   "respect": 0.56,
+   "resentment": 0.14,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.nilo",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.74,
+   "admiration": 0.58,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.malu",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.56,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.lidia",
+   "nota": "",
+   "affection": 0.42,
+   "trust": 0.56,
+   "respect": 0.64,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.celia",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.38,
+   "trust": 0.5,
+   "respect": 0.48,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.yara",
+   "nota": "a única que entendeu o laudo",
+   "affection": 0.2,
+   "trust": 0.44,
+   "admiration": 0.66,
+   "respect": 0.74,
+   "resentment": 0.2,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.marta",
+   "nota": "casados há vinte e três anos",
+   "affection": 0.62,
+   "trust": 0.54,
+   "attraction": 0.4,
+   "admiration": 0.56,
+   "respect": 0.62,
+   "resentment": 0.18,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.celia",
+   "nota": "",
+   "affection": 0.6,
+   "trust": 0.42,
+   "respect": 0.62,
+   "resentment": 0.28,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.nilo",
+   "nota": "",
+   "affection": 0.68,
+   "trust": 0.5,
+   "respect": 0.36,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.malu",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.6,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.ada",
+   "nota": "",
+   "affection": 0.64,
+   "trust": 0.64,
+   "respect": 0.54,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.iris",
+   "nota": "",
+   "affection": 0.12,
+   "trust": 0.34,
+   "respect": 0.62,
+   "resentment": 0.06,
+   "familiarity": 0.34
+  },
+  {
+   "de": "vit.ivo",
+   "para": "vit.bia",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.6,
+   "respect": 0.66,
+   "familiarity": 0.52
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.gael",
+   "nota": "adversário com guardanapo",
+   "affection": 0.06,
+   "trust": -0.2,
+   "admiration": 0.16,
+   "respect": 0.34,
+   "resentment": 0.18,
+   "familiarity": 0.66
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.ivo",
+   "nota": "casados há vinte e três anos",
+   "affection": 0.64,
+   "trust": 0.58,
+   "attraction": 0.42,
+   "admiration": 0.58,
+   "respect": 0.66,
+   "resentment": 0.14,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.nilo",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.6,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.malu",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.62,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.celia",
+   "nota": "",
+   "affection": 0.32,
+   "trust": 0.24,
+   "respect": 0.62,
+   "resentment": 0.2,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.ada",
+   "nota": "",
+   "affection": 0.46,
+   "trust": 0.54,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.ines",
+   "nota": "",
+   "affection": 0.22,
+   "trust": 0.46,
+   "respect": 0.58,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.marta",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": 0.04,
+   "trust": 0.1,
+   "respect": 0.42,
+   "familiarity": 0.44
+  },
+  {
+   "de": "vit.nilo",
+   "para": "vit.eva",
+   "nota": "filmou o que ela não queria mostrar",
+   "affection": 0.68,
+   "trust": 0.62,
+   "attraction": 0.46,
+   "admiration": 0.76,
+   "respect": 0.66,
+   "familiarity": 0.68
+  },
+  {
+   "de": "vit.nilo",
+   "para": "vit.celia",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.8,
+   "admiration": 0.78,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.nilo",
+   "para": "vit.ivo",
+   "nota": "",
+   "affection": 0.6,
+   "trust": 0.42,
+   "respect": 0.56,
+   "resentment": 0.12,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.nilo",
+   "para": "vit.marta",
+   "nota": "",
+   "affection": 0.68,
+   "trust": 0.36,
+   "respect": 0.5,
+   "resentment": 0.2,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.nilo",
+   "para": "vit.malu",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.64,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.nilo",
+   "para": "vit.ada",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.76,
+   "admiration": 0.66,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.nilo",
+   "para": "vit.ines",
+   "nota": "",
+   "affection": 0.32,
+   "trust": 0.48,
+   "admiration": 0.46,
+   "respect": 0.5,
+   "familiarity": 0.36
+  },
+  {
+   "de": "vit.malu",
+   "para": "vit.sol",
+   "nota": "engenheira de som e primeira fã",
+   "affection": 0.76,
+   "trust": 0.58,
+   "admiration": 0.6,
+   "familiarity": 0.7
+  },
+  {
+   "de": "vit.malu",
+   "para": "vit.marta",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.5,
+   "admiration": 0.62,
+   "resentment": 0.22,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.malu",
+   "para": "vit.ivo",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.62,
+   "respect": 0.56,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.malu",
+   "para": "vit.celia",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.8,
+   "admiration": 0.78,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.malu",
+   "para": "vit.nilo",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.66,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.malu",
+   "para": "vit.ada",
+   "nota": "",
+   "affection": 0.7,
+   "trust": 0.72,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.malu",
+   "para": "vit.lia",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.42,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.teo",
+   "nota": "mestre de linha",
+   "affection": 0.7,
+   "trust": 0.82,
+   "admiration": 0.76,
+   "respect": 0.84,
+   "familiarity": 0.78
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.celia",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.78,
+   "admiration": 0.7,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.ivo",
+   "nota": "",
+   "affection": 0.62,
+   "trust": 0.56,
+   "respect": 0.56,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.marta",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.4,
+   "respect": 0.5,
+   "familiarity": 0.9
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.nilo",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.78,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.malu",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.7,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.62,
+   "attraction": 0.1,
+   "respect": 0.62,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.ada",
+   "para": "vit.iris",
+   "nota": "uma conversa na plataforma às duas da manhã",
+   "affection": 0.36,
+   "trust": 0.5,
+   "attraction": 0.42,
+   "admiration": 0.5,
+   "respect": 0.62,
+   "familiarity": 0.4
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.ada",
+   "nota": "sucessora",
+   "affection": 0.74,
+   "trust": 0.84,
+   "admiration": 0.66,
+   "respect": 0.72,
+   "familiarity": 0.78
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.bia",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.84,
+   "respect": 0.74,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.gael",
+   "nota": "",
+   "affection": 0.66,
+   "trust": 0.3,
+   "respect": 0.28,
+   "resentment": 0.14,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.iris",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.84,
+   "admiration": 0.62,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.luca",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.68,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.92,
+   "trust": 0.84,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.lidia",
+   "nota": "",
+   "affection": 0.54,
+   "trust": 0.74,
+   "admiration": 0.46,
+   "respect": 0.72,
+   "familiarity": 0.68
+  },
+  {
+   "de": "vit.teo",
+   "para": "vit.davi",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.52,
+   "respect": 0.5,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.rosa",
+   "nota": "contaram juntas os nomes da enchente",
+   "affection": 0.7,
+   "trust": 0.82,
+   "admiration": 0.76,
+   "respect": 0.82,
+   "familiarity": 0.62
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.teo",
+   "nota": "",
+   "affection": 0.86,
+   "trust": 0.84,
+   "respect": 0.82,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.gael",
+   "nota": "",
+   "affection": 0.58,
+   "trust": 0.24,
+   "respect": 0.28,
+   "resentment": 0.18,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.iris",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.62,
+   "admiration": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.luca",
+   "nota": "",
+   "affection": 0.88,
+   "trust": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.72,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.amalia",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.56,
+   "respect": 0.62,
+   "familiarity": 0.5
+  },
+  {
+   "de": "vit.bia",
+   "para": "vit.ivo",
+   "nota": "",
+   "affection": 0.4,
+   "trust": 0.54,
+   "respect": 0.6,
+   "familiarity": 0.52
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.marta",
+   "nota": "adversária com guardanapo",
+   "affection": 0.16,
+   "trust": 0.1,
+   "admiration": 0.48,
+   "respect": 0.5,
+   "familiarity": 0.66
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.92,
+   "trust": 0.7,
+   "admiration": 0.5,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.teo",
+   "nota": "",
+   "affection": 0.68,
+   "trust": 0.64,
+   "respect": 0.62,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.bia",
+   "nota": "",
+   "affection": 0.52,
+   "trust": 0.58,
+   "respect": 0.5,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.iris",
+   "nota": "",
+   "affection": 0.42,
+   "trust": 0.46,
+   "respect": 0.48,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.luca",
+   "nota": "",
+   "affection": 0.5,
+   "trust": 0.46,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.raul",
+   "nota": "",
+   "affection": 0.2,
+   "trust": 0.22,
+   "admiration": 0.54,
+   "respect": 0.56,
+   "familiarity": 0.6
+  },
+  {
+   "de": "vit.gael",
+   "para": "vit.nina",
+   "nota": "",
+   "affection": 0.12,
+   "trust": 0.2,
+   "admiration": 0.36,
+   "respect": 0.36,
+   "familiarity": 0.44
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.ivo",
+   "nota": "recusou um convite simples demais",
+   "affection": 0.02,
+   "trust": 0.1,
+   "respect": 0.48,
+   "resentment": 0.26,
+   "familiarity": 0.34
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.bia",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.54,
+   "respect": 0.66,
+   "resentment": 0.16,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.luca",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.72,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.teo",
+   "nota": "",
+   "affection": 0.84,
+   "trust": 0.84,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.gael",
+   "nota": "",
+   "affection": 0.34,
+   "trust": 0.12,
+   "respect": 0.18,
+   "resentment": 0.16,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.78,
+   "trust": 0.74,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.ada",
+   "nota": "uma conversa na plataforma às duas da manhã",
+   "affection": 0.44,
+   "trust": 0.58,
+   "attraction": 0.48,
+   "admiration": 0.56,
+   "respect": 0.62,
+   "familiarity": 0.4
+  },
+  {
+   "de": "vit.iris",
+   "para": "vit.yara",
+   "nota": "",
+   "affection": 0.2,
+   "trust": 0.34,
+   "respect": 0.64,
+   "familiarity": 0.3
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.nina",
+   "nota": "a valsa tem o nome dela",
+   "affection": 0.74,
+   "trust": 0.6,
+   "attraction": 0.82,
+   "admiration": 0.76,
+   "respect": 0.66,
+   "resentment": 0.08,
+   "familiarity": 0.72
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.bia",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.66,
+   "respect": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.iris",
+   "nota": "",
+   "affection": 0.82,
+   "trust": 0.8,
+   "admiration": 0.6,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.teo",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.76,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.gael",
+   "nota": "",
+   "affection": 0.44,
+   "trust": 0.26,
+   "familiarity": 0.94
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.lua",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.7,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.tomas",
+   "nota": "sócio de planos ruins",
+   "affection": 0.54,
+   "trust": 0.3,
+   "familiarity": 0.54
+  },
+  {
+   "de": "vit.luca",
+   "para": "vit.bento",
+   "nota": "",
+   "affection": 0.48,
+   "trust": 0.56,
+   "admiration": 0.4,
+   "familiarity": 0.46
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.bento",
+   "nota": "sócio de passagem secreta",
+   "affection": 0.6,
+   "trust": 0.66,
+   "admiration": 0.46,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.gael",
+   "nota": "",
+   "affection": 0.8,
+   "trust": 0.52,
+   "admiration": 0.3,
+   "resentment": 0.18,
+   "familiarity": 1.0
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.teo",
+   "nota": "",
+   "affection": 0.9,
+   "trust": 0.88,
+   "admiration": 0.74,
+   "familiarity": 0.98
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.bia",
+   "nota": "",
+   "affection": 0.76,
+   "trust": 0.76,
+   "familiarity": 0.96
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.iris",
+   "nota": "",
+   "affection": 0.72,
+   "trust": 0.78,
+   "admiration": 0.66,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.luca",
+   "nota": "",
+   "affection": 0.74,
+   "trust": 0.66,
+   "familiarity": 0.92
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.lia",
+   "nota": "",
+   "affection": 0.5,
+   "trust": 0.5,
+   "familiarity": 0.56
+  },
+  {
+   "de": "vit.lua",
+   "para": "vit.sol",
+   "nota": "",
+   "affection": 0.5,
+   "trust": 0.52,
+   "familiarity": 0.5
+  }
+ ],
+ "abertura": {
+  "vit.amalia": {
+   "vit.beatriz": {
+    "affection": 0.6,
+    "trust": 0.42,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.5,
+    "resentment": 0.15,
+    "familiarity": 1.0
+   },
+   "vit.bento": {
+    "affection": 0.14,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.375
+   },
+   "vit.bia": {
+    "affection": 0.4,
+    "trust": 0.55,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.6,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.ines": {
+    "affection": 0.66,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.55,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.lia": {
+    "affection": 0.85,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.95
+   },
+   "vit.lidia": {
+    "affection": 0.55,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.55,
+    "respect": 0.7,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.otavio": {
+    "affection": 0.68,
+    "trust": 0.55,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.1,
+    "familiarity": 1.0
+   },
+   "vit.raul": {
+    "affection": -0.1,
+    "trust": 0.05,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.1,
+    "resentment": 0.0,
+    "familiarity": 0.3
+   },
+   "vit.tomas": {
+    "affection": 0.62,
+    "trust": 0.24,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   }
+  },
+  "vit.otavio": {
+   "vit.amalia": {
+    "affection": 0.78,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.7,
+    "respect": 0.85,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.beatriz": {
+    "affection": 0.48,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.36,
+    "resentment": 0.2,
+    "familiarity": 1.0
+   },
+   "vit.celia": {
+    "affection": 0.22,
+    "trust": 0.3,
+    "attraction": 0.0,
+    "admiration": 0.45,
+    "respect": 0.62,
+    "resentment": 0.3,
+    "familiarity": 0.75
+   },
+   "vit.davi": {
+    "affection": -0.35,
+    "trust": -0.2,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.12,
+    "resentment": 0.35,
+    "familiarity": 0.3
+   },
+   "vit.ines": {
+    "affection": 0.8,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.5,
+    "respect": 0.52,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.lia": {
+    "affection": 0.67,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.raul": {
+    "affection": -0.05,
+    "trust": 0.08,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.16,
+    "resentment": 0.0,
+    "familiarity": 0.34
+   },
+   "vit.tomas": {
+    "affection": 0.58,
+    "trust": 0.22,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.18,
+    "resentment": 0.22,
+    "familiarity": 0.94
+   }
+  },
+  "vit.beatriz": {
+   "vit.amalia": {
+    "affection": 0.7,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.72,
+    "resentment": 0.12,
+    "familiarity": 1.0
+   },
+   "vit.ines": {
+    "affection": 0.52,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.58,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.lia": {
+    "affection": 0.92,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.otavio": {
+    "affection": 0.44,
+    "trust": 0.34,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.22,
+    "resentment": 0.34,
+    "familiarity": 1.0
+   },
+   "vit.raul": {
+    "affection": 0.02,
+    "trust": -0.1,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.25,
+    "familiarity": 0.48
+   },
+   "vit.tomas": {
+    "affection": 0.46,
+    "trust": 0.08,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.28,
+    "familiarity": 0.9
+   },
+   "vit.vera": {
+    "affection": 0.34,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   }
+  },
+  "vit.ines": {
+   "vit.amalia": {
+    "affection": 0.72,
+    "trust": 0.66,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.76,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.beatriz": {
+    "affection": 0.48,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.davi": {
+    "affection": 0.58,
+    "trust": 0.62,
+    "attraction": 0.66,
+    "admiration": 0.6,
+    "respect": 0.66,
+    "resentment": 0.0,
+    "familiarity": 0.62
+   },
+   "vit.lia": {
+    "affection": 0.68,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.marta": {
+    "affection": 0.1,
+    "trust": 0.26,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.48,
+    "resentment": 0.0,
+    "familiarity": 0.44
+   },
+   "vit.nilo": {
+    "affection": 0.3,
+    "trust": 0.42,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.0,
+    "familiarity": 0.36
+   },
+   "vit.otavio": {
+    "affection": 0.8,
+    "trust": 0.48,
+    "attraction": 0.0,
+    "admiration": 0.36,
+    "respect": 0.56,
+    "resentment": 0.12,
+    "familiarity": 0.98
+   },
+   "vit.tomas": {
+    "affection": 0.62,
+    "trust": 0.34,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.14,
+    "familiarity": 0.96
+   }
+  },
+  "vit.tomas": {
+   "vit.amalia": {
+    "affection": 0.74,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.64,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.beatriz": {
+    "affection": 0.3,
+    "trust": 0.28,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.24,
+    "familiarity": 0.9
+   },
+   "vit.ines": {
+    "affection": 0.66,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.48,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.lia": {
+    "affection": 0.7,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.luca": {
+    "affection": 0.44,
+    "trust": 0.4,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.52
+   },
+   "vit.noa": {
+    "affection": 0.48,
+    "trust": 0.5,
+    "attraction": 0.72,
+    "admiration": 0.56,
+    "respect": 0.5,
+    "resentment": 0.0,
+    "familiarity": 0.7
+   },
+   "vit.otavio": {
+    "affection": 0.58,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.36,
+    "resentment": 0.16,
+    "familiarity": 0.96
+   },
+   "vit.vera": {
+    "affection": -0.05,
+    "trust": 0.2,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.2,
+    "resentment": 0.0,
+    "familiarity": 0.3
+   }
+  },
+  "vit.lia": {
+   "vit.amalia": {
+    "affection": 0.86,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.beatriz": {
+    "affection": 0.8,
+    "trust": 0.58,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.6,
+    "resentment": 0.14,
+    "familiarity": 1.0
+   },
+   "vit.bento": {
+    "affection": 0.8,
+    "trust": 0.78,
+    "attraction": 0.0,
+    "admiration": 0.5,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.8
+   },
+   "vit.ines": {
+    "affection": 0.7,
+    "trust": 0.74,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.lua": {
+    "affection": 0.48,
+    "trust": 0.44,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.56
+   },
+   "vit.malu": {
+    "affection": 0.14,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.345
+   },
+   "vit.otavio": {
+    "affection": 0.55,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.sol": {
+    "affection": 0.42,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.tomas": {
+    "affection": 0.68,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   }
+  },
+  "vit.raul": {
+   "vit.amalia": {
+    "affection": 0.05,
+    "trust": 0.1,
+    "attraction": 0.0,
+    "admiration": 0.58,
+    "respect": 0.56,
+    "resentment": 0.2,
+    "familiarity": 0.34
+   },
+   "vit.beatriz": {
+    "affection": 0.2,
+    "trust": 0.26,
+    "attraction": 0.0,
+    "admiration": 0.36,
+    "respect": 0.52,
+    "resentment": 0.0,
+    "familiarity": 0.48
+   },
+   "vit.caue": {
+    "affection": 0.52,
+    "trust": 0.48,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.24,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.davi": {
+    "affection": 0.0,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.255
+   },
+   "vit.eva": {
+    "affection": 0.66,
+    "trust": 0.24,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.36,
+    "resentment": 0.3,
+    "familiarity": 0.94
+   },
+   "vit.gael": {
+    "affection": 0.24,
+    "trust": 0.22,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.3,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.marta": {
+    "affection": 0.014,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.33
+   },
+   "vit.noa": {
+    "affection": 0.7,
+    "trust": 0.66,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.62,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.otavio": {
+    "affection": 0.0,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.255
+   },
+   "vit.sol": {
+    "affection": 0.82,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.yara": {
+    "affection": 0.7,
+    "trust": 0.72,
+    "attraction": 0.5,
+    "admiration": 0.72,
+    "respect": 0.78,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   }
+  },
+  "vit.yara": {
+   "vit.caue": {
+    "affection": 0.8,
+    "trust": 0.76,
+    "attraction": 0.0,
+    "admiration": 0.46,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.eva": {
+    "affection": 0.78,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.54,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.95
+   },
+   "vit.iris": {
+    "affection": 0.26,
+    "trust": 0.4,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.6,
+    "resentment": 0.0,
+    "familiarity": 0.3
+   },
+   "vit.ivo": {
+    "affection": 0.24,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.58,
+    "respect": 0.7,
+    "resentment": 0.1,
+    "familiarity": 0.56
+   },
+   "vit.noa": {
+    "affection": 0.7,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.58,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.raul": {
+    "affection": 0.68,
+    "trust": 0.56,
+    "attraction": 0.44,
+    "admiration": 0.42,
+    "respect": 0.54,
+    "resentment": 0.16,
+    "familiarity": 1.0
+   },
+   "vit.sol": {
+    "affection": 0.84,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.5,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   }
+  },
+  "vit.noa": {
+   "vit.caue": {
+    "affection": 0.56,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.eva": {
+    "affection": 0.5,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.18,
+    "familiarity": 0.92
+   },
+   "vit.raul": {
+    "affection": 0.62,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.56,
+    "respect": 0.62,
+    "resentment": 0.14,
+    "familiarity": 0.96
+   },
+   "vit.sol": {
+    "affection": 0.94,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.tomas": {
+    "affection": 0.5,
+    "trust": 0.12,
+    "attraction": 0.7,
+    "admiration": 0.2,
+    "respect": 0.22,
+    "resentment": 0.42,
+    "familiarity": 0.7
+   },
+   "vit.vera": {
+    "affection": -0.1,
+    "trust": 0.1,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.36,
+    "resentment": 0.0,
+    "familiarity": 0.44
+   },
+   "vit.yara": {
+    "affection": 0.72,
+    "trust": 0.74,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.76,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   }
+  },
+  "vit.caue": {
+   "vit.davi": {
+    "affection": 0.4,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.44,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.eva": {
+    "affection": 0.84,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.52,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.95
+   },
+   "vit.nina": {
+    "affection": 0.46,
+    "trust": 0.5,
+    "attraction": 0.38,
+    "admiration": 0.48,
+    "respect": 0.52,
+    "resentment": 0.0,
+    "familiarity": 0.56
+   },
+   "vit.noa": {
+    "affection": 0.58,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.raul": {
+    "affection": 0.44,
+    "trust": 0.36,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.24,
+    "familiarity": 0.94
+   },
+   "vit.rosa": {
+    "affection": 0.82,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.86,
+    "respect": 0.84,
+    "resentment": 0.0,
+    "familiarity": 0.78
+   },
+   "vit.sol": {
+    "affection": 0.82,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.yara": {
+    "affection": 0.78,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.72,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   }
+  },
+  "vit.eva": {
+   "vit.caue": {
+    "affection": 0.84,
+    "trust": 0.86,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.95
+   },
+   "vit.davi": {
+    "affection": 0.44,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.64,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   },
+   "vit.nilo": {
+    "affection": 0.62,
+    "trust": 0.52,
+    "attraction": 0.3,
+    "admiration": 0.5,
+    "respect": 0.56,
+    "resentment": 0.0,
+    "familiarity": 0.68
+   },
+   "vit.noa": {
+    "affection": 0.44,
+    "trust": 0.4,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.24,
+    "familiarity": 0.92
+   },
+   "vit.raul": {
+    "affection": 0.46,
+    "trust": 0.12,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.2,
+    "resentment": 0.5,
+    "familiarity": 0.94
+   },
+   "vit.sol": {
+    "affection": 0.76,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.88
+   },
+   "vit.yara": {
+    "affection": 0.76,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.46,
+    "respect": 0.4,
+    "resentment": 0.16,
+    "familiarity": 0.95
+   }
+  },
+  "vit.sol": {
+   "vit.caue": {
+    "affection": 0.78,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.eva": {
+    "affection": 0.74,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.lia": {
+    "affection": 0.44,
+    "trust": 0.48,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.lua": {
+    "affection": 0.46,
+    "trust": 0.48,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.48
+   },
+   "vit.malu": {
+    "affection": 0.78,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.8,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.7
+   },
+   "vit.noa": {
+    "affection": 0.88,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.raul": {
+    "affection": 0.76,
+    "trust": 0.64,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.yara": {
+    "affection": 0.84,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.76,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   }
+  },
+  "vit.lidia": {
+   "vit.amalia": {
+    "affection": 0.44,
+    "trust": 0.42,
+    "attraction": 0.0,
+    "admiration": 0.3,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.bento": {
+    "affection": 0.88,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.celia": {
+    "affection": 0.4,
+    "trust": 0.44,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.56,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.davi": {
+    "affection": 0.8,
+    "trust": 0.68,
+    "attraction": 0.0,
+    "admiration": 0.56,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.nina": {
+    "affection": 0.76,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.5,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.rosa": {
+    "affection": 0.82,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.7,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.teo": {
+    "affection": 0.5,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.72,
+    "resentment": 0.0,
+    "familiarity": 0.68
+   },
+   "vit.vera": {
+    "affection": 0.62,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.58,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   }
+  },
+  "vit.rosa": {
+   "vit.bento": {
+    "affection": 0.94,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.bia": {
+    "affection": 0.58,
+    "trust": 0.74,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.72,
+    "resentment": 0.0,
+    "familiarity": 0.62
+   },
+   "vit.caue": {
+    "affection": 0.76,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.56,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.76
+   },
+   "vit.davi": {
+    "affection": 0.9,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.56,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.lidia": {
+    "affection": 0.84,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.82,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.luca": {
+    "affection": 0.3,
+    "trust": 0.3,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.4
+   },
+   "vit.nina": {
+    "affection": 0.9,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.vera": {
+    "affection": 0.6,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.56,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   }
+  },
+  "vit.davi": {
+   "vit.ada": {
+    "affection": 0.46,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.66,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.bento": {
+    "affection": 0.78,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.caue": {
+    "affection": 0.14,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.375
+   },
+   "vit.celia": {
+    "affection": 0.133,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.375
+   },
+   "vit.eva": {
+    "affection": 0.48,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.54,
+    "respect": 0.58,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   },
+   "vit.gael": {
+    "affection": -0.3,
+    "trust": -0.35,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.1,
+    "resentment": 0.34,
+    "familiarity": 0.4
+   },
+   "vit.ines": {
+    "affection": 0.6,
+    "trust": 0.56,
+    "attraction": 0.72,
+    "admiration": 0.7,
+    "respect": 0.74,
+    "resentment": 0.1,
+    "familiarity": 0.62
+   },
+   "vit.lidia": {
+    "affection": 0.8,
+    "trust": 0.76,
+    "attraction": 0.0,
+    "admiration": 0.72,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.nina": {
+    "affection": 0.62,
+    "trust": 0.54,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.44,
+    "resentment": 0.24,
+    "familiarity": 0.98
+   },
+   "vit.otavio": {
+    "affection": 0.0,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.225
+   },
+   "vit.raul": {
+    "affection": -0.25,
+    "trust": -0.2,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.16,
+    "resentment": 0.36,
+    "familiarity": 0.34
+   },
+   "vit.rosa": {
+    "affection": 0.88,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.72,
+    "respect": 0.76,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.teo": {
+    "affection": 0.154,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.375
+   },
+   "vit.vera": {
+    "affection": 0.42,
+    "trust": 0.44,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.1,
+    "familiarity": 0.94
+   }
+  },
+  "vit.nina": {
+   "vit.bento": {
+    "affection": 0.8,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.caue": {
+    "affection": 0.48,
+    "trust": 0.58,
+    "attraction": 0.26,
+    "admiration": 0.5,
+    "respect": 0.56,
+    "resentment": 0.0,
+    "familiarity": 0.56
+   },
+   "vit.davi": {
+    "affection": 0.58,
+    "trust": 0.44,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.34,
+    "resentment": 0.34,
+    "familiarity": 0.98
+   },
+   "vit.gael": {
+    "affection": -0.05,
+    "trust": -0.1,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.2,
+    "resentment": 0.16,
+    "familiarity": 0.44
+   },
+   "vit.lidia": {
+    "affection": 0.82,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.7,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.luca": {
+    "affection": 0.52,
+    "trust": 0.56,
+    "attraction": 0.44,
+    "admiration": 0.56,
+    "respect": 0.48,
+    "resentment": 0.0,
+    "familiarity": 0.72
+   },
+   "vit.rosa": {
+    "affection": 0.88,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.76,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.vera": {
+    "affection": 0.5,
+    "trust": 0.64,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.66,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   }
+  },
+  "vit.bento": {
+   "vit.amalia": {
+    "affection": 0.4,
+    "trust": 0.44,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.7,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.davi": {
+    "affection": 0.74,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.lia": {
+    "affection": 0.86,
+    "trust": 0.88,
+    "attraction": 0.0,
+    "admiration": 0.7,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.8
+   },
+   "vit.lidia": {
+    "affection": 0.86,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.lua": {
+    "affection": 0.56,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.56
+   },
+   "vit.luca": {
+    "affection": 0.46,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.72,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   },
+   "vit.nina": {
+    "affection": 0.76,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.rosa": {
+    "affection": 0.92,
+    "trust": 0.88,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.vera": {
+    "affection": 0.44,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   }
+  },
+  "vit.vera": {
+   "vit.beatriz": {
+    "affection": 0.32,
+    "trust": 0.42,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.56,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   },
+   "vit.bento": {
+    "affection": 0.6,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.davi": {
+    "affection": 0.48,
+    "trust": 0.36,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.3,
+    "resentment": 0.16,
+    "familiarity": 0.94
+   },
+   "vit.iris": {
+    "affection": 0.34,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.4
+   },
+   "vit.lidia": {
+    "affection": 0.74,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.76,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.nina": {
+    "affection": 0.66,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.62,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.noa": {
+    "affection": -0.1,
+    "trust": -0.25,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.32,
+    "familiarity": 0.46
+   },
+   "vit.rosa": {
+    "affection": 0.68,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.08,
+    "familiarity": 0.98
+   },
+   "vit.tomas": {
+    "affection": 0.0,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.225
+   }
+  },
+  "vit.celia": {
+   "vit.ada": {
+    "affection": 0.8,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.davi": {
+    "affection": 0.38,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.48,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.ivo": {
+    "affection": 0.66,
+    "trust": 0.48,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.46,
+    "resentment": 0.18,
+    "familiarity": 1.0
+   },
+   "vit.lidia": {
+    "affection": 0.42,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.64,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.malu": {
+    "affection": 0.8,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.marta": {
+    "affection": 0.3,
+    "trust": 0.26,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.56,
+    "resentment": 0.14,
+    "familiarity": 0.92
+   },
+   "vit.nilo": {
+    "affection": 0.8,
+    "trust": 0.74,
+    "attraction": 0.0,
+    "admiration": 0.58,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.otavio": {
+    "affection": 0.3,
+    "trust": 0.24,
+    "attraction": 0.0,
+    "admiration": 0.2,
+    "respect": 0.36,
+    "resentment": 0.08,
+    "familiarity": 0.76
+   }
+  },
+  "vit.ivo": {
+   "vit.ada": {
+    "affection": 0.64,
+    "trust": 0.64,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.54,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.bia": {
+    "affection": 0.4,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.66,
+    "resentment": 0.0,
+    "familiarity": 0.52
+   },
+   "vit.celia": {
+    "affection": 0.6,
+    "trust": 0.42,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.28,
+    "familiarity": 1.0
+   },
+   "vit.iris": {
+    "affection": 0.12,
+    "trust": 0.34,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.06,
+    "familiarity": 0.34
+   },
+   "vit.malu": {
+    "affection": 0.8,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.marta": {
+    "affection": 0.62,
+    "trust": 0.54,
+    "attraction": 0.4,
+    "admiration": 0.56,
+    "respect": 0.62,
+    "resentment": 0.18,
+    "familiarity": 1.0
+   },
+   "vit.nilo": {
+    "affection": 0.68,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.36,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.yara": {
+    "affection": 0.2,
+    "trust": 0.44,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.74,
+    "resentment": 0.2,
+    "familiarity": 0.56
+   }
+  },
+  "vit.marta": {
+   "vit.ada": {
+    "affection": 0.46,
+    "trust": 0.54,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.celia": {
+    "affection": 0.32,
+    "trust": 0.24,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.2,
+    "familiarity": 0.94
+   },
+   "vit.gael": {
+    "affection": 0.06,
+    "trust": -0.2,
+    "attraction": 0.0,
+    "admiration": 0.16,
+    "respect": 0.34,
+    "resentment": 0.18,
+    "familiarity": 0.66
+   },
+   "vit.ines": {
+    "affection": 0.22,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.58,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   },
+   "vit.ivo": {
+    "affection": 0.64,
+    "trust": 0.58,
+    "attraction": 0.42,
+    "admiration": 0.58,
+    "respect": 0.66,
+    "resentment": 0.14,
+    "familiarity": 1.0
+   },
+   "vit.malu": {
+    "affection": 0.84,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.nilo": {
+    "affection": 0.82,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.raul": {
+    "affection": 0.04,
+    "trust": 0.1,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.42,
+    "resentment": 0.0,
+    "familiarity": 0.44
+   }
+  },
+  "vit.nilo": {
+   "vit.ada": {
+    "affection": 0.74,
+    "trust": 0.76,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.celia": {
+    "affection": 0.82,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.78,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.eva": {
+    "affection": 0.68,
+    "trust": 0.62,
+    "attraction": 0.46,
+    "admiration": 0.76,
+    "respect": 0.66,
+    "resentment": 0.0,
+    "familiarity": 0.68
+   },
+   "vit.ines": {
+    "affection": 0.32,
+    "trust": 0.48,
+    "attraction": 0.0,
+    "admiration": 0.46,
+    "respect": 0.5,
+    "resentment": 0.0,
+    "familiarity": 0.36
+   },
+   "vit.ivo": {
+    "affection": 0.6,
+    "trust": 0.42,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.56,
+    "resentment": 0.12,
+    "familiarity": 0.96
+   },
+   "vit.malu": {
+    "affection": 0.78,
+    "trust": 0.64,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.marta": {
+    "affection": 0.68,
+    "trust": 0.36,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.5,
+    "resentment": 0.2,
+    "familiarity": 0.98
+   }
+  },
+  "vit.malu": {
+   "vit.ada": {
+    "affection": 0.7,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.celia": {
+    "affection": 0.84,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.78,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.ivo": {
+    "affection": 0.74,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.56,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.lia": {
+    "affection": 0.4,
+    "trust": 0.42,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   },
+   "vit.marta": {
+    "affection": 0.74,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.62,
+    "respect": 0.4,
+    "resentment": 0.22,
+    "familiarity": 0.98
+   },
+   "vit.nilo": {
+    "affection": 0.78,
+    "trust": 0.66,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.sol": {
+    "affection": 0.76,
+    "trust": 0.58,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.7
+   }
+  },
+  "vit.ada": {
+   "vit.celia": {
+    "affection": 0.8,
+    "trust": 0.78,
+    "attraction": 0.0,
+    "admiration": 0.7,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.davi": {
+    "affection": 0.44,
+    "trust": 0.62,
+    "attraction": 0.1,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.iris": {
+    "affection": 0.36,
+    "trust": 0.5,
+    "attraction": 0.42,
+    "admiration": 0.5,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.4
+   },
+   "vit.ivo": {
+    "affection": 0.62,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.56,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.malu": {
+    "affection": 0.74,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.marta": {
+    "affection": 0.4,
+    "trust": 0.4,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.5,
+    "resentment": 0.05,
+    "familiarity": 0.9
+   },
+   "vit.nilo": {
+    "affection": 0.76,
+    "trust": 0.78,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.teo": {
+    "affection": 0.7,
+    "trust": 0.82,
+    "attraction": 0.0,
+    "admiration": 0.76,
+    "respect": 0.84,
+    "resentment": 0.0,
+    "familiarity": 0.78
+   }
+  },
+  "vit.teo": {
+   "vit.ada": {
+    "affection": 0.74,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.72,
+    "resentment": 0.0,
+    "familiarity": 0.78
+   },
+   "vit.bia": {
+    "affection": 0.84,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.74,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.davi": {
+    "affection": 0.44,
+    "trust": 0.52,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.5,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.gael": {
+    "affection": 0.66,
+    "trust": 0.3,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.28,
+    "resentment": 0.14,
+    "familiarity": 0.98
+   },
+   "vit.iris": {
+    "affection": 0.8,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.62,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.lidia": {
+    "affection": 0.54,
+    "trust": 0.74,
+    "attraction": 0.0,
+    "admiration": 0.46,
+    "respect": 0.72,
+    "resentment": 0.0,
+    "familiarity": 0.68
+   },
+   "vit.lua": {
+    "affection": 0.92,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.luca": {
+    "affection": 0.78,
+    "trust": 0.68,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   }
+  },
+  "vit.bia": {
+   "vit.amalia": {
+    "affection": 0.44,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.gael": {
+    "affection": 0.58,
+    "trust": 0.24,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.28,
+    "resentment": 0.18,
+    "familiarity": 0.98
+   },
+   "vit.iris": {
+    "affection": 0.82,
+    "trust": 0.62,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.ivo": {
+    "affection": 0.4,
+    "trust": 0.54,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.6,
+    "resentment": 0.0,
+    "familiarity": 0.52
+   },
+   "vit.lua": {
+    "affection": 0.82,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.luca": {
+    "affection": 0.88,
+    "trust": 0.6,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.rosa": {
+    "affection": 0.7,
+    "trust": 0.82,
+    "attraction": 0.0,
+    "admiration": 0.76,
+    "respect": 0.82,
+    "resentment": 0.0,
+    "familiarity": 0.62
+   },
+   "vit.teo": {
+    "affection": 0.86,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.82,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   }
+  },
+  "vit.gael": {
+   "vit.bia": {
+    "affection": 0.52,
+    "trust": 0.58,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.5,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   },
+   "vit.davi": {
+    "affection": 0.0,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.3
+   },
+   "vit.iris": {
+    "affection": 0.42,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.48,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.lua": {
+    "affection": 0.92,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.5,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.luca": {
+    "affection": 0.5,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.marta": {
+    "affection": 0.16,
+    "trust": 0.1,
+    "attraction": 0.0,
+    "admiration": 0.48,
+    "respect": 0.5,
+    "resentment": 0.0,
+    "familiarity": 0.66
+   },
+   "vit.nina": {
+    "affection": 0.12,
+    "trust": 0.2,
+    "attraction": 0.0,
+    "admiration": 0.36,
+    "respect": 0.36,
+    "resentment": 0.0,
+    "familiarity": 0.44
+   },
+   "vit.raul": {
+    "affection": 0.2,
+    "trust": 0.22,
+    "attraction": 0.0,
+    "admiration": 0.54,
+    "respect": 0.56,
+    "resentment": 0.0,
+    "familiarity": 0.6
+   },
+   "vit.teo": {
+    "affection": 0.68,
+    "trust": 0.64,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.62,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   }
+  },
+  "vit.iris": {
+   "vit.ada": {
+    "affection": 0.44,
+    "trust": 0.58,
+    "attraction": 0.48,
+    "admiration": 0.56,
+    "respect": 0.62,
+    "resentment": 0.0,
+    "familiarity": 0.4
+   },
+   "vit.bia": {
+    "affection": 0.76,
+    "trust": 0.54,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.66,
+    "resentment": 0.16,
+    "familiarity": 1.0
+   },
+   "vit.gael": {
+    "affection": 0.34,
+    "trust": 0.12,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.18,
+    "resentment": 0.16,
+    "familiarity": 0.92
+   },
+   "vit.ivo": {
+    "affection": 0.02,
+    "trust": 0.1,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.48,
+    "resentment": 0.26,
+    "familiarity": 0.34
+   },
+   "vit.lua": {
+    "affection": 0.78,
+    "trust": 0.74,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.luca": {
+    "affection": 0.8,
+    "trust": 0.72,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.teo": {
+    "affection": 0.84,
+    "trust": 0.84,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.vera": {
+    "affection": 0.119,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.3
+   },
+   "vit.yara": {
+    "affection": 0.2,
+    "trust": 0.34,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.64,
+    "resentment": 0.0,
+    "familiarity": 0.3
+   }
+  },
+  "vit.luca": {
+   "vit.bento": {
+    "affection": 0.48,
+    "trust": 0.56,
+    "attraction": 0.0,
+    "admiration": 0.4,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.46
+   },
+   "vit.bia": {
+    "affection": 0.8,
+    "trust": 0.66,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.6,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.gael": {
+    "affection": 0.44,
+    "trust": 0.26,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.94
+   },
+   "vit.iris": {
+    "affection": 0.82,
+    "trust": 0.8,
+    "attraction": 0.0,
+    "admiration": 0.6,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 1.0
+   },
+   "vit.lua": {
+    "affection": 0.76,
+    "trust": 0.7,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.nina": {
+    "affection": 0.74,
+    "trust": 0.6,
+    "attraction": 0.82,
+    "admiration": 0.76,
+    "respect": 0.66,
+    "resentment": 0.08,
+    "familiarity": 0.72
+   },
+   "vit.rosa": {
+    "affection": 0.105,
+    "trust": 0.15,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.3
+   },
+   "vit.teo": {
+    "affection": 0.8,
+    "trust": 0.76,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.tomas": {
+    "affection": 0.54,
+    "trust": 0.3,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.54
+   }
+  },
+  "vit.lua": {
+   "vit.bento": {
+    "affection": 0.6,
+    "trust": 0.66,
+    "attraction": 0.0,
+    "admiration": 0.46,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.56
+   },
+   "vit.bia": {
+    "affection": 0.76,
+    "trust": 0.76,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.96
+   },
+   "vit.gael": {
+    "affection": 0.8,
+    "trust": 0.52,
+    "attraction": 0.0,
+    "admiration": 0.3,
+    "respect": 0.4,
+    "resentment": 0.18,
+    "familiarity": 1.0
+   },
+   "vit.iris": {
+    "affection": 0.72,
+    "trust": 0.78,
+    "attraction": 0.0,
+    "admiration": 0.66,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.lia": {
+    "affection": 0.5,
+    "trust": 0.5,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.56
+   },
+   "vit.luca": {
+    "affection": 0.74,
+    "trust": 0.66,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.92
+   },
+   "vit.sol": {
+    "affection": 0.5,
+    "trust": 0.52,
+    "attraction": 0.0,
+    "admiration": 0.0,
+    "respect": 0.15,
+    "resentment": 0.0,
+    "familiarity": 0.5
+   },
+   "vit.teo": {
+    "affection": 0.9,
+    "trust": 0.88,
+    "attraction": 0.0,
+    "admiration": 0.74,
+    "respect": 0.4,
+    "resentment": 0.05,
+    "familiarity": 0.98
+   }
+  }
+ },
+ "acordos": [
+  {
+   "a": "vit.raul",
+   "b": "vit.yara",
+   "kind": "exclusivo",
+   "since": -5255640,
+   "anos_de_acordo": 10.0
+  },
+  {
+   "a": "vit.ivo",
+   "b": "vit.marta",
+   "kind": "exclusivo",
+   "since": -5255640,
+   "anos_de_acordo": 10.0
+  }
+ ],
+ "parentesco_publico": {
+  "vit.amalia": {
+   "pais": [],
+   "ausente": ""
+  },
+  "vit.otavio": {
+   "pais": [
+    "vit.amalia"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.beatriz": {
+   "pais": [
+    "vit.amalia"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.ines": {
+   "pais": [
+    "vit.otavio"
+   ],
+   "ausente": "mãe fora do elenco, não declarada morta; a mesma de Tomás"
+  },
+  "vit.tomas": {
+   "pais": [
+    "vit.otavio"
+   ],
+   "ausente": "mãe fora do elenco, não declarada morta; a mesma de Inês"
+  },
+  "vit.lia": {
+   "pais": [
+    "vit.beatriz"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.raul": {
+   "pais": [],
+   "ausente": ""
+  },
+  "vit.yara": {
+   "pais": [],
+   "ausente": ""
+  },
+  "vit.noa": {
+   "pais": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "ausente": ""
+  },
+  "vit.caue": {
+   "pais": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "ausente": ""
+  },
+  "vit.eva": {
+   "pais": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "ausente": ""
+  },
+  "vit.sol": {
+   "pais": [
+    "vit.noa"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.lidia": {
+   "pais": [],
+   "ausente": ""
+  },
+  "vit.rosa": {
+   "pais": [
+    "vit.lidia"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.davi": {
+   "pais": [
+    "vit.rosa"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.nina": {
+   "pais": [
+    "vit.rosa"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.bento": {
+   "pais": [
+    "vit.rosa"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.vera": {
+   "pais": [
+    "vit.lidia"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.celia": {
+   "pais": [],
+   "ausente": ""
+  },
+  "vit.ivo": {
+   "pais": [
+    "vit.celia"
+   ],
+   "ausente": "pai fora do elenco"
+  },
+  "vit.marta": {
+   "pais": [],
+   "ausente": ""
+  },
+  "vit.nilo": {
+   "pais": [
+    "vit.ivo",
+    "vit.marta"
+   ],
+   "ausente": ""
+  },
+  "vit.malu": {
+   "pais": [
+    "vit.ivo",
+    "vit.marta"
+   ],
+   "ausente": ""
+  },
+  "vit.ada": {
+   "pais": [
+    "vit.celia"
+   ],
+   "ausente": "pai fora do elenco; não se sabe se é o mesmo de Ivo"
+  },
+  "vit.teo": {
+   "pais": [],
+   "ausente": ""
+  },
+  "vit.bia": {
+   "pais": [
+    "vit.teo"
+   ],
+   "ausente": "mãe fora do elenco"
+  },
+  "vit.gael": {
+   "pais": [
+    "vit.teo"
+   ],
+   "ausente": "mãe fora do elenco"
+  },
+  "vit.iris": {
+   "pais": [
+    "vit.bia"
+   ],
+   "ausente": "pai fora do elenco; o mesmo de Luca, segundo Bia"
+  },
+  "vit.luca": {
+   "pais": [
+    "vit.bia"
+   ],
+   "ausente": "pai fora do elenco; o mesmo de Íris, segundo Bia"
+  },
+  "vit.lua": {
+   "pais": [
+    "vit.gael"
+   ],
+   "ausente": "mãe fora do elenco"
+  }
+ }
+}

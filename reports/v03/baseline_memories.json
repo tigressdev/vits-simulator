@@ -1,0 +1,1820 @@
+{
+ "o_que_e": "As lembranças iniciais da 0.2, como foram escritas.",
+ "total": 114,
+ "por_pessoa": {
+  "vit.amalia": 4,
+  "vit.otavio": 4,
+  "vit.beatriz": 4,
+  "vit.ines": 4,
+  "vit.tomas": 4,
+  "vit.lia": 3,
+  "vit.raul": 4,
+  "vit.yara": 4,
+  "vit.noa": 4,
+  "vit.caue": 4,
+  "vit.eva": 4,
+  "vit.sol": 3,
+  "vit.lidia": 4,
+  "vit.rosa": 4,
+  "vit.davi": 4,
+  "vit.nina": 4,
+  "vit.bento": 4,
+  "vit.vera": 4,
+  "vit.celia": 4,
+  "vit.ivo": 4,
+  "vit.marta": 4,
+  "vit.nilo": 3,
+  "vit.malu": 3,
+  "vit.ada": 3,
+  "vit.teo": 4,
+  "vit.bia": 4,
+  "vit.gael": 4,
+  "vit.iris": 4,
+  "vit.luca": 4,
+  "vit.lua": 3
+ },
+ "lembrancas": [
+  {
+   "de": "vit.amalia",
+   "texto": "Lídia consertou meu vestido da coroação sem cobrar.",
+   "sobre": [
+    "vit.lidia"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.8,
+   "temas": [
+    "divida",
+    "gentileza",
+    "coroa"
+   ],
+   "dias_atras": 15000,
+   "idade_na_epoca": 34.9
+  },
+  {
+   "de": "vit.amalia",
+   "texto": "Otávio, aos onze anos, perguntou da janela se a bandeira nova também era nossa.",
+   "sobre": [
+    "vit.otavio"
+   ],
+   "valencia": -0.35,
+   "importancia": 0.7,
+   "temas": [
+    "coroa",
+    "familia"
+   ],
+   "dias_atras": 14965,
+   "idade_na_epoca": 35.0
+  },
+  {
+   "de": "vit.amalia",
+   "texto": "Beatriz disse que a prataria estava no polimento. Já faz nove meses.",
+   "sobre": [
+    "vit.beatriz"
+   ],
+   "valencia": -0.3,
+   "importancia": 0.55,
+   "temas": [
+    "prata",
+    "suspeita"
+   ],
+   "dias_atras": 270,
+   "idade_na_epoca": 75.3
+  },
+  {
+   "de": "vit.amalia",
+   "texto": "Lia dormiu com a cabeça no meu colo enquanto chovia dentro da biblioteca azul.",
+   "sobre": [
+    "vit.lia"
+   ],
+   "valencia": 0.85,
+   "importancia": 0.5,
+   "temas": [
+    "familia",
+    "ternura"
+   ],
+   "dias_atras": 60,
+   "idade_na_epoca": 75.8
+  },
+  {
+   "de": "vit.otavio",
+   "texto": "Célia imprimiu meu manifesto no verso de um panfleto comunista.",
+   "sobre": [
+    "vit.celia"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.75,
+   "temas": [
+    "manifesto",
+    "vergonha",
+    "grafica"
+   ],
+   "dias_atras": 1100,
+   "idade_na_epoca": 49.0
+  },
+  {
+   "de": "vit.otavio",
+   "texto": "Vi a primeira bandeira subir pela janela da biblioteca azul. Minha mãe fechou a cortina.",
+   "sobre": [
+    "vit.amalia"
+   ],
+   "valencia": -0.6,
+   "importancia": 0.85,
+   "temas": [
+    "coroa",
+    "familia"
+   ],
+   "dias_atras": 14965,
+   "idade_na_epoca": 11.0
+  },
+  {
+   "de": "vit.otavio",
+   "texto": "Inês corrigiu uma data do meu manifesto e deixou o resto como estava.",
+   "sobre": [
+    "vit.ines"
+   ],
+   "valencia": 0.4,
+   "importancia": 0.55,
+   "temas": [
+    "familia",
+    "manifesto"
+   ],
+   "dias_atras": 900,
+   "idade_na_epoca": 49.5
+  },
+  {
+   "de": "vit.otavio",
+   "texto": "O envelope com meu selo sumiu da gaveta e voltou para o lugar, um dedo mais à esquerda.",
+   "sobre": [
+    "vit.ines"
+   ],
+   "valencia": -0.3,
+   "importancia": 0.6,
+   "temas": [
+    "envelope",
+    "suspeita"
+   ],
+   "dias_atras": 4,
+   "idade_na_epoca": 52.0
+  },
+  {
+   "de": "vit.beatriz",
+   "texto": "Raul reconheceu no leilão a prataria que vendi às escondidas.",
+   "sobre": [
+    "vit.raul"
+   ],
+   "valencia": -0.65,
+   "importancia": 0.85,
+   "temas": [
+    "prata",
+    "segredo",
+    "leilao"
+   ],
+   "dias_atras": 262,
+   "idade_na_epoca": 48.3
+  },
+  {
+   "de": "vit.beatriz",
+   "texto": "O telhadista recebeu a primeira parcela em garfos e colheres.",
+   "sobre": [],
+   "valencia": -0.4,
+   "importancia": 0.6,
+   "temas": [
+    "telhado",
+    "divida"
+   ],
+   "dias_atras": 255,
+   "idade_na_epoca": 48.3
+  },
+  {
+   "de": "vit.beatriz",
+   "texto": "Lia perguntou quanto valia o piano. Eu respondi antes de pensar.",
+   "sobre": [
+    "vit.lia"
+   ],
+   "valencia": -0.5,
+   "importancia": 0.65,
+   "temas": [
+    "familia",
+    "culpa",
+    "piano"
+   ],
+   "dias_atras": 40,
+   "idade_na_epoca": 48.9
+  },
+  {
+   "de": "vit.beatriz",
+   "texto": "Meu primeiro leilão foi um lustre da própria sala. Vendi por mais do que valia.",
+   "sobre": [],
+   "valencia": 0.55,
+   "importancia": 0.45,
+   "temas": [
+    "orgulho",
+    "leilao"
+   ],
+   "dias_atras": 6500,
+   "idade_na_epoca": 31.2
+  },
+  {
+   "de": "vit.ines",
+   "texto": "Davi me mostrou duas escrituras do mesmo salão.",
+   "sobre": [
+    "vit.davi"
+   ],
+   "valencia": 0.55,
+   "importancia": 0.88,
+   "temas": [
+    "escritura",
+    "estacao",
+    "documento"
+   ],
+   "dias_atras": 20,
+   "idade_na_epoca": 26.9
+  },
+  {
+   "de": "vit.ines",
+   "texto": "Segurei a mão de Davi na primeira greve. Meu pai chegou e eu soltei.",
+   "sobre": [
+    "vit.davi",
+    "vit.otavio"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.8,
+   "temas": [
+    "greve",
+    "culpa",
+    "amor"
+   ],
+   "dias_atras": 330,
+   "idade_na_epoca": 26.1
+  },
+  {
+   "de": "vit.ines",
+   "texto": "Meu pai me ensinou a segurar uma pena pesada sem borrar. Eu tinha sete anos.",
+   "sobre": [
+    "vit.otavio"
+   ],
+   "valencia": 0.8,
+   "importancia": 0.6,
+   "temas": [
+    "familia",
+    "ternura"
+   ],
+   "dias_atras": 7300,
+   "idade_na_epoca": 7.0
+  },
+  {
+   "de": "vit.ines",
+   "texto": "Tia Beatriz contou os garfos duas vezes e guardou a gaveta com chave.",
+   "sobre": [
+    "vit.beatriz"
+   ],
+   "valencia": -0.2,
+   "importancia": 0.4,
+   "temas": [
+    "prata",
+    "suspeita"
+   ],
+   "dias_atras": 120,
+   "idade_na_epoca": 26.7
+  },
+  {
+   "de": "vit.tomas",
+   "texto": "Noa me emprestou a primeira Vitcoin e ainda guarda o recibo.",
+   "sobre": [
+    "vit.noa"
+   ],
+   "valencia": 0.35,
+   "importancia": 0.78,
+   "temas": [
+    "divida",
+    "vitcoin",
+    "recibo"
+   ],
+   "dias_atras": 210,
+   "idade_na_epoca": 23.4
+  },
+  {
+   "de": "vit.tomas",
+   "texto": "Apresentei Noa à minha avó como minha contadora. Noa serviu o chá sem olhar para mim.",
+   "sobre": [
+    "vit.noa",
+    "vit.amalia"
+   ],
+   "valencia": -0.4,
+   "importancia": 0.66,
+   "temas": [
+    "vergonha",
+    "amor"
+   ],
+   "dias_atras": 75,
+   "idade_na_epoca": 23.8
+  },
+  {
+   "de": "vit.tomas",
+   "texto": "Meu pai vendeu o relógio dele para pagar meu segundo curso. Achou que eu não sabia.",
+   "sobre": [
+    "vit.otavio"
+   ],
+   "valencia": -0.35,
+   "importancia": 0.72,
+   "temas": [
+    "familia",
+    "culpa",
+    "divida"
+   ],
+   "dias_atras": 1400,
+   "idade_na_epoca": 20.2
+  },
+  {
+   "de": "vit.tomas",
+   "texto": "Por onze minutos fui o homem mais rico da rua. Depois a cotação atualizou.",
+   "sobre": [],
+   "valencia": 0.3,
+   "importancia": 0.5,
+   "temas": [
+    "vitcoin",
+    "aposta"
+   ],
+   "dias_atras": 150,
+   "idade_na_epoca": 23.6
+  },
+  {
+   "de": "vit.lia",
+   "texto": "Bento achou uma chave dentro do piano da minha avó.",
+   "sobre": [
+    "vit.bento"
+   ],
+   "valencia": 0.8,
+   "importancia": 0.82,
+   "temas": [
+    "chave",
+    "piano",
+    "segredo"
+   ],
+   "dias_atras": 32,
+   "idade_na_epoca": 10.9
+  },
+  {
+   "de": "vit.lia",
+   "texto": "Defendi Bento quando a chave sumiu. Ela estava no meu bolso.",
+   "sobre": [
+    "vit.bento"
+   ],
+   "valencia": 0.1,
+   "importancia": 0.62,
+   "temas": [
+    "chave",
+    "culpa",
+    "amizade"
+   ],
+   "dias_atras": 30,
+   "idade_na_epoca": 10.9
+  },
+  {
+   "de": "vit.lia",
+   "texto": "Mamãe esqueceu a apresentação da escola. Vovó foi, com o vestido grande demais.",
+   "sobre": [
+    "vit.beatriz",
+    "vit.amalia"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.66,
+   "temas": [
+    "escola",
+    "familia",
+    "esquecimento"
+   ],
+   "dias_atras": 95,
+   "idade_na_epoca": 10.7
+  },
+  {
+   "de": "vit.raul",
+   "texto": "Beatriz me pediu que fingisse não conhecer o faqueiro.",
+   "sobre": [
+    "vit.beatriz"
+   ],
+   "valencia": 0.3,
+   "importancia": 0.72,
+   "temas": [
+    "prata",
+    "segredo",
+    "leilao"
+   ],
+   "dias_atras": 262,
+   "idade_na_epoca": 60.3
+  },
+  {
+   "de": "vit.raul",
+   "texto": "Aos quinze anos entreguei gelo no casarão. Me pagaram na porta dos fundos.",
+   "sobre": [
+    "vit.amalia"
+   ],
+   "valencia": -0.6,
+   "importancia": 0.8,
+   "temas": [
+    "humilhacao",
+    "coroa"
+   ],
+   "dias_atras": 16700,
+   "idade_na_epoca": 15.3
+  },
+  {
+   "de": "vit.raul",
+   "texto": "Eva leu meu contrato em voz alta na frente da empresa, com sotaque e tudo.",
+   "sobre": [
+    "vit.eva"
+   ],
+   "valencia": -0.55,
+   "importancia": 0.74,
+   "temas": [
+    "protesto",
+    "familia",
+    "empresa"
+   ],
+   "dias_atras": 48,
+   "idade_na_epoca": 60.9
+  },
+  {
+   "de": "vit.raul",
+   "texto": "Yara conferiu minha primeira planta e riu. Casei com ela.",
+   "sobre": [
+    "vit.yara"
+   ],
+   "valencia": 0.85,
+   "importancia": 0.7,
+   "temas": [
+    "amor",
+    "familia"
+   ],
+   "dias_atras": 12700,
+   "idade_na_epoca": 26.2
+  },
+  {
+   "de": "vit.yara",
+   "texto": "Ivo assinou um laudo que eu não tive coragem de divulgar.",
+   "sobre": [
+    "vit.ivo"
+   ],
+   "valencia": -0.7,
+   "importancia": 0.9,
+   "temas": [
+    "laudo",
+    "estacao",
+    "culpa"
+   ],
+   "dias_atras": 26,
+   "idade_na_epoca": 57.9
+  },
+  {
+   "de": "vit.yara",
+   "texto": "Encostei a mão na parede da ala norte e senti o trem passar uma hora depois de ele ter passado.",
+   "sobre": [],
+   "valencia": -0.45,
+   "importancia": 0.62,
+   "temas": [
+    "laudo",
+    "trem",
+    "medo"
+   ],
+   "dias_atras": 11,
+   "idade_na_epoca": 58.0
+  },
+  {
+   "de": "vit.yara",
+   "texto": "Cauê, pequeno, dormia dentro da caixa da maquete enquanto eu terminava o prazo.",
+   "sobre": [
+    "vit.caue"
+   ],
+   "valencia": 0.55,
+   "importancia": 0.55,
+   "temas": [
+    "familia",
+    "culpa",
+    "ternura"
+   ],
+   "dias_atras": 9200,
+   "idade_na_epoca": 32.8
+  },
+  {
+   "de": "vit.yara",
+   "texto": "A obra da cobertura passou do orçamento no terceiro mês. Raul me pediu para não comentar no jantar.",
+   "sobre": [
+    "vit.raul"
+   ],
+   "valencia": -0.35,
+   "importancia": 0.58,
+   "temas": [
+    "obra",
+    "dinheiro",
+    "segredo"
+   ],
+   "dias_atras": 520,
+   "idade_na_epoca": 56.6
+  },
+  {
+   "de": "vit.noa",
+   "texto": "Tomás me apresentou à avó como sua contadora.",
+   "sobre": [
+    "vit.tomas",
+    "vit.amalia"
+   ],
+   "valencia": -0.75,
+   "importancia": 0.86,
+   "temas": [
+    "humilhacao",
+    "amor",
+    "recibo"
+   ],
+   "dias_atras": 75,
+   "idade_na_epoca": 31.8
+  },
+  {
+   "de": "vit.noa",
+   "texto": "Tomás apareceu na chuva com o recibo plastificado, para eu não perder.",
+   "sobre": [
+    "vit.tomas"
+   ],
+   "valencia": 0.65,
+   "importancia": 0.62,
+   "temas": [
+    "amor",
+    "recibo",
+    "ternura"
+   ],
+   "dias_atras": 160,
+   "idade_na_epoca": 31.6
+  },
+  {
+   "de": "vit.noa",
+   "texto": "Saquei tudo na véspera. Vera carimbou sem levantar os olhos.",
+   "sobre": [
+    "vit.vera"
+   ],
+   "valencia": -0.3,
+   "importancia": 0.6,
+   "temas": [
+    "banco",
+    "culpa",
+    "dinheiro"
+   ],
+   "dias_atras": 700,
+   "idade_na_epoca": 30.1
+  },
+  {
+   "de": "vit.noa",
+   "texto": "Sol fez um microfone para mim e disse que era para eu mandar menos recado.",
+   "sobre": [
+    "vit.sol"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.58,
+   "temas": [
+    "familia",
+    "ternura"
+   ],
+   "dias_atras": 24,
+   "idade_na_epoca": 31.9
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Rosa levou sopa ao hospital quando meu pai esqueceu meu aniversário.",
+   "sobre": [
+    "vit.rosa",
+    "vit.raul"
+   ],
+   "valencia": 0.6,
+   "importancia": 0.86,
+   "temas": [
+    "gentileza",
+    "familia",
+    "hospital"
+   ],
+   "dias_atras": 2900,
+   "idade_na_epoca": 21.1
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Paguei o gás de Rosa e deixei o recibo em branco. Ela descobriu pela letra.",
+   "sobre": [
+    "vit.rosa"
+   ],
+   "valencia": 0.5,
+   "importancia": 0.6,
+   "temas": [
+    "gentileza",
+    "divida"
+   ],
+   "dias_atras": 70,
+   "idade_na_epoca": 28.8
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Meu pai provou minha moqueca e perguntou quanto dava para cobrar.",
+   "sobre": [
+    "vit.raul"
+   ],
+   "valencia": -0.35,
+   "importancia": 0.62,
+   "temas": [
+    "familia",
+    "dinheiro",
+    "comida"
+   ],
+   "dias_atras": 400,
+   "idade_na_epoca": 27.9
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Eva e eu queimamos o arroz do Natal e servimos como receita da casa.",
+   "sobre": [
+    "vit.eva"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.45,
+   "temas": [
+    "familia",
+    "riso",
+    "comida"
+   ],
+   "dias_atras": 370,
+   "idade_na_epoca": 28.0
+  },
+  {
+   "de": "vit.eva",
+   "texto": "Nilo me filmou protestando contra a empresa da família.",
+   "sobre": [
+    "vit.nilo",
+    "vit.raul"
+   ],
+   "valencia": 0.2,
+   "importancia": 0.8,
+   "temas": [
+    "protesto",
+    "video",
+    "empresa"
+   ],
+   "dias_atras": 48,
+   "idade_na_epoca": 18.9
+  },
+  {
+   "de": "vit.eva",
+   "texto": "Meu pai mandou o advogado responder à minha carta de aniversário.",
+   "sobre": [
+    "vit.raul"
+   ],
+   "valencia": -0.7,
+   "importancia": 0.78,
+   "temas": [
+    "familia",
+    "rejeicao",
+    "advogado"
+   ],
+   "dias_atras": 140,
+   "idade_na_epoca": 18.6
+  },
+  {
+   "de": "vit.eva",
+   "texto": "Mamãe deixou um sanduíche sem queijo na porta do quarto e não bateu.",
+   "sobre": [
+    "vit.yara"
+   ],
+   "valencia": 0.65,
+   "importancia": 0.55,
+   "temas": [
+    "familia",
+    "ternura",
+    "comida"
+   ],
+   "dias_atras": 44,
+   "idade_na_epoca": 18.9
+  },
+  {
+   "de": "vit.eva",
+   "texto": "Cauê me ensinou a acender o fogão da feira com vento contra.",
+   "sobre": [
+    "vit.caue"
+   ],
+   "valencia": 0.6,
+   "importancia": 0.42,
+   "temas": [
+    "familia",
+    "aprendizado",
+    "comida"
+   ],
+   "dias_atras": 800,
+   "idade_na_epoca": 16.8
+  },
+  {
+   "de": "vit.sol",
+   "texto": "Malu me ensinou a fazer um rádio com peças do depósito.",
+   "sobre": [
+    "vit.malu"
+   ],
+   "valencia": 0.85,
+   "importancia": 0.8,
+   "temas": [
+    "radio",
+    "amizade",
+    "aprendizado"
+   ],
+   "dias_atras": 90,
+   "idade_na_epoca": 8.8
+  },
+  {
+   "de": "vit.sol",
+   "texto": "Transmiti o ensaio da Malu achando que o microfone estava desligado.",
+   "sobre": [
+    "vit.malu"
+   ],
+   "valencia": -0.4,
+   "importancia": 0.66,
+   "temas": [
+    "radio",
+    "culpa",
+    "amizade"
+   ],
+   "dias_atras": 36,
+   "idade_na_epoca": 8.9
+  },
+  {
+   "de": "vit.sol",
+   "texto": "Vovó Yara me deixou segurar o prumo e disse que parede também mente.",
+   "sobre": [
+    "vit.yara"
+   ],
+   "valencia": 0.6,
+   "importancia": 0.5,
+   "temas": [
+    "familia",
+    "aprendizado",
+    "parede"
+   ],
+   "dias_atras": 55,
+   "idade_na_epoca": 8.8
+  },
+  {
+   "de": "vit.lidia",
+   "texto": "Amália nunca soube que costurei uma segunda bandeira naquela noite.",
+   "sobre": [
+    "vit.amalia"
+   ],
+   "valencia": 0.2,
+   "importancia": 0.85,
+   "temas": [
+    "bandeira",
+    "segredo",
+    "coroa"
+   ],
+   "dias_atras": 14965,
+   "idade_na_epoca": 31.0
+  },
+  {
+   "de": "vit.lidia",
+   "texto": "Na fotografia todos olham para baixo. Procuravam a chave do cofre, não era respeito.",
+   "sobre": [],
+   "valencia": 0.35,
+   "importancia": 0.72,
+   "temas": [
+    "chave",
+    "fotografia",
+    "estacao"
+   ],
+   "dias_atras": 14964,
+   "idade_na_epoca": 31.0
+  },
+  {
+   "de": "vit.lidia",
+   "texto": "Consertei o vestido da coroação de madrugada. Ela me serviu chá na própria xícara.",
+   "sobre": [
+    "vit.amalia"
+   ],
+   "valencia": 0.55,
+   "importancia": 0.6,
+   "temas": [
+    "gentileza",
+    "coroa"
+   ],
+   "dias_atras": 15000,
+   "idade_na_epoca": 30.9
+  },
+  {
+   "de": "vit.lidia",
+   "texto": "Davi vestiu o macacão do avô e perguntou se servia. Serviu.",
+   "sobre": [
+    "vit.davi"
+   ],
+   "valencia": 0.7,
+   "importancia": 0.62,
+   "temas": [
+    "familia",
+    "greve",
+    "orgulho"
+   ],
+   "dias_atras": 340,
+   "idade_na_epoca": 71.1
+  },
+  {
+   "de": "vit.rosa",
+   "texto": "Cauê pagou o gás e deixou o recibo em branco.",
+   "sobre": [
+    "vit.caue"
+   ],
+   "valencia": 0.25,
+   "importancia": 0.74,
+   "temas": [
+    "divida",
+    "gentileza"
+   ],
+   "dias_atras": 70,
+   "idade_na_epoca": 49.8
+  },
+  {
+   "de": "vit.rosa",
+   "texto": "Levei sopa ao hospital para um rapaz que fingia não esperar ninguém.",
+   "sobre": [
+    "vit.caue"
+   ],
+   "valencia": 0.65,
+   "importancia": 0.62,
+   "temas": [
+    "gentileza",
+    "hospital"
+   ],
+   "dias_atras": 2900,
+   "idade_na_epoca": 42.1
+  },
+  {
+   "de": "vit.rosa",
+   "texto": "Na enchente dormiram quarenta pessoas na minha cozinha. Bia contou os nomes, eu contei os pratos.",
+   "sobre": [
+    "vit.bia"
+   ],
+   "valencia": 0.55,
+   "importancia": 0.8,
+   "temas": [
+    "enchente",
+    "comunidade",
+    "gentileza"
+   ],
+   "dias_atras": 1500,
+   "idade_na_epoca": 45.9
+  },
+  {
+   "de": "vit.rosa",
+   "texto": "Nina pediu emprestada a assadeira da minha mãe e devolveu com uma proposta de sociedade.",
+   "sobre": [
+    "vit.nina"
+   ],
+   "valencia": 0.45,
+   "importancia": 0.45,
+   "temas": [
+    "familia",
+    "riso",
+    "trabalho"
+   ],
+   "dias_atras": 180,
+   "idade_na_epoca": 49.5
+  },
+  {
+   "de": "vit.davi",
+   "texto": "Inês segurou minha mão na primeira greve e soltou quando o pai chegou.",
+   "sobre": [
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "valencia": -0.2,
+   "importancia": 0.86,
+   "temas": [
+    "greve",
+    "amor",
+    "rejeicao"
+   ],
+   "dias_atras": 330,
+   "idade_na_epoca": 25.1
+  },
+  {
+   "de": "vit.davi",
+   "texto": "Mostrei a Inês as duas escrituras do mesmo salão. Ela leu de pé.",
+   "sobre": [
+    "vit.ines"
+   ],
+   "valencia": 0.65,
+   "importancia": 0.8,
+   "temas": [
+    "escritura",
+    "estacao",
+    "documento"
+   ],
+   "dias_atras": 20,
+   "idade_na_epoca": 25.9
+  },
+  {
+   "de": "vit.davi",
+   "texto": "No dia da greve subi no caminhão de Raul. Chovia. Ele não cobrou e eu não agradeci.",
+   "sobre": [
+    "vit.raul"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.66,
+   "temas": [
+    "greve",
+    "segredo",
+    "culpa"
+   ],
+   "dias_atras": 331,
+   "idade_na_epoca": 25.1
+  },
+  {
+   "de": "vit.davi",
+   "texto": "Nina me entregou a assadeira suja no meio da minha fala. A plateia aplaudiu.",
+   "sobre": [
+    "vit.nina"
+   ],
+   "valencia": -0.25,
+   "importancia": 0.48,
+   "temas": [
+    "familia",
+    "riso",
+    "vergonha"
+   ],
+   "dias_atras": 85,
+   "idade_na_epoca": 25.8
+  },
+  {
+   "de": "vit.nina",
+   "texto": "Gael prometeu uma banca em troca de apoio eleitoral.",
+   "sobre": [
+    "vit.gael"
+   ],
+   "valencia": -0.3,
+   "importancia": 0.78,
+   "temas": [
+    "banca",
+    "campanha",
+    "divida"
+   ],
+   "dias_atras": 9,
+   "idade_na_epoca": 23.0
+  },
+  {
+   "de": "vit.nina",
+   "texto": "Recusei o pedido de Luca e aceitei tocar com ele no mesmo fôlego.",
+   "sobre": [
+    "vit.luca"
+   ],
+   "valencia": 0.1,
+   "importancia": 0.74,
+   "temas": [
+    "amor",
+    "musica",
+    "culpa"
+   ],
+   "dias_atras": 110,
+   "idade_na_epoca": 22.7
+  },
+  {
+   "de": "vit.nina",
+   "texto": "Minha primeira fornada queimou. Vovó vendeu tudo dizendo que era receita antiga.",
+   "sobre": [
+    "vit.lidia"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.56,
+   "temas": [
+    "familia",
+    "riso",
+    "trabalho"
+   ],
+   "dias_atras": 1300,
+   "idade_na_epoca": 19.4
+  },
+  {
+   "de": "vit.nina",
+   "texto": "Davi explicou o valor do trabalho enquanto eu esfregava o forno.",
+   "sobre": [
+    "vit.davi"
+   ],
+   "valencia": -0.4,
+   "importancia": 0.5,
+   "temas": [
+    "familia",
+    "injustica"
+   ],
+   "dias_atras": 85,
+   "idade_na_epoca": 22.8
+  },
+  {
+   "de": "vit.bento",
+   "texto": "Lia me defendeu quando sumiu a chave.",
+   "sobre": [
+    "vit.lia"
+   ],
+   "valencia": 0.8,
+   "importancia": 0.8,
+   "temas": [
+    "chave",
+    "amizade",
+    "gratidao"
+   ],
+   "dias_atras": 30,
+   "idade_na_epoca": 11.9
+  },
+  {
+   "de": "vit.bento",
+   "texto": "Achei a chave presa no lá do piano. A nota ficou limpa depois.",
+   "sobre": [
+    "vit.lia"
+   ],
+   "valencia": 0.55,
+   "importancia": 0.7,
+   "temas": [
+    "chave",
+    "piano",
+    "segredo"
+   ],
+   "dias_atras": 32,
+   "idade_na_epoca": 11.9
+  },
+  {
+   "de": "vit.bento",
+   "texto": "Na apresentação da escola parei na terceira linha. Mamãe bateu palma como se fosse o fim.",
+   "sobre": [
+    "vit.rosa"
+   ],
+   "valencia": -0.5,
+   "importancia": 0.76,
+   "temas": [
+    "palco",
+    "vergonha",
+    "familia"
+   ],
+   "dias_atras": 200,
+   "idade_na_epoca": 11.5
+  },
+  {
+   "de": "vit.bento",
+   "texto": "Mostrei para a Lua a passagem atrás da plataforma. Ela desenhou sem olhar para o papel.",
+   "sobre": [
+    "vit.lua"
+   ],
+   "valencia": 0.5,
+   "importancia": 0.6,
+   "temas": [
+    "passagem",
+    "estacao",
+    "amizade"
+   ],
+   "dias_atras": 15,
+   "idade_na_epoca": 12.0
+  },
+  {
+   "de": "vit.vera",
+   "texto": "Noa sacou tudo na véspera da corrida bancária.",
+   "sobre": [
+    "vit.noa"
+   ],
+   "valencia": -0.65,
+   "importancia": 0.82,
+   "temas": [
+    "banco",
+    "traicao",
+    "dinheiro"
+   ],
+   "dias_atras": 700,
+   "idade_na_epoca": 44.1
+  },
+  {
+   "de": "vit.vera",
+   "texto": "Uma feirante me entregou o dinheiro num pote de biscoito e pediu para eu cheirar antes de contar.",
+   "sobre": [],
+   "valencia": 0.45,
+   "importancia": 0.5,
+   "temas": [
+    "banco",
+    "confianca",
+    "riso"
+   ],
+   "dias_atras": 310,
+   "idade_na_epoca": 45.2
+  },
+  {
+   "de": "vit.vera",
+   "texto": "Mamãe cobriu o espelho na semana em que perdi o emprego antigo.",
+   "sobre": [
+    "vit.lidia"
+   ],
+   "valencia": -0.4,
+   "importancia": 0.62,
+   "temas": [
+    "familia",
+    "dinheiro",
+    "ternura"
+   ],
+   "dias_atras": 3600,
+   "idade_na_epoca": 36.1
+  },
+  {
+   "de": "vit.vera",
+   "texto": "Nina me mostrou a planilha da padaria. A conta fecha. Não falei nada.",
+   "sobre": [
+    "vit.nina"
+   ],
+   "valencia": 0.35,
+   "importancia": 0.5,
+   "temas": [
+    "familia",
+    "trabalho",
+    "dinheiro"
+   ],
+   "dias_atras": 25,
+   "idade_na_epoca": 45.9
+  },
+  {
+   "de": "vit.celia",
+   "texto": "Otávio pagou duas vezes para eu destruir uma tiragem.",
+   "sobre": [
+    "vit.otavio"
+   ],
+   "valencia": 0.55,
+   "importancia": 0.74,
+   "temas": [
+    "manifesto",
+    "grafica",
+    "riso"
+   ],
+   "dias_atras": 1095,
+   "idade_na_epoca": 65.0
+  },
+  {
+   "de": "vit.celia",
+   "texto": "Rodei o primeiro boletim da república com tinta roubada do palácio.",
+   "sobre": [],
+   "valencia": 0.8,
+   "importancia": 0.8,
+   "temas": [
+    "coroa",
+    "grafica",
+    "orgulho"
+   ],
+   "dias_atras": 14964,
+   "idade_na_epoca": 27.0
+  },
+  {
+   "de": "vit.celia",
+   "texto": "Ivo pediu para eu não assinar embaixo do nome dele num artigo. Ele tinha doze anos.",
+   "sobre": [
+    "vit.ivo"
+   ],
+   "valencia": -0.3,
+   "importancia": 0.56,
+   "temas": [
+    "familia",
+    "orgulho"
+   ],
+   "dias_atras": 12800,
+   "idade_na_epoca": 33.0
+  },
+  {
+   "de": "vit.celia",
+   "texto": "Ada voltou da última viagem com o apito na mão e dormiu na redação.",
+   "sobre": [
+    "vit.ada"
+   ],
+   "valencia": -0.35,
+   "importancia": 0.62,
+   "temas": [
+    "trem",
+    "familia",
+    "perda"
+   ],
+   "dias_atras": 332,
+   "idade_na_epoca": 67.1
+  },
+  {
+   "de": "vit.ivo",
+   "texto": "Yara pediu mais uma semana de silêncio sobre as rachaduras.",
+   "sobre": [
+    "vit.yara"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.86,
+   "temas": [
+    "laudo",
+    "estacao",
+    "silencio"
+   ],
+   "dias_atras": 26,
+   "idade_na_epoca": 46.9
+  },
+  {
+   "de": "vit.ivo",
+   "texto": "Recusei o convite de Íris para examinar o prédio. Ela agradeceu. Foi pior.",
+   "sobre": [
+    "vit.iris"
+   ],
+   "valencia": -0.4,
+   "importancia": 0.62,
+   "temas": [
+    "laudo",
+    "culpa",
+    "ambulatorio"
+   ],
+   "dias_atras": 14,
+   "idade_na_epoca": 47.0
+  },
+  {
+   "de": "vit.ivo",
+   "texto": "Minha mãe corrigiu meu discurso de formatura no meio do discurso.",
+   "sobre": [
+    "vit.celia"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.6,
+   "temas": [
+    "familia",
+    "vergonha"
+   ],
+   "dias_atras": 8900,
+   "idade_na_epoca": 22.6
+  },
+  {
+   "de": "vit.ivo",
+   "texto": "Malu me entrevistou sobre pedras e no fim perguntou se eu estava feliz.",
+   "sobre": [
+    "vit.malu"
+   ],
+   "valencia": 0.55,
+   "importancia": 0.54,
+   "temas": [
+    "familia",
+    "ternura",
+    "radio"
+   ],
+   "dias_atras": 120,
+   "idade_na_epoca": 46.7
+  },
+  {
+   "de": "vit.marta",
+   "texto": "Gael prometeu retirar a candidatura num guardanapo.",
+   "sobre": [
+    "vit.gael"
+   ],
+   "valencia": 0.2,
+   "importancia": 0.78,
+   "temas": [
+    "campanha",
+    "promessa",
+    "guardanapo"
+   ],
+   "dias_atras": 60,
+   "idade_na_epoca": 44.8
+  },
+  {
+   "de": "vit.marta",
+   "texto": "Ganhei a primeira eleição por onze votos e um café derramado no adversário.",
+   "sobre": [],
+   "valencia": 0.75,
+   "importancia": 0.62,
+   "temas": [
+    "campanha",
+    "orgulho",
+    "riso"
+   ],
+   "dias_atras": 2200,
+   "idade_na_epoca": 39.0
+  },
+  {
+   "de": "vit.marta",
+   "texto": "Nilo me perguntou, com a câmera ligada, qual era a minha opinião. Eu respondi com um projeto de lei.",
+   "sobre": [
+    "vit.nilo"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.6,
+   "temas": [
+    "familia",
+    "video",
+    "vergonha"
+   ],
+   "dias_atras": 100,
+   "idade_na_epoca": 44.7
+  },
+  {
+   "de": "vit.marta",
+   "texto": "Ivo fala da fenda dormindo.",
+   "sobre": [
+    "vit.ivo"
+   ],
+   "valencia": -0.25,
+   "importancia": 0.55,
+   "temas": [
+    "laudo",
+    "familia",
+    "suspeita"
+   ],
+   "dias_atras": 12,
+   "idade_na_epoca": 45.0
+  },
+  {
+   "de": "vit.nilo",
+   "texto": "Eva me pediu para apagar o fim do vídeo.",
+   "sobre": [
+    "vit.eva"
+   ],
+   "valencia": -0.4,
+   "importancia": 0.84,
+   "temas": [
+    "video",
+    "protesto",
+    "promessa"
+   ],
+   "dias_atras": 47,
+   "idade_na_epoca": 21.9
+  },
+  {
+   "de": "vit.nilo",
+   "texto": "Filmei a última chegada do trem. Tia Ada não olhou para a câmera, olhou para o trilho.",
+   "sobre": [
+    "vit.ada"
+   ],
+   "valencia": -0.2,
+   "importancia": 0.72,
+   "temas": [
+    "trem",
+    "video",
+    "perda"
+   ],
+   "dias_atras": 332,
+   "idade_na_epoca": 21.1
+  },
+  {
+   "de": "vit.nilo",
+   "texto": "Vó Célia me deu uma lupa e disse que a verdade cabe em corpo oito.",
+   "sobre": [
+    "vit.celia"
+   ],
+   "valencia": 0.7,
+   "importancia": 0.52,
+   "temas": [
+    "familia",
+    "grafica",
+    "aprendizado"
+   ],
+   "dias_atras": 4000,
+   "idade_na_epoca": 11.0
+  },
+  {
+   "de": "vit.malu",
+   "texto": "Sol transmitiu meu ensaio achando que o microfone estava desligado.",
+   "sobre": [
+    "vit.sol"
+   ],
+   "valencia": -0.35,
+   "importancia": 0.8,
+   "temas": [
+    "radio",
+    "vergonha",
+    "amizade"
+   ],
+   "dias_atras": 36,
+   "idade_na_epoca": 13.9
+  },
+  {
+   "de": "vit.malu",
+   "texto": "Uma senhora na feira imitou a minha vinheta. Ela tinha ouvido.",
+   "sobre": [],
+   "valencia": 0.85,
+   "importancia": 0.66,
+   "temas": [
+    "radio",
+    "orgulho"
+   ],
+   "dias_atras": 34,
+   "idade_na_epoca": 13.9
+  },
+  {
+   "de": "vit.malu",
+   "texto": "Mamãe foi embora na metade da peça para atender um telefonema. Voltou para os aplausos.",
+   "sobre": [
+    "vit.marta"
+   ],
+   "valencia": -0.5,
+   "importancia": 0.66,
+   "temas": [
+    "familia",
+    "abandono",
+    "escola"
+   ],
+   "dias_atras": 240,
+   "idade_na_epoca": 13.3
+  },
+  {
+   "de": "vit.ada",
+   "texto": "Téo guardou o último bilhete que eu carimbei.",
+   "sobre": [
+    "vit.teo"
+   ],
+   "valencia": 0.65,
+   "importancia": 0.8,
+   "temas": [
+    "trem",
+    "bilhete",
+    "amizade"
+   ],
+   "dias_atras": 332,
+   "idade_na_epoca": 37.1
+  },
+  {
+   "de": "vit.ada",
+   "texto": "Na primeira noite sem passageiros acendi todas as luzes dos vagões.",
+   "sobre": [],
+   "valencia": -0.15,
+   "importancia": 0.7,
+   "temas": [
+    "trem",
+    "solidao",
+    "segredo"
+   ],
+   "dias_atras": 325,
+   "idade_na_epoca": 37.1
+  },
+  {
+   "de": "vit.ada",
+   "texto": "Mamãe rodou um cartaz com meu nome quando passei na escola ferroviária. Saiu com dois erros.",
+   "sobre": [
+    "vit.celia"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.54,
+   "temas": [
+    "familia",
+    "orgulho",
+    "grafica"
+   ],
+   "dias_atras": 6900,
+   "idade_na_epoca": 19.1
+  },
+  {
+   "de": "vit.teo",
+   "texto": "Ada me deixou conduzir o último trem por dez metros.",
+   "sobre": [
+    "vit.ada"
+   ],
+   "valencia": 0.85,
+   "importancia": 0.84,
+   "temas": [
+    "trem",
+    "orgulho",
+    "amizade"
+   ],
+   "dias_atras": 332,
+   "idade_na_epoca": 73.1
+  },
+  {
+   "de": "vit.teo",
+   "texto": "Procuramos a chave no chão enquanto a bandeira subia. Estava comigo cinco minutos antes.",
+   "sobre": [
+    "vit.lidia"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.8,
+   "temas": [
+    "chave",
+    "fotografia",
+    "culpa"
+   ],
+   "dias_atras": 14965,
+   "idade_na_epoca": 33.0
+  },
+  {
+   "de": "vit.teo",
+   "texto": "Gael pequeno vendia lugar na fila do trem. Com recibo.",
+   "sobre": [
+    "vit.gael"
+   ],
+   "valencia": 0.35,
+   "importancia": 0.48,
+   "temas": [
+    "familia",
+    "riso",
+    "trem"
+   ],
+   "dias_atras": 11300,
+   "idade_na_epoca": 43.1
+  },
+  {
+   "de": "vit.teo",
+   "texto": "Bia tocou o sino por um nome que ninguém quis dizer.",
+   "sobre": [
+    "vit.bia"
+   ],
+   "valencia": 0.3,
+   "importancia": 0.56,
+   "temas": [
+    "fe",
+    "familia",
+    "luto"
+   ],
+   "dias_atras": 800,
+   "idade_na_epoca": 71.8
+  },
+  {
+   "de": "vit.bia",
+   "texto": "Rosa abriu a cozinha para a minha comunidade durante a enchente.",
+   "sobre": [
+    "vit.rosa"
+   ],
+   "valencia": 0.85,
+   "importancia": 0.84,
+   "temas": [
+    "enchente",
+    "comunidade",
+    "gentileza"
+   ],
+   "dias_atras": 1500,
+   "idade_na_epoca": 50.9
+  },
+  {
+   "de": "vit.bia",
+   "texto": "Pus na lista o nome de um homem vivo. Toquei baixo.",
+   "sobre": [],
+   "valencia": -0.6,
+   "importancia": 0.8,
+   "temas": [
+    "segredo",
+    "fe",
+    "abandono"
+   ],
+   "dias_atras": 7300,
+   "idade_na_epoca": 35.0
+  },
+  {
+   "de": "vit.bia",
+   "texto": "Íris saiu da mesa no dia em que perguntei quando ela voltaria a rezar.",
+   "sobre": [
+    "vit.iris"
+   ],
+   "valencia": -0.45,
+   "importancia": 0.66,
+   "temas": [
+    "familia",
+    "fe",
+    "culpa"
+   ],
+   "dias_atras": 420,
+   "idade_na_epoca": 53.9
+  },
+  {
+   "de": "vit.bia",
+   "texto": "Luca tocou na chuva porque o salão estava cheio de colchões.",
+   "sobre": [
+    "vit.luca"
+   ],
+   "valencia": 0.65,
+   "importancia": 0.54,
+   "temas": [
+    "familia",
+    "musica",
+    "enchente"
+   ],
+   "dias_atras": 1498,
+   "idade_na_epoca": 50.9
+  },
+  {
+   "de": "vit.gael",
+   "texto": "Marta guardou o guardanapo mas esqueceu a data.",
+   "sobre": [
+    "vit.marta"
+   ],
+   "valencia": 0.35,
+   "importancia": 0.72,
+   "temas": [
+    "guardanapo",
+    "campanha",
+    "promessa"
+   ],
+   "dias_atras": 60,
+   "idade_na_epoca": 38.8
+  },
+  {
+   "de": "vit.gael",
+   "texto": "Ofereci uma banca a Nina. Ela perguntou o preço antes do obrigado.",
+   "sobre": [
+    "vit.nina"
+   ],
+   "valencia": 0.1,
+   "importancia": 0.56,
+   "temas": [
+    "banca",
+    "campanha"
+   ],
+   "dias_atras": 9,
+   "idade_na_epoca": 39.0
+  },
+  {
+   "de": "vit.gael",
+   "texto": "Lua me desenhou num palanque sem ninguém na frente.",
+   "sobre": [
+    "vit.lua"
+   ],
+   "valencia": -0.55,
+   "importancia": 0.74,
+   "temas": [
+    "familia",
+    "vergonha",
+    "desenho"
+   ],
+   "dias_atras": 33,
+   "idade_na_epoca": 38.9
+  },
+  {
+   "de": "vit.gael",
+   "texto": "Meu pai me levou na cabine quando eu tinha seis anos e me deixou apitar uma vez só.",
+   "sobre": [
+    "vit.teo"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.6,
+   "temas": [
+    "trem",
+    "familia",
+    "ternura"
+   ],
+   "dias_atras": 12000,
+   "idade_na_epoca": 6.1
+  },
+  {
+   "de": "vit.iris",
+   "texto": "Ivo recusou o convite para examinar o prédio comigo.",
+   "sobre": [
+    "vit.ivo"
+   ],
+   "valencia": -0.55,
+   "importancia": 0.78,
+   "temas": [
+    "laudo",
+    "ambulatorio",
+    "suspeita"
+   ],
+   "dias_atras": 14,
+   "idade_na_epoca": 31.0
+  },
+  {
+   "de": "vit.iris",
+   "texto": "Um pó fino caiu no prontuário de uma criança. Passei a mão e era parede.",
+   "sobre": [],
+   "valencia": -0.6,
+   "importancia": 0.72,
+   "temas": [
+    "laudo",
+    "medo",
+    "ambulatorio"
+   ],
+   "dias_atras": 8,
+   "idade_na_epoca": 31.0
+  },
+  {
+   "de": "vit.iris",
+   "texto": "Ada me contou, às duas da manhã, que o silêncio também tem horário.",
+   "sobre": [
+    "vit.ada"
+   ],
+   "valencia": 0.6,
+   "importancia": 0.58,
+   "temas": [
+    "trem",
+    "ternura",
+    "noite"
+   ],
+   "dias_atras": 50,
+   "idade_na_epoca": 30.9
+  },
+  {
+   "de": "vit.iris",
+   "texto": "Luca me fez rir no corredor do hospital no dia da minha pior notícia.",
+   "sobre": [
+    "vit.luca"
+   ],
+   "valencia": 0.45,
+   "importancia": 0.56,
+   "temas": [
+    "familia",
+    "hospital",
+    "riso"
+   ],
+   "dias_atras": 900,
+   "idade_na_epoca": 28.5
+  },
+  {
+   "de": "vit.luca",
+   "texto": "Nina recusou meu pedido de casamento e aceitou tocar comigo.",
+   "sobre": [
+    "vit.nina"
+   ],
+   "valencia": -0.3,
+   "importancia": 0.88,
+   "temas": [
+    "amor",
+    "rejeicao",
+    "musica"
+   ],
+   "dias_atras": 110,
+   "idade_na_epoca": 27.7
+  },
+  {
+   "de": "vit.luca",
+   "texto": "Ouvi um menino assobiar a valsa na feira. Errou o fim e ficou melhor.",
+   "sobre": [
+    "vit.bento"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.56,
+   "temas": [
+    "musica",
+    "orgulho"
+   ],
+   "dias_atras": 40,
+   "idade_na_epoca": 27.9
+  },
+  {
+   "de": "vit.luca",
+   "texto": "Toquei na chuva na semana da enchente. Mamãe chorou de costas.",
+   "sobre": [
+    "vit.bia"
+   ],
+   "valencia": 0.35,
+   "importancia": 0.6,
+   "temas": [
+    "enchente",
+    "familia",
+    "musica"
+   ],
+   "dias_atras": 1498,
+   "idade_na_epoca": 23.9
+  },
+  {
+   "de": "vit.luca",
+   "texto": "Tomás e eu vendemos um barco que não tínhamos. Compramos de volta no dia seguinte.",
+   "sobre": [
+    "vit.tomas"
+   ],
+   "valencia": 0.6,
+   "importancia": 0.44,
+   "temas": [
+    "amizade",
+    "riso",
+    "dinheiro"
+   ],
+   "dias_atras": 500,
+   "idade_na_epoca": 26.6
+  },
+  {
+   "de": "vit.lua",
+   "texto": "Bento mostrou uma passagem que não aparece na planta.",
+   "sobre": [
+    "vit.bento"
+   ],
+   "valencia": 0.75,
+   "importancia": 0.8,
+   "temas": [
+    "passagem",
+    "estacao",
+    "segredo"
+   ],
+   "dias_atras": 15,
+   "idade_na_epoca": 10.0
+  },
+  {
+   "de": "vit.lua",
+   "texto": "Desenhei papai num palanque sem ninguém. Ele dobrou o papel em quatro e guardou no bolso.",
+   "sobre": [
+    "vit.gael"
+   ],
+   "valencia": -0.35,
+   "importancia": 0.7,
+   "temas": [
+    "familia",
+    "desenho",
+    "vergonha"
+   ],
+   "dias_atras": 33,
+   "idade_na_epoca": 9.9
+  },
+  {
+   "de": "vit.lua",
+   "texto": "Vovô Téo me ensinou a ler a hora pelo barulho do trilho.",
+   "sobre": [
+    "vit.teo"
+   ],
+   "valencia": 0.8,
+   "importancia": 0.54,
+   "temas": [
+    "familia",
+    "trem",
+    "aprendizado"
+   ],
+   "dias_atras": 300,
+   "idade_na_epoca": 9.2
+  }
+ ]
+}
