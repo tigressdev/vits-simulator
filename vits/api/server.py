@@ -18,6 +18,7 @@ from .service import ROOT, Missing, Refused, Service
 
 DIST = ROOT / "frontend" / "dist"
 SMALL, LARGE = 256 * 1024, 64 * 1024 * 1024
+DRAIN = 4 * 1024 * 1024   # most that is read and thrown away from a refused body
 HEADERS = {
     "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", "Cross-Origin-Resource-Policy": "same-origin", "X-Frame-Options": "DENY",
     "Content-Security-Policy": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; "
@@ -158,7 +159,10 @@ class Handler(BaseHTTPRequestHandler):
         except ValueError:
             size = -1
         if route is None or size < 0 or size > (LARGE if route is POST["import"] else SMALL):
-            self.close_connection = True  # the body was not read, so the connection cannot be reused
+            self.close_connection = True
+            left = min(max(size, 0), DRAIN)  # closing over unread bytes would make Windows drop the answer before it is read
+            while left > 0 and (chunk := self.rfile.read(min(left, 65536))):
+                left -= len(chunk)
             raise Missing("Essa página não existe.") if route is None else Refused("O arquivo é grande demais.")
         body = self.rfile.read(size)
         if (self.headers.get("Content-Type") or "").split(";")[0].strip().lower() != "application/json":
