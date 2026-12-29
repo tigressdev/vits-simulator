@@ -10,7 +10,7 @@ unless = ["CF-NG0"]
 place = "casa.varela"
 hour = 19.0
 minutes = 40
-days = [7, 140]
+days = [12, 140]
 when = []
 required = ["vit.noa", "vit.sol"]
 opening = "Sol assina os inventos com um sol de sete pontas. Hoje perguntou à mãe, com o lápis na mão, para onde foi a oitava."
@@ -41,6 +41,7 @@ effects = [
 id = "dez_anos"
 label = "Prometer contar quando ela fizer dez"
 cost = "Ela tem calendário."
+base = 1.0
 drives = { security = 0.5, autonomy = 0.2 }
 traits = { conscientiousness = 0.3, assertiveness = -0.2 }
 fears = ["exposicao", "conflito_familiar"]
@@ -55,6 +56,7 @@ effects = [
 id = "parafuso"
 label = "Perguntar do rádio novo"
 cost = "O assunto muda. A pergunta fica embaixo da mesa."
+base = 1.0
 drives = { comfort = 0.3, security = 0.3 }
 traits = { honesty = -0.5 }
 fears = ["exposicao"]
@@ -99,7 +101,7 @@ unless = ["CF-NG0"]
 place = "lugar.escola"
 hour = 16.5
 minutes = 40
-days = [6, 130]
+days = [18, 130]
 weekdays = [0, 1, 2, 3, 4]
 when = []
 required = ["vit.gael", "vit.sol"]
@@ -502,7 +504,7 @@ title = "Chá de terça"
 place = "casa.valenca"
 hour = 17.75
 minutes = 50
-days = [8, 170]
+days = [16, 170]
 weekdays = [1]
 when = [ { tie = { a = "vit.noa", b = "vit.tomas", min_rung = 5, kinds = ["aproximacao"] } } ]
 required = ["vit.tomas", "vit.noa", "vit.amalia"]

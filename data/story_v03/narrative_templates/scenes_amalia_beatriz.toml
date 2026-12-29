@@ -10,7 +10,7 @@ proposes = "A frase 'ida e volta', dita entre os dois no inverno do conservatór
 place = "lugar.estacao"
 hour = 17.0
 minutes = 60
-days = [6, 120]
+days = [15, 120]
 when = [ { tie = { a = "vit.amalia", b = "vit.teo", max_rung = 6 } }, { in_town = "vit.teo" } ]
 required = ["vit.teo", "vit.amalia"]
 opening = "Amália veio à estação perguntar o horário de um trem que não circula há anos. Téo respondeu o horário certo."
@@ -55,7 +55,7 @@ prompt = "Uma senhora da posição dela vai à estação para viajar. Ela não t
 id = "ainda_vale"
 label = "Perguntar se a volta ainda vale"
 cost = "Aos setenta e seis a gente pergunta uma vez."
-base = -0.2
+base = 0.5
 drives = { romance = 0.5, affection = 0.5, tradition = -0.3 }
 traits = { openness = 0.4, assertiveness = 0.3 }
 ties = { "vit.teo" = { attachment = 0.6, hope = 0.7 } }
@@ -311,7 +311,7 @@ effects = [
 id = "contar"
 label = "Pôr a caderneta em cima da mesa"
 cost = "Uma porta que todos conhecem já não é saída."
-base = -0.6
+base = 1.3
 drives = { family = 0.5, justice = 0.4, autonomy = -0.5 }
 traits = { honesty = 0.6, assertiveness = 0.3 }
 fears = ["dependencia", "exposicao"]

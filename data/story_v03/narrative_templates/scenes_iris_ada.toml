@@ -10,7 +10,7 @@ title = "Um sobrenome virado para baixo"
 place = "casa.prado"
 hour = 20.75
 minutes = 35
-days = [8, 90]
+days = [9, 90]
 when = []
 required = ["vit.iris"]
 opening = "Íris escreveu um sobrenome num papel e deixou o papel virado para baixo. A ficha ficou no ambulatório, onde fichas ficam."
@@ -35,7 +35,7 @@ effects = [
 id = "data"
 label = "Marcar no calendário o dia de perguntar em casa"
 cost = "Uma data não deixa ninguém adiar com elegância."
-base = -0.2
+base = 1.5
 drives = { knowledge = 0.6, family = 0.3, justice = 0.3 }
 traits = { assertiveness = 0.5, risk_tolerance = 0.4 }
 fears = ["conflito_familiar", "exposicao"]
@@ -50,6 +50,7 @@ effects = [
 id = "carta"
 label = "Escrever uma carta e não mandar"
 cost = "Ninguém responde ao que não foi enviado."
+base = 0.8
 drives = { autonomy = 0.3, affection = 0.3 }
 traits = { emotionality = 0.5, assertiveness = -0.3 }
 outcome = "Íris escreveu duas páginas. Assinou, leu, tirou o 'querido' e depois tirou a assinatura. Sobrou uma carta de ninguém para ninguém."
@@ -246,6 +247,7 @@ effects = [
 id = "aplaudir"
 label = "Aplaudir e não dizer nada"
 cost = "Ele vai agradecer por uma coisa que ela escondeu."
+base = 1.2
 drives = { security = 0.4, comfort = 0.2 }
 traits = { assertiveness = -0.3 }
 outcome = "Íris bateu palmas sozinha num coreto vazio. Luca agradeceu ao público pelo nome."
@@ -402,7 +404,7 @@ title = "Vagão aceso"
 place = "lugar.estacao"
 hour = 20.75
 minutes = 60
-days = [4, 70]
+days = [9, 70]
 when = [ { tie = { a = "vit.ada", b = "vit.iris", min_rung = 1, max_rung = 5 } }, { single = "vit.ada" } ]
 required = ["vit.ada", "vit.iris"]
 romance = true
@@ -583,7 +585,7 @@ effects = [
 id = "perguntas"
 label = "Fazer as perguntas que faria a qualquer um"
 cost = "São muitas e ela anota."
-base = 0.2
+base = 0.6
 drives = { knowledge = 0.4, family = 0.4, tradition = 0.2 }
 traits = { assertiveness = 0.4, conscientiousness = 0.4 }
 outcome = "Bia perguntou da mãe, do turno, do salário e se ela cozinhava. Eram exatamente as perguntas que fez ao último namorado de alguém daquela casa. Íris nunca ficou tão contente com um interrogatório."
@@ -597,6 +599,7 @@ effects = [
 id = "reuniao"
 label = "Dizer que precisa pensar, e marcar um dia para isso"
 cost = "Ela marca reunião para não ter a conversa. Todos naquela mesa sabem."
+base = 1.6
 drives = { tradition = 0.5, spirituality = 0.3, security = 0.2 }
 traits = { conscientiousness = 0.3, openness = -0.5, agreeableness = -0.2 }
 fears = ["conflito"]

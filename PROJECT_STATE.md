@@ -15,13 +15,13 @@ Atualizado em 29 de dezembro de 2026. Leia primeiro ao retomar o trabalho.
 | Linha de base e camadas de cânone | Pronto |
 | Relações, memória, segredos e narrador | Funcionando; calibração inicial feita |
 | 59 ramos experimentais | Escritos; todos carregam sem erro |
-| Cenas | Histórias A a K escritas; faltam L, M e boatos, e a calibração |
-| Testes próprios da camada | Falta escrever |
+| Cenas | Escritas para as histórias A a M e um boato; pesos medidos em simulação |
+| Testes próprios da camada | Composição, integridade e proteção de menores; faltam conhecimento, consentimento e narrador |
 | Experimentos EXP-R01 a EXP-R15 | Não executados; só pilotos de calibração |
 | Crônicas, relatório e revisão autoral | Falta fazer |
 | Interface, documentação da 0.3 e pacote | Falta fazer |
 
-Na branch, 334 testes passaram e as 10 assinaturas do motor conferiram em 29 de dezembro de 2026.
+Na branch, 399 testes passaram e as 10 assinaturas do motor conferiram em 29 de dezembro de 2026.
 
 ## Limitações conhecidas
 
