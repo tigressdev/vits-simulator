@@ -68,4 +68,4 @@ EXP-S Sensibilidade dos parâmetros: 648 simulações em 346 s
   - No voto, o parâmetro mais forte desloca 1,5 desvios-padrão, com dispersão de 1,7. Quanto maior a dispersão, mais o sentido do efeito depende dos outros parâmetros e do acaso.
   - Os intervalos testados são hipóteses de desenho, e não faixas medidas em pessoas.
 
-Gravado em C:\Users\helen\AppData\Local\Temp\claude\s\443412397453\scratchpad\exp1\experiment_results.json e C:\Users\helen\AppData\Local\Temp\claude\s\443412397453\scratchpad\exp1\experiments.html
+Gravado em experiment_results.json e experiments.html (caminho local removido).
