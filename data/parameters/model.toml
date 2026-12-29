@@ -1,0 +1,471 @@
+# Coeficientes determinísticos do modelo.
+# range = faixa explorada na análise de sensibilidade. evidence: "hipotético" salvo indicação.
+# Todos podem ser sobrescritos por experimento sem editar este arquivo (World.new(..., overrides={...})).
+
+# ---------------------------------------------------------------- utilidade
+[[param]]
+id = "need_weight"
+group = "utilidade"
+value = 7.0
+range = [4.0, 10.0]
+unit = "utils"
+meaning = "Ganho máximo por resolver por completo uma necessidade vazia."
+[[param]]
+id = "need_curve"
+group = "utilidade"
+value = 2.2
+range = [1.5, 3.0]
+unit = "expoente"
+meaning = "Convexidade do desconforto: quanto mais baixa a necessidade, mais urgente."
+[[param]]
+id = "need_critical"
+group = "utilidade"
+value = 14.0
+range = [8.0, 20.0]
+unit = "pontos"
+meaning = "Abaixo deste nível só entram ações que resolvem a necessidade, se houver alguma possível."
+[[param]]
+id = "drive_weight"
+group = "utilidade"
+value = 8.0
+range = [4.0, 12.0]
+unit = "utils"
+meaning = "Escala da contribuição motivacional."
+[[param]]
+id = "drive_contrast"
+group = "utilidade"
+value = 2.0
+range = [1.0, 3.0]
+unit = "expoente"
+meaning = "Competição entre motivações: 1 divide igualmente, valores altos fazem a mais forte dominar."
+[[param]]
+id = "drive_satiation"
+group = "utilidade"
+value = 0.75
+range = [0.4, 0.95]
+unit = "fração"
+meaning = "Quanto uma motivação recém-atendida perde de pressão."
+[[param]]
+id = "drive_recovery_days"
+group = "utilidade"
+value = 2.5
+range = [1.0, 5.0]
+unit = "dias"
+meaning = "Tempo característico para a motivação voltar a pressionar."
+[[param]]
+id = "personality_weight"
+group = "utilidade"
+value = 2.4
+range = [1.0, 4.0]
+unit = "utils"
+meaning = "Escala da afinidade entre traços e ação."
+[[param]]
+id = "emotion_weight"
+group = "utilidade"
+value = 1.6
+range = [0.5, 3.0]
+unit = "utils"
+meaning = "Escala da influência do estado psicológico."
+[[param]]
+id = "relation_weight"
+group = "utilidade"
+value = 2.4
+range = [1.0, 4.0]
+unit = "utils"
+meaning = "Escala da influência do vínculo com a pessoa-alvo."
+[[param]]
+id = "memory_weight"
+group = "utilidade"
+value = 1.8
+range = [0.0, 3.5]
+unit = "utils"
+meaning = "Teto da influência das lembranças relevantes."
+[[param]]
+id = "impulse_weight"
+group = "utilidade"
+value = 1.8
+range = [0.0, 3.5]
+unit = "utils"
+meaning = "Força de um impulso ativo sobre ações compatíveis."
+[[param]]
+id = "habit_weight"
+group = "utilidade"
+value = 1.0
+range = [0.0, 2.0]
+unit = "utils"
+meaning = "Peso da experiência acumulada com a ação."
+[[param]]
+id = "want_weight"
+group = "utilidade"
+value = 1.8
+range = [0.5, 3.0]
+unit = "utils"
+meaning = "Atração extra por algo que realiza um desejo atual."
+[[param]]
+id = "fear_weight"
+group = "utilidade"
+value = 1.8
+range = [0.5, 3.0]
+unit = "utils"
+meaning = "Custo percebido quando a ação toca um medo."
+[[param]]
+id = "duty_weight"
+group = "utilidade"
+value = 4.2
+range = [2.5, 6.0]
+unit = "utils"
+meaning = "Força de um compromisso marcado para alguém plenamente consciencioso."
+[[param]]
+id = "circadian_weight"
+group = "utilidade"
+value = 3.6
+range = [2.0, 5.0]
+unit = "utils"
+meaning = "Propensão a dormir à noite e a ficar acordado de dia."
+[[param]]
+id = "time_cost"
+group = "utilidade"
+value = 0.42
+range = [0.1, 0.9]
+unit = "utils/hora"
+meaning = "Custo de cada hora comprometida em horário ativo."
+[[param]]
+id = "walk_cost"
+group = "utilidade"
+value = 1.3
+range = [0.4, 3.0]
+unit = "utils/hora"
+meaning = "Custo de cada hora de caminhada até o lugar da ação."
+[[param]]
+id = "money_cost"
+group = "utilidade"
+value = 3.2
+range = [1.0, 5.0]
+unit = "utils"
+meaning = "Peso de gastar todo o dinheiro disponível."
+[[param]]
+id = "effort_cost"
+group = "utilidade"
+value = 1.4
+range = [0.5, 3.0]
+unit = "utils"
+meaning = "Peso do cansaço previsto quando a energia está baixa."
+[[param]]
+id = "repeat_weight"
+group = "utilidade"
+value = 1.3
+range = [0.4, 2.5]
+unit = "utils"
+meaning = "Perda de interesse por repetir a mesma ação."
+[[param]]
+id = "overlap_cost"
+group = "utilidade"
+value = 3.0
+range = [1.0, 5.0]
+unit = "utils"
+meaning = "Custo de oportunidade por atropelar um compromisso próximo."
+[[param]]
+id = "loss_aversion"
+group = "utilidade"
+value = 1.8
+range = [1.0, 2.5]
+unit = "razão"
+meaning = "Quanto uma perda esperada pesa mais que um ganho igual."
+evidence = "direção empírica"
+[[param]]
+id = "score_limit"
+group = "utilidade"
+value = 14.0
+range = [10.0, 20.0]
+unit = "utils"
+meaning = "Limite absoluto de qualquer pontuação."
+
+# ---------------------------------------------------------------- escolha
+[[param]]
+id = "temperature_deep"
+group = "escolha"
+value = 0.27
+range = [0.15, 0.9]
+unit = "utils"
+meaning = "Temperatura do softmax no Deep para impulsividade média."
+[[param]]
+id = "temperature_scene"
+group = "escolha"
+value = 0.9
+range = [0.4, 1.8]
+unit = "utils"
+meaning = "Temperatura do softmax nas cenas. Uma decisão grande soma muitos motivos, então a escala é maior que a do dia a dia."
+[[param]]
+id = "temperature_lite"
+group = "escolha"
+value = 0.12
+range = [0.05, 0.4]
+unit = "utils"
+meaning = "Temperatura do softmax no Lite (variabilidade reduzida)."
+[[param]]
+id = "explore_rate"
+group = "escolha"
+value = 0.03
+range = [0.0, 0.12]
+unit = "probabilidade"
+meaning = "Exploração controlada: chance base de escolher entre opções quase tão boas."
+[[param]]
+id = "explore_band"
+group = "escolha"
+value = 1.4
+range = [0.5, 3.0]
+unit = "utils"
+meaning = "Distância máxima da melhor opção para entrar na exploração."
+
+# ---------------------------------------------------------------- necessidades (pontos por hora, acordado)
+[[param]]
+id = "hunger_rate"
+group = "necessidades"
+value = 6.0
+range = [4.5, 7.5]
+unit = "pontos/h"
+meaning = "Queda da saciedade acordado."
+[[param]]
+id = "bladder_rate"
+group = "necessidades"
+value = 10.5
+range = [8.0, 13.0]
+unit = "pontos/h"
+meaning = "Queda do conforto da bexiga acordado."
+[[param]]
+id = "hygiene_rate"
+group = "necessidades"
+value = 2.8
+range = [2.0, 4.0]
+unit = "pontos/h"
+meaning = "Queda da higiene acordado."
+[[param]]
+id = "social_rate"
+group = "necessidades"
+value = 5.0
+range = [3.0, 7.0]
+unit = "pontos/h"
+meaning = "Queda da necessidade social para extroversão média."
+[[param]]
+id = "fun_rate"
+group = "necessidades"
+value = 3.2
+range = [2.0, 4.5]
+unit = "pontos/h"
+meaning = "Queda da diversão acordado."
+[[param]]
+id = "asleep_factor"
+group = "necessidades"
+value = 0.36
+range = [0.2, 0.6]
+unit = "razão"
+meaning = "Redução de fome, bexiga e higiene durante o sono."
+[[param]]
+id = "wake_tau_h"
+group = "sono"
+value = 18.2
+range = [14.0, 22.0]
+unit = "horas"
+meaning = "Constante de tempo da queda de energia acordado."
+evidence = "ordem de grandeza empírica"
+[[param]]
+id = "sleep_tau_h"
+group = "sono"
+value = 3.8
+range = [3.2, 5.4]
+unit = "horas"
+meaning = "Constante de tempo da recuperação dormindo em cama básica, sem ruído."
+evidence = "ordem de grandeza empírica"
+[[param]]
+id = "noise_loss"
+group = "sono"
+value = 0.45
+range = [0.1, 0.8]
+unit = "fração"
+meaning = "Perda máxima de qualidade do sono por ruído contínuo para quem tem sono muito leve."
+[[param]]
+id = "wake_by_noise"
+group = "sono"
+value = 1.5
+range = [0.5, 3.0]
+unit = "risco"
+meaning = "Risco acumulado de despertar com o trem de manutenção, ponderado por sono leve e distância."
+evidence = "direção empírica"
+[[param]]
+id = "stress_sleep_loss"
+group = "sono"
+value = 0.35
+range = [0.0, 0.6]
+unit = "fração"
+meaning = "Perda de recuperação para alguém sob estresse máximo e muito sensível."
+
+# ---------------------------------------------------------------- vínculos, emoção, memória
+[[param]]
+id = "relation_step"
+group = "vínculos"
+value = 0.075
+range = [0.03, 0.15]
+unit = "por interação"
+meaning = "Tamanho básico da mudança de afeto após uma interação."
+[[param]]
+id = "negativity"
+group = "vínculos"
+value = 1.8
+range = [1.0, 3.0]
+unit = "razão"
+meaning = "Quanto um episódio ruim pesa mais que um bom."
+evidence = "direção empírica"
+[[param]]
+id = "accept_temperature"
+group = "vínculos"
+value = 0.55
+range = [0.2, 1.2]
+unit = "utils"
+meaning = "Incerteza da resposta de quem é procurado."
+[[param]]
+id = "emotion_step"
+group = "emoção"
+value = 0.22
+range = [0.08, 0.4]
+unit = "por evento"
+meaning = "Tamanho básico do efeito de um evento sobre um estado psicológico."
+[[param]]
+id = "memory_tau_days"
+group = "memória"
+value = 6.0
+range = [2.0, 14.0]
+unit = "dias"
+meaning = "Escala da lei de potência do esquecimento para importância média."
+evidence = "forma empírica"
+[[param]]
+id = "memory_beta"
+group = "memória"
+value = 0.8
+range = [0.3, 1.4]
+unit = "expoente"
+meaning = "Velocidade do esquecimento."
+evidence = "forma empírica"
+[[param]]
+id = "habit_rate"
+group = "aprendizagem"
+value = 0.12
+range = [0.03, 0.3]
+unit = "fração"
+meaning = "Taxa de atualização da experiência com uma ação."
+[[param]]
+id = "trait_plasticity"
+group = "desenvolvimento"
+value = 0.012
+range = [0.0, 0.04]
+unit = "por evento"
+meaning = "Mudança de traço por evento de importância máxima em um adulto."
+evidence = "direção empírica"
+[[param]]
+id = "trait_drift_cap"
+group = "desenvolvimento"
+value = 0.18
+range = [0.05, 0.3]
+unit = "distância"
+meaning = "Distância máxima entre um traço atual e o original."
+[[param]]
+id = "drive_plasticity"
+group = "desenvolvimento"
+value = 0.10
+range = [0.02, 0.25]
+unit = "por evento"
+meaning = "Mudança de motivação por interpretação de um evento marcante na infância."
+
+# ---------------------------------------------------------------- economia (coroas)
+[[param]]
+id = "food_unit_price"
+group = "economia"
+value = 0.62
+range = [0.5, 1.4]
+unit = "coroas"
+meaning = "Preço de uma porção de mantimento na feira."
+[[param]]
+id = "station_fee"
+group = "economia"
+value = 2.0
+range = [1.0, 4.0]
+unit = "coroas/dia/casa"
+meaning = "Taxa da estação enquanto não há decisão."
+[[param]]
+id = "wage_scale"
+group = "economia"
+value = 1.0
+range = [0.6, 1.4]
+unit = "razão"
+meaning = "Multiplicador geral de salários."
+[[param]]
+id = "house_cost_scale"
+group = "economia"
+value = 1.0
+range = [0.6, 1.4]
+unit = "razão"
+meaning = "Multiplicador das despesas fixas das casas."
+
+# ---------------------------------------------------------------- política
+[[param]]
+id = "vote_material"
+group = "política"
+value = 1.0
+range = [0.3, 2.0]
+unit = "peso"
+meaning = "Peso do impacto esperado sobre a própria casa e o próprio trabalho."
+[[param]]
+id = "vote_values"
+group = "política"
+value = 1.0
+range = [0.3, 2.0]
+unit = "peso"
+meaning = "Peso de princípios e motivações na preferência."
+[[param]]
+id = "vote_social"
+group = "política"
+value = 0.6
+range = [0.0, 1.5]
+unit = "peso"
+meaning = "Peso da posição de pessoas em quem o Vit confia."
+[[param]]
+id = "vote_information"
+group = "política"
+value = 0.8
+range = [0.0, 1.5]
+unit = "peso"
+meaning = "Peso dos fatos conhecidos sobre a estação."
+[[param]]
+id = "coop_hours"
+group = "política"
+value = 2.0
+range = [0.0, 5.0]
+unit = "horas/semana/adulto"
+meaning = "Trabalho voluntário que a cooperativa pede a cada adulto."
+[[param]]
+id = "coop_fee_cut"
+group = "política"
+value = 2.0
+range = [0.0, 4.0]
+unit = "coroas/dia/casa"
+meaning = "Redução da taxa da estação sob cooperativa (a 0.1 usava 2)."
+[[param]]
+id = "mutirao_gift"
+group = "política"
+value = 0.5
+range = [0.0, 2.0]
+unit = "coroas/participação"
+meaning = "Contribuição típica de um adulto na vaquinha do mutirão, usada em material (a 0.1 cobrava 2 e nunca gastava)."
+[[param]]
+id = "concession_stall_rent"
+group = "política"
+value = 1.5
+range = [0.0, 4.0]
+unit = "coroas/dia/banca"
+meaning = "Aluguel cobrado de quem trabalha na feira sob concessão."
+[[param]]
+id = "concession_repair_speed"
+group = "política"
+value = 3.0
+range = [1.0, 5.0]
+unit = "razão"
+meaning = "Velocidade da obra da ala norte sob concessão em relação à cooperativa."

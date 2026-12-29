@@ -1,0 +1,1110 @@
+{
+  "generated_by": "scripts/audit_v01.py",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "workers": 10
+  },
+  "protocol": {
+    "seeds": 50,
+    "seed_range": [
+      0,
+      49
+    ],
+    "days": 14,
+    "people": 30
+  },
+  "original_reproduction": {
+    "Lite": {
+      "actions": {
+        "trabalho": 5291,
+        "mutirão": 5041,
+        "encontro": 7030,
+        "assembleia": 3158,
+        "descanso": 480
+      },
+      "outcomes": {
+        "cooperativa": 47,
+        "adiamento": 3
+      },
+      "matches_shipped": true
+    },
+    "Deep": {
+      "actions": {
+        "trabalho": 4566,
+        "mutirão": 3617,
+        "encontro": 9794,
+        "assembleia": 2797,
+        "descanso": 226
+      },
+      "outcomes": {
+        "concessão": 20,
+        "cooperativa": 17,
+        "adiamento": 13
+      },
+      "matches_shipped": true
+    },
+    "Deep sem memória recente": {
+      "actions": {
+        "trabalho": 4506,
+        "mutirão": 3849,
+        "encontro": 10141,
+        "assembleia": 2291,
+        "descanso": 213
+      },
+      "outcomes": {
+        "adiamento": 18,
+        "cooperativa": 30,
+        "concessão": 2
+      },
+      "matches_shipped": true
+    },
+    "Deep sem afinidade religiosa": {
+      "actions": {
+        "trabalho": 4428,
+        "mutirão": 2666,
+        "encontro": 10467,
+        "assembleia": 3235,
+        "descanso": 204
+      },
+      "outcomes": {
+        "concessão": 8,
+        "cooperativa": 32,
+        "adiamento": 10
+      },
+      "matches_shipped": true
+    }
+  },
+  "all_conditions_match_shipped_results": true,
+  "clone_identical_to_original_runs": 100,
+  "static": {
+    "adults": 25,
+    "electorate_if_everybody_voted_by_drive": {
+      "cooperativa": 11,
+      "concessão": 14
+    },
+    "adults_by_drive": {
+      "prestígio": 4,
+      "tradição": 4,
+      "segurança": 4,
+      "justiça": 4,
+      "autonomia": 3,
+      "poder": 3,
+      "vínculo": 3
+    },
+    "assembly_weight_by_drive": {
+      "segurança": 1,
+      "prestígio": 2,
+      "poder": 4,
+      "tradição": 2,
+      "vínculo": 1,
+      "justiça": 3,
+      "autonomia": 1
+    },
+    "assembly_is_top_or_tied_for": {
+      "segurança": false,
+      "prestígio": false,
+      "poder": true,
+      "tradição": false,
+      "vínculo": false,
+      "justiça": true,
+      "autonomia": false
+    },
+    "trust_clause": {
+      "applies_to": [
+        "Inês",
+        "Eva",
+        "Davi",
+        "Nilo"
+      ],
+      "changes_vote_of": [],
+      "conclusion": "cláusula inerte: todos os alcançados já votariam cooperativa pelo drive"
+    },
+    "non_reciprocal_targets": [
+      {
+        "quem": "Nina",
+        "alvo": "Gael",
+        "alvo_do_alvo": "Marta"
+      },
+      {
+        "quem": "Vera",
+        "alvo": "Noa",
+        "alvo_do_alvo": "Tomás"
+      },
+      {
+        "quem": "Bia",
+        "alvo": "Rosa",
+        "alvo_do_alvo": "Cauê"
+      },
+      {
+        "quem": "Íris",
+        "alvo": "Ivo",
+        "alvo_do_alvo": "Yara"
+      },
+      {
+        "quem": "Luca",
+        "alvo": "Nina",
+        "alvo_do_alvo": "Gael"
+      },
+      {
+        "quem": "Lua",
+        "alvo": "Bento",
+        "alvo_do_alvo": "Lia"
+      }
+    ],
+    "distinct_decision_profiles": 28,
+    "identical_profiles": [
+      [
+        "Tomás",
+        "Célia"
+      ],
+      [
+        "Yara",
+        "Vera"
+      ]
+    ]
+  },
+  "ablations": {
+    "lite/original": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 47,
+        "concessão": 0,
+        "adiamento": 3
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.8378,
+          0.9794
+        ],
+        "concessão": [
+          0.0,
+          0.0713
+        ],
+        "adiamento": [
+          0.0206,
+          0.1622
+        ]
+      },
+      "margin_distribution": {
+        "0": 3,
+        "1": 47
+      },
+      "mean_turnout": 6.94,
+      "mean_coop_votes": 3.94,
+      "mean_concession_votes": 3.0
+    },
+    "lite/comparecimento universal": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 0,
+        "concessão": 50,
+        "adiamento": 0
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.0,
+          0.0713
+        ],
+        "concessão": [
+          0.9287,
+          1.0
+        ],
+        "adiamento": [
+          0.0,
+          0.0713
+        ]
+      },
+      "margin_distribution": {
+        "-3": 50
+      },
+      "mean_turnout": 25.0,
+      "mean_coop_votes": 11.0,
+      "mean_concession_votes": 14.0
+    },
+    "lite/universal, só drive": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 0,
+        "concessão": 50,
+        "adiamento": 0
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.0,
+          0.0713
+        ],
+        "concessão": [
+          0.9287,
+          1.0
+        ],
+        "adiamento": [
+          0.0,
+          0.0713
+        ]
+      },
+      "margin_distribution": {
+        "-3": 50
+      },
+      "mean_turnout": 25.0,
+      "mean_coop_votes": 11.0,
+      "mean_concession_votes": 14.0
+    },
+    "lite/voto só por drive": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 47,
+        "concessão": 0,
+        "adiamento": 3
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.8378,
+          0.9794
+        ],
+        "concessão": [
+          0.0,
+          0.0713
+        ],
+        "adiamento": [
+          0.0206,
+          0.1622
+        ]
+      },
+      "margin_distribution": {
+        "0": 3,
+        "1": 47
+      },
+      "mean_turnout": 6.94,
+      "mean_coop_votes": 3.94,
+      "mean_concession_votes": 3.0
+    },
+    "lite/sem cláusula de caixa": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 47,
+        "concessão": 0,
+        "adiamento": 3
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.8378,
+          0.9794
+        ],
+        "concessão": [
+          0.0,
+          0.0713
+        ],
+        "adiamento": [
+          0.0206,
+          0.1622
+        ]
+      },
+      "margin_distribution": {
+        "0": 3,
+        "1": 47
+      },
+      "mean_turnout": 6.94,
+      "mean_coop_votes": 3.94,
+      "mean_concession_votes": 3.0
+    },
+    "lite/sem cláusula de confiança": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 47,
+        "concessão": 0,
+        "adiamento": 3
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.8378,
+          0.9794
+        ],
+        "concessão": [
+          0.0,
+          0.0713
+        ],
+        "adiamento": [
+          0.0206,
+          0.1622
+        ]
+      },
+      "margin_distribution": {
+        "0": 3,
+        "1": 47
+      },
+      "mean_turnout": 6.94,
+      "mean_coop_votes": 3.94,
+      "mean_concession_votes": 3.0
+    },
+    "lite/voto por moeda justa": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 27,
+        "concessão": 22,
+        "adiamento": 1
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.404,
+          0.6703
+        ],
+        "concessão": [
+          0.3116,
+          0.5769
+        ],
+        "adiamento": [
+          0.0035,
+          0.105
+        ]
+      },
+      "margin_distribution": {
+        "-5": 3,
+        "-3": 6,
+        "-2": 1,
+        "-1": 12,
+        "0": 1,
+        "1": 17,
+        "3": 6,
+        "4": 1,
+        "5": 3
+      },
+      "mean_turnout": 6.94,
+      "mean_coop_votes": 3.54,
+      "mean_concession_votes": 3.4
+    },
+    "lite/peso igual de assembleia": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 0,
+        "concessão": 50,
+        "adiamento": 0
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.0,
+          0.0713
+        ],
+        "concessão": [
+          0.9287,
+          1.0
+        ],
+        "adiamento": [
+          0.0,
+          0.0713
+        ]
+      },
+      "margin_distribution": {
+        "-5": 38,
+        "-4": 10,
+        "-3": 2
+      },
+      "mean_turnout": 4.96,
+      "mean_coop_votes": 0.12,
+      "mean_concession_votes": 4.84
+    },
+    "lite/ruído do Deep": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 39,
+        "concessão": 1,
+        "adiamento": 10
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.6476,
+          0.8725
+        ],
+        "concessão": [
+          0.0035,
+          0.105
+        ],
+        "adiamento": [
+          0.1124,
+          0.3304
+        ]
+      },
+      "margin_distribution": {
+        "-1": 1,
+        "0": 10,
+        "1": 33,
+        "2": 6
+      },
+      "mean_turnout": 7.6,
+      "mean_coop_votes": 4.24,
+      "mean_concession_votes": 3.36
+    },
+    "lite/sem bônus de trabalho por caixa": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 50,
+        "concessão": 0,
+        "adiamento": 0
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.9287,
+          1.0
+        ],
+        "concessão": [
+          0.0,
+          0.0713
+        ],
+        "adiamento": [
+          0.0,
+          0.0713
+        ]
+      },
+      "margin_distribution": {
+        "1": 46,
+        "3": 4
+      },
+      "mean_turnout": 7.0,
+      "mean_coop_votes": 4.08,
+      "mean_concession_votes": 2.92
+    },
+    "deep/original": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 17,
+        "concessão": 20,
+        "adiamento": 13
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.2244,
+          0.4785
+        ],
+        "concessão": [
+          0.2761,
+          0.5382
+        ],
+        "adiamento": [
+          0.1587,
+          0.3955
+        ]
+      },
+      "margin_distribution": {
+        "-4": 1,
+        "-3": 2,
+        "-2": 5,
+        "-1": 12,
+        "0": 13,
+        "1": 13,
+        "2": 4
+      },
+      "mean_turnout": 8.78,
+      "mean_coop_votes": 4.28,
+      "mean_concession_votes": 4.5
+    },
+    "deep/ruído do Lite": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 31,
+        "concessão": 1,
+        "adiamento": 18
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.4815,
+          0.7414
+        ],
+        "concessão": [
+          0.0035,
+          0.105
+        ],
+        "adiamento": [
+          0.2414,
+          0.4986
+        ]
+      },
+      "margin_distribution": {
+        "-1": 1,
+        "0": 18,
+        "1": 27,
+        "2": 4
+      },
+      "mean_turnout": 7.24,
+      "mean_coop_votes": 3.96,
+      "mean_concession_votes": 3.28
+    },
+    "deep/sem memória na assembleia": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 21,
+        "concessão": 7,
+        "adiamento": 22
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.2938,
+          0.5577
+        ],
+        "concessão": [
+          0.0695,
+          0.2619
+        ],
+        "adiamento": [
+          0.3116,
+          0.5769
+        ]
+      },
+      "margin_distribution": {
+        "-3": 1,
+        "-2": 3,
+        "-1": 3,
+        "0": 22,
+        "1": 20,
+        "2": 1
+      },
+      "mean_turnout": 7.44,
+      "mean_coop_votes": 3.82,
+      "mean_concession_votes": 3.62
+    },
+    "deep/sem memória no encontro": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 15,
+        "concessão": 18,
+        "adiamento": 17
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.191,
+          0.4375
+        ],
+        "concessão": [
+          0.2414,
+          0.4986
+        ],
+        "adiamento": [
+          0.2244,
+          0.4785
+        ]
+      },
+      "margin_distribution": {
+        "-3": 1,
+        "-2": 5,
+        "-1": 12,
+        "0": 17,
+        "1": 8,
+        "2": 6,
+        "3": 1
+      },
+      "mean_turnout": 8.76,
+      "mean_coop_votes": 4.36,
+      "mean_concession_votes": 4.4
+    },
+    "deep/sem relógio Weibull": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 25,
+        "concessão": 11,
+        "adiamento": 14
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.3664,
+          0.6336
+        ],
+        "concessão": [
+          0.1275,
+          0.3524
+        ],
+        "adiamento": [
+          0.1747,
+          0.4167
+        ]
+      },
+      "margin_distribution": {
+        "-4": 1,
+        "-3": 2,
+        "-2": 5,
+        "-1": 3,
+        "0": 14,
+        "1": 21,
+        "2": 4
+      },
+      "mean_turnout": 8.84,
+      "mean_coop_votes": 4.48,
+      "mean_concession_votes": 4.36
+    },
+    "deep/sem bônus de fé no mutirão": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 34,
+        "concessão": 7,
+        "adiamento": 9
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.5419,
+          0.7924
+        ],
+        "concessão": [
+          0.0695,
+          0.2619
+        ],
+        "adiamento": [
+          0.0977,
+          0.308
+        ]
+      },
+      "margin_distribution": {
+        "-2": 3,
+        "-1": 4,
+        "0": 9,
+        "1": 10,
+        "2": 9,
+        "3": 8,
+        "4": 6,
+        "5": 1
+      },
+      "mean_turnout": 10.66,
+      "mean_coop_votes": 6.04,
+      "mean_concession_votes": 4.62
+    },
+    "deep/comparecimento universal": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 0,
+        "concessão": 50,
+        "adiamento": 0
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.0,
+          0.0713
+        ],
+        "concessão": [
+          0.9287,
+          1.0
+        ],
+        "adiamento": [
+          0.0,
+          0.0713
+        ]
+      },
+      "margin_distribution": {
+        "-3": 50
+      },
+      "mean_turnout": 25.0,
+      "mean_coop_votes": 11.0,
+      "mean_concession_votes": 14.0
+    },
+    "deep/voto por moeda justa": {
+      "seeds": 50,
+      "outcomes": {
+        "cooperativa": 28,
+        "concessão": 16,
+        "adiamento": 6
+      },
+      "outcome_ci95": {
+        "cooperativa": [
+          0.4231,
+          0.6884
+        ],
+        "concessão": [
+          0.2076,
+          0.4581
+        ],
+        "adiamento": [
+          0.0562,
+          0.238
+        ]
+      },
+      "margin_distribution": {
+        "-6": 1,
+        "-5": 1,
+        "-4": 2,
+        "-3": 4,
+        "-2": 4,
+        "-1": 4,
+        "0": 6,
+        "1": 8,
+        "2": 4,
+        "3": 7,
+        "4": 5,
+        "5": 2,
+        "6": 1,
+        "7": 1
+      },
+      "mean_turnout": 8.78,
+      "mean_coop_votes": 4.76,
+      "mean_concession_votes": 4.02
+    }
+  },
+  "voters": {
+    "lite": [
+      {
+        "nome": "Eva",
+        "drive": "justiça",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 50
+      },
+      {
+        "nome": "Gael",
+        "drive": "poder",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Inês",
+        "drive": "justiça",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 50
+      },
+      {
+        "nome": "Marta",
+        "drive": "poder",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Nilo",
+        "drive": "justiça",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 50
+      },
+      {
+        "nome": "Raul",
+        "drive": "poder",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Davi",
+        "drive": "justiça",
+        "compareceu_em": 47,
+        "votou_cooperativa_em": 47
+      }
+    ],
+    "deep": [
+      {
+        "nome": "Gael",
+        "drive": "poder",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Marta",
+        "drive": "poder",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Nilo",
+        "drive": "justiça",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 50
+      },
+      {
+        "nome": "Raul",
+        "drive": "poder",
+        "compareceu_em": 50,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Eva",
+        "drive": "justiça",
+        "compareceu_em": 49,
+        "votou_cooperativa_em": 49
+      },
+      {
+        "nome": "Inês",
+        "drive": "justiça",
+        "compareceu_em": 48,
+        "votou_cooperativa_em": 48
+      },
+      {
+        "nome": "Davi",
+        "drive": "justiça",
+        "compareceu_em": 41,
+        "votou_cooperativa_em": 41
+      },
+      {
+        "nome": "Otávio",
+        "drive": "tradição",
+        "compareceu_em": 22,
+        "votou_cooperativa_em": 22
+      },
+      {
+        "nome": "Tomás",
+        "drive": "autonomia",
+        "compareceu_em": 17,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Luca",
+        "drive": "prestígio",
+        "compareceu_em": 14,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Noa",
+        "drive": "prestígio",
+        "compareceu_em": 14,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Amália",
+        "drive": "prestígio",
+        "compareceu_em": 10,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Ivo",
+        "drive": "prestígio",
+        "compareceu_em": 10,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Célia",
+        "drive": "autonomia",
+        "compareceu_em": 6,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Bia",
+        "drive": "vínculo",
+        "compareceu_em": 3,
+        "votou_cooperativa_em": 3
+      },
+      {
+        "nome": "Nina",
+        "drive": "autonomia",
+        "compareceu_em": 3,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Beatriz",
+        "drive": "segurança",
+        "compareceu_em": 1,
+        "votou_cooperativa_em": 0
+      },
+      {
+        "nome": "Rosa",
+        "drive": "vínculo",
+        "compareceu_em": 1,
+        "votou_cooperativa_em": 1
+      }
+    ]
+  },
+  "rest_overrides_scored_choice": {
+    "lite": 0.0229,
+    "deep": 0.0108
+  },
+  "unpaid_expense_silently_erased_per_run": {
+    "lite/original": {
+      "Valença": 0.0,
+      "Varela": 0.0,
+      "Monteiro": 0.0,
+      "Salles": 0.0,
+      "Prado": 0.0
+    },
+    "deep/original": {
+      "Valença": 0.0,
+      "Varela": 0.0,
+      "Monteiro": 0.0,
+      "Salles": 0.0,
+      "Prado": 0.24
+    }
+  },
+  "fund_accumulated_never_spent": {
+    "lite": 157.8,
+    "deep": 111.9
+  },
+  "order_between_households": {
+    "lite": {
+      "seeds": 50,
+      "seeds_with_different_final_cash": 0,
+      "seeds_with_different_vote_result": 0
+    },
+    "deep": {
+      "seeds": 50,
+      "seeds_with_different_final_cash": 0,
+      "seeds_with_different_vote_result": 0
+    }
+  },
+  "order_inside_household": {
+    "lite": {
+      "seeds": 50,
+      "seeds_with_different_final_cash": 50,
+      "seeds_with_different_vote_result": 6
+    },
+    "deep": {
+      "seeds": 50,
+      "seeds_with_different_final_cash": 50,
+      "seeds_with_different_vote_result": 22
+    }
+  },
+  "choices_flipped_by_noise": {
+    "lite": 0.0848,
+    "deep": 0.1687
+  },
+  "inheritance_variance_drift": {
+    "um ascendente registrado": [
+      {
+        "geração": 0,
+        "variância": 0.0506,
+        "fração_nas_bordas": 0.0
+      },
+      {
+        "geração": 1,
+        "variância": 0.0634,
+        "fração_nas_bordas": 0.044
+      },
+      {
+        "geração": 2,
+        "variância": 0.0725,
+        "fração_nas_bordas": 0.0758
+      },
+      {
+        "geração": 3,
+        "variância": 0.0793,
+        "fração_nas_bordas": 0.091
+      },
+      {
+        "geração": 4,
+        "variância": 0.0847,
+        "fração_nas_bordas": 0.1034
+      },
+      {
+        "geração": 5,
+        "variância": 0.0894,
+        "fração_nas_bordas": 0.1193
+      },
+      {
+        "geração": 6,
+        "variância": 0.0936,
+        "fração_nas_bordas": 0.1289
+      }
+    ],
+    "dois ascendentes registrados": [
+      {
+        "geração": 0,
+        "variância": 0.0501,
+        "fração_nas_bordas": 0.0
+      },
+      {
+        "geração": 1,
+        "variância": 0.0412,
+        "fração_nas_bordas": 0.0129
+      },
+      {
+        "geração": 2,
+        "variância": 0.0369,
+        "fração_nas_bordas": 0.0089
+      },
+      {
+        "geração": 3,
+        "variância": 0.0341,
+        "fração_nas_bordas": 0.0067
+      },
+      {
+        "geração": 4,
+        "variância": 0.0334,
+        "fração_nas_bordas": 0.0069
+      },
+      {
+        "geração": 5,
+        "variância": 0.0333,
+        "fração_nas_bordas": 0.0063
+      },
+      {
+        "geração": 6,
+        "variância": 0.0338,
+        "fração_nas_bordas": 0.007
+      }
+    ]
+  },
+  "behavioural_identifiability": {
+    "lite": {
+      "accuracy": 0.2667,
+      "ci95": [
+        0.2449,
+        0.2896
+      ],
+      "chance": 0.0333,
+      "trials": 1500,
+      "most_confused": [
+        [
+          "Lia→Bento",
+          50
+        ],
+        [
+          "Malu→Bento",
+          50
+        ],
+        [
+          "Marta→Raul",
+          46
+        ],
+        [
+          "Luca→Bento",
+          45
+        ],
+        [
+          "Cauê→Bento",
+          43
+        ],
+        [
+          "Beatriz→Íris",
+          42
+        ],
+        [
+          "Rosa→Bento",
+          42
+        ],
+        [
+          "Ada→Lídia",
+          41
+        ]
+      ]
+    },
+    "deep": {
+      "accuracy": 0.2887,
+      "ci95": [
+        0.2663,
+        0.3121
+      ],
+      "chance": 0.0333,
+      "trials": 1500,
+      "most_confused": [
+        [
+          "Malu→Lia",
+          36
+        ],
+        [
+          "Bento→Lia",
+          34
+        ],
+        [
+          "Yara→Íris",
+          26
+        ],
+        [
+          "Vera→Íris",
+          25
+        ],
+        [
+          "Ada→Lídia",
+          24
+        ],
+        [
+          "Téo→Lídia",
+          21
+        ],
+        [
+          "Marta→Raul",
+          21
+        ],
+        [
+          "Bia→Lia",
+          20
+        ]
+      ]
+    }
+  },
+  "elapsed_seconds": 3.88
+}

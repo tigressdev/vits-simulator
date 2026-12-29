@@ -1,0 +1,161 @@
+# As cinco casas originais. cash = caixa inicial da 0.1. fixed = despesa fixa diária sem a taxa da estação.
+# objects: { type, n, wear } com wear = fração da vida já consumida. debts em coroas.
+
+[[house]]
+id = "casa.valenca"
+name = "Valença"
+order = 0
+title = "A prata era emprestada"
+quote = "Servimos seis pessoas com cinco garfos desde março. Otávio chama isso de tradição."
+quote_by = "vit.beatriz"
+crest = "garfo"
+colors = { main = "#7a2836", soft = "#ead9cf", ink = "#3f141c", accent = "#b88a3e" }
+wealth_origin = "dinheiro antigo"
+biography = "O casarão tem três bibliotecas e uma goteira por biblioteca. Os Valença serviram a Coroa por quatro gerações e a si mesmos com moderação. Quando a república chegou, ficaram com a casa, o sobrenome e a obrigação de manter os dois de pé."
+public_history = "Doaram o terreno da praça, a primeira biblioteca pública e o costume de receber às terças. A cidade ainda agradece, cada ano um pouco mais baixo."
+private_secret = "A casa está hipotecada em silêncio: a prataria foi vendida, o telhado foi pago pela metade e só Beatriz sabe a soma."
+conflict = "Amália quer receber Raul com a mesa completa. Beatriz sabe por que isso não é possível."
+everyday = "Baldes têm lugar marcado. Quem esvazia o da biblioteca azul escolhe a sobremesa de domingo."
+cash = 38
+pantry = 12
+fixed = 10.0
+property_value = 1900
+assets_note = "Casarão grande, caro de manter e difícil de vender sem escândalo."
+debts = [ { creditor = "ext.telhadista", amount = 46, reason = "segunda metade do telhado", due_in_days = 6 } ]
+objects = [
+  { type = "cama_premium", n = 2, wear = 0.4 }, { type = "cama_basica", n = 4 }, { type = "geladeira", n = 1, wear = 0.72 },
+  { type = "fogao", n = 1, wear = 0.55 }, { type = "vaso", n = 2, wear = 0.4 }, { type = "chuveiro", n = 1, wear = 0.62 },
+  { type = "sofa", n = 1 }, { type = "estante", n = 3 }, { type = "mesa_jantar", n = 1 }, { type = "piano", n = 1 },
+  { type = "bancada", n = 1 },
+]
+phones = ["vit.beatriz", "vit.ines", "vit.tomas"]
+
+[[house]]
+id = "casa.varela"
+name = "Varela"
+order = 1
+title = "Compraram a vista"
+quote = "O edifício é nosso. A varanda ainda é deles."
+quote_by = "vit.raul"
+crest = "varanda"
+colors = { main = "#0f5f66", soft = "#d3e6e3", ink = "#08363b", accent = "#e0a13a" }
+wealth_origin = "dinheiro novo"
+biography = "Raul carregou saca, comprou o caminhão, comprou a rua. A cobertura tem vista para a mesa dos Valença, e foi cara por isso. Yara conhece o custo real da obra; o resto da família conhece o tom de voz com que Raul muda de assunto."
+public_history = "Empregam um quarto do bairro, patrocinam a festa da cidade e aparecem em todas as fotografias, um pouco à frente."
+private_secret = "A cobertura custou o dobro do que Raul conta, e uma parcela do empréstimo está atrasada."
+conflict = "Eva protesta contra a empresa do pai. O pai quer que ela almoce em casa."
+everyday = "O elevador fala o andar em voz de locutora. Sol trocou a gravação pela própria voz e ninguém corrigiu."
+cash = 420
+pantry = 20
+fixed = 15.0
+property_value = 3200
+assets_note = "Cobertura financiada. Muito patrimônio, liquidez menor do que parece."
+debts = [ { creditor = "inst.banco", amount = 160, reason = "parcela da cobertura", due_in_days = 12 } ]
+objects = [
+  { type = "cama_casal", n = 1 }, { type = "cama_premium", n = 4 }, { type = "geladeira", n = 1, wear = 0.1 },
+  { type = "fogao", n = 1, wear = 0.1 }, { type = "vaso", n = 2 }, { type = "chuveiro", n = 2 }, { type = "sofa", n = 2 },
+  { type = "televisao", n = 2 }, { type = "estante", n = 1 }, { type = "mesa_jantar", n = 1 }, { type = "bancada", n = 1, wear = 0.3 },
+]
+phones = ["vit.raul", "vit.yara", "vit.noa", "vit.caue", "vit.eva"]
+couples = [["vit.raul", "vit.yara"]]
+
+[[house]]
+id = "casa.monteiro"
+name = "Monteiro"
+order = 2
+title = "A mesa comprida"
+quote = "Meu irmão quer coletivizar o forno. Primeiro queria que ele lavasse a assadeira."
+quote_by = "vit.nina"
+crest = "pao"
+colors = { main = "#c0661f", soft = "#f6e2c4", ink = "#5a2c0a", accent = "#7c3f2c" }
+wealth_origin = "trabalho"
+biography = "Seis pessoas, cinco camas e uma mesa que sempre estica. A casa fica tão perto do trilho que as xícaras sabem o horário do trem. Lídia costurou a república; os netos discutem quem lava a louça dela."
+public_history = "Abriram a cozinha na enchente. Desde então, metade da cidade deve um prato aos Monteiro e a outra metade finge que não."
+private_secret = "O caixa mal paga a semana, e Vera é a única que sabe exatamente quanto falta."
+conflict = "Davi quer a feira coletiva. Nina quer a própria porta. O forno é um só."
+everyday = "Alguém dorme no sofá por rodízio. O rodízio é decidido por par ou ímpar e contestado por escrito."
+cash = 25
+pantry = 10
+fixed = 5.0
+property_value = 520
+assets_note = "Casa própria, pequena, colada à linha."
+debts = [ { creditor = "ext.gas", amount = 9, reason = "conta de gás", due_in_days = 4 } ]
+objects = [
+  { type = "cama_basica", n = 5 }, { type = "geladeira", n = 1, wear = 0.55 }, { type = "fogao", n = 1, wear = 0.68 },
+  { type = "vaso", n = 1, wear = 0.3 }, { type = "chuveiro", n = 1, wear = 0.5 }, { type = "sofa", n = 1 },
+  { type = "televisao", n = 1, wear = 0.5 }, { type = "estante", n = 1 }, { type = "mesa_jantar", n = 1 }, { type = "bancada", n = 1 },
+]
+phones = ["vit.davi", "vit.nina", "vit.vera"]
+
+[[house]]
+id = "casa.salles"
+name = "Salles"
+order = 3
+title = "A edição que sobrou"
+quote = "Se era para ser segredo, por que pediu mil cópias?"
+quote_by = "vit.celia"
+crest = "tipo"
+colors = { main = "#2c4468", soft = "#dbe2ea", ink = "#16243a", accent = "#d0524a" }
+wealth_origin = "ofício e cargo"
+biography = "Em cima, a família; embaixo, durante quarenta anos, a máquina que fazia o sobrado tremer. Todos os Salles aprenderam a ler em prova tipográfica, e por isso todos corrigem os outros em voz alta."
+public_history = "Publicaram a notícia da queda da Coroa antes de a Coroa cair. Erraram o horário por vinte minutos."
+private_secret = "Há um laudo, um vídeo e um guardanapo dentro da mesma casa, e ninguém sabe dos três."
+conflict = "Célia quer publicar. Ivo quer tempo. Marta quer votos. Nilo quer não perder Eva."
+everyday = "O jantar é silencioso até alguém usar 'fato' como adjetivo."
+cash = 90
+pantry = 16
+fixed = 7.0
+property_value = 980
+assets_note = "Sobrado quitado e uma gráfica que se paga por pouco."
+debts = []
+objects = [
+  { type = "cama_casal", n = 1, wear = 0.3 }, { type = "cama_basica", n = 4 }, { type = "geladeira", n = 1, wear = 0.35 },
+  { type = "fogao", n = 1, wear = 0.4 }, { type = "vaso", n = 1, wear = 0.2 }, { type = "chuveiro", n = 1, wear = 0.3 },
+  { type = "sofa", n = 1 }, { type = "televisao", n = 1, wear = 0.3 }, { type = "estante", n = 2 }, { type = "mesa_jantar", n = 1 },
+  { type = "bancada", n = 1 },
+]
+phones = ["vit.ivo", "vit.marta", "vit.nilo", "vit.malu"]
+couples = [["vit.ivo", "vit.marta"]]
+
+[[house]]
+id = "casa.prado"
+name = "Prado"
+order = 4
+title = "A última passagem"
+quote = "Ida e volta. A segunda metade continua valendo."
+quote_by = "vit.teo"
+crest = "bilhete"
+colors = { main = "#2f6b46", soft = "#dcead9", ink = "#143421", accent = "#c98b4a" }
+wealth_origin = "salário ferroviário"
+biography = "A última casa da vila ferroviária ainda tem número de plataforma na porta. Téo ensina a esperar, Bia ensina a dividir, Gael ensina a prometer e Lua anota tudo num mapa."
+public_history = "Deram à cidade três maquinistas, uma guardiã do Sino e um candidato. A ordem depende de quem conta."
+private_secret = "Um nome na lista dos mortos pertence a um homem vivo."
+conflict = "Gael quer privatizar a operação. O pai varre a plataforma por amor. A filha desenha os dois."
+everyday = "Quem chega tarde ao jantar precisa apresentar bilhete. Vale desenho."
+cash = 60
+pantry = 13
+fixed = 5.5
+property_value = 610
+assets_note = "Casa cedida pela ferrovia, sem escritura definitiva."
+debts = [ { creditor = "ext.oficina", amount = 14, reason = "conserto do telhado da varanda", due_in_days = 9 } ]
+objects = [
+  { type = "cama_basica", n = 6 }, { type = "geladeira", n = 1, wear = 0.45 }, { type = "fogao", n = 1, wear = 0.6 },
+  { type = "vaso", n = 1, wear = 0.4 }, { type = "chuveiro", n = 1, wear = 0.45 }, { type = "sofa", n = 1 },
+  { type = "televisao", n = 1, wear = 0.6 }, { type = "estante", n = 1 }, { type = "mesa_jantar", n = 1 }, { type = "violao", n = 1 },
+  { type = "bancada", n = 1 },
+]
+phones = ["vit.gael", "vit.iris", "vit.luca"]
+
+# Dívidas entre pessoas que já existem quando a história começa.
+[[personal_debt]]
+debtor = "vit.tomas"
+creditor = "vit.noa"
+amount = 42
+reason = "a primeira Vitcoin"
+due_in_days = 3
+[[personal_debt]]
+debtor = "vit.gael"
+creditor = "inst.varela"
+amount = 120
+reason = "panfletos da campanha"
+due_in_days = 20

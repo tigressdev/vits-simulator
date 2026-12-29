@@ -1,0 +1,5 @@
+Elenco, replay, troca de modo, simetria entre credos OK
+Lite {'trabalho': 5291, 'mutirão': 5041, 'encontro': 7030, 'assembleia': 3158, 'descanso': 480} {'cooperativa': 47, 'adiamento': 3}
+Deep {'trabalho': 4566, 'mutirão': 3617, 'encontro': 9794, 'assembleia': 2797, 'descanso': 226} {'concessão': 20, 'cooperativa': 17, 'adiamento': 13}
+Deep sem memória recente {'trabalho': 4506, 'mutirão': 3849, 'encontro': 10141, 'assembleia': 2291, 'descanso': 213} {'adiamento': 18, 'cooperativa': 30, 'concessão': 2}
+Deep sem afinidade religiosa {'trabalho': 4428, 'mutirão': 2666, 'encontro': 10467, 'assembleia': 3235, 'descanso': 204} {'concessão': 8, 'cooperativa': 32, 'adiamento': 10}

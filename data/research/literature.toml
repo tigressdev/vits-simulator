@@ -1,0 +1,655 @@
+# Matriz de literatura do VITS 0.2.
+# Cada entrada é verificada por scripts/verify_references.py (Crossref ou HTTP).
+# quando: "agora" = usado na 0.2 | "depois" = candidato registrado | "não" = avaliado e recusado
+# base:   "forma" = usamos a forma matemática | "direção" = usamos só o sinal/direção do efeito
+#         "inspiração" = conceito de design, sem alegação empírica
+
+[[ref]]
+id = "ashton_lee_2007"
+tema = "Personalidade"
+autores = "Ashton, M. C.; Lee, K."
+ano = 2007
+titulo = "Empirical, Theoretical, and Practical Advantages of the HEXACO Model of Personality Structure"
+doi = "10.1177/1088868306294907"
+contribuicao = "Seis dimensões amplas; separa honestidade-humildade de amabilidade."
+limites = "Descreve diferenças entre pessoas, não mecanismos de decisão. Não fornece pesos para utilidade."
+uso = "Seis dos nove traços armazenados. Os valores de cada Vit são autorais, não medidos."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "mccrae_john_1992"
+tema = "Personalidade"
+autores = "McCrae, R. R.; John, O. P."
+ano = 1992
+titulo = "An Introduction to the Five-Factor Model and Its Applications"
+doi = "10.1111/j.1467-6494.1992.tb00970.x"
+contribuicao = "Referência do modelo Big Five e de suas facetas."
+limites = "Exploração, vingança e astúcia ficam mal cobertas sem honestidade-humildade."
+uso = "Comparado e preterido em favor do HEXACO: drama social precisa do eixo de honestidade."
+base = "inspiração"
+quando = "não"
+
+[[ref]]
+id = "schwartz_1992"
+tema = "Valores e motivação"
+autores = "Schwartz, S. H."
+ano = 1992
+titulo = "Universals in the Content and Structure of Values: Theoretical Advances and Empirical Tests in 20 Countries"
+doi = "10.1016/S0065-2601(08)60281-6"
+contribuicao = "Estrutura circular: valores vizinhos são compatíveis, opostos competem."
+limites = "Valores são declarados e estáveis; drives do jogo também têm estado de privação."
+uso = "Orienta o vocabulário dos 17 drives e as oposições entre abertura e conservação."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "ryan_deci_2000"
+tema = "Valores e motivação"
+autores = "Ryan, R. M.; Deci, E. L."
+ano = 2000
+titulo = "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being"
+doi = "10.1037/0003-066X.55.1.68"
+contribuicao = "Autonomia, competência e vínculo como necessidades psicológicas distintas."
+limites = "Não define dinâmica temporal nem escala numérica."
+uso = "Justifica manter autonomia, competência e pertencimento como drives separados."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "higgins_1987"
+tema = "Autopercepção"
+autores = "Higgins, E. T."
+ano = 1987
+titulo = "Self-Discrepancy: A Theory Relating Self and Affect"
+doi = "10.1037/0033-295X.94.3.319"
+contribuicao = "Discrepâncias entre representações de si produzem desconforto."
+limites = "Prevê emoções específicas que não modelamos."
+uso = "Dissonância entre quem o Vit acredita ser e como age aumenta estresse e ajusta a autoimagem."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "vazire_2010"
+tema = "Autopercepção"
+autores = "Vazire, S."
+ano = 2010
+titulo = "Who Knows What About a Person? The Self-Other Knowledge Asymmetry (SOKA) Model"
+doi = "10.1037/a0017908"
+contribuicao = "Eu e outros têm acesso a partes diferentes do comportamento."
+limites = "Estudo de julgamentos humanos, não de agentes."
+uso = "Três camadas separadas: autoimagem, comportamento observado e impressão de cada testemunha."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "roberts_2006"
+tema = "Mudança de personalidade"
+autores = "Roberts, B. W.; Walton, K. E.; Viechtbauer, W."
+ano = 2006
+titulo = "Patterns of Mean-Level Change in Personality Traits Across the Life Course: A Meta-Analysis of Longitudinal Studies"
+doi = "10.1037/0033-2909.132.1.1"
+contribuicao = "Traços mudam de forma lenta e ao longo da vida inteira."
+limites = "Médias populacionais; não dizem como um evento muda uma pessoa."
+uso = "Mudança de traço lenta, com teto por dia e distância máxima da identidade original."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "bleidorn_2018"
+tema = "Mudança de personalidade"
+autores = "Bleidorn, W.; Hopwood, C. J.; Lucas, R. E."
+ano = 2018
+titulo = "Life Events and Personality Trait Change"
+doi = "10.1111/jopy.12286"
+contribuicao = "Revisão: eventos de vida podem mudar traços, com efeitos em geral modestos e heterogêneos."
+limites = "Evidência mista; não sustenta efeitos dramáticos por evento isolado."
+uso = "Efeitos pequenos, cumulativos e dependentes da interpretação individual."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "malmendier_nagel_2011"
+tema = "Desenvolvimento"
+autores = "Malmendier, U.; Nagel, S."
+ano = 2011
+titulo = "Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?"
+doi = "10.1093/qje/qjq004"
+contribuicao = "Experiências econômicas vividas se associam ao comportamento de risco anos depois."
+limites = "Associação em adultos; não identifica o sentido que uma criança dá à crise."
+uso = "Motiva o sistema em que uma crise financeira pode virar segurança, autonomia ou cooperação."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "kuppens_2010"
+tema = "Emoção"
+autores = "Kuppens, P.; Oravecz, Z.; Tuerlinckx, F."
+ano = 2010
+titulo = "Feelings Change: Accounting for Individual Differences in the Temporal Dynamics of Affect"
+doi = "10.1037/a0020962"
+contribuicao = "Afeto como retorno a um ponto de repouso individual, com força própria (processo OU)."
+limites = "Afeto central contínuo, não estados nomeados como ciúme ou esperança."
+uso = "Estados psicológicos relaxam exponencialmente para uma base pessoal. Usamos a deriva, sem difusão."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "baumeister_2001"
+tema = "Emoção"
+autores = "Baumeister, R. F.; Bratslavsky, E.; Finkenauer, C.; Vohs, K. D."
+ano = 2001
+titulo = "Bad is Stronger than Good"
+doi = "10.1037/1089-2680.5.4.323"
+contribuicao = "Eventos negativos tendem a pesar mais que positivos equivalentes."
+limites = "A razão exata varia muito com o contexto."
+uso = "Fator de assimetria negativa nas atualizações de confiança. O valor numérico é hipotético."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "anderson_schooler_1991"
+tema = "Memória"
+autores = "Anderson, J. R.; Schooler, L. J."
+ano = 1991
+titulo = "Reflections of the Environment in Memory"
+doi = "10.1111/j.1467-9280.1991.tb00174.x"
+contribuicao = "Retenção segue aproximadamente lei de potência do tempo e do uso."
+limites = "Material de laboratório e linguagem; não memórias autobiográficas emocionais."
+uso = "Saliência decai por lei de potência e é renovada quando a lembrança é usada."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "murre_dros_2015"
+tema = "Memória"
+autores = "Murre, J. M. J.; Dros, J."
+ano = 2015
+titulo = "Replication and Analysis of Ebbinghaus' Forgetting Curve"
+doi = "10.1371/journal.pone.0120644"
+contribuicao = "Replica a curva de esquecimento clássica."
+limites = "Um participante e sílabas sem sentido."
+uso = "Checagem qualitativa da forma da curva de esquecimento."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "borbely_2016"
+tema = "Sono"
+autores = "Borbély, A. A.; Daan, S.; Wirz-Justice, A.; Deboer, T."
+ano = 2016
+titulo = "The two-process model of sleep regulation: a reappraisal"
+doi = "10.1111/jsr.12371"
+contribuicao = "Pressão de sono sobe na vigília e cai no sono, ambas de forma exponencial."
+limites = "Modelo fisiológico de pressão de sono; 'energia' de jogo é uma simplificação."
+uso = "Forma das curvas de energia acordado e dormindo. As constantes de tempo partem de ordens de grandeza publicadas."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "basner_mcguire_2018"
+tema = "Sono"
+autores = "Basner, M.; McGuire, S."
+ano = 2018
+titulo = "WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Effects on Sleep"
+doi = "10.3390/ijerph15030519"
+contribuicao = "Probabilidade de despertar cresce com o nível de ruído de transporte, inclusive ferroviário."
+limites = "Curvas em decibéis; o jogo usa uma escala abstrata de barulho."
+uso = "Trem noturno aumenta a chance de acordar, mais em quem tem sono leve."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "fisher_1918"
+tema = "Hereditariedade"
+autores = "Fisher, R. A."
+ano = 1918
+titulo = "The Correlation between Relatives on the Supposition of Mendelian Inheritance"
+doi = "10.1017/S0080456800012163"
+contribuicao = "Base da genética quantitativa: muitos fatores pequenos somados."
+limites = "Texto histórico; o autor defendeu ideias eugenistas que este projeto rejeita."
+uso = "Somente a matemática de soma de fatores para predisposições corporais fictícias."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "barton_2017"
+tema = "Hereditariedade"
+autores = "Barton, N. H.; Etheridge, A. M.; Véber, A."
+ano = 2017
+titulo = "The infinitesimal model: Definition, derivation, and implications"
+doi = "10.1016/j.tpb.2017.06.001"
+contribuicao = "Filho = média dos pais + segregação com variância que não depende dos pais."
+limites = "Idealização; ignora dominância, acasalamento seletivo e ambiente correlacionado."
+uso = "Modelo de herança. Corrige a deriva de variância encontrada na regra da 0.1."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "polderman_2015"
+tema = "Hereditariedade"
+autores = "Polderman, T. J. C. et al."
+ano = 2015
+titulo = "Meta-analysis of the heritability of human traits based on fifty years of twin studies"
+doi = "10.1038/ng.3285"
+contribuicao = "Panorama da variação de estimativas de herdabilidade entre características."
+limites = "Herdabilidade é específica de população e ambiente; não é destino individual."
+uso = "Aviso: nossos pesos hereditários são parâmetros de jogo, não estimativas."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "weibull_1951"
+tema = "Tempo até evento"
+autores = "Weibull, W."
+ano = 1951
+titulo = "A Statistical Distribution Function of Wide Applicability"
+doi = "10.1115/1.4010337"
+contribuicao = "Família com risco crescente, constante ou decrescente conforme k."
+limites = "Não modela sozinha efeitos de contexto."
+uso = "Falhas de eletrodomésticos e relógios de impulso."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "cox_1972"
+tema = "Tempo até evento"
+autores = "Cox, D. R."
+ano = 1972
+titulo = "Regression Models and Life-Tables"
+doi = "10.1111/j.2517-6161.1972.tb00899.x"
+contribuicao = "Riscos proporcionais: contexto multiplica o risco por exp(beta'x)."
+limites = "Proporcionalidade é hipótese, não fato, para comportamento."
+uso = "Modificador contextual do risco Weibull."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "austin_2012"
+tema = "Tempo até evento"
+autores = "Austin, P. C."
+ano = 2012
+titulo = "Generating survival times to simulate Cox proportional hazards models with time-varying covariates"
+doi = "10.1002/sim.5452"
+contribuicao = "Inversão do risco acumulado quando covariáveis mudam no tempo."
+limites = "Deduz casos com trajetória conhecida; no jogo a trajetória é descoberta ao simular."
+uso = "Mesma ideia, resolvida por trechos: acumula com o valor antigo e reagenda com o novo."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "beyersmann_2009"
+tema = "Tempo até evento"
+autores = "Beyersmann, J.; Latouche, A.; Buchholz, A.; Schumacher, M."
+ano = 2009
+titulo = "Simulating competing risks data in survival analysis"
+doi = "10.1002/sim.3516"
+contribuicao = "Simular pelo risco específico de cada causa, sem tempos latentes interpretados."
+limites = "Causas assumidas mutuamente exclusivas."
+uso = "Impulsos concorrentes e validação das funções de incidência acumulada."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "putter_2007"
+tema = "Tempo até evento"
+autores = "Putter, H.; Fiocco, M.; Geskus, R. B."
+ano = 2007
+titulo = "Tutorial in biostatistics: competing risks and multi-state models"
+doi = "10.1002/sim.2712"
+contribuicao = "Distingue risco, probabilidade condicional e incidência acumulada."
+limites = "Contexto clínico."
+uso = "Definições usadas no painel de impulsos do laboratório."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "gillespie_1977"
+tema = "Simulação"
+autores = "Gillespie, D. T."
+ano = 1977
+titulo = "Exact stochastic simulation of coupled chemical reactions"
+doi = "10.1021/j100540a008"
+contribuicao = "Simulação exata por evento, sem passo de tempo fixo."
+limites = "Assume processos sem memória; os nossos têm risco dependente do tempo."
+uso = "Referência para evitar probabilidades dependentes do tamanho do tick."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "steele_2014"
+tema = "Números aleatórios"
+autores = "Steele, G. L.; Lea, D.; Flood, C. H."
+ano = 2014
+titulo = "Fast splittable pseudorandom number generators"
+doi = "10.1145/2660193.2660195"
+contribuicao = "SplitMix64: gerador de 64 bits derivável em fluxos."
+limites = "Não criptográfico; colisões de fluxo são improváveis, não impossíveis."
+uso = "Fluxos independentes por semente, subsistema, Vit e dia."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "salmon_2011"
+tema = "Números aleatórios"
+autores = "Salmon, J. K.; Moraes, M. A.; Dror, R. O.; Shaw, D. E."
+ano = 2011
+titulo = "Parallel random numbers: as easy as 1, 2, 3"
+doi = "10.1145/2063384.2063405"
+contribuicao = "Geradores por contador: o estado é só um número, sem histórico."
+limites = "Philox/Threefry são mais lentos em Python puro."
+uso = "Princípio do contador: snapshots guardam (dia, n) em vez de 2,5 KB por fluxo."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "wichura_1988"
+tema = "Números aleatórios"
+autores = "Wichura, M. J."
+ano = 1988
+titulo = "Algorithm AS 241: The Percentage Points of the Normal Distribution"
+doi = "10.2307/2347330"
+contribuicao = "Inversa precisa da normal."
+limites = "Nenhum relevante para esta escala."
+uso = "Via statistics.NormalDist da biblioteca padrão."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "glasserman_yao_1992"
+tema = "Simulação"
+autores = "Glasserman, P.; Yao, D. D."
+ano = 1992
+titulo = "Some Guidelines and Guarantees for Common Random Numbers"
+doi = "10.1287/mnsc.38.6.884"
+contribuicao = "Quando sementes pareadas reduzem variância de comparações."
+limites = "Garantia depende de monotonicidade, que a simulação social não assegura."
+uso = "Experimentos pareados por semente; o ganho é medido, não presumido."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "higham_2002"
+tema = "Variáveis correlacionadas"
+autores = "Higham, N. J."
+ano = 2002
+titulo = "Computing the nearest correlation matrix—a problem from finance"
+doi = "10.1093/imanum/22.3.329"
+contribuicao = "Projeção na matriz de correlação válida mais próxima."
+limites = "A 0.2 usa projeções alternadas simples, sem aceleração."
+uso = "Valida e, se preciso, repara a matriz de correlação dos traços."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "morris_1991"
+tema = "Sensibilidade"
+autores = "Morris, M. D."
+ano = 1991
+titulo = "Factorial Sampling Plans for Preliminary Computational Experiments"
+doi = "10.1080/00401706.1991.10484804"
+contribuicao = "Triagem barata de parâmetros influentes por efeitos elementares."
+limites = "Ordena influência; não decompõe variância."
+uso = "Análise de sensibilidade dos parâmetros principais."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "simon_1955"
+tema = "Decisão"
+autores = "Simon, H. A."
+ano = 1955
+titulo = "A Behavioral Model of Rational Choice"
+doi = "10.2307/1884852"
+contribuicao = "Racionalidade limitada."
+limites = "Conceitual."
+uso = "Vits avaliam só opções percebidas e escolhem com ruído limitado."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "mckelvey_palfrey_1995"
+tema = "Decisão"
+autores = "McKelvey, R. D.; Palfrey, T. R."
+ano = 1995
+titulo = "Quantal Response Equilibria for Normal Form Games"
+doi = "10.1006/game.1995.1023"
+contribuicao = "Escolha logit em jogos: erro sistemático com precisão lambda."
+limites = "Ajustar lambda exige dados; aqui é hipotético."
+uso = "Softmax como escolha logit; referência analítica no jogo do telhado."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "kahneman_tversky_1979"
+tema = "Decisão"
+autores = "Kahneman, D.; Tversky, A."
+ano = 1979
+titulo = "Prospect Theory: An Analysis of Decision under Risk"
+doi = "10.2307/1914185"
+contribuicao = "Perdas pesam mais que ganhos equivalentes em relação a uma referência."
+limites = "Parâmetros variam entre estudos e populações."
+uso = "Peso maior para perdas esperadas, modulado pela tolerância a risco."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "graham_2013"
+tema = "IA para jogos"
+autores = "Graham, D. (Rez)"
+ano = 2013
+titulo = "An Introduction to Utility Theory"
+url = "http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf"
+contribuicao = "Curvas de resposta, normalização e escolha ponderada em jogos."
+limites = "Texto de prática, sem validação empírica."
+uso = "Forma geral da IA de utilidade; elegibilidade separada de pontuação."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "evans_short_2014"
+tema = "IA para jogos"
+autores = "Evans, R.; Short, E."
+ano = 2014
+titulo = "Versu—A Simulationist Storytelling System"
+doi = "10.1109/TCIAIG.2013.2287297"
+contribuicao = "Personagens autônomos escolhem por utilidade dentro de práticas sociais."
+limites = "Sistema proprietário; usamos apenas conceitos publicados."
+uso = "Cenas oferecem papéis e opções; quem decide é o personagem."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "mccoy_2014"
+tema = "IA para jogos"
+autores = "McCoy, J.; Treanor, M.; Samuel, B.; Reed, A. A.; Mateas, M.; Wardrip-Fruin, N."
+ano = 2014
+titulo = "Social Story Worlds With Comme il Faut"
+doi = "10.1109/TCIAIG.2014.2304692"
+contribuicao = "Trocas sociais com iniciador, alvo e resposta própria do alvo."
+limites = "Milhares de regras autorais."
+uso = "O alvo tem a própria decisão de aceitar ou recusar."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "ryan_2018"
+tema = "Narrativa emergente"
+autores = "Ryan, J."
+ano = 2018
+titulo = "Curating Simulated Storyworlds"
+url = "https://escholarship.org/uc/item/1340j5h2"
+contribuicao = "Histórias emergem quando alguém seleciona e conta o que a simulação produziu."
+limites = "Tese; generalização limitada."
+uso = "O diário escolhe eventos por importância em vez de listar tudo."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "kreminski_2018"
+tema = "Narrativa emergente"
+autores = "Kreminski, M.; Wardrip-Fruin, N."
+ano = 2018
+titulo = "Sketching a Map of the Storylets Design Space"
+doi = "10.1007/978-3-030-04028-4_14"
+contribuicao = "Unidades narrativas com pré-condições, conteúdo e efeitos."
+limites = "Taxonomia de design, sem avaliação com jogadores."
+uso = "Estrutura das sementes narrativas: requisitos, papéis, escolhas, efeitos e retorno."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "park_2023"
+tema = "Narrativa emergente"
+autores = "Park, J. S. et al."
+ano = 2023
+titulo = "Generative Agents: Interactive Simulacra of Human Behavior"
+doi = "10.1145/3586183.3606763"
+contribuicao = "Recuperação de memórias por recência, importância e relevância."
+limites = "Depende de LLM em execução, proibido neste projeto, com custo e sem replay determinístico."
+uso = "Só o princípio de recuperação, em fórmula fechada. Nenhum LLM."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "bonabeau_2002"
+tema = "Modelagem baseada em agentes"
+autores = "Bonabeau, E."
+ano = 2002
+titulo = "Agent-based modeling: Methods and techniques for simulating human systems"
+doi = "10.1073/pnas.082080899"
+contribuicao = "Quando agentes heterogêneos valem a pena."
+limites = "Alerta para validação difícil e custo computacional."
+uso = "Enquadramento geral."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "grimm_2020"
+tema = "Modelagem baseada em agentes"
+autores = "Grimm, V. et al."
+ano = 2020
+titulo = "The ODD Protocol for Describing Agent-Based and Other Simulation Models: A Second Update to Improve Clarity, Replication, and Structural Realism"
+doi = "10.18564/jasss.4259"
+contribuicao = "Protocolo padrão para descrever modelos e permitir replicação."
+limites = "Não garante validade."
+uso = "Organiza a documentação de arquitetura e matemática."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "friedkin_johnsen_1990"
+tema = "Influência social"
+autores = "Friedkin, N. E.; Johnsen, E. C."
+ano = 1990
+titulo = "Social influence and opinions"
+doi = "10.1080/0022250X.1990.9990069"
+contribuicao = "Opinião combina influência dos outros com apego à posição inicial."
+limites = "Rede e pesos fixos no modelo original."
+uso = "Influência ponderada por confiança, com teimosia individual, na questão da estação."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "degroot_1974"
+tema = "Influência social"
+autores = "DeGroot, M. H."
+ano = 1974
+titulo = "Reaching a Consensus"
+doi = "10.1080/01621459.1974.10480137"
+contribuicao = "Média ponderada repetida leva a consenso."
+limites = "Consenso inevitável em rede conectada, pouco crível para política."
+uso = "Caso-limite usado para explicar por que adotamos teimosia."
+base = "inspiração"
+quando = "não"
+
+[[ref]]
+id = "riker_ordeshook_1968"
+tema = "Política"
+autores = "Riker, W. H.; Ordeshook, P. C."
+ano = 1968
+titulo = "A Theory of the Calculus of Voting"
+doi = "10.2307/1953324"
+contribuicao = "Participar depende de benefício, chance de decidir, dever e custo."
+limites = "O termo de dever absorve quase toda a explicação."
+uso = "Decisão de comparecer separada da preferência."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "axelrod_hamilton_1981"
+tema = "Cooperação"
+autores = "Axelrod, R.; Hamilton, W. D."
+ano = 1981
+titulo = "The Evolution of Cooperation"
+doi = "10.1126/science.7466396"
+contribuicao = "Reciprocidade sustenta cooperação em jogos repetidos."
+limites = "Jogo de dois; bens públicos com muitos participantes são mais frágeis."
+uso = "Política de reciprocidade no jogo do telhado."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "fischbacher_2001"
+tema = "Cooperação"
+autores = "Fischbacher, U.; Gächter, S.; Fehr, E."
+ano = 2001
+titulo = "Are people conditionally cooperative? Evidence from a public goods experiment"
+doi = "10.1016/S0165-1765(01)00394-9"
+contribuicao = "Muitos participantes contribuem de acordo com o que esperam dos outros."
+limites = "Amostra de laboratório pequena."
+uso = "Política de cooperação condicional."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "nowak_sigmund_1998"
+tema = "Reputação e confiança"
+autores = "Nowak, M. A.; Sigmund, K."
+ano = 1998
+titulo = "Evolution of indirect reciprocity by image scoring"
+doi = "10.1038/31225"
+contribuicao = "Reputação observada sustenta ajuda entre desconhecidos."
+limites = "Modelo binário e observação perfeita."
+uso = "Reputação por testemunha, com observação limitada."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "sabater_sierra_2005"
+tema = "Reputação e confiança"
+autores = "Sabater, J.; Sierra, C."
+ano = 2005
+titulo = "Review on Computational Trust and Reputation Models"
+doi = "10.1007/s10462-004-0041-5"
+contribuicao = "Separa experiência direta, testemunho e reputação."
+limites = "Foco em comércio eletrônico e multiagentes."
+uso = "Confiança direta no vínculo; rumor entra com confiança menor."
+base = "inspiração"
+quando = "agora"
+
+[[ref]]
+id = "sutton_barto_2018"
+tema = "Aprendizagem"
+autores = "Sutton, R. S.; Barto, A. G."
+ano = 2018
+titulo = "Reinforcement Learning: An Introduction (2nd ed.)"
+url = "http://incompleteideas.net/book/the-book-2nd.html"
+contribuicao = "Atualização incremental por erro de previsão."
+limites = "Usar como otimizador apagaria a personalidade."
+uso = "Só a regra Q ← Q + α(r − Q) para hábitos; sem otimização de política."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "wilson_1927"
+tema = "Estatística"
+autores = "Wilson, E. B."
+ano = 1927
+titulo = "Probable Inference, the Law of Succession, and Statistical Inference"
+doi = "10.1080/01621459.1927.10502953"
+contribuicao = "Intervalo para proporções que funciona com poucos casos e perto de 0 ou 1."
+limites = "Aproximado."
+uso = "Intervalos de confiança de resultados eleitorais."
+base = "forma"
+quando = "agora"

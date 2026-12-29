@@ -1,0 +1,193 @@
+# Contrato comum: conta, receita, membros, entrada e saída, decisões, calendário.
+# revenue = receita externa em coroas por dia útil (fonte documentada). cash = saldo inicial.
+# O que passa de duas vezes o saldo inicial mais uma folga vira custeio na segunda-feira (economy/household.py).
+[[institution]]
+id = "inst.camara"
+name = "Câmara Municipal"
+kind = "governo"
+place = "lugar.camara"
+cash = 400
+revenue = 26.4
+decides = ["convocar assembleia", "abrir votação da estação"]
+entry = "eleição"
+exit = "fim do mandato"
+[[institution]]
+id = "inst.estacao"
+name = "Administração da Estação"
+kind = "serviço público"
+place = "lugar.estacao"
+cash = 60
+revenue = 6.6
+decides = ["manutenção da ala norte", "uso da plataforma"]
+entry = "nomeação"
+exit = "decisão da assembleia"
+[[institution]]
+id = "inst.fundo"
+name = "Fundo do Mutirão"
+kind = "fundo comum"
+place = "lugar.estacao"
+cash = 0
+revenue = 0.0
+decides = ["comprar material para o telhado e a ala norte"]
+entry = "qualquer morador"
+exit = "livre"
+[[institution]]
+id = "inst.escola"
+name = "Escola do Cais"
+kind = "serviço público"
+place = "lugar.escola"
+cash = 120
+revenue = 9.9
+decides = ["cardápio da merenda"]
+entry = "matrícula"
+exit = "formatura"
+[[institution]]
+id = "inst.ambulatorio"
+name = "Ambulatório"
+kind = "serviço público"
+place = "lugar.ambulatorio"
+cash = 160
+revenue = 18.7
+decides = ["mudança de endereço"]
+entry = "contrato"
+exit = "contrato"
+[[institution]]
+id = "inst.laboratorio"
+name = "Laboratório da ala norte"
+kind = "pesquisa"
+place = "lugar.laboratorio"
+cash = 140
+revenue = 13.2
+decides = ["publicar laudos"]
+entry = "contrato"
+exit = "contrato"
+[[institution]]
+id = "inst.banco"
+name = "Banco da Lua"
+kind = "banco"
+place = "lugar.banco"
+cash = 6000
+revenue = 17.6
+decides = ["conceder crédito"]
+entry = "abertura de conta"
+exit = "encerramento de conta"
+[[institution]]
+id = "inst.grafica"
+name = "Gráfica Salles"
+kind = "empresa familiar"
+place = "lugar.grafica"
+cash = 70
+revenue = 12.5
+decides = ["o que imprimir"]
+entry = "contrato"
+exit = "contrato"
+[[institution]]
+id = "inst.varela"
+name = "Varela Empreendimentos"
+kind = "empresa"
+place = "lugar.varela"
+cash = 1500
+revenue = 68.2
+decides = ["contratos", "obras"]
+entry = "contrato"
+exit = "contrato"
+[[institution]]
+id = "inst.sindicato"
+name = "Sindicato dos Ferroviários"
+kind = "sindicato"
+place = "lugar.estacao"
+cash = 80
+revenue = 8.8
+decides = ["greve", "apoio público"]
+entry = "filiação"
+exit = "livre"
+[[institution]]
+id = "inst.feira"
+name = "Feira da Plataforma"
+kind = "mercado"
+place = "lugar.feira"
+cash = 300
+revenue = 0.0
+decides = ["distribuição das bancas"]
+entry = "banca"
+exit = "livre"
+[[institution]]
+id = "inst.cozinha"
+name = "Cozinha Comunitária"
+kind = "associação"
+place = "lugar.cozinha"
+cash = 90
+revenue = 11.4
+decides = ["cardápio", "horário"]
+entry = "voluntariado"
+exit = "livre"
+[[institution]]
+id = "inst.campanha"
+name = "Campanha de Gael Prado"
+kind = "campanha"
+place = "lugar.varela"
+cash = 220
+revenue = 11.0
+decides = ["panfletos", "alianças"]
+entry = "convite"
+exit = "livre"
+[[institution]]
+id = "inst.bolsa"
+name = "Bolsa da Lua"
+kind = "mercado fictício"
+place = "lugar.banco"
+cash = 5000
+revenue = 0.0
+decides = ["cotação da Vitcoin"]
+entry = "maiores de idade"
+exit = "livre"
+
+# Comunidades. As regras do motor só leem características, nunca o nome.
+[[institution]]
+id = "inst.sino"
+name = "Comunidade do Sino"
+kind = "comunidade"
+place = "lugar.salao"
+cash = 45
+revenue = 4.4
+secular = false
+hierarchy = 0.65
+openness = 0.45
+mutual_aid = 0.55
+creed = "Lembra os mortos pelo nome. Um toque por nome, uma vez por ano."
+rite = { label = "Vigília do Sino", weekday = 5, start = 18.0, end = 19.25 }
+decides = ["uso do salão", "lista de nomes"]
+entry = "apresentar um nome"
+exit = "pedir para não ser chamado"
+[[institution]]
+id = "inst.mare"
+name = "Comunidade da Maré"
+kind = "comunidade"
+place = "lugar.orla"
+cash = 20
+revenue = 2.2
+secular = false
+hierarchy = 0.25
+openness = 0.65
+mutual_aid = 0.75
+creed = "Na vazante, cada um promete um serviço a alguém. Na cheia, cobra-se com delicadeza."
+rite = { label = "Promessas da Vazante", weekday = 6, start = 9.0, end = 10.25 }
+decides = ["quem ajuda quem na semana"]
+entry = "fazer uma promessa"
+exit = "cumprir a última"
+[[institution]]
+id = "inst.farol"
+name = "Associação do Farol"
+kind = "comunidade"
+place = "lugar.escola"
+cash = 25
+revenue = 2.2
+secular = true
+hierarchy = 0.20
+openness = 0.80
+mutual_aid = 0.60
+creed = "Associação de moradores sem credo: leitura em voz alta e conserto do que aparecer."
+rite = { label = "Roda do Farol", weekday = 3, start = 19.5, end = 20.75 }
+decides = ["livro do mês", "fila de consertos"]
+entry = "aparecer duas vezes"
+exit = "livre"

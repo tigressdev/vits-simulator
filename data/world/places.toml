@@ -1,0 +1,157 @@
+# Porto da Lua. x, y em 0..100 servem ao mapa e ao tempo de caminhada. noise = exposição ao trem noturno (0 a 1).
+[[place]]
+id = "casa.valenca"
+loc = "no casarão dos Valença"
+name = "Casarão dos Valença"
+short = "Casarão"
+kind = "home"
+x = 17
+y = 30
+noise = 0.45
+[[place]]
+id = "casa.varela"
+loc = "na cobertura dos Varela"
+name = "Cobertura dos Varela"
+short = "Cobertura"
+kind = "home"
+x = 33
+y = 17
+noise = 0.30
+[[place]]
+id = "casa.monteiro"
+loc = "na casa dos Monteiro"
+name = "Casa dos Monteiro"
+short = "Casa Monteiro"
+kind = "home"
+x = 63
+y = 33
+noise = 0.90
+[[place]]
+id = "casa.salles"
+loc = "no sobrado dos Salles"
+name = "Sobrado dos Salles"
+short = "Sobrado"
+kind = "home"
+x = 47
+y = 37
+noise = 0.60
+[[place]]
+id = "casa.prado"
+loc = "na vila ferroviária"
+name = "Casa da Vila Ferroviária"
+short = "Vila Ferroviária"
+kind = "home"
+x = 82
+y = 28
+noise = 1.0
+[[place]]
+id = "lugar.estacao"
+loc = "na Estação da Lua"
+name = "Estação da Lua"
+short = "Estação"
+kind = "civic"
+x = 72
+y = 58
+open = [6, 23]
+[[place]]
+id = "lugar.feira"
+loc = "na feira"
+name = "Feira da Plataforma"
+short = "Feira"
+kind = "market"
+x = 80
+y = 65
+open = [6, 19]
+[[place]]
+id = "lugar.ambulatorio"
+loc = "no ambulatório"
+name = "Ambulatório da antiga bilheteria"
+short = "Ambulatório"
+kind = "work"
+x = 65
+y = 64
+open = [7, 20]
+[[place]]
+id = "lugar.laboratorio"
+loc = "na ala norte"
+name = "Laboratório da ala norte"
+short = "Ala norte"
+kind = "work"
+x = 87
+y = 53
+open = [7, 22]
+[[place]]
+id = "lugar.grafica"
+loc = "na gráfica"
+name = "Gráfica Salles"
+short = "Gráfica"
+kind = "work"
+x = 41
+y = 53
+open = [7, 21]
+[[place]]
+id = "lugar.salao"
+loc = "no Salão do Sino"
+name = "Salão do Sino"
+short = "Salão"
+kind = "community"
+x = 24
+y = 57
+open = [7, 22]
+services = ["music"]
+[[place]]
+id = "lugar.escola"
+loc = "na Escola do Cais"
+name = "Escola do Cais"
+short = "Escola"
+kind = "school"
+x = 54
+y = 73
+open = [7, 21]
+services = ["read"]
+[[place]]
+id = "lugar.camara"
+loc = "na Câmara"
+name = "Câmara e Arquivo Municipal"
+short = "Câmara"
+kind = "civic"
+x = 37
+y = 74
+open = [7, 20]
+services = ["read"]
+[[place]]
+id = "lugar.banco"
+loc = "no Banco da Lua"
+name = "Banco da Lua"
+short = "Banco"
+kind = "work"
+x = 51
+y = 57
+open = [8, 18]
+[[place]]
+id = "lugar.varela"
+loc = "na Varela S.A."
+name = "Varela Empreendimentos"
+short = "Varela S.A."
+kind = "work"
+x = 28
+y = 43
+open = [7, 21]
+[[place]]
+id = "lugar.cozinha"
+loc = "na Cozinha Comunitária"
+name = "Cozinha Comunitária"
+short = "Cozinha"
+kind = "community"
+x = 62
+y = 82
+open = [7, 21]
+[[place]]
+id = "lugar.orla"
+loc = "na orla"
+name = "Orla e coreto"
+short = "Orla"
+kind = "leisure"
+x = 14
+y = 82
+toilet = false

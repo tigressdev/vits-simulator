@@ -1,0 +1,26 @@
+# Contrato do experimento
+
+## O que realmente roda
+Um passo equivale a um dia, uma ação por pessoa. Fila fixa das cinco casas. Relações leem o início do dia, dinheiro é movimentado em sequência. Os índices dos pais apontam para linhas anteriores. Um único alvo dirigido por Vit, definido pelo elenco. A lembrança escrita motiva a escolha desse alvo pelo autor. Seu texto, o medo e o desejo não são interpretados pelo código.
+
+O conjunto de pesos em lab.py materializa sete drives dominantes em quatro ações. Iniciativa altera encontros e cautela altera trabalho em 0,18 por ponto de distância de 3. Caixa inferior a 40 soma 3 ao trabalho. Confiança pesa nos encontros. Afiliação comum organizada soma 2 ao mutirão e 0,08 à chance de acolhida. Trabalho e voto são vedados a menores. O descanso sobrepõe a escolha se energia recuperada ficar abaixo de 35. Os escores no replay são anteriores à sobreposição.
+
+Sensibilidade ao som usa média dos responsáveis biológicos registrados ou Beta(2,2) para fundadores, com ruído normal de desvio 0,13 e corte em [0,1]. Um ascendente só dá uma aproximação frágil. A cada terceiro dia há barulho maior. Atributos sintéticos não são estimativas de herdabilidade humana.
+
+Lite soma ruído uniforme de ±0,28. Deep usa ±1,15, memória recente e espera Weibull. Para t dias desde o encontro, o incremento de risco acumulado é
+[((t+1)/4)^1,6 − (t/4)^1,6] × exp(0,12 × utilidade social).
+Sortear um limiar exponencial unitário por ciclo. Ao ultrapassá-lo, acrescentar 3 à iniciativa social até acontecer encontro. Reiniciar após encontro, inclusive rejeitado. O relógio é do impulso. A distribuição do intervalo entre encontros realizados sofre competição de outras ações. O registro de memória após encontro é 0,7 vezes o valor anterior mais 1 ou menos 1, limitado a ±2. Não há decaimento em dias sem encontro. Memória positiva do alvo também favorece assembleia. O teste sem memória desliga esses dois termos e preserva confiança.
+
+Custos em coroas. Trabalho gera 9, mutirão adulto com saldo transfere 2 ao fundo, custo doméstico diário 12 ou 10 sob cooperativa, piso zero. Falta de saldo hoje desaparece, não é dívida. O fundo ainda não financia obras. A assembleia registra o último voto de cada participante até o dia 7. Justiça, vínculo, tradição, caixa menor que 20 ou confiança ≥4 em alvo de justiça favorecem cooperativa. Demais escolhem concessão. O modelo reduz interesses demais. Não interpretar a frequência vencedora como evidência econômica ou política.
+
+## O que testar a seguir
+1. Repetir check.py. São 50 sementes comuns por condição, 14 dias, 30 pessoas. Conferir resultados.txt. Em Lite a concessão nunca venceu. Inspecionar utilidade da assembleia por drive, taxa de comparecimento e regra de voto separadamente. Remover o desconto automático da cooperativa quando houver orçamento real de operação.
+2. Fixar ruído entre condições antes de atribuir diferença à memória. Executar fatorial de memória, afinidade, relógio e ruído. Registrar diferenças pareadas por semente com intervalo por reamostragem de mundos, não de ações dependentes. Repetir com ordem das casas permutada e IDs estáveis. Hoje há viés possível de ordem no caixa.
+3. Substituir voto por utilidade sobre proposta, renda e bens públicos. Introduzir um jogo repetido de contribuição ao telhado. Registrar custo individual, benefício compartilhado e expectativa de reciprocidade. Comparar contra contribuir sempre, nunca e reciprocidade. Usar Nash só como referência em matriz pequena de payoffs explícitos. Não presumir racionalidade perfeita.
+4. Separar streams de sono, escolha, resposta e relógio. Hoje os números dependem de nome/dia/semente e dos sorteios dentro daquela decisão. Comparar distribuição teórica e empírica de limiares com covariáveis fixas. Medir p50/p95, memória e tamanho do save para 30, 100 e 1.000 agentes em cenários sintéticos. Não há benchmark mobile concluído.
+5. Avaliar personalidade com o mesmo orçamento e a mesma situação. Medir divergência de ações entre perfis, variabilidade dentro do perfil e repetição de sequências. Uma diferença causada só pelo ruído não passa. Testar retirar uma lembrança relevante e uma irrelevante. Registrar a justificativa da mudança.
+
+## Fronteiras técnicas
+Python puro no primeiro corte para reproduzir sem dependências. Avaliar Mesa para redes e coleta quando houver benchmark comparável. NumPy e SciPy para análise em lote. FastAPI e interface TypeScript só depois de estabilizar contratos. Nenhuma inferência por LLM. Hospedagem futura pode ter custo.
+
+Estado JSON v1 contém dia, versão, semente, pessoas, caixa, fundo, urna, resultado e histórico. step aceita mudança de modo entre dias. Para o app, IDs imutáveis, versão de conteúdo e motor, último evento aplicado, versão de save, checksum de integridade e arquivo anterior recuperável. Preservar campos profundos em Lite. Na reconexão validar base, aplicar comandos uma só vez e oferecer dois ramos em conflito. Nunca reescrever decisões offline com o modelo online. Desconexão deve indicar “Simulação simples ativa”. Servidor deve parar a evolução da sessão que migrou. Testar ida e volta, interrupção, comando duplicado, versão incompatível e rollback antes de prometer continuidade.

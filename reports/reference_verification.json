@@ -1,0 +1,724 @@
+{
+  "checked_on": "2026-12-29",
+  "literature": [
+    {
+      "id": "ashton_lee_2007",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Empirical, Theoretical, and Practical Advantages of the HEXACO Model of Personality Structure",
+      "registered_years": [
+        2007
+      ],
+      "venue": "Personality and Social Psychology Review",
+      "doi": "10.1177/1088868306294907"
+    },
+    {
+      "id": "mccrae_john_1992",
+      "status": "confirmado",
+      "similarity": 0.992,
+      "registered_title": "An Introduction to the Five‐Factor Model and Its Applications",
+      "registered_years": [
+        1992,
+        2006
+      ],
+      "venue": "Journal of Personality",
+      "doi": "10.1111/j.1467-6494.1992.tb00970.x"
+    },
+    {
+      "id": "schwartz_1992",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Universals in the Content and Structure of Values: Theoretical Advances and Empirical Tests in 20 Countries",
+      "registered_years": [
+        1992
+      ],
+      "venue": "Advances in Experimental Social Psychology",
+      "doi": "10.1016/S0065-2601(08)60281-6"
+    },
+    {
+      "id": "ryan_deci_2000",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+      "registered_years": [
+        2000
+      ],
+      "venue": "American Psychologist",
+      "doi": "10.1037/0003-066X.55.1.68"
+    },
+    {
+      "id": "higgins_1987",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Self-discrepancy: A theory relating self and affect.",
+      "registered_years": [
+        1987
+      ],
+      "venue": "Psychological Review",
+      "doi": "10.1037/0033-295X.94.3.319"
+    },
+    {
+      "id": "vazire_2010",
+      "status": "confirmado",
+      "similarity": 0.993,
+      "registered_title": "Who knows what about a person? The self–other knowledge asymmetry (SOKA) model.",
+      "registered_years": [
+        2010
+      ],
+      "venue": "Journal of Personality and Social Psychology",
+      "doi": "10.1037/a0017908"
+    },
+    {
+      "id": "roberts_2006",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies.",
+      "registered_years": [
+        2006
+      ],
+      "venue": "Psychological Bulletin",
+      "doi": "10.1037/0033-2909.132.1.1"
+    },
+    {
+      "id": "bleidorn_2018",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Life Events and Personality Trait Change",
+      "registered_years": [
+        2016,
+        2018
+      ],
+      "venue": "Journal of Personality",
+      "doi": "10.1111/jopy.12286"
+    },
+    {
+      "id": "malmendier_nagel_2011",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Depression Babies: Do Macroeconomic Experiences Affect Risk Taking?*",
+      "registered_years": [
+        2011
+      ],
+      "venue": "The Quarterly Journal of Economics",
+      "doi": "10.1093/qje/qjq004"
+    },
+    {
+      "id": "kuppens_2010",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Feelings change: Accounting for individual differences in the temporal dynamics of affect.",
+      "registered_years": [
+        2010
+      ],
+      "venue": "Journal of Personality and Social Psychology",
+      "doi": "10.1037/a0020962"
+    },
+    {
+      "id": "baumeister_2001",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Bad is Stronger than Good",
+      "registered_years": [
+        2001
+      ],
+      "venue": "Review of General Psychology",
+      "doi": "10.1037/1089-2680.5.4.323"
+    },
+    {
+      "id": "anderson_schooler_1991",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Reflections of the Environment in Memory",
+      "registered_years": [
+        1991
+      ],
+      "venue": "Psychological Science",
+      "doi": "10.1111/j.1467-9280.1991.tb00174.x"
+    },
+    {
+      "id": "murre_dros_2015",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+      "registered_years": [
+        2015
+      ],
+      "venue": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0120644"
+    },
+    {
+      "id": "borbely_2016",
+      "status": "confirmado",
+      "similarity": 0.991,
+      "registered_title": "The two‐process model of sleep regulation: a reappraisal",
+      "registered_years": [
+        2016
+      ],
+      "venue": "Journal of Sleep Research",
+      "doi": "10.1111/jsr.12371"
+    },
+    {
+      "id": "basner_mcguire_2018",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Effects on Sleep",
+      "registered_years": [
+        2018
+      ],
+      "venue": "International Journal of Environmental Research and Public Health",
+      "doi": "10.3390/ijerph15030519"
+    },
+    {
+      "id": "fisher_1918",
+      "status": "divergente",
+      "similarity": 1.0,
+      "registered_title": "XV.—The Correlation between Relatives on the Supposition of Mendelian Inheritance.",
+      "registered_years": [
+        1919,
+        2012
+      ],
+      "venue": "Transactions of the Royal Society of Edinburgh",
+      "doi": "10.1017/S0080456800012163"
+    },
+    {
+      "id": "barton_2017",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "The infinitesimal model: Definition, derivation, and implications",
+      "registered_years": [
+        2017
+      ],
+      "venue": "Theoretical Population Biology",
+      "doi": "10.1016/j.tpb.2017.06.001"
+    },
+    {
+      "id": "polderman_2015",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies",
+      "registered_years": [
+        2015
+      ],
+      "venue": "Nature Genetics",
+      "doi": "10.1038/ng.3285"
+    },
+    {
+      "id": "weibull_1951",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "A Statistical Distribution Function of Wide Applicability",
+      "registered_years": [
+        1951,
+        2021
+      ],
+      "venue": "Journal of Applied Mechanics",
+      "doi": "10.1115/1.4010337"
+    },
+    {
+      "id": "cox_1972",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Regression Models and Life-Tables",
+      "registered_years": [
+        1972,
+        2018
+      ],
+      "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+      "doi": "10.1111/j.2517-6161.1972.tb00899.x"
+    },
+    {
+      "id": "austin_2012",
+      "status": "confirmado",
+      "similarity": 0.995,
+      "registered_title": "Generating survival times to simulate Cox proportional hazards models with time‐varying covariates",
+      "registered_years": [
+        2012
+      ],
+      "venue": "Statistics in Medicine",
+      "doi": "10.1002/sim.5452"
+    },
+    {
+      "id": "beyersmann_2009",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Simulating competing risks data in survival analysis",
+      "registered_years": [
+        2009
+      ],
+      "venue": "Statistics in Medicine",
+      "doi": "10.1002/sim.3516"
+    },
+    {
+      "id": "putter_2007",
+      "status": "confirmado",
+      "similarity": 0.992,
+      "registered_title": "Tutorial in biostatistics: competing risks and multi‐state models",
+      "registered_years": [
+        2006,
+        2007
+      ],
+      "venue": "Statistics in Medicine",
+      "doi": "10.1002/sim.2712"
+    },
+    {
+      "id": "gillespie_1977",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Exact stochastic simulation of coupled chemical reactions",
+      "registered_years": [
+        1977,
+        2002
+      ],
+      "venue": "The Journal of Physical Chemistry",
+      "doi": "10.1021/j100540a008"
+    },
+    {
+      "id": "steele_2014",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Fast splittable pseudorandom number generators",
+      "registered_years": [
+        2014
+      ],
+      "venue": "Proceedings of the 2014 ACM International Conference on Object Oriented Programming Systems Languages &amp; Applications",
+      "doi": "10.1145/2660193.2660195"
+    },
+    {
+      "id": "salmon_2011",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Parallel random numbers as easy as 1, 2, 3",
+      "registered_years": [
+        2011
+      ],
+      "venue": "Proceedings of 2011 International Conference for High Performance Computing, Networking, Storage and Analysis",
+      "doi": "10.1145/2063384.2063405"
+    },
+    {
+      "id": "wichura_1988",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Algorithm AS 241: The Percentage Points of the Normal Distribution",
+      "registered_years": [
+        1988
+      ],
+      "venue": "Applied Statistics",
+      "doi": "10.2307/2347330"
+    },
+    {
+      "id": "glasserman_yao_1992",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Some Guidelines and Guarantees for Common Random Numbers",
+      "registered_years": [
+        1992
+      ],
+      "venue": "Management Science",
+      "doi": "10.1287/mnsc.38.6.884"
+    },
+    {
+      "id": "higham_2002",
+      "status": "confirmado",
+      "similarity": 0.992,
+      "registered_title": "Computing the nearest correlation matrix--a problem from finance",
+      "registered_years": [
+        2002
+      ],
+      "venue": "IMA Journal of Numerical Analysis",
+      "doi": "10.1093/imanum/22.3.329"
+    },
+    {
+      "id": "morris_1991",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Factorial Sampling Plans for Preliminary Computational Experiments",
+      "registered_years": [
+        1991
+      ],
+      "venue": "Technometrics",
+      "doi": "10.1080/00401706.1991.10484804"
+    },
+    {
+      "id": "simon_1955",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "A Behavioral Model of Rational Choice",
+      "registered_years": [
+        1955
+      ],
+      "venue": "The Quarterly Journal of Economics",
+      "doi": "10.2307/1884852"
+    },
+    {
+      "id": "mckelvey_palfrey_1995",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Quantal Response Equilibria for Normal Form Games",
+      "registered_years": [
+        1995
+      ],
+      "venue": "Games and Economic Behavior",
+      "doi": "10.1006/game.1995.1023"
+    },
+    {
+      "id": "kahneman_tversky_1979",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Prospect Theory: An Analysis of Decision under Risk",
+      "registered_years": [
+        1979
+      ],
+      "venue": "Econometrica",
+      "doi": "10.2307/1914185"
+    },
+    {
+      "id": "graham_2013",
+      "status": "acessível",
+      "http": 200,
+      "bytes": 692616,
+      "url": "http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf"
+    },
+    {
+      "id": "evans_short_2014",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Versu—A Simulationist Storytelling System",
+      "registered_years": [
+        2014
+      ],
+      "venue": "IEEE Transactions on Computational Intelligence and AI in Games",
+      "doi": "10.1109/TCIAIG.2013.2287297"
+    },
+    {
+      "id": "mccoy_2014",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Social Story Worlds With Comme il Faut",
+      "registered_years": [
+        2014
+      ],
+      "venue": "IEEE Transactions on Computational Intelligence and AI in Games",
+      "doi": "10.1109/TCIAIG.2014.2304692"
+    },
+    {
+      "id": "ryan_2018",
+      "status": "não verificado",
+      "http": 403,
+      "url": "https://escholarship.org/uc/item/1340j5h2"
+    },
+    {
+      "id": "kreminski_2018",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Sketching a Map of the Storylets Design Space",
+      "registered_years": [
+        2018
+      ],
+      "venue": "Lecture Notes in Computer Science",
+      "doi": "10.1007/978-3-030-04028-4_14"
+    },
+    {
+      "id": "park_2023",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "registered_years": [
+        2023
+      ],
+      "venue": "Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology",
+      "doi": "10.1145/3586183.3606763"
+    },
+    {
+      "id": "bonabeau_2002",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Agent-based modeling: Methods and techniques for simulating human systems",
+      "registered_years": [
+        2002
+      ],
+      "venue": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.082080899"
+    },
+    {
+      "id": "grimm_2020",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "The ODD Protocol for Describing Agent-Based and Other Simulation Models: A Second Update to Improve Clarity, Replication, and Structural Realism",
+      "registered_years": [
+        2020
+      ],
+      "venue": "Journal of Artificial Societies and Social Simulation",
+      "doi": "10.18564/jasss.4259"
+    },
+    {
+      "id": "friedkin_johnsen_1990",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Social influence and opinions",
+      "registered_years": [
+        1990,
+        2010
+      ],
+      "venue": "The Journal of Mathematical Sociology",
+      "doi": "10.1080/0022250X.1990.9990069"
+    },
+    {
+      "id": "degroot_1974",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Reaching a Consensus",
+      "registered_years": [
+        1974
+      ],
+      "venue": "Journal of the American Statistical Association",
+      "doi": "10.1080/01621459.1974.10480137"
+    },
+    {
+      "id": "riker_ordeshook_1968",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "A Theory of the Calculus of Voting",
+      "registered_years": [
+        1968,
+        2014
+      ],
+      "venue": "American Political Science Review",
+      "doi": "10.2307/1953324"
+    },
+    {
+      "id": "axelrod_hamilton_1981",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "The Evolution of Cooperation",
+      "registered_years": [
+        1981
+      ],
+      "venue": "Science",
+      "doi": "10.1126/science.7466396"
+    },
+    {
+      "id": "fischbacher_2001",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Are people conditionally cooperative? Evidence from a public goods experiment",
+      "registered_years": [
+        2001
+      ],
+      "venue": "Economics Letters",
+      "doi": "10.1016/S0165-1765(01)00394-9"
+    },
+    {
+      "id": "nowak_sigmund_1998",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Evolution of indirect reciprocity by image scoring",
+      "registered_years": [
+        1998
+      ],
+      "venue": "Nature",
+      "doi": "10.1038/31225"
+    },
+    {
+      "id": "sabater_sierra_2005",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Review on Computational Trust and Reputation Models",
+      "registered_years": [
+        2005
+      ],
+      "venue": "Artificial Intelligence Review",
+      "doi": "10.1007/s10462-004-0041-5"
+    },
+    {
+      "id": "sutton_barto_2018",
+      "status": "acessível",
+      "http": 200,
+      "bytes": 1909,
+      "url": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "id": "wilson_1927",
+      "status": "confirmado",
+      "similarity": 1.0,
+      "registered_title": "Probable Inference, the Law of Succession, and Statistical Inference",
+      "registered_years": [
+        1927
+      ],
+      "venue": "Journal of the American Statistical Association",
+      "doi": "10.1080/01621459.1927.10502953"
+    }
+  ],
+  "software": [
+    {
+      "id": "mesa",
+      "status": "confirmado",
+      "version": "3.5.5",
+      "license": "Apache Software License",
+      "requires_python": ">=3.12",
+      "released": "2026-12-21",
+      "url": "https://pypi.org/project/mesa/"
+    },
+    {
+      "id": "simpy",
+      "status": "confirmado",
+      "version": "4.1.2",
+      "license": "MIT License",
+      "requires_python": ">=3.8",
+      "released": "2026-05-24",
+      "url": "https://pypi.org/project/simpy/"
+    },
+    {
+      "id": "ciw",
+      "status": "confirmado",
+      "version": "3.2.7",
+      "license": "não declarada",
+      "requires_python": "",
+      "released": "2025-12-05",
+      "url": "https://pypi.org/project/ciw/"
+    },
+    {
+      "id": "numpy",
+      "status": "confirmado",
+      "version": "2.6.0",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0",
+      "requires_python": ">=3.12",
+      "released": "2026-12-28",
+      "url": "https://pypi.org/project/numpy/"
+    },
+    {
+      "id": "scipy",
+      "status": "confirmado",
+      "version": "1.18.1",
+      "license": "BSD License",
+      "requires_python": ">=3.12",
+      "released": "2026-08-21",
+      "url": "https://pypi.org/project/scipy/"
+    },
+    {
+      "id": "networkx",
+      "status": "confirmado",
+      "version": "3.7",
+      "license": "BSD-3-Clause",
+      "requires_python": "!=3.14.1,>=3.12",
+      "released": "2026-09-21",
+      "url": "https://pypi.org/project/networkx/"
+    },
+    {
+      "id": "polars",
+      "status": "confirmado",
+      "version": "2.2.0",
+      "license": "MIT License",
+      "requires_python": ">=3.11",
+      "released": "2026-11-24",
+      "url": "https://pypi.org/project/polars/"
+    },
+    {
+      "id": "pandas",
+      "status": "confirmado",
+      "version": "3.1.2",
+      "license": "BSD-3-Clause",
+      "requires_python": ">=3.11",
+      "released": "2026-11-30",
+      "url": "https://pypi.org/project/pandas/"
+    },
+    {
+      "id": "pydantic",
+      "status": "confirmado",
+      "version": "2.14.4",
+      "license": "MIT",
+      "requires_python": ">=3.10",
+      "released": "2026-11-19",
+      "url": "https://pypi.org/project/pydantic/"
+    },
+    {
+      "id": "fastapi",
+      "status": "confirmado",
+      "version": "0.170.2",
+      "license": "MIT",
+      "requires_python": ">=3.11",
+      "released": "2026-12-29",
+      "url": "https://pypi.org/project/fastapi/"
+    },
+    {
+      "id": "pytest",
+      "status": "confirmado",
+      "version": "9.2.0",
+      "license": "MIT",
+      "requires_python": ">=3.10",
+      "released": "2026-10-27",
+      "url": "https://pypi.org/project/pytest/"
+    },
+    {
+      "id": "hypothesis",
+      "status": "confirmado",
+      "version": "6.179.0",
+      "license": "MPL-2.0",
+      "requires_python": ">=3.11",
+      "released": "2026-12-25",
+      "url": "https://pypi.org/project/hypothesis/"
+    },
+    {
+      "id": "salib",
+      "status": "confirmado",
+      "version": "1.6.0",
+      "license": "MIT",
+      "requires_python": ">=3.10",
+      "released": "2026-09-19",
+      "url": "https://pypi.org/project/SALib/"
+    },
+    {
+      "id": "axelrod",
+      "status": "confirmado",
+      "version": "4.14.0",
+      "license": "MIT License",
+      "requires_python": ">=3.6",
+      "released": "2025-06-13",
+      "url": "https://pypi.org/project/axelrod/"
+    },
+    {
+      "id": "nashpy",
+      "status": "confirmado",
+      "version": "0.0.43",
+      "license": "MIT License",
+      "requires_python": ">=3.10",
+      "released": "2025-11-06",
+      "url": "https://pypi.org/project/nashpy/"
+    },
+    {
+      "id": "pettingzoo",
+      "status": "confirmado",
+      "version": "1.28.0",
+      "license": "MIT License",
+      "requires_python": "<3.15,>=3.11",
+      "released": "2026-11-30",
+      "url": "https://pypi.org/project/pettingzoo/"
+    },
+    {
+      "id": "matplotlib",
+      "status": "confirmado",
+      "version": "3.11.2",
+      "license": "Python Software Foundation License",
+      "requires_python": ">=3.11",
+      "released": "2026-09-11",
+      "url": "https://pypi.org/project/matplotlib/"
+    },
+    {
+      "id": "briefcase",
+      "status": "confirmado",
+      "version": "0.4.8",
+      "license": "BSD-3-Clause",
+      "requires_python": ">=3.11",
+      "released": "2026-12-09",
+      "url": "https://pypi.org/project/briefcase/"
+    },
+    {
+      "id": "playwright",
+      "status": "confirmado",
+      "version": "1.66.1",
+      "license": "Apache-2.0",
+      "requires_python": ">=3.10",
+      "released": "2026-12-18",
+      "url": "https://pypi.org/project/playwright/"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vits-lab"
+version = "0.2.0"
+description = "VITS Simulation Lab: laboratório local de simulação de vida em Porto da Lua"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []  # the simulation, the API and the laboratory use only the standard library
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-xdist>=3.5", "hypothesis>=6.100", "numpy>=2", "scipy>=1.13", "coverage>=7"]
+e2e = ["playwright>=1.45"]
+
+[project.scripts]
+vits = "vits.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["vits*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+markers = ["slow: statistical or long-horizon tests", "e2e: needs a real browser"]
+
+[tool.coverage.run]
+source = ["vits"]
+branch = true

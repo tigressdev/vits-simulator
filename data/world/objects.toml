@@ -1,0 +1,155 @@
+# Catálogo de objetos. price e repair em coroas. life_h = vida característica em horas de uso (Weibull).
+# services: ação que o objeto oferece. quality multiplica o benefício. capacity = uso simultâneo.
+[[object]]
+id = "cama_basica"
+name = "Cama básica"
+icon = "bed"
+price = 45
+services = ["sleep", "nap"]
+quality = 1.0
+insulation = 0.0
+capacity = 1
+class = "bed"
+[[object]]
+id = "cama_premium"
+name = "Cama de molas com dossel"
+icon = "bed-double"
+price = 160
+services = ["sleep", "nap"]
+quality = 1.35
+insulation = 0.35
+capacity = 1
+class = "bed"
+note = "O dossel pesado abafa o barulho da linha."
+[[object]]
+id = "cama_casal"
+name = "Cama de casal com dossel"
+icon = "bed-double"
+price = 240
+services = ["sleep", "nap"]
+quality = 1.35
+insulation = 0.35
+capacity = 2
+class = "bed"
+[[object]]
+id = "geladeira"
+name = "Geladeira"
+icon = "refrigerator"
+price = 110
+services = ["snack", "leftovers"]
+quality = 1.0
+capacity = 2
+class = "fridge"
+life_h = 420
+repair = 18
+[[object]]
+id = "fogao"
+name = "Fogão"
+icon = "cooking-pot"
+price = 80
+services = ["cook"]
+quality = 1.0
+capacity = 1
+class = "stove"
+life_h = 150
+repair = 12
+[[object]]
+id = "vaso"
+name = "Vaso sanitário"
+icon = "toilet"
+price = 40
+services = ["toilet"]
+quality = 1.0
+capacity = 1
+class = "toilet"
+life_h = 260
+repair = 9
+[[object]]
+id = "chuveiro"
+name = "Chuveiro"
+icon = "shower-head"
+price = 35
+services = ["shower"]
+quality = 1.0
+capacity = 1
+class = "shower"
+life_h = 160
+repair = 8
+[[object]]
+id = "sofa"
+name = "Sofá"
+icon = "sofa"
+price = 60
+services = ["sit", "nap", "sleep"]
+quality = 0.72
+capacity = 3
+class = "sofa"
+note = "Serve para dormir quando falta cama, mas descansa menos."
+[[object]]
+id = "televisao"
+name = "Televisão"
+icon = "tv"
+price = 90
+services = ["tv"]
+quality = 1.0
+capacity = 5
+class = "tv"
+life_h = 700
+repair = 16
+[[object]]
+id = "estante"
+name = "Estante de livros"
+icon = "library"
+price = 40
+services = ["read"]
+quality = 1.0
+capacity = 4
+class = "books"
+[[object]]
+id = "mesa_jantar"
+name = "Mesa de jantar"
+icon = "utensils"
+price = 50
+services = ["dine"]
+quality = 1.0
+capacity = 6
+class = "table"
+[[object]]
+id = "smartphone"
+name = "Smartphone"
+icon = "smartphone"
+price = 70
+services = ["phone"]
+quality = 1.0
+capacity = 1
+class = "phone"
+personal = true
+life_h = 1400
+repair = 14
+[[object]]
+id = "piano"
+name = "Piano"
+icon = "piano"
+price = 210
+services = ["music"]
+quality = 1.2
+capacity = 1
+class = "music"
+[[object]]
+id = "bancada"
+name = "Bancada de trabalho"
+icon = "hammer"
+price = 55
+services = ["bench"]
+quality = 1.1
+capacity = 2
+class = "bench"
+[[object]]
+id = "violao"
+name = "Violão"
+icon = "guitar"
+price = 45
+services = ["music"]
+quality = 1.0
+capacity = 1
+class = "music"

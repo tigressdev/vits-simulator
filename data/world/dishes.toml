@@ -1,0 +1,51 @@
+# Pratos do dia. contains cruza com alergias e dietas; joy é o prazer médio.
+[[dish]]
+id = "feijao_tropeiro"
+name = "feijão-tropeiro"
+contains = ["carne", "ovo"]
+joy = 7
+[[dish]]
+id = "moqueca"
+name = "moqueca de banana-da-terra"
+contains = []
+joy = 9
+[[dish]]
+id = "peixe_assado"
+name = "peixe assado"
+contains = ["peixe"]
+joy = 7
+[[dish]]
+id = "macarrao"
+name = "macarrão ao molho de tomate"
+contains = ["trigo"]
+joy = 6
+[[dish]]
+id = "sopa_legumes"
+name = "sopa de legumes"
+contains = []
+joy = 4
+[[dish]]
+id = "arroz_camarao"
+name = "arroz de camarão"
+contains = ["camarao"]
+joy = 10
+[[dish]]
+id = "torta_queijo"
+name = "torta de queijo"
+contains = ["leite", "trigo", "ovo"]
+joy = 8
+[[dish]]
+id = "baiao"
+name = "baião de dois"
+contains = ["leite"]
+joy = 8
+[[dish]]
+id = "cuscuz"
+name = "cuscuz com ovo"
+contains = ["ovo"]
+joy = 6
+[[dish]]
+id = "vatapa_vegano"
+name = "vatapá de amendoim"
+contains = ["amendoim", "trigo"]
+joy = 9

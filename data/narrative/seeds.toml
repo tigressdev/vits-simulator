@@ -1,0 +1,1366 @@
+# Storybase de Porto da Lua.
+# status "implementada": executável pelo motor. status "autoria": escrita, aguardando programação.
+#
+# Uma semente oferece uma situação. Quem decide é o personagem, pela mesma utilidade das demais ações
+# (ou o jogador, quando o Vit está sob controle dirigido ou híbrido). Nenhum desfecho é fixado.
+#
+# open.when: predicados. stage.choice.effects: efeitos persistentes. Vocabulário em vits/narrative/rules.py.
+
+# =============================================================== 1. JANTAR DA PRATA
+# base: peso da própria situação, igual para qualquer pessoa naquele lugar (utils). Foi ajustado para que nenhum desfecho
+#   seja certo na abertura; quem escolhe continua sendo quem pesa mais. base_why: o motivo em palavras (sem ele, vale "cost").
+
+[[seed]]
+id = "prata_jantar"
+title = "O jantar da prata"
+status = "implementada"
+houses = ["casa.valenca", "casa.varela"]
+logline = "Raul se senta à mesa dos Valença com um garfo gravado no bolso."
+place = "casa.valenca"
+hour = 19.5
+minutes = 85
+days = [2, 13]
+lead_h = 9
+retry_days = 2
+when = [ { fact_secret = "fato.prataria" }, { day = { min = 2 } } ]
+required = ["vit.beatriz", "vit.raul"]
+guests = ["vit.amalia", "vit.otavio", "vit.ines", "vit.lia", "vit.yara", "vit.tomas"]
+opening = "A sopa chega. Beatriz reconhece, na mão de Raul, um garfo com o nome da mãe."
+absence = "A cadeira de {ausente} ficou vazia. Amália mandou servir assim mesmo."
+meal = true
+[[seed.stage]]
+id = "garfo"
+actor = "vit.beatriz"
+prompt = "Raul gira o garfo entre os dedos. Amália ainda não olhou."
+[[seed.stage.choice]]
+id = "pedir"
+label = "Pedir a prata de volta, em voz baixa"
+cost = "Cria uma dívida com Raul."
+drives = { family = 0.5, tradition = 0.3, security = -0.4 }
+traits = { assertiveness = 0.6 }
+fears = ["divida"]
+image = { courage = 0.4 }
+outcome = "Beatriz pediu a prata de volta entre a sopa e o arroz. Raul disse o preço: um convite por mês."
+effects = [
+  { debt = { debtor = "casa.valenca", creditor = "vit.raul", amount = 60, reason = "a prataria devolvida" } },
+  { flag = "prata_resolvida" }, { flag = "convite_mensal" },
+  { rel = { from = "vit.beatriz", to = "vit.raul", respect = 0.10, resentment = 0.08 } },
+  { rel = { from = "vit.raul", to = "vit.beatriz", respect = 0.14, trust = 0.10 } },
+  { memory = { who = "vit.beatriz", text = "Pedi a prata de volta e devo a Raul um lugar à mesa.", valence = -0.2, importance = 0.75, about = ["vit.raul"], tags = ["prata", "divida"] } },
+  { memory = { who = "vit.raul", text = "Beatriz me pediu a prata de volta. Pedi um convite por mês e ela não riu.", valence = 0.6, importance = 0.75, about = ["vit.beatriz"], tags = ["prata", "convite"] } },
+]
+[[seed.stage.choice]]
+id = "confessar"
+label = "Contar à mesa que vendeu a prataria"
+cost = "A família saberá. O prestígio da casa também."
+drives = { justice = 0.6, family = 0.35, recognition = -0.5, security = -0.3, autonomy = 0.2 }
+traits = { honesty = 1.0, assertiveness = 0.4 }
+fears = ["exposicao", "conflito_familiar"]
+image = { honesty = 0.9, courage = 0.7 }
+next = "reacao_amalia"
+outcome = "Beatriz pousou a colher e contou tudo: a venda, o telhado, os cinco garfos."
+effects = [
+  { reveal = { fact = "fato.prataria", to = "presentes" } }, { flag = "prata_resolvida" },
+  { emotion = { who = "vit.beatriz", stress = -0.25, hope = 0.10 } },
+  { memory = { who = "vit.beatriz", text = "Contei a verdade sobre a prata com a sopa esfriando.", valence = 0.15, importance = 0.88, about = ["vit.amalia", "vit.raul"], tags = ["prata", "verdade", "familia"] } },
+  { memory = { who = "vit.otavio", text = "Minha irmã vendeu o faqueiro. Perguntei quem mais sabia.", valence = -0.55, importance = 0.75, about = ["vit.beatriz"], tags = ["prata", "familia", "vergonha"] } },
+  { memory = { who = "vit.lia", text = "Mamãe contou da prata. Perguntei se ainda podia ficar com a colher.", valence = 0.2, importance = 0.6, about = ["vit.beatriz"], tags = ["prata", "familia"] } },
+  { memory = { who = "vit.raul", text = "Ela contou antes que eu pudesse cobrar. Fiquei com o garfo na mão.", valence = -0.1, importance = 0.7, about = ["vit.beatriz"], tags = ["prata"] } },
+]
+[[seed.stage.choice]]
+id = "improvisar"
+label = "Inventar que comer com as mãos é tradição da casa"
+cost = "Pode virar piada. Pode virar tradição."
+drives = { creativity = 0.4, family = 0.35, recognition = 0.15, adventure = 0.2 }
+traits = { extraversion = 0.5, risk_tolerance = 0.5, honesty = -0.4 }
+fears = ["exposicao"]
+image = { sociability = 0.6, honesty = -0.4 }
+outcome = "Beatriz largou o talher e comeu com as mãos: 'tradição de março'. Lia adorou. Otávio procurou a referência."
+effects = [
+  { flag = "tradicao_das_maos" },
+  { emotion = { who = "presentes", satisfaction = 0.10, stress = -0.05 } },
+  { rel = { from = "vit.lia", to = "vit.beatriz", affection = 0.06 } },
+  { rel = { from = "vit.raul", to = "vit.beatriz", admiration = 0.14, trust = 0.04 } },
+  { rel = { from = "vit.otavio", to = "vit.beatriz", resentment = 0.06 } },
+  { memory = { who = "vit.lia", text = "No jantar todo mundo comeu com a mão. Até a vovó.", valence = 0.9, importance = 0.7, about = ["vit.beatriz", "vit.amalia"], tags = ["prata", "familia", "riso"] } },
+  { memory = { who = "vit.amalia", text = "Comi com as mãos diante de Raul Varela. Ninguém morreu.", valence = 0.35, importance = 0.7, about = ["vit.beatriz", "vit.raul"], tags = ["prata", "tradicao"] } },
+  { memory = { who = "vit.otavio", text = "Minha irmã inventou uma tradição em três segundos. Eu levo meses.", valence = -0.3, importance = 0.5, about = ["vit.beatriz"], tags = ["tradicao", "familia"] } },
+  { again = { seed = "prata_inventario", after_days = 3 } },
+]
+[[seed.stage.choice]]
+id = "passar"
+label = "Deixar passar e servir mais arroz"
+cost = "Nada muda agora. Raul continua sabendo."
+drives = { security = 0.4, comfort = 0.2 }
+traits = { assertiveness = -0.6, conscientiousness = 0.2 }
+image = { courage = -0.4 }
+outcome = "Beatriz não disse nada. Amália ofereceu o próprio talher ao convidado e comeu depois."
+effects = [
+  { emotion = { who = "vit.beatriz", stress = 0.14, frustration = 0.08 } },
+  { rel = { from = "vit.raul", to = "vit.amalia", admiration = 0.10 } },
+  { memory = { who = "vit.amalia", text = "Dei meu talher ao convidado. Beatriz viu e baixou os olhos.", valence = -0.35, importance = 0.65, about = ["vit.beatriz", "vit.raul"], tags = ["prata", "suspeita"] } },
+  { memory = { who = "vit.beatriz", text = "Minha mãe comeu depois de todos, com o garfo da cozinha.", valence = -0.7, importance = 0.8, about = ["vit.amalia"], tags = ["prata", "culpa", "familia"] } },
+  { again = { seed = "prata_inventario", after_days = 3 } },
+]
+[[seed.stage]]
+id = "reacao_amalia"
+actor = "vit.amalia"
+prompt = "Todos olham para Amália. 'Por quanto?', ela pergunta."
+[[seed.stage.choice]]
+id = "acolher"
+label = "Agradecer pelo telhado e pedir a sobremesa"
+cost = "Admitir, diante de Raul, que faltou dinheiro."
+base = 1.2
+base_why = "A mesa inteira está olhando"
+drives = { family = 0.7, affection = 0.4, recognition = -0.35 }
+traits = { agreeableness = 0.7, honesty = 0.2 }
+fears = ["pena"]
+image = { generosity = 0.7, courage = 0.4 }
+outcome = "'Então temos telhado', disse Amália. E mandou servir o pudim em pires."
+effects = [
+  { rel = { from = "vit.beatriz", to = "vit.amalia", trust = 0.20, affection = 0.10 } },
+  { rel = { from = "vit.amalia", to = "vit.beatriz", trust = 0.12, respect = 0.12 } },
+  { rel = { from = "vit.raul", to = "vit.amalia", admiration = 0.18, respect = 0.14, resentment = -0.12 } },
+  { memory = { who = "vit.beatriz", text = "Mamãe chamou a prata de telhado.", valence = 0.85, importance = 0.88, about = ["vit.amalia"], tags = ["prata", "perdao", "familia"] } },
+]
+[[seed.stage.choice]]
+id = "retirar_se"
+label = "Levantar-se da mesa com toda a educação"
+cost = "O jantar acaba. A conversa fica para depois."
+base = -0.8
+drives = { recognition = 0.55, tradition = 0.35, autonomy = 0.2, affection = -0.3 }
+traits = { assertiveness = 0.3, agreeableness = -0.4 }
+fears = ["conflito_familiar"]
+image = { sociability = -0.4 }
+outcome = "Amália dobrou o guardanapo, desejou boa noite a cada um pelo nome e subiu."
+effects = [
+  { rel = { from = "vit.amalia", to = "vit.beatriz", trust = -0.20, resentment = 0.18 } },
+  { rel = { from = "vit.beatriz", to = "vit.amalia", affection = -0.04, resentment = 0.06 } },
+  { emotion = { who = "vit.beatriz", rejection = 0.25, stress = 0.10 } },
+  { memory = { who = "vit.amalia", text = "Soube da prata na frente de um convidado.", valence = -0.75, importance = 0.86, about = ["vit.beatriz", "vit.raul"], tags = ["prata", "humilhacao", "familia"] } },
+  { memory = { who = "vit.beatriz", text = "Mamãe me desejou boa noite como se eu fosse visita.", valence = -0.8, importance = 0.86, about = ["vit.amalia"], tags = ["prata", "rejeicao", "familia"] } },
+]
+
+# retorno da cena anterior
+[[seed]]
+id = "prata_inventario"
+title = "O inventário da gaveta"
+status = "implementada"
+houses = ["casa.valenca"]
+logline = "Otávio decide listar os bens da casa e chega à gaveta dos talheres."
+place = "casa.valenca"
+hour = 20.0
+minutes = 40
+days = [4, 40]
+follow_up = true
+when = [ { fact_secret = "fato.prataria" } ]
+required = ["vit.beatriz", "vit.otavio"]
+guests = ["vit.ines", "vit.amalia"]
+opening = "'Faltam vinte e três peças', diz Otávio, com a ponta do lápis."
+absence = "Otávio contou os garfos sozinho e anotou: conferir."
+[[seed.stage]]
+id = "conta"
+actor = "vit.beatriz"
+prompt = "Otávio espera, de colete e prancheta."
+[[seed.stage.choice]]
+id = "contar_irmao"
+label = "Contar só ao irmão"
+cost = "Mais uma pessoa guarda o segredo."
+drives = { family = 0.5, affection = 0.3 }
+traits = { honesty = 0.6 }
+fears = ["conflito_familiar"]
+image = { honesty = 0.4 }
+outcome = "Beatriz contou. Otávio riscou a linha dos talheres e escreveu: 'em restauro'."
+effects = [
+  { reveal = { fact = "fato.prataria", to = ["vit.otavio"] } },
+  { rel = { from = "vit.otavio", to = "vit.beatriz", trust = 0.12, resentment = -0.06 } },
+  { rel = { from = "vit.beatriz", to = "vit.otavio", trust = 0.16, affection = 0.06, resentment = -0.08 } },
+  { memory = { who = "vit.beatriz", text = "Otávio mentiu por escrito para me proteger.", valence = 0.75, importance = 0.75, about = ["vit.otavio"], tags = ["prata", "familia", "ternura"] } },
+]
+[[seed.stage.choice]]
+id = "despistar"
+label = "Culpar o polimento outra vez"
+cost = "A mentira completa mais um mês."
+drives = { security = 0.5, autonomy = 0.3 }
+traits = { honesty = -0.8 }
+image = { honesty = -0.6 }
+outcome = "'Polimento', repetiu Beatriz. Otávio anotou a palavra entre aspas."
+effects = [
+  { rel = { from = "vit.otavio", to = "vit.beatriz", trust = -0.10, resentment = 0.08 } },
+  { emotion = { who = "vit.beatriz", stress = 0.12 } },
+  { memory = { who = "vit.otavio", text = "Polimento há dez meses. Nem a Coroa polia tanto.", valence = -0.35, importance = 0.55, about = ["vit.beatriz"], tags = ["prata", "suspeita"] } },
+]
+
+# =============================================================== 2. AS DUAS ESCRITURAS
+[[seed]]
+id = "duas_escrituras"
+title = "As duas escrituras"
+status = "implementada"
+houses = ["casa.valenca", "casa.monteiro"]
+logline = "Faltam quarenta minutos para a assembleia e há um envelope com o selo do pai sobre a mesa."
+place = "casa.valenca"
+hour = 18.25
+minutes = 20
+days = [3, 5]
+lead_h = 6
+retry_days = 2
+when = [ { fact_secret = "fato.escritura_uso" }, { flag_not = "estacao_decidida" } ]
+required = ["vit.ines"]
+guests = []
+opening = "Chega uma mensagem de Davi: 'você vem?'. O envelope continua fechado."
+absence = "O envelope passou a tarde sozinho sobre a mesa."
+[[seed.stage]]
+id = "envelope"
+actor = "vit.ines"
+prompt = "Quarenta minutos. Um envelope. Uma escritura na bolsa."
+[[seed.stage.choice]]
+id = "levar"
+label = "Levar as duas escrituras à assembleia"
+cost = "Torna o documento público e contraria o pai."
+drives = { justice = 0.9, knowledge = 0.4, autonomy = 0.2, family = -0.4 }
+traits = { honesty = 0.6, assertiveness = 0.5, risk_tolerance = 0.3 }
+fears = ["conflito_familiar", "abandono"]
+bonds = { "vit.davi" = { attraction = 0.4, trust = 0.5 }, "vit.otavio" = { affection = -0.5 } }
+image = { courage = 0.8, honesty = 0.7, civic = 0.8 }
+outcome = "Inês chegou à assembleia com os dois papéis e leu o segundo em voz alta, sem tirar os olhos da página."
+effects = [
+  { reveal = { fact = "fato.escritura_uso", to = "publico" } }, { flag = "ines_leu_escritura" },
+  { rel = { from = "vit.davi", to = "vit.ines", trust = 0.22, admiration = 0.16, resentment = -0.10 } },
+  { rel = { from = "vit.otavio", to = "vit.ines", trust = -0.18, resentment = 0.16, respect = 0.08 } },
+  { memory = { who = "vit.ines", text = "Li a escritura em voz alta. Minha mão tremeu, a voz não.", valence = 0.55, importance = 0.9, about = ["vit.davi", "vit.otavio"], tags = ["escritura", "estacao", "verdade"] } },
+  { memory = { who = "vit.otavio", text = "Minha filha leu o papel na frente de todos e não me avisou.", valence = -0.6, importance = 0.85, about = ["vit.ines"], tags = ["escritura", "familia", "humilhacao"] } },
+  { memory = { who = "vit.davi", text = "Dessa vez ela não soltou.", valence = 0.85, importance = 0.85, about = ["vit.ines"], tags = ["escritura", "amor", "estacao"] } },
+  { again = { seed = "envelope_pai", after_days = 1 } },
+]
+[[seed.stage.choice]]
+id = "contar_pai"
+label = "Entregar o envelope ao pai e dizer que leu"
+cost = "Uma conversa difícil. A cidade continua sem saber."
+drives = { family = 0.8, justice = 0.25, affection = 0.3 }
+traits = { honesty = 0.7, agreeableness = 0.4 }
+fears = ["conflito_familiar"]
+bonds = { "vit.otavio" = { affection = 0.6, trust = 0.3 } }
+image = { honesty = 0.7, courage = 0.4 }
+outcome = "Inês devolveu o envelope ao pai. 'Eu li.' Otávio procurou os óculos que estavam no rosto."
+effects = [
+  { flag = "envelope_conversado" },
+  { rel = { from = "vit.otavio", to = "vit.ines", trust = 0.16, respect = 0.16 } },
+  { rel = { from = "vit.ines", to = "vit.otavio", trust = 0.18, resentment = -0.06 } },
+  { rel = { from = "vit.davi", to = "vit.ines", trust = -0.08 } },
+  { memory = { who = "vit.ines", text = "Contei ao meu pai que li o envelope. Ele perguntou se a letra estava boa.", valence = 0.45, importance = 0.8, about = ["vit.otavio"], tags = ["envelope", "familia", "verdade"] } },
+  { memory = { who = "vit.otavio", text = "Inês leu e veio me dizer. Podia não ter vindo.", valence = 0.4, importance = 0.8, about = ["vit.ines"], tags = ["envelope", "familia"] } },
+]
+[[seed.stage.choice]]
+id = "mostrar_davi"
+label = "Mostrar o envelope só a Davi"
+cost = "Divide o peso e dá a ele uma escolha que era sua."
+drives = { affection = 0.5, justice = 0.35, belonging = 0.3, family = -0.2 }
+traits = { assertiveness = -0.3 }
+fears = ["conflito_familiar"]
+bonds = { "vit.davi" = { trust = 0.8, attraction = 0.4 } }
+image = { honesty = 0.1 }
+outcome = "Inês fotografou a página e mandou a Davi. Ficou vendo os três pontinhos aparecerem e sumirem."
+effects = [
+  { reveal = { fact = "fato.selo_otavio", to = ["vit.davi"] } },
+  { rel = { from = "vit.davi", to = "vit.ines", trust = 0.14, affection = 0.06 } },
+  { memory = { who = "vit.davi", text = "Inês me confiou o papel do pai. Agora a pressa é minha.", valence = 0.4, importance = 0.75, about = ["vit.ines"], tags = ["envelope", "confianca", "estacao"] } },
+  { memory = { who = "vit.ines", text = "Passei o envelope adiante e a culpa ficou comigo.", valence = -0.35, importance = 0.7, about = ["vit.davi", "vit.otavio"], tags = ["envelope", "culpa"] } },
+]
+[[seed.stage.choice]]
+id = "guardar"
+label = "Guardar tudo e não ir"
+cost = "Outra pessoa pode decidir por você."
+drives = { security = 0.4, comfort = 0.2, family = 0.3 }
+traits = { assertiveness = -0.6, risk_tolerance = -0.4 }
+image = { courage = -0.6 }
+outcome = "Inês pôs o envelope sob a gaveta de talheres e ficou ouvindo a goteira."
+effects = [
+  { emotion = { who = "vit.ines", frustration = 0.16, stress = 0.10, confidence = -0.10 } },
+  { rel = { from = "vit.davi", to = "vit.ines", trust = -0.12, resentment = 0.08 } },
+  { memory = { who = "vit.ines", text = "Não fui. A goteira parecia aplaudir.", valence = -0.55, importance = 0.72, about = ["vit.davi"], tags = ["envelope", "culpa", "estacao"] } },
+  { memory = { who = "vit.davi", text = "Guardei a cadeira ao lado até o fim.", valence = -0.5, importance = 0.66, about = ["vit.ines"], tags = ["rejeicao", "estacao"] } },
+]
+
+[[seed]]
+id = "envelope_pai"
+title = "Depois do envelope"
+status = "implementada"
+houses = ["casa.valenca"]
+logline = "Otávio espera Inês com o bule cheio e uma pergunta."
+place = "casa.valenca"
+hour = 20.5
+minutes = 35
+days = [4, 30]
+follow_up = true
+when = [ { flag = "ines_leu_escritura" }, { flag_not = "envelope_conversado" } ]
+required = ["vit.otavio", "vit.ines"]
+guests = []
+opening = "'Você podia ter me avisado', diz Otávio. O chá está frio há uma hora."
+absence = "Otávio tomou o chá sozinho e deixou a segunda xícara na mesa."
+[[seed.stage]]
+id = "conversa"
+actor = "vit.otavio"
+prompt = "Inês fica de pé, com a bolsa ainda no ombro."
+[[seed.stage.choice]]
+id = "escutar"
+label = "Perguntar o que ela viu nos papéis"
+cost = "Engolir a mágoa por uma noite."
+base = 0.6
+base_why = "O chá já está servido"
+drives = { family = 0.8, affection = 0.5, knowledge = 0.2, recognition = -0.2 }
+traits = { agreeableness = 0.7, openness = 0.4 }
+bonds = { "vit.ines" = { affection = 0.8 } }
+image = { generosity = 0.4 }
+outcome = "Otávio perguntou, Inês explicou. Ele corrigiu uma vírgula e aceitou o resto."
+effects = [
+  { flag = "envelope_conversado" },
+  { rel = { from = "vit.ines", to = "vit.otavio", trust = 0.22, admiration = 0.12, resentment = -0.10 } },
+  { rel = { from = "vit.otavio", to = "vit.ines", trust = 0.14, resentment = -0.12 } },
+  { memory = { who = "vit.ines", text = "Meu pai perguntou o que eu vi. E escutou até o fim.", valence = 0.85, importance = 0.85, about = ["vit.otavio"], tags = ["familia", "perdao", "escritura"] } },
+]
+[[seed.stage.choice]]
+id = "cobrar_lealdade"
+label = "Dizer que uma Valença não lê papel alheio em público"
+cost = "Ganhar a discussão e talvez perder a conversa."
+drives = { tradition = 0.7, recognition = 0.5, family = -0.2 }
+traits = { assertiveness = 0.5, agreeableness = -0.5 }
+fears = ["conflito_familiar"]
+image = { civic = 0.1 }
+outcome = "'Uma Valença não faz isso.' Inês respondeu que acabava de fazer."
+effects = [
+  { rel = { from = "vit.ines", to = "vit.otavio", trust = -0.16, resentment = 0.18, affection = -0.06 } },
+  { emotion = { who = "vit.ines", rejection = 0.20, stress = 0.14 } },
+  { memory = { who = "vit.ines", text = "Meu pai defendeu o sobrenome. Eu também achava que defendia.", valence = -0.65, importance = 0.82, about = ["vit.otavio"], tags = ["familia", "rejeicao", "escritura"] } },
+]
+
+# =============================================================== 3. PROTESTO CONTRA A EMPRESA
+[[seed]]
+id = "protesto_varela"
+title = "O protesto contra a Varela"
+status = "implementada"
+houses = ["casa.varela", "casa.salles"]
+logline = "Eva marca um protesto na porta da empresa do pai, na hora do café."
+place = "lugar.varela"
+hour = 15.0
+minutes = 70
+days = [4, 12]
+lead_h = 20
+retry_days = 2
+weekdays = [0, 1, 2, 3, 4]
+when = [ { flag_not = "raul_escutou_eva" } ]
+required = ["vit.eva", "vit.raul"]
+guests = ["vit.nilo", "vit.davi", "vit.noa", "vit.yara"]
+opening = "Um cartaz com nota de rodapé, um megafone e onze pessoas. Raul olha da janela."
+absence = "O megafone ficou na calçada. Faltou {ausente}."
+[[seed.stage]]
+id = "porta"
+actor = "vit.eva"
+prompt = "O pai está na janela. O megafone está ligado."
+[[seed.stage.choice]]
+id = "megafone"
+label = "Ler o contrato em voz alta"
+cost = "A cidade escuta. O pai também."
+base = -2.8
+drives = { justice = 1.0, autonomy = 0.4, recognition = 0.3, family = -0.4 }
+traits = { assertiveness = 0.7, agreeableness = -0.4, risk_tolerance = 0.4 }
+fears = ["conflito_familiar"]
+image = { courage = 0.8, civic = 0.8 }
+next = "resposta"
+outcome = "Eva leu a cláusula nove inteira. Alguém pediu bis da nota de rodapé."
+effects = [
+  { flag = "protesto_feito" }, { news = "Protesto lê contrato da Varela em voz alta" },
+  { reveal = { fact = "fato.clausula_nove", to = "publico" } },
+  { rel = { from = "vit.davi", to = "vit.eva", admiration = 0.10, respect = 0.08 } },
+  { rel = { from = "vit.raul", to = "vit.eva", resentment = 0.10, respect = 0.05 } },
+  { memory = { who = "presentes", text = "Eva leu a cláusula nove diante da empresa do pai.", valence = 0.1, importance = 0.6, about = ["vit.eva", "vit.raul"], tags = ["protesto", "empresa"] } },
+]
+[[seed.stage.choice]]
+id = "subir"
+label = "Desligar o megafone e subir para falar"
+cost = "Quem veio protestar pode se sentir traído."
+base = 0.6
+base_why = "São dois lances de escada e ele está sozinho"
+drives = { family = 0.7, affection = 0.4, justice = 0.2, recognition = -0.2 }
+traits = { agreeableness = 0.6, emotionality = 0.3 }
+fears = ["traicao"]
+bonds = { "vit.raul" = { affection = 0.8, resentment = -0.4 } }
+image = { courage = 0.4, sociability = 0.2 }
+next = "resposta"
+outcome = "Eva entregou o megafone a uma amiga e subiu de escada, para ter tempo de pensar."
+effects = [
+  { rel = { from = "vit.davi", to = "vit.eva", trust = -0.06 } },
+  { rel = { from = "vit.raul", to = "vit.eva", trust = 0.10, resentment = -0.06 } },
+]
+[[seed.stage.choice]]
+id = "dispersar"
+label = "Agradecer a presença e adiar"
+cost = "Fica a sensação de meia-coragem."
+drives = { comfort = 0.2, security = 0.4 }
+traits = { assertiveness = -0.7 }
+image = { courage = -0.5 }
+outcome = "Eva agradeceu a todos e dobrou o cartaz em oito."
+effects = [
+  { emotion = { who = "vit.eva", frustration = 0.20, confidence = -0.12 } },
+  { memory = { who = "vit.eva", text = "Dobrei o cartaz. A nota de rodapé ficou para fora.", valence = -0.5, importance = 0.6, about = ["vit.raul"], tags = ["protesto", "fracasso"] } },
+]
+[[seed.stage]]
+id = "resposta"
+actor = "vit.raul"
+prompt = "O advogado está na linha dois. A filha está na frente."
+[[seed.stage.choice]]
+id = "escutar_filha"
+label = "Desligar o telefone e escutar"
+cost = "Parecer fraco diante dos sócios."
+base = 0.9
+base_why = "Ela veio até a porta"
+drives = { family = 0.8, affection = 0.5, belonging = 0.3, power = -0.4 }
+traits = { agreeableness = 0.6, openness = 0.3 }
+fears = ["irrelevancia"]
+bonds = { "vit.eva" = { affection = 0.9 } }
+image = { generosity = 0.5, sociability = 0.3 }
+next = "camera"
+outcome = "Raul pôs o telefone no gancho com o advogado ainda falando. 'Cláusula nove. Explica.'"
+effects = [
+  { flag = "raul_escutou_eva" },
+  { rel = { from = "vit.eva", to = "vit.raul", trust = 0.26, resentment = -0.20, affection = 0.10, respect = 0.14 } },
+  { rel = { from = "vit.raul", to = "vit.eva", trust = 0.16, respect = 0.18, resentment = -0.12 } },
+  { rel = { from = "vit.yara", to = "vit.raul", admiration = 0.10 } },
+  { memory = { who = "vit.eva", text = "Meu pai desligou na cara do advogado para me ouvir.", valence = 0.9, importance = 0.92, about = ["vit.raul"], tags = ["protesto", "familia", "perdao"] } },
+  { memory = { who = "vit.raul", text = "Eva explicou a cláusula nove melhor que o advogado. Mais barato, também.", valence = 0.55, importance = 0.8, about = ["vit.eva"], tags = ["protesto", "familia", "orgulho"] } },
+]
+[[seed.stage.choice]]
+id = "advogado"
+label = "Passar a ligação para o viva-voz"
+cost = "Resolve hoje. Repete a carta de aniversário."
+drives = { power = 0.7, wealth = 0.4, security = 0.2, family = -0.4 }
+traits = { assertiveness = 0.5, agreeableness = -0.4 }
+fears = ["conflito_familiar"]
+image = { generosity = -0.4 }
+next = "camera"
+outcome = "O advogado cumprimentou Eva pelo nome completo e leu, para a calçada inteira, a cláusula do depósito de garantia."
+effects = [
+  { reveal = { fact = "fato.garantia", to = "publico" } },
+  { rel = { from = "vit.eva", to = "vit.raul", trust = -0.22, resentment = 0.26, affection = -0.12 } },
+  { emotion = { who = "vit.eva", rejection = 0.30, frustration = 0.20 } },
+  { memory = { who = "vit.eva", text = "Subi para falar com meu pai e falei com o advogado.", valence = -0.85, importance = 0.9, about = ["vit.raul"], tags = ["protesto", "rejeicao", "familia"] } },
+  { memory = { who = "vit.raul", text = "Eva saiu sem bater a porta. Preferia que tivesse batido.", valence = -0.6, importance = 0.75, about = ["vit.eva"], tags = ["protesto", "familia", "culpa"] } },
+  { leave_home = { who = "vit.eva", threshold = 0.15, hosts = ["vit.nilo", "vit.davi"] } },
+]
+[[seed.stage.choice]]
+id = "propaganda"
+label = "Oferecer a ela a coordenação do projeto social da empresa"
+cost = "Pode soar como compra."
+base = -0.5
+drives = { recognition = 0.6, power = 0.4, wealth = 0.2, family = 0.3 }
+traits = { extraversion = 0.4, honesty = -0.4 }
+image = { generosity = 0.2, honesty = -0.2 }
+next = "camera"
+outcome = "Raul ofereceu um cargo, uma sala e um cartão com o nome dela. O cartão já estava impresso."
+effects = [
+  { rel = { from = "vit.eva", to = "vit.raul", trust = -0.12, resentment = 0.14 } },
+  { rel = { from = "vit.eva", to = "vit.raul", respect = 0.04 } },
+  { memory = { who = "vit.eva", text = "Meu pai me ofereceu um crachá. Já tinha minha foto.", valence = -0.6, importance = 0.82, about = ["vit.raul"], tags = ["protesto", "comprada", "familia"] } },
+]
+[[seed.stage]]
+id = "camera"
+actor = "vit.nilo"
+optional = true
+prompt = "Nilo tem quatro horas de vídeo e quarenta segundos que prometeu apagar."
+[[seed.stage.choice]]
+id = "perguntar"
+label = "Mostrar o corte a Eva antes de publicar"
+cost = "Ela pode dizer não."
+base = -1.6
+drives = { affection = 0.6, justice = 0.4, belonging = 0.2 }
+traits = { agreeableness = 0.5, honesty = 0.5 }
+bonds = { "vit.eva" = { affection = 0.7, trust = 0.3 } }
+image = { honesty = 0.7, generosity = 0.3 }
+outcome = "Nilo e Eva viram o corte no chão da gráfica. Ela pediu para tirar dezoito segundos. Ele tirou quarenta."
+effects = [
+  { flag = "video_resolvido" }, { flag = "video_publicado" },
+  { rel = { from = "vit.eva", to = "vit.nilo", trust = 0.24, affection = 0.10 } },
+  { memory = { who = "vit.eva", text = "Nilo apagou o fim do vídeo na minha frente, sem eu pedir de novo.", valence = 0.85, importance = 0.85, about = ["vit.nilo"], tags = ["video", "amizade", "confianca"] } },
+  { memory = { who = "vit.nilo", text = "Cortei quarenta segundos e o filme ficou inteiro.", valence = 0.6, importance = 0.75, about = ["vit.eva"], tags = ["video", "verdade", "amizade"] } },
+]
+[[seed.stage.choice]]
+id = "publicar_tudo"
+label = "Publicar o vídeo inteiro hoje"
+cost = "Muita gente vai ver. Eva também."
+base = 0.9
+base_why = "O vídeo está pronto e a cidade está olhando"
+drives = { justice = 0.5, recognition = 0.7, creativity = 0.3, affection = -0.4 }
+traits = { risk_tolerance = 0.4, impulsivity = 0.5, agreeableness = -0.4 }
+fears = ["traicao", "exposicao"]
+image = { courage = 0.3, honesty = 0.1, generosity = -0.5 }
+outcome = "O vídeo saiu às seis, com o choro no final. Às sete, Eva parou de responder."
+effects = [
+  { flag = "video_resolvido" }, { flag = "video_publicado" }, { news = "Vídeo do protesto comove a cidade" },
+  { reveal = { fact = "fato.video_eva", to = "publico" } },
+  { rel = { from = "vit.eva", to = "vit.nilo", trust = -0.50, resentment = 0.45, affection = -0.25 } },
+  { rel = { from = "vit.raul", to = "vit.eva", affection = 0.08, resentment = -0.10 } },
+  { emotion = { who = "vit.eva", rejection = 0.30, stress = 0.25 } },
+  { memory = { who = "vit.eva", text = "Nilo publicou o que prometeu apagar.", valence = -0.95, importance = 0.95, about = ["vit.nilo"], tags = ["video", "traicao"] } },
+  { memory = { who = "vit.nilo", text = "Foi o meu vídeo mais visto. Ela não viu.", valence = -0.55, importance = 0.85, about = ["vit.eva"], tags = ["video", "culpa"] } },
+]
+[[seed.stage.choice]]
+id = "arquivar"
+label = "Guardar tudo e não publicar"
+cost = "O protesto fica sem registro."
+base = 0.6
+base_why = "Amanhã ainda dá tempo"
+drives = { security = 0.3, affection = 0.3, recognition = -0.4 }
+traits = { assertiveness = -0.4, conscientiousness = 0.2 }
+image = { courage = -0.3 }
+outcome = "Nilo gravou 'não mexer' na etiqueta e pôs o cartão na caixa de tipos da avó."
+effects = [
+  { rel = { from = "vit.eva", to = "vit.nilo", trust = 0.06 } },
+  { memory = { who = "vit.nilo", text = "Guardei o vídeo. Também é um jeito de não perguntar.", valence = -0.25, importance = 0.6, about = ["vit.eva"], tags = ["video", "silencio"] } },
+]
+
+# =============================================================== 4. ASSEMBLEIA E VOTAÇÃO
+# As assembleias e o voto são regras do motor (society/politics.py). Estas sementes cuidam do entorno humano.
+[[seed]]
+id = "vespera_urna"
+title = "A véspera das urnas"
+status = "implementada"
+houses = ["casa.salles", "casa.prado"]
+logline = "Marta precisa decidir o que fazer com um guardanapo."
+place = "lugar.camara"
+hour = 15.5
+minutes = 30
+days = [5, 6]
+lead_h = 6
+retry_days = 1
+when = [ { flag_not = "estacao_decidida" }, { fact_secret = "fato.guardanapo" } ]
+required = ["vit.marta"]
+guests = ["vit.gael", "vit.ines"]
+opening = "O guardanapo está no plástico. A data continua faltando."
+absence = "O guardanapo passou a tarde na gaveta."
+[[seed.stage]]
+id = "guardanapo"
+actor = "vit.marta"
+prompt = "Um guardanapo assinado, dois discursos prontos."
+[[seed.stage.choice]]
+id = "divulgar"
+label = "Mandar o guardanapo para a gráfica"
+cost = "Derruba uma promessa e mostra como ela foi negociada."
+drives = { power = 0.6, justice = 0.5, recognition = 0.2 }
+traits = { assertiveness = 0.5, agreeableness = -0.4, risk_tolerance = 0.3 }
+fears = ["perda_de_poder"]
+bonds = { "vit.gael" = { resentment = 0.8, affection = -0.4 } }
+image = { courage = 0.5, honesty = 0.4 }
+outcome = "O guardanapo saiu na primeira página, com a mancha de café e tudo."
+effects = [
+  { reveal = { fact = "fato.guardanapo", to = "publico" } }, { news = "Promessa em guardanapo vira manchete" },
+  { rel = { from = "vit.gael", to = "vit.marta", trust = -0.24, resentment = 0.26, admiration = 0.06 } },
+  { memory = { who = "vit.gael", text = "Fui parar na capa com uma mancha de café.", valence = -0.75, importance = 0.8, about = ["vit.marta"], tags = ["guardanapo", "humilhacao", "campanha"] } },
+]
+[[seed.stage.choice]]
+id = "negociar"
+label = "Trocar o silêncio por um compromisso público com o ambulatório"
+cost = "Ganha uma garantia, perde a inocência."
+drives = { power = 0.6, competence = 0.5, security = 0.3, justice = 0.1 }
+traits = { conscientiousness = 0.4, honesty = -0.3 }
+image = { civic = 0.6, honesty = -0.2 }
+outcome = "Gael assinou outro guardanapo. Dessa vez Marta escreveu a data."
+effects = [
+  { flag = "garantia_ambulatorio" },
+  { rel = { from = "vit.gael", to = "vit.marta", respect = 0.12, trust = 0.06 } },
+  { rel = { from = "vit.iris", to = "vit.marta", trust = 0.10, respect = 0.10 } },
+  { memory = { who = "vit.marta", text = "Troquei um guardanapo por um ambulatório. Com data.", valence = 0.6, importance = 0.75, about = ["vit.gael", "vit.iris"], tags = ["guardanapo", "acordo", "ambulatorio"] } },
+]
+[[seed.stage.choice]]
+id = "engavetar"
+label = "Deixar o guardanapo na gaveta"
+cost = "Nada muda. Gael continua sem saber se você lembra."
+base = 0.6
+base_why = "Falta pouco para a votação"
+drives = { security = 0.3, comfort = 0.1, power = 0.2 }
+traits = { risk_tolerance = -0.4 }
+image = { honesty = -0.2 }
+outcome = "Marta fechou a gaveta com a ponta do sapato."
+effects = [ { emotion = { who = "vit.marta", stress = 0.08 } } ]
+
+# =============================================================== 5. CONTA VENCIDA (conflito doméstico)
+[[seed]]
+id = "conta_vencida"
+title = "A conta em cima da mesa"
+status = "implementada"
+houses = ["casa.monteiro"]
+logline = "O gás venceu, o forno é um só e Nina tem encomenda para amanhã."
+place = "casa.monteiro"
+hour = 20.0
+minutes = 45
+days = [3, 60]
+lead_h = 3
+cooldown_days = 9
+retry_days = 1
+when = [ { any = [ { obligation = { debtor = "casa.monteiro", min = 1 } }, { cash = { account = "casa.monteiro", below = 12 } } ] } ]
+required = ["vit.nina", "vit.davi"]
+guests = ["vit.rosa", "vit.vera", "vit.lidia", "vit.bento"]
+opening = "Vera pôs a conta no meio da mesa, embaixo do saleiro. Ninguém pediu sal."
+absence = "A conta jantou sozinha. Faltou {ausente}."
+[[seed.stage]]
+id = "forno"
+actor = "vit.nina"
+prompt = "Davi explica o uso coletivo do forno. A assadeira está na pia."
+[[seed.stage.choice]]
+id = "pagar"
+label = "Pagar a conta com o dinheiro da padaria"
+cost = "O plano da padaria atrasa."
+base = 2.0
+base_why = "Encerraria o assunto hoje"
+drives = { family = 0.7, affection = 0.3, autonomy = -0.3, wealth = -0.3 }
+traits = { agreeableness = 0.5, conscientiousness = 0.3 }
+fears = ["dependencia"]
+requires = [ { cash = { account = "vit.nina", above = 8 } } ]
+image = { generosity = 0.8 }
+outcome = "Nina tirou as notas da lata de farinha e pagou. 'Isto não é um donativo. É uma nota fiscal.'"
+effects = [
+  { pay = { from = "vit.nina", household_debt = "casa.monteiro", limit = 14 } },
+  { rel = { from = "vit.rosa", to = "vit.nina", admiration = 0.10 } },
+  { rel = { from = "vit.davi", to = "vit.nina", respect = 0.14, resentment = -0.08 } },
+  { rel = { from = "vit.nina", to = "vit.davi", resentment = 0.10 } },
+  { project = { vit = "vit.nina", delta = -0.08 } },
+  { memory = { who = "vit.nina", text = "Paguei o gás com a porta de vidro da padaria.", valence = -0.35, importance = 0.75, about = ["vit.davi", "vit.rosa"], tags = ["dinheiro", "familia", "injustica"] } },
+]
+[[seed.stage.choice]]
+id = "acordo"
+label = "Propor turnos: quem usa o forno, lava e paga"
+cost = "Vai ser preciso cumprir."
+drives = { justice = 0.5, competence = 0.4, autonomy = 0.4, family = 0.3 }
+traits = { conscientiousness = 0.6, assertiveness = 0.4 }
+image = { diligence = 0.5, civic = 0.2 }
+next = "louca"
+outcome = "Nina desenhou uma tabela no verso da conta. Bento pediu a terça."
+effects = [
+  { flag = "acordo_do_forno" },
+  { memory = { who = "presentes", text = "Dividimos o forno por escrito, no verso da conta de gás.", valence = 0.35, importance = 0.55, about = ["vit.nina"], tags = ["familia", "acordo", "dinheiro"] } },
+]
+[[seed.stage.choice]]
+id = "cobrar_davi"
+label = "Perguntar a Davi quanto do salário fica no sindicato"
+cost = "A pergunta que todos evitam."
+drives = { justice = 0.6, autonomy = 0.4, security = 0.3, affection = -0.2 }
+traits = { assertiveness = 0.7, agreeableness = -0.5 }
+fears = ["conflito_familiar", "conflito"]
+bonds = { "vit.davi" = { resentment = 1.0 } }
+image = { courage = 0.5, honesty = 0.4 }
+next = "louca"
+outcome = "'Quanto você deixa no sindicato, Davi?' Lídia parou de costurar."
+effects = [
+  { rel = { from = "vit.davi", to = "vit.nina", resentment = 0.12, trust = -0.06 } },
+  { emotion = { who = "vit.davi", stress = 0.16 } },
+  { memory = { who = "vit.davi", text = "Nina perguntou do dinheiro na frente da vovó.", valence = -0.55, importance = 0.7, about = ["vit.nina"], tags = ["dinheiro", "familia", "vergonha"] } },
+]
+[[seed.stage.choice]]
+id = "sair_da_mesa"
+label = "Levantar e ir assar as encomendas"
+cost = "A conta continua embaixo do saleiro."
+drives = { autonomy = 0.6, wealth = 0.2, family = -0.3 }
+traits = { agreeableness = -0.4, extraversion = -0.2 }
+image = { diligence = 0.3, generosity = -0.3 }
+outcome = "Nina ligou o forno no meio da reunião. O cheiro de pão encerrou a pauta."
+effects = [
+  { rel = { from = "vit.rosa", to = "vit.nina", trust = -0.04 } },
+  { emotion = { who = "vit.rosa", stress = 0.12 } },
+  { project = { vit = "vit.nina", delta = 0.05 } },
+]
+[[seed.stage]]
+id = "louca"
+actor = "vit.davi"
+prompt = "Todos olham para Davi. A assadeira também."
+[[seed.stage.choice]]
+id = "lavar"
+label = "Lavar a assadeira e dizer o valor"
+cost = "Admitir que a cota do sindicato é maior que a de casa."
+drives = { justice = 0.5, family = 0.6, affection = 0.3 }
+traits = { honesty = 0.7, agreeableness = 0.4 }
+image = { honesty = 0.7, generosity = 0.4, diligence = 0.3 }
+outcome = "Davi arregaçou as mangas, disse o número e lavou a assadeira dos dois lados."
+effects = [
+  { transfer = { from = "vit.davi", to = "casa.monteiro", amount = 4, memo = "Davi pôs a parte dele" } },
+  { rel = { from = "vit.nina", to = "vit.davi", resentment = -0.24, respect = 0.18, trust = 0.14 } },
+  { rel = { from = "vit.rosa", to = "vit.davi", trust = 0.10 } },
+  { memory = { who = "vit.nina", text = "Davi lavou a assadeira. Dos dois lados.", valence = 0.8, importance = 0.75, about = ["vit.davi"], tags = ["familia", "perdao", "riso"] } },
+]
+[[seed.stage.choice]]
+id = "discurso"
+label = "Explicar a importância do fundo de greve"
+cost = "A louça continua na pia."
+drives = { justice = 0.6, recognition = 0.4, power = 0.2, family = -0.2 }
+traits = { assertiveness = 0.3, conscientiousness = -0.4 }
+image = { civic = 0.3, diligence = -0.3 }
+outcome = "Davi falou onze minutos. Lídia cronometrou com a linha."
+effects = [
+  { rel = { from = "vit.nina", to = "vit.davi", resentment = 0.16, respect = -0.08 } },
+  { rel = { from = "vit.vera", to = "vit.davi", resentment = 0.08, trust = -0.06 } },
+  { memory = { who = "vit.nina", text = "Onze minutos de discurso. A assadeira continua lá.", valence = -0.6, importance = 0.62, about = ["vit.davi"], tags = ["familia", "injustica", "riso"] } },
+]
+
+# =============================================================== 6. O RECIBO
+[[seed]]
+id = "recibo_noa"
+title = "O recibo dobrado em quatro"
+status = "implementada"
+houses = ["casa.varela", "casa.valenca"]
+logline = "Noa encontra Tomás na feira, com plateia."
+place = "lugar.feira"
+hour = 17.0
+minutes = 35
+days = [4, 40]
+lead_h = 5
+retry_days = 3
+when = [ { obligation_between = { debtor = "vit.tomas", creditor = "vit.noa" } }, { fact_secret = "fato.recibo" } ]
+required = ["vit.noa", "vit.tomas"]
+guests = ["vit.beatriz", "vit.luca", "vit.nina"]
+opening = "Tomás está contando a história do navio. Noa conhece o final."
+absence = "Noa esperou dez minutos com o recibo na mão. {ausente} não apareceu."
+[[seed.stage]]
+id = "cobranca"
+actor = "vit.noa"
+prompt = "O recibo está na carteira. A feira inteira está escutando."
+[[seed.stage.choice]]
+id = "cobrar_publico"
+label = "Ler o recibo em voz alta"
+cost = "Recebe em público o que perdeu em público."
+drives = { recognition = 0.7, justice = 0.4, wealth = 0.3, romance = -0.4, affection = -0.3 }
+traits = { assertiveness = 0.6, agreeableness = -0.5 }
+fears = ["rejeicao"]
+bonds = { "vit.tomas" = { resentment = 1.0, affection = -0.4 } }
+image = { courage = 0.5, generosity = -0.3 }
+next = "resposta_tomas"
+outcome = "Noa leu o recibo com data, valor e assinatura. A feira ficou em silêncio de feira: ninguém pesou nada."
+effects = [
+  { reveal = { fact = "fato.recibo", to = "presentes" } },
+  { rel = { from = "vit.tomas", to = "vit.noa", resentment = 0.12, respect = 0.10 } },
+  { emotion = { who = "vit.tomas", stress = 0.22, confidence = -0.16 } },
+]
+[[seed.stage.choice]]
+id = "cobrar_canto"
+label = "Chamá-lo para um canto e perguntar o que são"
+cost = "A pergunta vale mais que o recibo."
+drives = { romance = 0.7, affection = 0.6, recognition = -0.1 }
+traits = { honesty = 0.6, emotionality = 0.2 }
+fears = ["rejeicao"]
+bonds = { "vit.tomas" = { attraction = 0.7, affection = 0.5 } }
+image = { courage = 0.4, honesty = 0.5 }
+next = "resposta_tomas"
+outcome = "Atrás da banca de laranja, Noa perguntou: 'eu sou sua contadora?'"
+effects = [ { rel = { from = "vit.tomas", to = "vit.noa", trust = 0.10, attraction = 0.05 } } ]
+[[seed.stage.choice]]
+id = "rasgar"
+label = "Rasgar o recibo e ir embora"
+cost = "Perde o dinheiro e a última desculpa para ligar."
+base = 0.4
+base_why = "É só um papel velho"
+drives = { autonomy = 0.6, affection = 0.1, wealth = -0.5 }
+traits = { impulsivity = 0.5, honesty = 0.2 }
+image = { generosity = 0.4, courage = 0.3 }
+outcome = "Noa rasgou o recibo em quatro, no vinco. Tomás juntou os pedaços antes do vento."
+effects = [
+  { forgive = { debtor = "vit.tomas", creditor = "vit.noa" } },
+  { rel = { from = "vit.noa", to = "vit.tomas", resentment = -0.10, attraction = -0.14 } },
+  { rel = { from = "vit.tomas", to = "vit.noa", admiration = 0.20, trust = 0.12, affection = 0.10 } },
+  { memory = { who = "vit.tomas", text = "Noa rasgou o recibo. Guardei os quatro pedaços.", valence = 0.1, importance = 0.88, about = ["vit.noa"], tags = ["recibo", "amor", "culpa"] } },
+  { memory = { who = "vit.noa", text = "Rasguei o recibo. Fiquei sem motivo para esperar ligação.", valence = -0.35, importance = 0.8, about = ["vit.tomas"], tags = ["recibo", "amor", "autonomia"] } },
+]
+[[seed.stage]]
+id = "resposta_tomas"
+actor = "vit.tomas"
+prompt = "Tomás tem um terno bom, quatro coroas e uma chance."
+[[seed.stage.choice]]
+id = "assumir"
+label = "Dizer o que sente e propor pagar em parcelas"
+cost = "Trocar o charme por uma data."
+drives = { affection = 0.6, romance = 0.6, autonomy = -0.3, recognition = -0.2 }
+traits = { honesty = 0.7, conscientiousness = 0.4 }
+fears = ["fracasso"]
+bonds = { "vit.noa" = { attraction = 0.7, affection = 0.5 } }
+image = { honesty = 0.8, courage = 0.6 }
+outcome = "'Você não é minha contadora. E eu te devo quarenta e duas coroas.' Foi a frase mais honesta do ano."
+effects = [
+  { pay = { from = "vit.tomas", creditor = "vit.noa", limit = 12 } }, { flag = "tomas_assumiu" },
+  { rel = { from = "vit.noa", to = "vit.tomas", trust = 0.26, resentment = -0.24, affection = 0.14, respect = 0.16 } },
+  { memory = { who = "vit.noa", text = "Tomás disse o que sou para ele. E deu a primeira parcela.", valence = 0.85, importance = 0.9, about = ["vit.tomas"], tags = ["recibo", "amor", "verdade"] } },
+]
+[[seed.stage.choice]]
+id = "piada"
+label = "Fazer uma piada e prometer para segunda"
+cost = "Funciona com quase todo mundo."
+drives = { recognition = 0.5, autonomy = 0.5, comfort = 0.2 }
+traits = { extraversion = 0.5, honesty = -0.7 }
+image = { sociability = 0.3, honesty = -0.7 }
+outcome = "Tomás fez a feira rir. Noa não."
+effects = [
+  { rel = { from = "vit.noa", to = "vit.tomas", trust = -0.20, resentment = 0.22, attraction = -0.10, respect = -0.10 } },
+  { emotion = { who = "vit.noa", rejection = 0.25 } },
+  { memory = { who = "vit.noa", text = "Tomás fez piada com a minha cobrança. Até a moça da laranja riu.", valence = -0.8, importance = 0.86, about = ["vit.tomas"], tags = ["recibo", "humilhacao", "amor"] } },
+]
+
+# =============================================================== 7. A BANCA DE NINA
+[[seed]]
+id = "banca_nina"
+title = "Uma banca com padrinho"
+status = "implementada"
+houses = ["casa.monteiro", "casa.prado"]
+logline = "Gael oferece a Nina uma banca coberta, com validade até o fechamento das urnas."
+place = "lugar.feira"
+hour = 11.0
+minutes = 30
+days = [2, 6]
+lead_h = 12
+retry_days = 1
+when = [ { flag_not = "estacao_decidida" } ]
+required = ["vit.nina", "vit.gael"]
+guests = ["vit.beatriz", "vit.caue"]
+opening = "Gael chega com um contrato de uma página e um pão mordido."
+absence = "A proposta ficou presa embaixo do cesto. Faltou {ausente}."
+[[seed.stage]]
+id = "oferta"
+actor = "vit.nina"
+prompt = "Uma banca coberta, perto da entrada. Um favor sem nome no rodapé."
+[[seed.stage.choice]]
+id = "aceitar"
+label = "Aceitar a banca"
+cost = "Melhora a venda. Deve um favor a Gael."
+base = 1.6
+base_why = "Uma banca coberta custa mais do que ela tem"
+drives = { wealth = 0.6, competence = 0.4, security = 0.3, autonomy = -0.5, justice = -0.3 }
+traits = { honesty = -0.5, risk_tolerance = 0.3 }
+fears = ["dependencia"]
+image = { honesty = -0.3 }
+outcome = "Nina assinou de pé, com farinha na caneta."
+effects = [
+  { flag = "banca_de_favor" }, { wage = { vit = "vit.nina", delta = 2.5 } }, { flag = "gael_cumpriu" },
+  { rel = { from = "vit.gael", to = "vit.nina", trust = 0.16 } },
+  { rel = { from = "vit.nina", to = "vit.gael", trust = 0.10, resentment = 0.06 } },
+  { memory = { who = "vit.nina", text = "Aceitei a banca de Gael. O toldo é bonito. A sombra é dele.", valence = -0.1, importance = 0.78, about = ["vit.gael"], tags = ["banca", "divida", "trabalho"] } },
+]
+[[seed.stage.choice]]
+id = "contrato"
+label = "Pedir contrato aberto a todos os feirantes"
+cost = "Talvez perca a banca. Talvez ganhe a feira."
+base = -1.0
+drives = { justice = 0.6, autonomy = 0.6, competence = 0.3 }
+traits = { assertiveness = 0.6, conscientiousness = 0.4, honesty = 0.3 }
+image = { courage = 0.5, civic = 0.6, honesty = 0.4 }
+outcome = "'Se é bom para mim, é bom para a fila inteira.' Gael guardou a caneta devagar."
+effects = [
+  { flag = "contrato_aberto" }, { flag = "gael_cumpriu" },
+  { rel = { from = "vit.beatriz", to = "vit.nina", respect = 0.14, admiration = 0.10 } },
+  { rel = { from = "vit.gael", to = "vit.nina", admiration = 0.12, trust = -0.04 } },
+  { memory = { who = "vit.nina", text = "Pedi que a regra valesse para todos. Gael sorriu com metade da boca.", valence = 0.6, importance = 0.76, about = ["vit.gael"], tags = ["banca", "autonomia", "trabalho"] } },
+]
+[[seed.stage.choice]]
+id = "contar_davi"
+label = "Recusar e contar a Davi"
+cost = "Perde a oportunidade. Dá munição ao irmão."
+drives = { justice = 0.7, family = 0.3, wealth = -0.4 }
+traits = { honesty = 0.6, assertiveness = 0.2 }
+bonds = { "vit.davi" = { trust = 0.6, resentment = -0.6 } }
+image = { honesty = 0.6, courage = 0.4 }
+outcome = "Nina devolveu o contrato com um buraco no lugar da assinatura e ligou para o irmão."
+effects = [
+  { reveal = { fact = "fato.banca_por_voto", to = ["vit.davi"] } },
+  { rel = { from = "vit.davi", to = "vit.nina", respect = 0.20, trust = 0.16, resentment = -0.10 } },
+  { rel = { from = "vit.gael", to = "vit.nina", resentment = 0.16, trust = -0.14 } },
+  { memory = { who = "vit.davi", text = "Nina recusou a banca e me contou primeiro.", valence = 0.75, importance = 0.78, about = ["vit.nina", "vit.gael"], tags = ["banca", "familia", "confianca"] } },
+]
+
+# =============================================================== 8. O LAUDO E O VÍDEO
+[[seed]]
+id = "laudo_grafica"
+title = "Duas provas na mesma gaveta"
+status = "implementada"
+houses = ["casa.salles"]
+logline = "Alguém deixou uma cópia do laudo na gráfica. Célia lê tudo o que passa por baixo da porta."
+place = "lugar.grafica"
+hour = 14.0
+minutes = 45
+days = [4, 9]
+lead_h = 4
+retry_days = 1
+weekdays = [0, 1, 2, 3, 4]
+when = [ { fact_secret = "fato.laudo" } ]
+required = ["vit.celia"]
+guests = ["vit.nilo", "vit.ivo"]
+opening = "'Doutora, 14 milímetros', diz a etiqueta da fotografia. Célia conhece a letra do filho."
+absence = "O papel passou o dia embaixo da porta."
+[[seed.stage]]
+id = "publicar"
+actor = "vit.celia"
+prompt = "Um laudo com a letra do filho. A máquina está quente."
+[[seed.stage.choice]]
+id = "publicar_laudo"
+label = "Publicar o laudo, com o nome de quem assinou"
+cost = "A cidade fica sabendo. O filho também."
+base = -1.2
+drives = { justice = 0.8, autonomy = 0.5, recognition = 0.3, family = -0.5 }
+traits = { assertiveness = 0.5, risk_tolerance = 0.4, honesty = 0.4 }
+fears = ["conflito_familiar"]
+bonds = { "vit.ivo" = { affection = -0.5 } }
+image = { courage = 0.8, honesty = 0.7, civic = 0.7 }
+outcome = "Saiu na capa: 'A Doutora tem 14 milímetros'. Ivo leu na padaria."
+effects = [
+  { reveal = { fact = "fato.laudo", to = "publico" } }, { flag = "edicao_publicada" }, { news = "Laudo aponta risco na ala norte" },
+  { rel = { from = "vit.ivo", to = "vit.celia", trust = -0.30, resentment = 0.32 } },
+  { rel = { from = "vit.iris", to = "vit.celia", trust = 0.18, respect = 0.16 } },
+  { rel = { from = "vit.iris", to = "vit.ivo", resentment = 0.14, trust = -0.10 } },
+  { emotion = { who = "vit.ivo", stress = 0.30, rejection = 0.18 } },
+  { memory = { who = "vit.ivo", text = "Minha mãe publicou meu laudo com meu nome. Sem erro nenhum.", valence = -0.75, importance = 0.92, about = ["vit.celia"], tags = ["laudo", "humilhacao", "familia"] } },
+  { memory = { who = "vit.celia", text = "Publiquei contra o meu filho e a favor do teto dele.", valence = 0.2, importance = 0.85, about = ["vit.ivo"], tags = ["laudo", "familia", "verdade"] } },
+]
+[[seed.stage.choice]]
+id = "dar_prazo"
+label = "Procurar Ivo e dar a ele até a noite para assumir"
+cost = "Perde o furo. Talvez ganhe o filho."
+drives = { family = 0.7, justice = 0.4, affection = 0.4, autonomy = -0.1 }
+traits = { agreeableness = 0.5, conscientiousness = 0.2 }
+bonds = { "vit.ivo" = { affection = 0.8, trust = 0.2 } }
+image = { generosity = 0.5, honesty = 0.3 }
+next = "ivo_assume"
+outcome = "Célia pôs o laudo na mesa do filho: 'você tem até eu terminar o café'."
+effects = [ { rel = { from = "vit.ivo", to = "vit.celia", trust = 0.10, respect = 0.10 } } ]
+[[seed.stage.choice]]
+id = "verificar"
+label = "Guardar até confirmar com outra fonte"
+cost = "Mais dias. A parede não espera edição."
+drives = { competence = 0.6, knowledge = 0.4, justice = 0.1 }
+traits = { conscientiousness = 0.7, impulsivity = -0.5 }
+image = { diligence = 0.5 }
+outcome = "Célia arquivou a cópia sob 'D', de Doutora, e ligou para Íris."
+effects = [
+  { reveal = { fact = "fato.laudo", to = ["vit.iris"] } },
+  { rel = { from = "vit.iris", to = "vit.celia", trust = 0.12 } },
+  { memory = { who = "vit.iris", text = "Célia me ligou com uma pergunta que já trazia a resposta.", valence = -0.3, importance = 0.8, about = ["vit.celia", "vit.ivo"], tags = ["laudo", "ambulatorio", "medo"] } },
+]
+[[seed.stage]]
+id = "ivo_assume"
+actor = "vit.ivo"
+prompt = "O café da mãe esfria. A assinatura é dele."
+[[seed.stage.choice]]
+id = "assinar"
+label = "Publicar o laudo com o próprio nome"
+cost = "O laboratório pode fechar. O nome fica."
+drives = { recognition = 0.4, justice = 0.4, competence = 0.5, security = -0.3 }
+traits = { honesty = 0.7, risk_tolerance = 0.3 }
+fears = ["exposicao", "fracasso"]
+bonds = { "vit.celia" = { respect = 0.6, affection = 0.3 } }
+image = { courage = 0.9, honesty = 0.9, civic = 0.7 }
+outcome = "Ivo revisou o título, cortou um advérbio e mandou rodar."
+effects = [
+  { reveal = { fact = "fato.laudo", to = "publico" } }, { flag = "edicao_publicada" }, { flag = "ivo_assumiu" }, { news = "Cientista assume laudo e pede obra imediata" },
+  { rel = { from = "vit.iris", to = "vit.ivo", resentment = -0.22, trust = 0.26, respect = 0.18 } },
+  { rel = { from = "vit.yara", to = "vit.ivo", admiration = 0.20, trust = 0.08 } },
+  { rel = { from = "vit.celia", to = "vit.ivo", respect = 0.24, resentment = -0.12 } },
+  { memory = { who = "vit.ivo", text = "Assinei a Doutora em corpo doze. Minha mãe não corrigiu nada.", valence = 0.75, importance = 0.92, about = ["vit.celia"], tags = ["laudo", "coragem", "familia"] } },
+]
+[[seed.stage.choice]]
+id = "pedir_tempo"
+label = "Pedir mais uma semana"
+cost = "A mesma frase que ouviu de Yara."
+drives = { security = 0.6, recognition = 0.3 }
+traits = { risk_tolerance = -0.5, honesty = -0.4 }
+image = { courage = -0.6, honesty = -0.4 }
+outcome = "'Mais uma semana', pediu Ivo. Célia respondeu que a parede não sabe ler calendário."
+effects = [
+  { rel = { from = "vit.celia", to = "vit.ivo", respect = -0.12, resentment = 0.12 } },
+  { emotion = { who = "vit.ivo", stress = 0.16, confidence = -0.10 } },
+  { again = { seed = "laudo_grafica", after_days = 3 } },
+]
+
+# =============================================================== 9. SALÃO DUPLAMENTE RESERVADO
+[[seed]]
+id = "salao_duplo"
+title = "Duas reservas para o mesmo salão"
+status = "implementada"
+houses = ["casa.prado", "casa.monteiro"]
+logline = "O ensaio de Luca e o jantar comunitário têm a mesma chave."
+place = "lugar.salao"
+hour = 18.0
+minutes = 75
+days = [3, 20]
+lead_h = 10
+retry_days = 2
+weekdays = [1, 2, 4]
+when = [ { flag_not = "salao_dividido" } ]
+required = ["vit.bia", "vit.luca"]
+guests = ["vit.rosa", "vit.nina", "vit.bento", "vit.caue", "vit.lia", "vit.teo"]
+opening = "Um piano aberto, trinta pratos empilhados e uma única tomada."
+absence = "O salão ficou trancado. Faltou {ausente}."
+meal = true
+[[seed.stage]]
+id = "chave"
+actor = "vit.bia"
+prompt = "Luca está com o violão. Rosa está com a panela."
+[[seed.stage.choice]]
+id = "dividir"
+label = "Dividir a noite: jantar com música"
+cost = "Ninguém ganha o salão inteiro."
+base = -0.8
+drives = { belonging = 0.9, spirituality = 0.3, affection = 0.3 }
+traits = { agreeableness = 0.6, assertiveness = 0.2 }
+image = { generosity = 0.6, sociability = 0.6, civic = 0.4 }
+outcome = "Jantaram ao som do ensaio. Bento errou duas notas e ninguém parou de comer para notar."
+effects = [
+  { flag = "salao_dividido" }, { flag_if_present = { vit = "vit.bento", flag = "bento_tocou" } },
+  { emotion = { who = "presentes", satisfaction = 0.12, loneliness = -0.10 } },
+  { rel = { from = "vit.rosa", to = "vit.bia", affection = 0.10, trust = 0.06 } },
+  { rel = { from = "vit.luca", to = "vit.bia", affection = 0.04 } },
+  { memory = { who = "presentes", text = "Jantamos no salão com o ensaio tocando.", valence = 0.75, importance = 0.65, about = ["vit.bia", "vit.luca"], tags = ["comunidade", "musica", "comida"] } },
+  { memory = { who = "vit.bento", text = "Toquei e ninguém parou de comer. Foi perfeito.", valence = 0.95, importance = 0.9, about = ["vit.luca", "vit.lia"], tags = ["palco", "musica", "coragem"] } },
+]
+[[seed.stage.choice]]
+id = "prioridade_sino"
+label = "Manter a prioridade do ensaio do Sino"
+cost = "O jantar vai para a calçada."
+base = 0.3
+base_why = "O ensaio já estava marcado"
+drives = { tradition = 0.5, spirituality = 0.4, family = 0.4, belonging = -0.4 }
+traits = { conscientiousness = 0.4, agreeableness = -0.3 }
+image = { civic = 0.1, generosity = -0.3 }
+outcome = "O jantar foi para a calçada. O ensaio saiu impecável e um pouco triste."
+effects = [
+  { rel = { from = "vit.rosa", to = "vit.bia", trust = -0.12, resentment = 0.10 } },
+  { rel = { from = "vit.luca", to = "vit.bia", trust = 0.10, affection = 0.06 } },
+  { memory = { who = "vit.rosa", text = "Servimos na calçada. Bia não olhou pela janela.", valence = -0.5, importance = 0.65, about = ["vit.bia"], tags = ["comunidade", "injustica", "comida"] } },
+]
+[[seed.stage.choice]]
+id = "ceder"
+label = "Ceder o salão ao jantar e mandar o ensaio para a rua"
+cost = "O filho vai entender. Ou não."
+drives = { belonging = 0.6, justice = 0.4, family = -0.3 }
+traits = { agreeableness = 0.3, assertiveness = 0.2 }
+bonds = { "vit.luca" = { affection = -0.3 }, "vit.rosa" = { trust = 0.5 } }
+image = { generosity = 0.7 }
+outcome = "Luca tocou na rua e juntou mais gente do que o salão comporta."
+effects = [
+  { rel = { from = "vit.luca", to = "vit.bia", resentment = 0.08 } },
+  { rel = { from = "vit.rosa", to = "vit.bia", trust = 0.10, admiration = 0.08 } },
+  { emotion = { who = "vit.luca", confidence = 0.14, satisfaction = 0.10 } }, { flag = "ensaio_na_rua" },
+  { memory = { who = "vit.luca", text = "Me mandaram para a rua e a rua cantou junto.", valence = 0.75, importance = 0.75, about = ["vit.bia"], tags = ["musica", "orgulho"] } },
+]
+
+# =============================================================== 10. A CHAVE DAS CRIANÇAS
+[[seed]]
+id = "chave_arquivo"
+title = "A sala que todos dizem estar vazia"
+status = "implementada"
+houses = ["casa.valenca", "casa.monteiro", "casa.prado"]
+logline = "Três crianças, uma chave e uma porta que não está na planta."
+place = "lugar.estacao"
+hour = 15.5
+minutes = 60
+days = [5, 40]
+lead_h = 5
+retry_days = 2
+when = [ { flag_not = "arquivo_aberto" } ]
+required = ["vit.lia", "vit.bento"]
+guests = ["vit.lua", "vit.sol", "vit.teo"]
+opening = "A chave entra. Ninguém tinha certeza de que entraria."
+absence = "A porta esperou. Faltou {ausente}."
+[[seed.stage]]
+id = "porta"
+actor = "vit.lia"
+prompt = "A fechadura cede um quarto de volta."
+[[seed.stage.choice]]
+id = "abrir"
+label = "Abrir e ler o que houver"
+cost = "Depois de saber, vai ser difícil não contar."
+base = -1.2
+drives = { knowledge = 0.8, adventure = 0.7, belonging = 0.3 }
+traits = { openness = 0.5, risk_tolerance = 0.4 }
+image = { courage = 0.7 }
+next = "livro"
+outcome = "Bilhetes até o teto e um livro grosso com nomes, datas e moedas somadas a lápis."
+effects = [
+  { flag = "arquivo_aberto" }, { reveal = { fact = "fato.cofre", to = "presentes" } },
+  { memory = { who = "presentes", text = "Abrimos a sala dos bilhetes. Havia um livro com nomes e moedas.", valence = 0.8, importance = 0.88, about = ["vit.lia", "vit.bento"], tags = ["chave", "estacao", "descoberta"] } },
+]
+[[seed.stage.choice]]
+id = "chamar_teo"
+label = "Fechar de novo e chamar o avô Téo"
+cost = "Deixa de ser segredo de criança."
+drives = { security = 0.4, affection = 0.3, tradition = 0.3 }
+traits = { conscientiousness = 0.5, risk_tolerance = -0.4 }
+image = { honesty = 0.5 }
+outcome = "Téo segurou a chave como quem segura um passarinho. 'Quarenta e um anos', disse."
+effects = [
+  { flag = "arquivo_aberto" }, { reveal = { fact = "fato.cofre", to = ["vit.teo", "vit.lia", "vit.bento"] } },
+  { rel = { from = "vit.teo", to = "vit.lia", affection = 0.20, trust = 0.20 } },
+  { emotion = { who = "vit.teo", hope = 0.25, satisfaction = 0.20 } },
+  { memory = { who = "vit.teo", text = "Uma menina me devolveu a chave que perdi há quarenta e um anos.", valence = 0.9, importance = 0.95, about = ["vit.lia", "vit.bento"], tags = ["chave", "perdao", "estacao"] } },
+]
+[[seed.stage]]
+id = "livro"
+actor = "vit.bento"
+prompt = "O livro é pesado. Todos esperam que Bento diga alguma coisa."
+[[seed.stage.choice]]
+id = "contar_adultos"
+label = "Levar o livro à assembleia"
+cost = "Falar em público. Ele preferia tocar."
+base = 1.5
+base_why = "O livro é dos adultos que contribuíram"
+drives = { justice = 0.5, belonging = 0.4, family = 0.3 }
+traits = { honesty = 0.5, assertiveness = 0.5 }
+fears = ["palco"]
+image = { courage = 0.9, civic = 0.6 }
+outcome = "Bento pôs o livro na mesa e disse uma frase só: 'isto é de todo mundo'."
+effects = [
+  { reveal = { fact = "fato.cofre", to = "publico" } }, { news = "Crianças encontram o livro da caixa ferroviária" },
+  { emotion = { who = "vit.bento", confidence = 0.25 } },
+  { memory = { who = "vit.bento", text = "Falei uma frase na frente de adultos. Não errei.", valence = 0.85, importance = 0.88, about = ["vit.lia"], tags = ["palco", "coragem", "estacao"] } },
+]
+[[seed.stage.choice]]
+id = "segredo_nosso"
+label = "Guardar o livro como segredo dos quatro"
+cost = "Um segredo a mais na estação."
+base = -1.4
+drives = { affection = 0.6, belonging = 0.4, comfort = 0.2 }
+traits = { extraversion = -0.4, assertiveness = -0.3 }
+image = { courage = -0.2 }
+outcome = "Juraram pelo piano, pelo rádio, pelo mapa e pelas caixas."
+effects = [
+  { rel = { from = "vit.lia", to = "vit.bento", trust = 0.08 } }, { rel = { from = "vit.bento", to = "vit.lia", trust = 0.06, affection = 0.05 } },
+  { memory = { who = "presentes", text = "Juramos guardar o livro.", valence = 0.5, importance = 0.6, about = ["vit.bento", "vit.lia"], tags = ["segredo", "amizade"] } },
+]
+
+# =============================================================== 11. PROGRAMA DAS SEIS
+[[seed]]
+id = "programa_seis"
+title = "O programa das seis"
+status = "implementada"
+houses = ["casa.salles", "casa.varela"]
+logline = "Malu tem o roteiro, Sol tem a antena e alguém precisa apertar o botão."
+place = "casa.salles"
+hour = 17.75
+minutes = 45
+days = [3, 40]
+lead_h = 4
+retry_days = 2
+when = [ { flag_not = "programa_no_ar" } ]
+required = ["vit.malu", "vit.sol"]
+guests = ["vit.celia", "vit.nilo", "vit.lia"]
+opening = "A luz vermelha é um botão de camisa pintado. Mesmo assim, Malu fica pálida."
+absence = "O programa das seis não teve seis horas. Faltou {ausente}."
+[[seed.stage]]
+id = "botao"
+actor = "vit.malu"
+prompt = "Sol levanta três dedos. Dois. Um."
+[[seed.stage.choice]]
+id = "ao_vivo"
+label = "Entrar no ar"
+cost = "Pode não haver ninguém ouvindo."
+base = -1.5
+drives = { recognition = 1.0, creativity = 0.4, adventure = 0.3 }
+traits = { extraversion = 0.5, risk_tolerance = 0.4 }
+fears = ["irrelevancia", "palco"]
+image = { courage = 0.7, sociability = 0.6 }
+outcome = "'Boa noite, Porto da Lua!' Três janelas da rua aumentaram o volume."
+effects = [
+  { flag = "programa_no_ar" }, { news = "Estreia o programa das seis" },
+  { emotion = { who = "vit.malu", confidence = 0.30, satisfaction = 0.20 } },
+  { rel = { from = "vit.malu", to = "vit.sol", affection = 0.10, trust = 0.14 } },
+  { rel = { from = "vit.sol", to = "vit.malu", affection = 0.08, trust = 0.08 } },
+  { memory = { who = "vit.malu", text = "Entrei no ar. Dona Lídia aumentou o rádio. Eu ouvi daqui.", valence = 0.95, importance = 0.92, about = ["vit.sol"], tags = ["radio", "orgulho", "amizade"] } },
+  { memory = { who = "vit.sol", text = "O rádio funcionou e a Malu disse meu nome.", valence = 0.95, importance = 0.88, about = ["vit.malu"], tags = ["radio", "amizade", "orgulho"] } },
+]
+[[seed.stage.choice]]
+id = "gravar"
+label = "Gravar para passar depois"
+cost = "Fica perfeito e guardado."
+drives = { competence = 0.4, comfort = 0.3, recognition = -0.1 }
+traits = { conscientiousness = 0.4, risk_tolerance = -0.5 }
+image = { courage = -0.3 }
+outcome = "Gravaram onze versões. A melhor foi a terceira, com o cachorro."
+effects = [
+  { project = { vit = "vit.malu", delta = 0.10 } },
+  { rel = { from = "vit.sol", to = "vit.malu", admiration = -0.05 } },
+  { emotion = { who = "vit.malu", frustration = 0.10 } },
+]
+
+# =============================================================== 12. A VALSA
+[[seed]]
+id = "valsa_nina"
+title = "A valsa sem nome"
+status = "implementada"
+houses = ["casa.prado", "casa.monteiro"]
+logline = "Luca termina a música e Nina pergunta como se chama."
+place = "lugar.salao"
+hour = 20.0
+minutes = 45
+days = [7, 60]
+lead_h = 6
+retry_days = 3
+when = [ { flag_not = "luca_nina_resolvido" }, { project = { vit = "vit.luca", min = 0.45 } } ]
+required = ["vit.luca", "vit.nina"]
+guests = ["vit.bento"]
+opening = "O último acorde fica no teto. 'É bonita', diz Nina. 'Tem nome?'"
+absence = "Luca tocou para as cadeiras. Faltou {ausente}."
+[[seed.stage]]
+id = "nome"
+actor = "vit.luca"
+prompt = "A caixa do violão está aberta. A aliança também está ali."
+[[seed.stage.choice]]
+id = "dizer_nome"
+label = "Dizer que se chama Nina"
+cost = "Pode ouvir um segundo não."
+base = -2.6
+drives = { romance = 0.9, affection = 0.5, recognition = 0.2 }
+traits = { honesty = 0.4, risk_tolerance = 0.4, impulsivity = 0.3 }
+fears = ["rejeicao"]
+bonds = { "vit.nina" = { attraction = 0.7, trust = 0.4 } }
+image = { courage = 0.8, honesty = 0.6 }
+next = "resposta_nina"
+outcome = "'Nina', disse Luca, e fechou a caixa com o joelho."
+effects = [ { rel = { from = "vit.nina", to = "vit.luca", trust = 0.06 } } ]
+[[seed.stage.choice]]
+id = "sem_nome"
+label = "Dizer que ainda não tem nome"
+cost = "A música continua anônima. Ele também."
+drives = { security = 0.3, comfort = 0.3, creativity = 0.2 }
+traits = { risk_tolerance = -0.5, assertiveness = -0.3 }
+image = { honesty = -0.4, courage = -0.4 }
+outcome = "'Ainda não.' Nina assobiou o refrão até a porta."
+effects = [
+  { emotion = { who = "vit.luca", frustration = 0.18, hope = 0.04 } },
+  { rel = { from = "vit.nina", to = "vit.luca", affection = 0.04, familiarity = 0.04 } },
+  { again = { seed = "valsa_nina", after_days = 7 } },
+]
+[[seed.stage]]
+id = "resposta_nina"
+actor = "vit.nina"
+prompt = "A valsa tem o nome dela. A padaria também terá."
+[[seed.stage.choice]]
+id = "tentar"
+label = "Dizer: devagar, e sem aliança"
+cost = "Recomeçar é mais difícil que recusar."
+base = 0.5
+base_why = "A música ainda está no ar"
+drives = { romance = 0.6, affection = 0.6, autonomy = -0.1 }
+traits = { openness = 0.3, risk_tolerance = 0.3 }
+fears = ["dependencia"]
+bonds = { "vit.luca" = { attraction = 1.2, affection = 0.8 } }
+image = { honesty = 0.6 }
+outcome = "'Devagar', disse Nina. 'E você guarda isso.' Luca guardou."
+effects = [
+  { flag = "luca_nina_resolvido" }, { agreement = { a = "vit.luca", b = "vit.nina", kind = "sem_rotulo" } },
+  { rel = { from = "vit.nina", to = "vit.luca", attraction = 0.14, affection = 0.12, trust = 0.10 } },
+  { rel = { from = "vit.luca", to = "vit.nina", affection = 0.08, trust = 0.14 } },
+  { memory = { who = "vit.luca", text = "Ela disse devagar. Nunca achei uma palavra tão bonita.", valence = 0.95, importance = 0.95, about = ["vit.nina"], tags = ["amor", "musica", "esperanca"] } },
+]
+[[seed.stage.choice]]
+id = "amigos"
+label = "Dizer que quer a música, não o pedido"
+cost = "Ele pode parar de tocar."
+drives = { autonomy = 0.8, competence = 0.2, affection = 0.1 }
+traits = { honesty = 0.6, assertiveness = 0.4 }
+bonds = { "vit.luca" = { trust = 0.3 } }
+image = { honesty = 0.8, courage = 0.3 }
+outcome = "'A valsa eu quero. O resto, não.' Luca tocou de novo, mais rápido."
+effects = [
+  { flag = "luca_nina_resolvido" },
+  { rel = { from = "vit.luca", to = "vit.nina", attraction = -0.22, trust = 0.08, resentment = 0.06 } },
+  { emotion = { who = "vit.luca", rejection = 0.34, hope = -0.15 } },
+  { memory = { who = "vit.luca", text = "Ela ficou com a valsa e devolveu o resto.", valence = -0.6, importance = 0.92, about = ["vit.nina"], tags = ["amor", "rejeicao", "musica"] } },
+  { memory = { who = "vit.nina", text = "Disse não outra vez, e dessa vez ele escutou.", valence = 0.15, importance = 0.75, about = ["vit.luca"], tags = ["amor", "autonomia"] } },
+]
+
+# ############################################################### sementes autorais, ainda não programadas
+[[seed]]
+id = "bandeira_museu"
+title = "Qual bandeira vai ao museu"
+status = "autoria"
+houses = ["casa.monteiro", "casa.valenca"]
+logline = "O museu pede a bandeira de 41 anos atrás. Lídia tem duas, e uma delas tem nomes no avesso."
+opportunity = "Entregar a da fotografia, a dos grevistas ou as duas com uma condição: que Amália corte a fita."
+needs = "Instituição museu; objeto único com proveniência."
+[[seed]]
+id = "nome_na_lista"
+title = "Um nome que não morreu"
+status = "autoria"
+houses = ["casa.prado"]
+logline = "Íris descobre que o sino toca, todo ano, pelo pai que ela atendeu no ambulatório."
+opportunity = "Confrontar a mãe, contar a Luca, procurar o pai ou pedir que o nome seja riscado sem explicar."
+needs = "Personagem novo com história própria; calendário anual."
+[[seed]]
+id = "merenda_fiscal"
+title = "A auditoria da merenda"
+status = "autoria"
+houses = ["casa.monteiro", "casa.salles"]
+logline = "Um fiscal conta pratos e encontra três a mais."
+opportunity = "Rosa assume, Marta muda a regra, Vera ajusta a planilha ou as famílias se apresentam."
+needs = "Eventos de fiscalização e regra institucional editável."
+[[seed]]
+id = "trem_flagrado"
+title = "O trem das duas e quarenta tem testemunha"
+status = "autoria"
+houses = ["casa.salles", "casa.varela", "casa.prado"]
+logline = "O rádio de Sol grava o trem. Lua desenha a hora. Ada escuta a própria máquina no programa de Malu."
+opportunity = "Pedir segredo às crianças, assumir o trem ou convidá-las para uma viagem."
+needs = "Gravação como objeto de prova."
+[[seed]]
+id = "contadora_avo"
+title = "Chá com a contadora"
+status = "autoria"
+houses = ["casa.valenca", "casa.varela"]
+logline = "Amália convida Noa para tomar chá, sozinha, e pergunta sobre juros."
+opportunity = "Noa pode manter a farsa, corrigi-la ou descobrir que a avó sempre soube."
+needs = "Convites entre casas fora de cenas marcadas."
+[[seed]]
+id = "corrida_feira"
+title = "Boato na feira"
+status = "autoria"
+houses = ["casa.monteiro", "casa.varela"]
+logline = "Um boato diz que o banco vai fechar. Vera precisa sorrir por oito horas."
+opportunity = "Abrir os livros, limitar saques, pedir que Noa deposite em público."
+needs = "Depósitos bancários por pessoa e propagação de pânico."
+[[seed]]
+id = "estagiario_doutora"
+title = "O aniversário da Doutora"
+status = "autoria"
+houses = ["casa.salles"]
+logline = "Os estagiários de Ivo fazem um bolo para a rachadura. Um repórter aparece."
+opportunity = "Rir junto, demitir, explicar ou cortar a primeira fatia."
+needs = "Figurantes nomeados do laboratório."
+[[seed]]
+id = "forno_coletivo"
+title = "O forno do Sino"
+status = "autoria"
+houses = ["casa.monteiro", "casa.prado"]
+logline = "O salão ganha um forno doado. Nina quer alugá-lo; Davi quer estatuto; Bia quer pão."
+opportunity = "Cooperativa de padeiros, contrato individual ou rodízio entre comunidades."
+needs = "Bem coletivo com regra de uso."
+[[seed]]
+id = "retrato_palanque"
+title = "O palanque desenhado"
+status = "autoria"
+houses = ["casa.prado"]
+logline = "O desenho de Lua aparece ampliado no comício do pai. Não foi ele quem mandou."
+opportunity = "Gael pode rir, processar, pedir desculpas ou subir no palanque com ela."
+needs = "Reputação pública com memória de campanha."
+[[seed]]
+id = "bule_sem_tampa"
+title = "A tampa do bule"
+status = "autoria"
+houses = ["casa.valenca"]
+logline = "Lia encontra a tampa do bule na caixa das quase coisas."
+opportunity = "Devolver a Amália, expor no museu ou trocar por uma história."
+needs = "Coleções como objetos com dono."
+[[seed]]
+id = "carona_greve"
+title = "A carona"
+status = "autoria"
+houses = ["casa.monteiro", "casa.varela"]
+logline = "Raul conta, rindo, que deu carona a Davi no dia da greve. Ninguém mais ri."
+opportunity = "Negar, assumir, agradecer com atraso ou devolver a carona."
+needs = "Consequências sindicais e quórum interno."
+[[seed]]
+id = "mudanca_ambulatorio"
+title = "Quarenta caixas até domingo"
+status = "autoria"
+houses = ["casa.prado", "casa.salles"]
+logline = "Íris decide mudar o ambulatório à noite, com quem aparecer."
+opportunity = "Pedir autorização, pedir perdão ou pedir um caminhão a Raul."
+needs = "Mudança de endereço de instituição."

@@ -1,0 +1,24 @@
+<!doctype html><html lang=pt-BR><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>VITS · Porto da Lua</title>
+<style>body{background:#f6efdf;color:#183c39;margin:auto;max-width:690px;padding:22px;font:16px/1.45 system-ui}header{color:#a5422a;letter-spacing:3px;font-size:12px;font-weight:bold}h1,h2{font:normal 38px Georgia;margin:14px 0}h2{font-size:27px}button,select{padding:11px;border:1px solid #b5b5a2;border-radius:12px;background:white;color:inherit;font:inherit;max-width:100%}nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}article{padding:22px;background:#fffaf1;border-radius:20px;margin:14px 0}blockquote{margin:15px 0;font:italic 21px/1.4 Georgia}section{background:#164841;color:white;padding:19px;border-radius:17px}small{display:block;opacity:.85}b{color:#ab4129}input{width:100%;accent-color:#ab4129}button{cursor:pointer}summary{cursor:pointer}</style>
+<header>VITS　/　PORTO DA LUA　 •　01</header><h1>O último trem</h1>Faltam sete dias para decidir o futuro da estação. Quem vai aparecer para votar?
+<nav><select id="mode" aria-label="Modelo"><option value="deep">Deep · avançado</option><option value="lite">Lite · simples</option></select><select id="house" aria-label="Casa"></select><select id="who" aria-label="Vit"></select></nav>
+<div id="card"></div><nav><button id="play">▶ Reproduzir</button><select id="speed" aria-label="Velocidade"><option value="2000">1×</option><option value="1000">2×</option><option value="500">4×</option></select></nav>
+<input id="day" type=range min=1 max=14 value=1 aria-label="Dia"><section id="status"></section><p><small>Replay local · semente 0 · dois modelos pré-calculados. Trocar o modelo compara trajetórias desde o primeiro dia.</small></p>
+<script>
+const [people,data]=/*DADOS*/;
+const $=id=>document.getElementById(id)
+function select(id,items){$(id).replaceChildren(...items.map(x=>new Option(x,x)))}
+select('house',[...new Set(Object.values(people).map(p=>p.casa))])
+function family(){select('who',Object.keys(people).filter(x=>people[x].casa===$('house').value));draw()}
+function draw(){
+const n=$('who').value,p=people[n],d=+$('day').value,[money,vote,events,fund]=data[$('mode').value][d-1],e=events.find(x=>x.nome===n)
+$('card').innerHTML='<article><small>'+p.papel+' · '+p.idade+' anos</small><h2>'+n+' '+p.casa+'</h2><b>'+p.traço+' · '+p.drive+' · '+p.fé+'</b><blockquote>“'+p.lembrança+'”</blockquote>'+p.desejo+'<p>Medo de '+p.medo+'.</p><p><button id="link">Seguir '+p.alvo+' ↗</button></p><small>Sensibilidade ao ruído '+Math.round(p.sono*100)+'/100</small></article>'
+$('link').onclick=()=>{$('house').value=people[p.alvo].casa;family();$('who').value=p.alvo;draw()}
+$('status').innerHTML='DIA '+d+' / 14<h2>'+e.ação+'</h2>Energia '+e.energia+' · Confiança em '+p.alvo+' '+e.confiança+'<p>Caixa da casa após despesas · '+money[p.casa]+' coroas<br>Fundo comum · '+fund+' coroas<br>Estação · '+(vote||'votação aberta')+'</p><details><summary>Como decidiu?</summary>Trabalho / encontro / mutirão / assembleia<br>'+e.pontos.join(' · ')+'<p>Maior pontuação vence. Energia abaixo de 35 impõe descanso. Menores ficam fora de trabalho e voto.</p></details>'}
+$('house').onchange=family;$('who').onchange=$('mode').onchange=$('day').oninput=draw
+let timer
+function pause(){clearInterval(timer);timer=null;$('play').textContent='▶ Reproduzir'}
+$('play').onclick=()=>{if(timer)return pause();if(+$('day').value===14){$('day').value=1;draw()}$('play').textContent='Pausa';timer=setInterval(()=>{$('day').stepUp();draw();if(+$('day').value===14)pause()},+$('speed').value)}
+$('speed').onchange=()=>{if(timer){pause();$('play').click()}}
+family()
+</script></html>

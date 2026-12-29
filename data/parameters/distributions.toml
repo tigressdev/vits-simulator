@@ -1,0 +1,219 @@
+# Registro de variáveis aleatórias. O motor só sorteia o que está documentado aqui.
+# evidence: "hipotético" | "direção empírica" | "forma empírica" | "ordem de grandeza empírica"
+# correlations: texto; as correlações numéricas dos traços estão em traits.toml
+
+[[dist]]
+id = "traco.latente"
+meaning = "Valor de um traço em Vits sintéticos (os 30 originais têm valores autorais)"
+family = "beta"
+params = { a = 2.6, b = 2.6 }
+units = "0 a 1"
+bounds = [0.02, 0.98]
+correlations = "Cópula gaussiana com a matriz de traits.toml"
+update = "uma vez, na criação"
+evidence = "hipotético"
+effect = "Maioria moderada, extremos raros. Nada de normal cortada nas bordas."
+
+[[dist]]
+id = "drive.peso"
+meaning = "Peso de uma motivação em Vits sintéticos"
+family = "beta"
+params = { a = 1.4, b = 2.8 }
+units = "0 a 1"
+bounds = [0.02, 0.98]
+correlations = "Deslocado pelos traços em psychology/traits.py"
+update = "uma vez, na criação; muda devagar com experiências"
+evidence = "hipotético"
+effect = "Assimétrica: poucas motivações fortes e muitas fracas."
+
+[[dist]]
+id = "corpo.latente"
+meaning = "Componente latente de predisposição corporal"
+family = "normal"
+params = { mu = 0.0, sigma = 1.0 }
+units = "desvios"
+bounds = [-3.5, 3.5]
+correlations = "Entre parentes, pelo modelo infinitesimal"
+update = "uma vez, na criação"
+evidence = "forma empírica"
+effect = "Irmãos parecidos, nunca idênticos."
+
+[[dist]]
+id = "corpo.predisposicao"
+meaning = "Marginal observável das predisposições corporais"
+family = "beta"
+params = { a = 2.2, b = 2.2 }
+units = "0 a 1"
+bounds = [0.02, 0.98]
+correlations = "Recebe o latente herdado"
+update = "uma vez, na criação"
+evidence = "hipotético"
+effect = "Sono leve, apetite, recuperação e demais predisposições."
+
+[[dist]]
+id = "acao.duracao"
+meaning = "Multiplicador de duração de uma atividade"
+family = "lognormal"
+params = { median = 1.0, sigma = 0.22 }
+units = "razão"
+bounds = [0.55, 1.9]
+correlations = "nenhuma"
+update = "a cada atividade"
+evidence = "forma empírica"
+effect = "Duas idas à feira nunca duram o mesmo. Cauda para atrasos."
+
+[[dist]]
+id = "sono.latencia"
+meaning = "Minutos para voltar a dormir depois de acordar com barulho"
+family = "gamma"
+params = { k = 2.0, scale = 11.0 }
+units = "minutos"
+bounds = [3.0, 110.0]
+correlations = "Multiplicado por estresse e sensibilidade"
+update = "a cada despertar"
+evidence = "hipotético"
+effect = "A maioria volta logo; pessoas tensas ficam olhando o teto."
+
+[[dist]]
+id = "ruido.trem"
+meaning = "Atraso do trem de manutenção em relação às 02h40"
+family = "gamma"
+params = { k = 2.5, scale = 9.0 }
+units = "minutos"
+bounds = [0.0, 120.0]
+correlations = "nenhuma"
+update = "a cada terceira noite, como na 0.1"
+evidence = "hipotético"
+effect = "O barulho que ninguém sabe explicar."
+
+[[dist]]
+id = "social.qualidade"
+meaning = "Oscilação de uma conversa em torno do que o vínculo prevê"
+family = "normal"
+params = { mu = 0.0, sigma = 0.30 }
+units = "pontos de qualidade"
+bounds = [-0.9, 0.9]
+correlations = "Metade do desvio é comum aos dois, metade é de cada um"
+update = "a cada interação"
+evidence = "hipotético"
+effect = "Bons amigos têm dias ruins, e cada lado sai com a própria versão."
+
+[[dist]]
+id = "social.limiar"
+meaning = "Limiar de risco acumulado de um impulso"
+family = "exponential"
+params = { scale = 1.0 }
+units = "adimensional"
+bounds = [0.0, 1e13]
+correlations = "nenhuma"
+update = "a cada renovação do impulso"
+evidence = "forma empírica"
+effect = "Dois dias iguais não despertam a mesma vontade."
+
+[[dist]]
+id = "social.quimica"
+meaning = "Afinidade espontânea, dirigida, entre dois adultos"
+family = "beta"
+params = { a = 1.3, b = 4.5 }
+units = "0 a 1"
+bounds = [0.0, 1.0]
+correlations = "A→B e B→A são sorteios separados"
+update = "fixa para o par"
+evidence = "hipotético"
+effect = "Atração não é simétrica nem deduzida de rótulos."
+
+[[dist]]
+id = "rumor.fidelidade"
+meaning = "Fração da certeza que sobrevive a cada boca"
+family = "beta"
+params = { a = 7.0, b = 2.2 }
+units = "0 a 1"
+bounds = [0.2, 0.99]
+correlations = "Multiplicada pela confiança em quem conta"
+update = "a cada relato"
+evidence = "direção empírica"
+effect = "Boato de terceira mão chega fraco."
+
+[[dist]]
+id = "objeto.falha"
+meaning = "Horas de uso até um eletrodoméstico quebrar"
+family = "weibull"
+params = { k = 1.7, scale = 1.0 }
+units = "vidas características do objeto"
+bounds = [0.0, 1e13]
+correlations = "Acelerada por falta de manutenção"
+update = "a cada conserto ou compra"
+evidence = "forma empírica"
+effect = "Fogão velho quebra mais, e na pior semana."
+
+[[dist]]
+id = "casa.imprevistos"
+meaning = "Número de pequenos imprevistos domésticos em uma semana"
+family = "negativebinomial"
+params = { mu = 0.8, r = 1.2 }
+units = "contagem por semana"
+bounds = [0, 6]
+correlations = "nenhuma"
+update = "semanal"
+evidence = "forma empírica"
+effect = "Semanas calmas e, às vezes, tudo junto. Mais dispersa que Poisson."
+
+[[dist]]
+id = "casa.imprevisto_custo"
+meaning = "Custo de um imprevisto doméstico"
+family = "lognormal"
+params = { median = 5.0, sigma = 0.7 }
+units = "coroas"
+bounds = [1.0, 60.0]
+correlations = "Multiplicado pelo tamanho da casa"
+update = "a cada imprevisto"
+evidence = "forma empírica"
+effect = "Quase sempre barato, raramente um telhado."
+
+[[dist]]
+id = "feira.movimento"
+meaning = "Número de fregueses extras de uma banca em um turno"
+family = "poisson"
+params = { rate = 5.0 }
+units = "fregueses"
+bounds = [0, 20]
+correlations = "Taxa ajustada pela habilidade do vendedor"
+update = "a cada turno de venda"
+evidence = "forma empírica"
+effect = "Renda variável de quem vive de banca."
+
+[[dist]]
+id = "vitcoin.choque"
+meaning = "Choque diário do logaritmo do preço da Vitcoin fictícia"
+family = "normal"
+params = { mu = 0.0, sigma = 0.09 }
+units = "log-preço"
+bounds = [-0.22, 0.22]
+correlations = "Reversão à média no motor"
+update = "diária"
+evidence = "hipotético"
+effect = "Euforia e susto com teto. Sem relação com ativos reais."
+
+[[dist]]
+id = "alergia"
+meaning = "Presença de uma alergia alimentar específica em Vits sintéticos"
+family = "bernoulli"
+params = { p = 0.06 }
+units = "0 ou 1"
+bounds = [0, 1]
+correlations = "Limiar sobre latente herdado"
+update = "uma vez, na criação"
+evidence = "hipotético"
+effect = "Muda o cardápio, nunca o caráter."
+
+[[dist]]
+id = "crianca.interpretacao"
+meaning = "Ruído na leitura que uma criança faz de uma crise"
+family = "normal"
+params = { mu = 0.0, sigma = 0.35 }
+units = "utils"
+bounds = [-1.2, 1.2]
+correlations = "nenhuma"
+update = "a cada evento marcante"
+evidence = "hipotético"
+effect = "Irmãos tiram lições diferentes da mesma conta vencida."

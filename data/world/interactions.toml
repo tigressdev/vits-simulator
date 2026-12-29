@@ -1,0 +1,380 @@
+# Interações entre duas pessoas. Quem procura decide pela própria utilidade; quem é procurado responde pela dele.
+# bond: peso do vínculo de quem inicia com o alvo. accept: peso do vínculo do alvo com quem inicia.
+# good / bad: efeito máximo por dimensão quando o encontro vai bem ou mal (escala relation_step).
+# grudge: lembranças ruins com a pessoa empurram para a ação em vez de afastar dela.
+# adult: só maiores, sem parentesco. remote: funciona por telefone.
+
+[[interaction]]
+id = "conversar"
+label = "Conversar com {alvo}"
+doing = "conversando com {alvo}"
+past = "conversou com {alvo}"
+group = "social"
+minutes = 26
+needs = { social = 16, fun = 5 }
+drives = { belonging = 0.5, affection = 0.35 }
+traits = { extraversion = 0.8 }
+bond = { affection = 0.8, familiarity = 0.5, trust = 0.2, resentment = -1.2 }
+accept = { base = 1.5, affection = 1.2, trust = 0.4, resentment = -1.8 }
+good = { affection = 0.8, trust = 0.5, familiarity = 0.9 }
+bad = { affection = -0.7, trust = -0.3, resentment = 0.5, familiarity = 0.3 }
+image = { sociability = 0.6 }
+impulse = "contact"
+routine = true
+lite = true
+[[interaction]]
+id = "telefonar"
+label = "Ligar para {alvo}"
+doing = "ao telefone com {alvo}"
+past = "ligou para {alvo}"
+group = "social"
+minutes = 13
+needs = { social = 9, fun = 3 }
+drives = { belonging = 0.35, affection = 0.35 }
+traits = { extraversion = 0.4 }
+bond = { affection = 1.0, familiarity = 0.6, resentment = -1.2 }
+accept = { base = 1.6, affection = 1.3, familiarity = 0.6, resentment = -2.0 }
+good = { affection = 0.5, trust = 0.3, familiarity = 0.5 }
+bad = { affection = -0.5, resentment = 0.4 }
+image = { sociability = 0.4 }
+impulse = "contact"
+cooldown_h = 5
+remote = true
+routine = true
+lite = true
+[[interaction]]
+id = "desabafar"
+tags = ["confianca", "ternura"]
+label = "Desabafar com {alvo}"
+doing = "desabafando com {alvo}"
+past = "desabafou com {alvo}"
+group = "social"
+minutes = 38
+start_cost = 0.4
+pace_h = 20
+needs = { social = 20 }
+drives = { affection = 0.8, belonging = 0.2 }
+traits = { emotionality = 0.6, honesty = 0.3 }
+bond = { trust = 1.7, affection = 0.7, resentment = -1.6 }
+accept = { base = 0.9, affection = 1.4, trust = 0.6, resentment = -1.6 }
+good = { affection = 1.1, trust = 1.3, familiarity = 0.9 }
+bad = { trust = -1.2, resentment = 0.4 }
+emotions = { stress = -0.18, loneliness = -0.22 }
+image = { honesty = 0.4 }
+fears = ["pena", "exposicao"]
+impulse = "unburden"
+cooldown_h = 20
+requires = ["burden", "trusts_target"]
+[[interaction]]
+id = "brincar"
+tags = ["riso", "amizade"]
+label = "Brincar com {alvo}"
+doing = "brincando com {alvo}"
+past = "brincou com {alvo}"
+group = "social"
+minutes = 42
+needs = { fun = 24, social = 14, hygiene = -4 }
+drives = { affection = 0.4, family = 0.35, creativity = 0.2, adventure = 0.15 }
+traits = { extraversion = 0.4, openness = 0.3 }
+bond = { affection = 1.0, familiarity = 0.4, resentment = -1.2 }
+accept = { base = 1.8, affection = 1.2, resentment = -1.4 }
+good = { affection = 1.0, trust = 0.5, familiarity = 0.8 }
+bad = { affection = -0.5, resentment = 0.4 }
+image = { sociability = 0.5, generosity = 0.2 }
+impulse = "contact"
+routine = true
+lite = true
+requires = ["child_involved"]
+[[interaction]]
+id = "ajudar"
+tags = ["gentileza", "gratidao"]
+label = "Dar uma mão a {alvo}"
+doing = "dando uma mão a {alvo}"
+past = "deu uma mão a {alvo}"
+group = "cuidado"
+minutes = 48
+start_cost = 0.35
+pace_h = 14
+needs = { social = 7 }
+drives = { belonging = 0.35, competence = 0.3, family = 0.3, justice = 0.2, affection = 0.25 }
+traits = { agreeableness = 0.9, conscientiousness = 0.2 }
+bond = { affection = 0.8, respect = 0.3, resentment = -1.6 }
+accept = { base = 1.4, trust = 0.9, affection = 0.5, resentment = -1.2 }
+good = { affection = 1.0, trust = 0.9, admiration = 1.0, respect = 0.6, familiarity = 0.6 }
+bad = { trust = -0.4, resentment = 0.3 }
+effort = 1.8
+image = { generosity = 0.9, diligence = 0.3 }
+cooldown_h = 16
+requires = ["helpable"]
+
+[[interaction]]
+id = "ensinar"
+tags = ["aprendizado"]
+label = "Ensinar algo a {alvo}"
+doing = "ensinando {alvo}"
+past = "ensinou algo a {alvo}"
+group = "cuidado"
+minutes = 50
+start_cost = 0.3
+pace_h = 20
+needs = { social = 7, fun = 3 }
+drives = { knowledge = 0.35, competence = 0.5, tradition = 0.5, family = 0.35, recognition = 0.2 }
+traits = { conscientiousness = 0.3, openness = 0.3 }
+bond = { affection = 0.7, familiarity = 0.3, resentment = -1.2 }
+accept = { base = 0.9, admiration = 1.2, respect = 0.8, affection = 0.5, resentment = -1.4 }
+good = { admiration = 1.3, respect = 0.9, affection = 0.6, familiarity = 0.6 }
+bad = { admiration = -0.5, resentment = 0.5 }
+image = { generosity = 0.5, diligence = 0.3 }
+cooldown_h = 40
+requires = ["mentor"]
+[[interaction]]
+id = "fofocar"
+tags = ["segredo"]
+label = "Contar uma novidade a {alvo}"
+doing = "de cochicho com {alvo}"
+past = "contou uma novidade a {alvo}"
+group = "social"
+minutes = 20
+pace_h = 6
+needs = { social = 13, fun = 8 }
+drives = { recognition = 0.35, belonging = 0.4, power = 0.25 }
+traits = { honesty = -0.7, extraversion = 0.4 }
+bond = { familiarity = 0.8, trust = 0.6, affection = 0.3, resentment = -1.0 }
+accept = { base = 1.4, familiarity = 0.6, affection = 0.6, resentment = -1.4 }
+good = { familiarity = 1.0, affection = 0.5, trust = 0.2 }
+bad = { trust = -0.7 }
+image = { sociability = 0.3, honesty = -0.4 }
+cooldown_h = 14
+requires = ["news"]
+[[interaction]]
+id = "debater"
+tags = ["estacao", "campanha"]
+label = "Discutir a estação com {alvo}"
+doing = "discutindo a estação com {alvo}"
+past = "discutiu o futuro da estação com {alvo}"
+group = "cívico"
+minutes = 32
+start_cost = 0.3
+pace_h = 9
+needs = { social = 10, fun = 2 }
+drives = { justice = 0.5, power = 0.45, knowledge = 0.3, recognition = 0.2 }
+traits = { assertiveness = 0.6, openness = 0.2 }
+bond = { respect = 0.7, trust = 0.4, familiarity = 0.3, resentment = -0.4 }
+accept = { base = 0.7, respect = 0.9, affection = 0.4, resentment = -1.2 }
+good = { respect = 0.9, familiarity = 0.6, trust = 0.3 }
+bad = { affection = -0.6, resentment = 0.7, respect = -0.2 }
+image = { civic = 0.6 }
+fears = ["conflito"]
+cooldown_h = 26
+min_age = 16
+requires = ["vote_pending"]
+[[interaction]]
+id = "discutir"
+grudge = true
+label = "Bater boca com {alvo}"
+doing = "batendo boca com {alvo}"
+past = "bateu boca com {alvo}"
+group = "conflito"
+minutes = 14
+start_cost = 1.9
+pace_h = 20
+needs = { social = 2 }
+drives = { autonomy = 0.4, justice = 0.15 }
+traits = { agreeableness = -1.0, impulsivity = 0.8, assertiveness = 0.3 }
+bond = { resentment = 2.0, affection = -0.4 }
+accept = { base = 3.0 }
+good = { resentment = -0.8, familiarity = 0.4 }
+bad = { affection = -1.6, trust = -1.0, resentment = 1.8, respect = -0.6 }
+emotions = { frustration = -0.12, stress = 0.10 }
+image = { courage = 0.1, sociability = -0.3, generosity = -0.2 }
+fears = ["conflito", "conflito_familiar", "abandono"]
+impulse = "confront"
+cooldown_h = 22
+lite = true
+requires = ["quarrel"]
+[[interaction]]
+id = "confrontar"
+grudge = true
+tags = ["injustica", "verdade"]
+label = "Tirar satisfação com {alvo}"
+doing = "tirando satisfação com {alvo}"
+past = "tirou satisfação com {alvo}"
+group = "conflito"
+minutes = 24
+major = true
+start_cost = 1.4
+pace_h = 60
+needs = { social = 3 }
+drives = { justice = 0.7, autonomy = 0.35, recognition = 0.2 }
+traits = { assertiveness = 0.9, honesty = 0.5, agreeableness = -0.3 }
+bond = { resentment = 1.6 }
+accept = { base = 1.0, respect = 0.8, affection = 0.6 }
+good = { resentment = -1.8, trust = 0.8, respect = 0.9 }
+bad = { trust = -1.3, resentment = 1.2, affection = -0.9 }
+emotions = { frustration = -0.18 }
+image = { courage = 0.8, honesty = 0.5 }
+fears = ["conflito", "conflito_familiar", "abandono"]
+impulse = "confront"
+cooldown_h = 60
+min_age = 12
+requires = ["grievance_with_target"]
+[[interaction]]
+id = "pedir_desculpas"
+tags = ["perdao", "culpa"]
+label = "Pedir desculpas a {alvo}"
+doing = "pedindo desculpas a {alvo}"
+past = "pediu desculpas a {alvo}"
+group = "cuidado"
+minutes = 14
+start_cost = 0.5
+pace_h = 20
+needs = { social = 6 }
+drives = { affection = 0.6, belonging = 0.4, justice = 0.2 }
+traits = { honesty = 0.6, agreeableness = 0.6, assertiveness = -0.1 }
+bond = { affection = 1.6, resentment = -0.8 }
+accept = { base = 0.6, affection = 1.6, resentment = -0.6 }
+good = { resentment = -2.6, trust = 0.9, affection = 0.7 }
+bad = { resentment = 0.3 }
+emotions = { stress = -0.08 }
+image = { honesty = 0.7, courage = 0.3 }
+fears = ["rejeicao"]
+cooldown_h = 24
+min_age = 6
+requires = ["guilt"]
+[[interaction]]
+id = "presentear"
+tags = ["gentileza"]
+label = "Levar um agrado para {alvo}"
+doing = "entregando um agrado a {alvo}"
+past = "levou um agrado para {alvo}"
+group = "cuidado"
+minutes = 16
+start_cost = 0.9
+pace_h = 110
+needs = { social = 6, fun = 3 }
+drives = { affection = 0.6, recognition = 0.2, romance = 0.2 }
+traits = { agreeableness = 0.5 }
+bond = { affection = 1.4, attraction = 0.6, resentment = -1.8 }
+accept = { base = 1.9, affection = 0.8, resentment = -1.6 }
+good = { affection = 1.4, trust = 0.5, admiration = 0.5 }
+bad = { resentment = 0.4 }
+cost = 2.5
+image = { generosity = 0.8 }
+cooldown_h = 96
+min_age = 12
+[[interaction]]
+id = "flertar"
+tags = ["amor"]
+label = "Flertar com {alvo}"
+doing = "de conversa mole com {alvo}"
+past = "flertou com {alvo}"
+group = "romance"
+minutes = 22
+start_cost = 0.6
+pace_h = 10
+needs = { social = 10, fun = 11 }
+drives = { romance = 1.0, affection = 0.25, recognition = 0.1 }
+traits = { extraversion = 0.4, risk_tolerance = 0.3 }
+bond = { attraction = 2.2, affection = 0.4, resentment = -1.4 }
+accept = { base = -0.7, attraction = 3.0, affection = 0.9, resentment = -1.8 }
+good = { attraction = 1.1, affection = 0.8, familiarity = 0.7 }
+bad = { attraction = -0.6, affection = -0.2 }
+image = { courage = 0.2, sociability = 0.3 }
+fears = ["rejeicao"]
+impulse = "romance"
+cooldown_h = 16
+adult = true
+requires = ["attracted"]
+[[interaction]]
+id = "sair_juntos"
+tags = ["amor"]
+label = "Convidar {alvo} para sair"
+doing = "passeando com {alvo}"
+past = "saiu para passear com {alvo}"
+group = "romance"
+minutes = 95
+major = true
+start_cost = 0.5
+pace_h = 30
+needs = { social = 24, fun = 24, hygiene = -4 }
+drives = { romance = 0.9, affection = 0.6, adventure = 0.2 }
+traits = { extraversion = 0.2, assertiveness = 0.3 }
+bond = { attraction = 1.8, affection = 1.2, trust = 0.4, resentment = -1.8 }
+accept = { base = -1.1, attraction = 2.8, affection = 1.2, trust = 0.6, resentment = -1.8 }
+good = { attraction = 1.0, affection = 1.4, trust = 0.8, familiarity = 1.2 }
+bad = { attraction = -0.8, affection = -0.5 }
+cost = 3.0
+image = { sociability = 0.3 }
+fears = ["rejeicao"]
+impulse = "romance"
+cooldown_h = 44
+adult = true
+requires = ["dating_ready", "daytime"]
+[[interaction]]
+id = "propor_acordo"
+tags = ["amor", "promessa"]
+label = "Propor um acordo a {alvo}"
+doing = "combinando o que são com {alvo}"
+past = "propôs um acordo a {alvo}"
+group = "romance"
+minutes = 40
+start_cost = 2.2
+pace_h = 96
+needs = { social = 10 }
+drives = { affection = 0.8, family = 0.4, security = 0.2, romance = 0.1 }
+traits = { honesty = 0.5, assertiveness = 0.4 }
+bond = { attraction = 1.2, affection = 1.6, trust = 1.0, resentment = -2.0 }
+accept = { base = -1.9, attraction = 1.8, affection = 2.0, trust = 1.6, resentment = -2.0 }
+good = { affection = 1.6, trust = 1.6 }
+bad = { attraction = -0.8, trust = -0.4, affection = -0.6 }
+image = { courage = 0.5, honesty = 0.5 }
+fears = ["rejeicao", "dependencia"]
+cooldown_h = 96
+adult = true
+major = true
+requires = ["commitment_ready"]
+[[interaction]]
+id = "pedir_emprestimo"
+tags = ["divida", "dinheiro"]
+label = "Pedir dinheiro emprestado a {alvo}"
+doing = "pedindo dinheiro emprestado a {alvo}"
+past = "pediu dinheiro emprestado a {alvo}"
+group = "compra"
+minutes = 20
+start_cost = 1.0
+pace_h = 72
+needs = { social = 3 }
+drives = { security = 0.8, autonomy = -0.4, recognition = -0.4 }
+traits = { assertiveness = 0.3 }
+bond = { trust = 1.0, affection = 0.8, resentment = -1.6 }
+accept = { base = -0.6, trust = 2.2, affection = 1.2, resentment = -1.8 }
+good = { trust = 0.3, admiration = 0.4 }
+bad = { resentment = 0.5, affection = -0.4 }
+fears = ["divida", "dependencia", "pena", "rejeicao"]
+cooldown_h = 48
+min_age = 18
+major = true
+requires = ["needs_loan", "target_can_lend"]
+[[interaction]]
+id = "cobrar"
+grudge = true
+tags = ["divida", "recibo"]
+label = "Cobrar {alvo}"
+doing = "cobrando {alvo}"
+past = "cobrou {alvo}"
+group = "conflito"
+minutes = 16
+start_cost = 0.8
+pace_h = 40
+needs = {}
+drives = { wealth = 0.5, security = 0.5, justice = 0.35 }
+traits = { assertiveness = 0.7, agreeableness = -0.4 }
+bond = { resentment = 0.8, affection = -0.6 }
+accept = { base = 0.4, respect = 0.9, trust = 0.4 }
+good = { respect = 0.4, trust = 0.4, resentment = -0.3 }
+bad = { affection = -0.9, resentment = 1.0 }
+image = { courage = 0.3 }
+fears = ["conflito"]
+cooldown_h = 40
+min_age = 18
+requires = ["target_owes"]

@@ -1,0 +1,495 @@
+# Casa Valença. Textos em português; chaves em inglês. gender serve só à concordância gramatical.
+# traits, drives, body, faith em 0..1. politics: property/distribution/regime/culture em -1..1, openness/engagement em 0..1.
+#   property: -1 privada, +1 coletiva | distribution: -1 mercado, +1 redistribuição
+#   regime: -1 monarquia, +1 república | culture: -1 tradicional, +1 liberal
+# v01: valores originais da 0.1, preservados para rastreabilidade.
+
+[[vit]]
+id = "vit.amalia"
+name = "Amália"
+gender = "f"
+age = 76
+role = "matriarca Valença"
+parents = []
+education = "Preceptores e um inverno de conservatório"
+v01 = { drive = "prestígio", trait = "generosa em segredo", initiative = 3, caution = 5 }
+voice = "Nesta casa ninguém passa fome. Passa-se vergonha, que é mais discreta."
+bio = "Foi dama de companhia na última coroação. Guarda o vestido, não a conta do costureiro. Há quarenta e um anos recebe as terças-feiras com o mesmo bule, hoje sem tampa. Conhece de cor o aniversário de cada feirante e manda recados sem assinatura quando alguém adoece."
+public = "A última dama do Porto. Orgulhosa, educada, um pouco surda quando convém."
+secret = "Vendeu a própria aliança para pagar o enterro de um antigo criado e disse à família que a perdeu no jardim."
+contradiction = "Ajuda todo mundo às escondidas e se ofende quando alguém tenta ajudá-la."
+hook = "Aceitou receber Raul para jantar, desde que a prataria volte antes da sopa."
+humor = "Chama a goteira da biblioteca azul de fonte interna."
+aspiration = "Ser lembrada pela casa cheia, não pelo que a casa perdeu."
+project = { name = "as cartas de agradecimento atrasadas", drives = { tradition = 0.5, affection = 0.4, recognition = 0.2 } }
+traits = { openness = 0.42, conscientiousness = 0.74, extraversion = 0.52, agreeableness = 0.70, emotionality = 0.46, honesty = 0.44, impulsivity = 0.18, risk_tolerance = 0.20, assertiveness = 0.60 }
+drives = { recognition = 0.88, family = 0.80, tradition = 0.76, belonging = 0.52, affection = 0.46, spirituality = 0.44, comfort = 0.36, security = 0.40, justice = 0.24, autonomy = 0.34 }
+self_image = { generosity = 0.35, diligence = 0.55, courage = 0.60, sociability = 0.62, honesty = 0.80, civic = 0.45 }
+body = { noise_sensitivity = 0.70, sleep_recovery = 0.38, appetite = 0.30, satiety = 0.70, metabolism = 0.32, activity = 0.30, stress_sensitivity = 0.44 }
+faith = { community = "inst.sino", conviction = 0.62, practice = 0.78, authority = 0.60, tolerance = 0.58 }
+politics = { property = -0.35, distribution = 0.05, regime = -0.60, culture = -0.55, openness = 0.50, engagement = 0.45 }
+money = { wallet = 6 }
+look = { skin = "#f0d3bd", hair = "#e9e4dc", style = "coque", glasses = false, extra = "camafeu", cloth = "#6d2536", face = "longo" }
+[[vit.fear]]
+text = "ser alvo de pena"
+tags = ["pena", "dependencia"]
+weight = 0.85
+[[vit.want]]
+text = "Quero devolver o favor sem que descubram que não tenho dinheiro."
+match = { action = ["presentear", "ajudar"], target = "vit.lidia" }
+weight = 0.9
+[[vit.want]]
+text = "Quero a mesa completa quando Raul se sentar."
+match = { seed = "prata_jantar" }
+weight = 0.7
+[[vit.milestone]]
+text = "Agradecer Lídia de um jeito que ela perceba"
+when = [{ rel = { from = "vit.lidia", to = "vit.amalia", dim = "affection", min = 0.62 } }]
+[[vit.milestone]]
+text = "Sentar a família inteira à mesa sem faltar talher"
+when = [{ flag = "prata_resolvida" }]
+[[vit.memory]]
+text = "Lídia consertou meu vestido da coroação sem cobrar."
+about = ["vit.lidia"]
+valence = 0.75
+importance = 0.8
+tags = ["divida", "gentileza", "coroa"]
+days_ago = 15000
+[[vit.memory]]
+text = "Otávio, aos onze anos, perguntou da janela se a bandeira nova também era nossa."
+about = ["vit.otavio"]
+valence = -0.35
+importance = 0.7
+tags = ["coroa", "familia"]
+days_ago = 14965
+[[vit.memory]]
+text = "Beatriz disse que a prataria estava no polimento. Já faz nove meses."
+about = ["vit.beatriz"]
+valence = -0.30
+importance = 0.55
+tags = ["prata", "suspeita"]
+days_ago = 270
+[[vit.memory]]
+text = "Lia dormiu com a cabeça no meu colo enquanto chovia dentro da biblioteca azul."
+about = ["vit.lia"]
+valence = 0.85
+importance = 0.5
+tags = ["familia", "ternura"]
+days_ago = 60
+[vit.bonds]
+"vit.lidia" = { affection = 0.55, trust = 0.60, admiration = 0.55, respect = 0.70, familiarity = 0.60, note = "dívida de gratidão de quarenta e um anos" }
+"vit.otavio" = { affection = 0.68, trust = 0.55, respect = 0.40, resentment = 0.10, familiarity = 1.0 }
+"vit.beatriz" = { affection = 0.60, trust = 0.42, respect = 0.50, resentment = 0.15, familiarity = 1.0 }
+"vit.lia" = { affection = 0.85, trust = 0.70, familiarity = 0.95 }
+"vit.ines" = { affection = 0.66, trust = 0.62, respect = 0.55, familiarity = 0.92 }
+"vit.tomas" = { affection = 0.62, trust = 0.24, familiarity = 0.92 }
+"vit.raul" = { affection = -0.10, trust = 0.05, respect = 0.10, familiarity = 0.30, note = "novo-rico que ela resolveu suportar" }
+"vit.bia" = { affection = 0.40, trust = 0.55, respect = 0.60, familiarity = 0.50 }
+
+[[vit]]
+id = "vit.otavio"
+name = "Otávio"
+gender = "m"
+age = 52
+role = "filho de Amália, restaurador monarquista"
+parents = ["vit.amalia"]
+absent_parent = "pai fora do elenco"
+education = "Belas-artes, incompleto; heráldica, por conta própria"
+job = { title = "Restaurador de móveis", employer = "ext.clientes", place = "casa.valenca", wage = 6.0, days = [0, 1, 2, 3, 4], start = 9.0, end = 13.0 }
+v01 = { drive = "tradição", trait = "cerimonioso", initiative = 4, caution = 4 }
+voice = "A restauração é inevitável. A cola, porém, demora vinte e quatro horas para secar."
+bio = "Restaura cadeiras de outras famílias enquanto escreve manifestos sobre a própria. Usa colete até para levar o lixo. Precisa da gráfica de Célia, republicana e ex-comunista, para anunciar a volta da Coroa, e paga em dia só para ela."
+public = "O homem do colete. Ninguém o leva a sério e todos o convidam."
+secret = "O envelope com o seu selo reserva a antiga sala real para a sede restauracionista. Falta uma assinatura."
+contradiction = "Defende hierarquia e é o único da casa que pede licença à neta da vizinha para passar."
+hook = "Quer assinar antes de domingo. Só a filha leu as entrelinhas."
+humor = "Ensaia discursos para a cadeira que estiver consertando."
+aspiration = "Ver o brasão de volta à estação e ser citado sem aspas."
+project = { name = "o brasão de madeira da estação", drives = { tradition = 0.8, creativity = 0.4, recognition = 0.3 } }
+traits = { openness = 0.36, conscientiousness = 0.66, extraversion = 0.62, agreeableness = 0.48, emotionality = 0.52, honesty = 0.46, impulsivity = 0.34, risk_tolerance = 0.38, assertiveness = 0.64 }
+drives = { tradition = 0.94, recognition = 0.74, family = 0.52, creativity = 0.48, belonging = 0.44, power = 0.42, competence = 0.40, spirituality = 0.32, affection = 0.28 }
+self_image = { generosity = 0.55, diligence = 0.80, courage = 0.85, sociability = 0.60, honesty = 0.82, civic = 0.90 }
+body = { noise_sensitivity = 0.55, sleep_recovery = 0.46, appetite = 0.56, satiety = 0.50, metabolism = 0.44, activity = 0.36, stress_sensitivity = 0.58 }
+faith = { community = "inst.sino", conviction = 0.44, practice = 0.66, authority = 0.82, tolerance = 0.40 }
+politics = { property = -0.20, distribution = -0.10, regime = -0.95, culture = -0.80, openness = 0.34, engagement = 0.88 }
+money = { wallet = 9 }
+look = { skin = "#ecc9ad", hair = "#6b5a4d", style = "repartido", beard = "bigode", glasses = false, extra = "gravata", cloth = "#7a2b34", face = "longo" }
+[[vit.fear]]
+text = "virar anedota"
+tags = ["exposicao", "irrelevancia"]
+weight = 0.85
+[[vit.want]]
+text = "Quero o brasão de volta à estação."
+match = { action = ["projeto"] }
+weight = 0.7
+[[vit.want]]
+text = "Quero que Célia imprima sem fazer piada."
+match = { action = ["conversar", "debater"], target = "vit.celia" }
+weight = 0.6
+[[vit.milestone]]
+text = "Terminar o brasão de madeira"
+when = [{ project = { vit = "vit.otavio", min = 1.0 } }]
+[[vit.milestone]]
+text = "Conversar com Inês sobre o envelope sem levantar a voz"
+when = [{ flag = "envelope_conversado" }]
+[[vit.memory]]
+text = "Célia imprimiu meu manifesto no verso de um panfleto comunista."
+about = ["vit.celia"]
+valence = -0.45
+importance = 0.75
+tags = ["manifesto", "vergonha", "grafica"]
+days_ago = 1100
+[[vit.memory]]
+text = "Vi a primeira bandeira subir pela janela da biblioteca azul. Minha mãe fechou a cortina."
+about = ["vit.amalia"]
+valence = -0.60
+importance = 0.85
+tags = ["coroa", "familia"]
+days_ago = 14965
+[[vit.memory]]
+text = "Inês corrigiu uma data do meu manifesto e deixou o resto como estava."
+about = ["vit.ines"]
+valence = 0.40
+importance = 0.55
+tags = ["familia", "manifesto"]
+days_ago = 900
+[[vit.memory]]
+text = "O envelope com meu selo sumiu da gaveta e voltou para o lugar, um dedo mais à esquerda."
+about = ["vit.ines"]
+valence = -0.30
+importance = 0.60
+tags = ["envelope", "suspeita"]
+days_ago = 4
+[vit.bonds]
+"vit.celia" = { affection = 0.22, trust = 0.30, admiration = 0.45, respect = 0.62, resentment = 0.30, familiarity = 0.75, note = "adversária preferida" }
+"vit.amalia" = { affection = 0.78, trust = 0.72, admiration = 0.70, respect = 0.85, familiarity = 1.0 }
+"vit.beatriz" = { affection = 0.48, trust = 0.46, respect = 0.36, resentment = 0.20, familiarity = 1.0 }
+"vit.ines" = { affection = 0.80, trust = 0.56, admiration = 0.50, respect = 0.52, familiarity = 0.96 }
+"vit.tomas" = { affection = 0.58, trust = 0.22, respect = 0.18, resentment = 0.22, familiarity = 0.94 }
+"vit.davi" = { affection = -0.35, trust = -0.20, respect = 0.12, resentment = 0.35, familiarity = 0.30, note = "culpa o rapaz pela greve e pela filha" }
+"vit.raul" = { affection = -0.05, trust = 0.08, respect = 0.16, familiarity = 0.34 }
+
+[[vit]]
+id = "vit.beatriz"
+name = "Beatriz"
+gender = "f"
+age = 49
+role = "filha de Amália, leiloeira"
+parents = ["vit.amalia"]
+absent_parent = "pai fora do elenco"
+education = "Direito; trocou a toga pelo martelo"
+job = { title = "Leiloeira", employer = "inst.feira", place = "lugar.feira", wage = 10.0, days = [1, 2, 3, 5], start = 9.0, end = 15.0, stall = true }
+v01 = { drive = "segurança", trait = "pragmática", initiative = 5, caution = 3 }
+voice = "Servimos seis pessoas com cinco garfos desde março. Otávio chama isso de tradição."
+bio = "Sabe o preço de tudo dentro de casa e não conta a ninguém. Vendeu a prataria para pagar a primeira metade do telhado; a segunda metade continua pingando. Cria Lia sozinha e acredita que carinho também é imposto pago em dia."
+public = "Martelo firme, conversa curta. Quem tem pressa de vender procura Beatriz."
+secret = "A prataria não está no polimento. Está na cobertura dos Varela."
+contradiction = "Cobra franqueza dos sobrinhos e mente para a mãe todos os domingos."
+hook = "Raul reconheceu o faqueiro e ainda não disse o que quer em troca."
+humor = "Avalia presentes de aniversário em voz alta."
+aspiration = "Uma casa que não peça dinheiro toda vez que chove."
+project = { name = "o inventário do que ainda dá para vender", drives = { security = 0.8, competence = 0.3, family = 0.3 } }
+traits = { openness = 0.44, conscientiousness = 0.70, extraversion = 0.66, agreeableness = 0.40, emotionality = 0.50, honesty = 0.40, impulsivity = 0.42, risk_tolerance = 0.46, assertiveness = 0.82 }
+drives = { security = 0.92, family = 0.72, autonomy = 0.56, wealth = 0.50, competence = 0.48, recognition = 0.34, comfort = 0.30, affection = 0.30, power = 0.22 }
+self_image = { generosity = 0.45, diligence = 0.90, courage = 0.75, sociability = 0.55, honesty = 0.50, civic = 0.30 }
+body = { noise_sensitivity = 0.78, sleep_recovery = 0.40, appetite = 0.44, satiety = 0.56, metabolism = 0.54, activity = 0.58, stress_sensitivity = 0.60 }
+faith = { community = "", conviction = 0.16, practice = 0.14, authority = 0.20, tolerance = 0.72 }
+politics = { property = -0.45, distribution = -0.15, regime = 0.10, culture = 0.05, openness = 0.60, engagement = 0.36 }
+money = { wallet = 14 }
+look = { skin = "#eac4a4", hair = "#4a2f27", style = "chanel", glasses = true, extra = "brinco", cloth = "#94383f", face = "quadrado" }
+[[vit.fear]]
+text = "despejo"
+tags = ["ruina", "divida"]
+weight = 0.90
+[[vit.want]]
+text = "Preciso pagar o telhado antes da chuva."
+match = { action = ["trabalhar", "bico", "pagar_contas"] }
+weight = 0.9
+[[vit.want]]
+text = "Quero saber o preço do silêncio de Raul."
+match = { action = ["conversar", "confrontar"], target = "vit.raul" }
+weight = 0.6
+[[vit.milestone]]
+text = "Quitar o telhado"
+when = [{ no_debt = { debtor = "casa.valenca", creditor = "ext.telhadista" } }]
+[[vit.milestone]]
+text = "Parar de mentir sobre a prata"
+when = [{ knows = { vit = "vit.amalia", fact = "fato.prataria" } }]
+[[vit.memory]]
+text = "Raul reconheceu no leilão a prataria que vendi às escondidas."
+about = ["vit.raul"]
+valence = -0.65
+importance = 0.85
+tags = ["prata", "segredo", "leilao"]
+days_ago = 262
+[[vit.memory]]
+text = "O telhadista recebeu a primeira parcela em garfos e colheres."
+about = []
+valence = -0.40
+importance = 0.60
+tags = ["telhado", "divida"]
+days_ago = 255
+[[vit.memory]]
+text = "Lia perguntou quanto valia o piano. Eu respondi antes de pensar."
+about = ["vit.lia"]
+valence = -0.50
+importance = 0.65
+tags = ["familia", "culpa", "piano"]
+days_ago = 40
+[[vit.memory]]
+text = "Meu primeiro leilão foi um lustre da própria sala. Vendi por mais do que valia."
+about = []
+valence = 0.55
+importance = 0.45
+tags = ["orgulho", "leilao"]
+days_ago = 6500
+[vit.bonds]
+"vit.raul" = { affection = 0.02, trust = -0.10, respect = 0.40, resentment = 0.25, familiarity = 0.48, note = "guarda o segredo dela" }
+"vit.amalia" = { affection = 0.70, trust = 0.60, respect = 0.72, resentment = 0.12, familiarity = 1.0 }
+"vit.otavio" = { affection = 0.44, trust = 0.34, respect = 0.22, resentment = 0.34, familiarity = 1.0 }
+"vit.lia" = { affection = 0.92, trust = 0.70, familiarity = 1.0 }
+"vit.ines" = { affection = 0.52, trust = 0.60, respect = 0.58, familiarity = 0.90 }
+"vit.tomas" = { affection = 0.46, trust = 0.08, resentment = 0.28, familiarity = 0.90 }
+"vit.vera" = { affection = 0.34, trust = 0.50, respect = 0.62, familiarity = 0.46, note = "sabe do saldo e não comenta" }
+
+[[vit]]
+id = "vit.ines"
+name = "Inês"
+gender = "f"
+age = 27
+role = "filha de Otávio, arquivista"
+parents = ["vit.otavio"]
+absent_parent = "mãe fora do elenco, não declarada morta; a mesma de Tomás"
+education = "Arquivologia"
+job = { title = "Arquivista municipal", employer = "inst.camara", place = "lugar.camara", wage = 10.0, days = [0, 1, 2, 3, 4], start = 8.5, end = 16.0 }
+v01 = { drive = "justiça", trait = "meticulosa", initiative = 2, caution = 5 }
+voice = "Papel não grita. É por isso que as pessoas esquecem que ele responde."
+bio = "Cataloga documentos que ninguém pede. Na gaveta de baixo, duas escrituras do mesmo salão. Em casa, um pai que ainda a chama para conferir vírgulas. Tem uma caligrafia tão boa que já lhe pediram para escrever bilhetes de amor alheios; os próprios, ela arquiva."
+public = "A moça do arquivo. Séria, pontual, acha tudo."
+secret = "Abriu o envelope do pai, leu a primeira página e fechou de novo."
+contradiction = "Defende a verdade pública e esconde de casa tudo o que sente por Davi."
+hook = "Pode levar o envelope à assembleia, devolvê-lo ao pai ou faltar."
+humor = "Numera as listas de compras e arquiva as cumpridas."
+aspiration = "Que a verdade sobre a estação caiba numa ata sem destruir a família."
+project = { name = "o catálogo das escrituras da estação", drives = { knowledge = 0.7, justice = 0.6, competence = 0.3 } }
+traits = { openness = 0.64, conscientiousness = 0.90, extraversion = 0.30, agreeableness = 0.60, emotionality = 0.62, honesty = 0.86, impulsivity = 0.12, risk_tolerance = 0.22, assertiveness = 0.36 }
+drives = { justice = 0.92, knowledge = 0.74, family = 0.66, affection = 0.50, competence = 0.52, autonomy = 0.40, belonging = 0.34, romance = 0.38, tradition = 0.28, security = 0.26 }
+self_image = { generosity = 0.55, diligence = 0.92, courage = 0.25, sociability = 0.30, honesty = 0.60, civic = 0.65 }
+body = { noise_sensitivity = 0.74, sleep_recovery = 0.44, appetite = 0.38, satiety = 0.60, metabolism = 0.46, activity = 0.40, stress_sensitivity = 0.68 }
+faith = { community = "inst.mare", conviction = 0.48, practice = 0.52, authority = 0.24, tolerance = 0.84 }
+politics = { property = 0.40, distribution = 0.42, regime = 0.55, culture = 0.35, openness = 0.82, engagement = 0.70 }
+money = { wallet = 18 }
+look = { skin = "#ecc6a6", hair = "#3b2620", style = "rabo", glasses = true, extra = "lapis", cloth = "#8a3a45", face = "oval" }
+[[vit.fear]]
+text = "perder o pai"
+tags = ["conflito_familiar", "abandono"]
+weight = 0.85
+[[vit.want]]
+text = "Quero contar a verdade antes que meu pai assine."
+match = { seed = "duas_escrituras" }
+weight = 1.0
+[[vit.want]]
+text = "Quero cinco minutos com Davi sem ninguém olhando."
+match = { action = ["conversar", "desabafar", "sair_juntos"], target = "vit.davi" }
+weight = 0.7
+[[vit.milestone]]
+text = "Tornar pública a escritura de uso coletivo"
+when = [{ public_fact = "fato.escritura_uso" }]
+[[vit.milestone]]
+text = "Dizer ao pai o que leu"
+when = [{ flag = "envelope_conversado" }]
+[[vit.memory]]
+text = "Davi me mostrou duas escrituras do mesmo salão."
+about = ["vit.davi"]
+valence = 0.55
+importance = 0.88
+tags = ["escritura", "estacao", "documento"]
+days_ago = 20
+[[vit.memory]]
+text = "Segurei a mão de Davi na primeira greve. Meu pai chegou e eu soltei."
+about = ["vit.davi", "vit.otavio"]
+valence = -0.45
+importance = 0.80
+tags = ["greve", "culpa", "amor"]
+days_ago = 330
+[[vit.memory]]
+text = "Meu pai me ensinou a segurar uma pena pesada sem borrar. Eu tinha sete anos."
+about = ["vit.otavio"]
+valence = 0.80
+importance = 0.60
+tags = ["familia", "ternura"]
+days_ago = 7300
+[[vit.memory]]
+text = "Tia Beatriz contou os garfos duas vezes e guardou a gaveta com chave."
+about = ["vit.beatriz"]
+valence = -0.20
+importance = 0.40
+tags = ["prata", "suspeita"]
+days_ago = 120
+[vit.bonds]
+"vit.davi" = { affection = 0.58, trust = 0.62, attraction = 0.66, admiration = 0.60, respect = 0.66, familiarity = 0.62, note = "uma mão segurada, uma mão solta" }
+"vit.otavio" = { affection = 0.80, trust = 0.48, admiration = 0.36, respect = 0.56, resentment = 0.12, familiarity = 0.98 }
+"vit.amalia" = { affection = 0.72, trust = 0.66, respect = 0.76, familiarity = 0.94 }
+"vit.tomas" = { affection = 0.62, trust = 0.34, resentment = 0.14, familiarity = 0.96 }
+"vit.beatriz" = { affection = 0.48, trust = 0.50, respect = 0.62, familiarity = 0.90 }
+"vit.lia" = { affection = 0.68, trust = 0.70, familiarity = 0.90 }
+"vit.nilo" = { affection = 0.30, trust = 0.42, respect = 0.40, familiarity = 0.36 }
+"vit.marta" = { affection = 0.10, trust = 0.26, respect = 0.48, familiarity = 0.44, note = "despacha no andar de cima" }
+
+[[vit]]
+id = "vit.tomas"
+name = "Tomás"
+gender = "m"
+age = 24
+role = "filho de Otávio, especulador"
+parents = ["vit.otavio"]
+absent_parent = "mãe fora do elenco, não declarada morta; a mesma de Inês"
+education = "Três cursos começados"
+v01 = { drive = "autonomia", trait = "sedutor", initiative = 5, caution = 1 }
+voice = "Não é dívida. É confiança com data em aberto."
+bio = "Tem um terno bom e o usa em rodízio com desculpas. Promete pagar tudo quando a Vitcoin subir. É gentil com quem não pode ajudá-lo em nada, o que confunde seus credores."
+public = "Bonito, falante, sempre quase rico."
+secret = "Parou de abrir a cotação há duas semanas porque tem medo do número."
+contradiction = "Sonha em salvar a casa com uma aposta só e nunca pagou a própria conta de luz."
+hook = "Noa ainda guarda o recibo e ele ainda não disse à avó quem ela é."
+humor = "Batiza cada plano com nome de navio."
+aspiration = "Resgatar o casarão e contar a história como se tivesse sido fácil."
+project = { name = "o plano infalível número sete", drives = { wealth = 0.6, autonomy = 0.5, adventure = 0.3 } }
+traits = { openness = 0.66, conscientiousness = 0.20, extraversion = 0.86, agreeableness = 0.56, emotionality = 0.40, honesty = 0.22, impulsivity = 0.86, risk_tolerance = 0.92, assertiveness = 0.60 }
+drives = { autonomy = 0.88, wealth = 0.80, adventure = 0.72, romance = 0.66, recognition = 0.62, affection = 0.40, comfort = 0.44, family = 0.36, creativity = 0.26, security = 0.08 }
+self_image = { generosity = 0.80, diligence = 0.65, courage = 0.92, sociability = 0.92, honesty = 0.70, civic = 0.20 }
+body = { noise_sensitivity = 0.30, sleep_recovery = 0.62, appetite = 0.60, satiety = 0.42, metabolism = 0.62, activity = 0.66, stress_sensitivity = 0.34 }
+faith = { community = "", conviction = 0.10, practice = 0.05, authority = 0.10, tolerance = 0.80 }
+politics = { property = -0.60, distribution = -0.35, regime = 0.10, culture = 0.55, openness = 0.70, engagement = 0.18 }
+money = { wallet = 4, vitcoin = 2.5 }
+look = { skin = "#ebc3a2", hair = "#5a3a28", style = "ondulado", beard = "cavanhaque", glasses = false, extra = "lenco_bolso", cloth = "#a34a3c", face = "quadrado" }
+[[vit.fear]]
+text = "parecer comum"
+tags = ["irrelevancia", "fracasso"]
+weight = 0.75
+[[vit.want]]
+text = "Quero resgatar a casa com uma aposta só."
+match = { action = ["vitcoin"] }
+weight = 0.9
+[[vit.want]]
+text = "Quero que Noa ria antes de cobrar."
+match = { action = ["conversar", "flertar", "sair_juntos"], target = "vit.noa" }
+weight = 0.7
+[[vit.milestone]]
+text = "Pagar Noa"
+when = [{ no_debt = { debtor = "vit.tomas", creditor = "vit.noa" } }]
+[[vit.milestone]]
+text = "Juntar cem coroas ao mesmo tempo"
+when = [{ cash = { account = "vit.tomas", above = 100 } }]
+[[vit.memory]]
+text = "Noa me emprestou a primeira Vitcoin e ainda guarda o recibo."
+about = ["vit.noa"]
+valence = 0.35
+importance = 0.78
+tags = ["divida", "vitcoin", "recibo"]
+days_ago = 210
+[[vit.memory]]
+text = "Apresentei Noa à minha avó como minha contadora. Noa serviu o chá sem olhar para mim."
+about = ["vit.noa", "vit.amalia"]
+valence = -0.40
+importance = 0.66
+tags = ["vergonha", "amor"]
+days_ago = 75
+[[vit.memory]]
+text = "Meu pai vendeu o relógio dele para pagar meu segundo curso. Achou que eu não sabia."
+about = ["vit.otavio"]
+valence = -0.35
+importance = 0.72
+tags = ["familia", "culpa", "divida"]
+days_ago = 1400
+[[vit.memory]]
+text = "Por onze minutos fui o homem mais rico da rua. Depois a cotação atualizou."
+about = []
+valence = 0.30
+importance = 0.50
+tags = ["vitcoin", "aposta"]
+days_ago = 150
+[vit.bonds]
+"vit.noa" = { affection = 0.48, trust = 0.50, attraction = 0.72, admiration = 0.56, respect = 0.50, familiarity = 0.70, note = "não sabe dizer o que são" }
+"vit.otavio" = { affection = 0.58, trust = 0.46, respect = 0.36, resentment = 0.16, familiarity = 0.96 }
+"vit.amalia" = { affection = 0.74, trust = 0.62, respect = 0.64, familiarity = 0.94 }
+"vit.ines" = { affection = 0.66, trust = 0.70, admiration = 0.48, familiarity = 0.96 }
+"vit.beatriz" = { affection = 0.30, trust = 0.28, resentment = 0.24, familiarity = 0.90 }
+"vit.lia" = { affection = 0.70, trust = 0.60, familiarity = 0.90 }
+"vit.luca" = { affection = 0.44, trust = 0.40, familiarity = 0.52, note = "parceiro de madrugada" }
+"vit.vera" = { affection = -0.05, trust = 0.20, respect = 0.20, familiarity = 0.30, note = "negou o crédito com educação" }
+
+[[vit]]
+id = "vit.lia"
+name = "Lia"
+gender = "f"
+age = 11
+role = "filha de Beatriz, colecionadora"
+parents = ["vit.beatriz"]
+absent_parent = "pai fora do elenco"
+education = "Sexto ano na Escola do Cais"
+v01 = { drive = "vínculo", trait = "curiosa", initiative = 4, caution = 2 }
+voice = "Não peguei emprestado sem pedir. Eu cataloguei antes."
+bio = "Coleciona botões, tampas, recibos e segredos de adulto. Achou no piano a chave que faltava à fotografia da escola. Divide as coleções em três caixas: coisas, quase coisas e coisas que ninguém devia ter jogado fora."
+public = "A menina das caixas. Pergunta tudo duas vezes."
+secret = "A chave está costurada na barra do casaco de inverno."
+contradiction = "Guarda tudo para não ser esquecida e esquece de avisar onde está."
+hook = "A sala que todos dizem estar vazia continua trancada."
+humor = "Cobra ingresso de um botão para mostrar a coleção de botões."
+aspiration = "Abrir um museu das coisas pequenas."
+project = { name = "o museu das coisas pequenas", drives = { creativity = 0.5, knowledge = 0.4, belonging = 0.3 } }
+traits = { openness = 0.92, conscientiousness = 0.46, extraversion = 0.62, agreeableness = 0.68, emotionality = 0.58, honesty = 0.60, impulsivity = 0.62, risk_tolerance = 0.64, assertiveness = 0.50 }
+drives = { belonging = 0.82, knowledge = 0.80, affection = 0.72, adventure = 0.68, creativity = 0.50, family = 0.44, recognition = 0.36, comfort = 0.24 }
+self_image = { generosity = 0.60, diligence = 0.50, courage = 0.80, sociability = 0.70, honesty = 0.75, civic = 0.10 }
+body = { noise_sensitivity = 0.60, sleep_recovery = 0.66, appetite = 0.50, satiety = 0.52, metabolism = 0.70, activity = 0.72, stress_sensitivity = 0.52 }
+allergies = ["amendoim"]
+faith = { community = "inst.sino", conviction = 0.40, practice = 0.50, authority = 0.40, tolerance = 0.80 }
+money = { wallet = 1 }
+look = { skin = "#edc8aa", hair = "#6a4029", style = "trancas", glasses = false, extra = "botao", cloth = "#c06a4a", face = "redondo" }
+[[vit.fear]]
+text = "ser esquecida"
+tags = ["abandono", "esquecimento"]
+weight = 0.80
+[[vit.want]]
+text = "Quero abrir a sala que todos dizem estar vazia."
+match = { action = ["explorar"], place = "lugar.estacao" }
+weight = 0.9
+[[vit.want]]
+text = "Quero mostrar a chave só para o Bento."
+match = { action = ["conversar", "brincar"], target = "vit.bento" }
+weight = 0.6
+[[vit.milestone]]
+text = "Descobrir o que a chave abre"
+when = [{ flag = "arquivo_aberto" }]
+[[vit.milestone]]
+text = "Completar a primeira vitrine do museu"
+when = [{ project = { vit = "vit.lia", min = 1.0 } }]
+[[vit.memory]]
+text = "Bento achou uma chave dentro do piano da minha avó."
+about = ["vit.bento"]
+valence = 0.80
+importance = 0.82
+tags = ["chave", "piano", "segredo"]
+days_ago = 32
+[[vit.memory]]
+text = "Defendi Bento quando a chave sumiu. Ela estava no meu bolso."
+about = ["vit.bento"]
+valence = 0.10
+importance = 0.62
+tags = ["chave", "culpa", "amizade"]
+days_ago = 30
+[[vit.memory]]
+text = "Mamãe esqueceu a apresentação da escola. Vovó foi, com o vestido grande demais."
+about = ["vit.beatriz", "vit.amalia"]
+valence = -0.45
+importance = 0.66
+tags = ["escola", "familia", "esquecimento"]
+days_ago = 95
+[vit.bonds]
+"vit.bento" = { affection = 0.80, trust = 0.78, admiration = 0.50, familiarity = 0.80, note = "melhor amigo" }
+"vit.beatriz" = { affection = 0.80, trust = 0.58, respect = 0.60, resentment = 0.14, familiarity = 1.0 }
+"vit.amalia" = { affection = 0.86, trust = 0.84, admiration = 0.60, familiarity = 0.98 }
+"vit.ines" = { affection = 0.70, trust = 0.74, admiration = 0.60, familiarity = 0.92 }
+"vit.tomas" = { affection = 0.68, trust = 0.46, familiarity = 0.90 }
+"vit.lua" = { affection = 0.48, trust = 0.44, familiarity = 0.56 }
+"vit.sol" = { affection = 0.42, trust = 0.46, familiarity = 0.50 }

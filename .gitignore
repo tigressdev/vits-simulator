@@ -1,0 +1,23 @@
+# environments and dependencies
+.venv/
+venv/
+node_modules/
+# python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+!frontend/dist/
+# local state
+saves/*.json
+exports/
+.env
+# tooling
+.vite/
+*.tsbuildinfo
+*.log

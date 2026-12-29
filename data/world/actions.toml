@@ -1,0 +1,676 @@
+# Catálogo de ações individuais.
+# where: "home" (objeto da residência), "here" (objeto do lugar atual, senão o de casa), lista de lugares, ou "special".
+# needs: pontos ganhos ou perdidos ao longo da duração nominal. effort: energia gasta por hora além da vigília.
+# routine: executada sem consulta no modo Híbrido. lite: disponível no Lite. fears: medos que a ação pode tocar.
+# group: família usada nas métricas de comportamento.
+
+# ------------------------------------------------------------------ rotina
+[[action]]
+id = "dormir"
+label = "Dormir"
+doing = "dormindo"
+past = "dormiu"
+group = "descanso"
+where = "home"
+service = "sleep"
+minutes = 460
+routine = true
+lite = true
+[[action]]
+id = "cochilar"
+label = "Cochilar"
+doing = "cochilando"
+past = "tirou um cochilo"
+group = "descanso"
+where = "home"
+service = "nap"
+minutes = 50
+drives = { comfort = 0.3 }
+traits = { conscientiousness = -0.4 }
+cooldown_h = 5
+routine = true
+[[action]]
+id = "usar_banheiro"
+label = "Usar o banheiro"
+doing = "no banheiro"
+past = "usou o banheiro"
+group = "rotina"
+where = "here"
+service = "toilet"
+minutes = 6
+below = { bladder = 60 }
+needs = { bladder = 100, hygiene = -3 }
+routine = true
+lite = true
+[[action]]
+id = "tomar_banho"
+label = "Tomar banho"
+doing = "no banho"
+past = "tomou banho"
+group = "rotina"
+where = "home"
+service = "shower"
+minutes = 14
+below = { hygiene = 66 }
+needs = { hygiene = 78, fun = 2 }
+drives = { comfort = 0.15 }
+routine = true
+lite = true
+[[action]]
+id = "cozinhar"
+tags = ["comida"]
+label = "Cozinhar para a casa"
+doing = "cozinhando para a casa"
+past = "cozinhou {prato} para a casa"
+group = "cuidado"
+where = "home"
+service = "cook"
+minutes = 42
+below = { hunger = 88 }
+needs = { hunger = 4, fun = 2 }
+drives = { family = 0.45, competence = 0.25, creativity = 0.2, affection = 0.15 }
+traits = { conscientiousness = 0.3, agreeableness = 0.3 }
+image = { generosity = 0.4, diligence = 0.3 }
+effort = 1.5
+cooldown_h = 5
+min_age = 13
+requires = ["pantry"]
+routine = true
+lite = true
+[[action]]
+id = "comer_em_casa"
+label = "Comer em casa"
+doing = "comendo {prato}"
+past = "comeu {prato}"
+group = "rotina"
+where = "home"
+service = "leftovers"
+minutes = 22
+below = { hunger = 72 }
+needs = { hunger = 62, social = 2 }
+routine = true
+lite = true
+requires = ["portion"]
+[[action]]
+id = "lanchar"
+label = "Beliscar alguma coisa"
+doing = "beliscando alguma coisa"
+past = "beliscou alguma coisa"
+group = "rotina"
+where = "home"
+service = "snack"
+minutes = 7
+below = { hunger = 62 }
+needs = { hunger = 24, fun = 2 }
+traits = { impulsivity = 0.3 }
+cooldown_h = 1.5
+routine = true
+lite = true
+requires = ["pantry"]
+[[action]]
+id = "comer_fora"
+tags = ["comida"]
+label = "Comer na feira"
+doing = "comendo na feira"
+past = "comeu na feira"
+group = "rotina"
+where = ["lugar.feira"]
+minutes = 32
+below = { hunger = 66 }
+needs = { hunger = 58, fun = 6, social = 4 }
+drives = { comfort = 0.25, adventure = 0.1 }
+cost = 2.6
+routine = true
+lite = true
+[[action]]
+id = "almoco_no_trabalho"
+label = "Almoçar no trabalho"
+doing = "almoçando no trabalho"
+past = "almoçou no trabalho"
+group = "rotina"
+where = "special"
+minutes = 34
+below = { hunger = 72 }
+needs = { hunger = 56, social = 4, fun = 1 }
+cost = 1.6
+routine = true
+lite = true
+requires = ["at_work"]
+[[action]]
+id = "refeicao_comunitaria"
+tags = ["comunidade", "comida"]
+label = "Comer na Cozinha Comunitária"
+doing = "comendo na Cozinha Comunitária"
+past = "comeu na Cozinha Comunitária"
+group = "rotina"
+where = ["lugar.cozinha"]
+minutes = 38
+below = { hunger = 66 }
+needs = { hunger = 60, social = 8, fun = 2 }
+drives = { belonging = 0.3, recognition = -0.5, autonomy = -0.3 }
+fears = ["dependencia", "pena"]
+routine = true
+lite = true
+requires = ["meal_hours"]
+
+# ------------------------------------------------------------------ lazer e criação
+[[action]]
+id = "ver_tv"
+label = "Ver televisão"
+doing = "vendo televisão"
+past = "viu televisão"
+group = "lazer"
+where = "home"
+service = "tv"
+minutes = 65
+rest = 1.0
+needs = { fun = 22, social = 1 }
+drives = { comfort = 0.55 }
+traits = { openness = -0.35, conscientiousness = -0.3 }
+habituation_h = 20
+routine = true
+lite = true
+[[action]]
+id = "ler"
+tags = ["documento", "aprendizado"]
+label = "Ler"
+doing = "lendo"
+past = "leu por um tempo"
+group = "lazer"
+where = "home"
+service = "read"
+minutes = 55
+rest = 0.5
+needs = { fun = 14 }
+drives = { knowledge = 0.7, comfort = 0.2 }
+traits = { openness = 0.8, extraversion = -0.45 }
+habituation_h = 16
+routine = true
+lite = true
+[[action]]
+id = "descansar"
+label = "Descansar no sofá"
+doing = "descansando no sofá"
+past = "descansou no sofá"
+group = "descanso"
+where = "home"
+service = "sit"
+minutes = 35
+rest = 0.8
+needs = { fun = 5, energy = 3 }
+drives = { comfort = 0.6 }
+traits = { conscientiousness = -0.2 }
+habituation_h = 10
+routine = true
+lite = true
+[[action]]
+id = "navegar"
+tags = ["video", "radio"]
+label = "Mexer no celular"
+doing = "no celular"
+past = "ficou no celular"
+group = "lazer"
+where = "special"
+service = "phone"
+minutes = 30
+rest = 0.6
+needs = { fun = 11, social = 3 }
+drives = { comfort = 0.2, recognition = 0.25, knowledge = 0.1 }
+traits = { impulsivity = 0.45, conscientiousness = -0.4 }
+habituation_h = 9
+routine = true
+[[action]]
+id = "caminhar"
+label = "Caminhar na orla"
+doing = "caminhando na orla"
+past = "caminhou na orla"
+group = "lazer"
+where = ["lugar.orla"]
+minutes = 50
+needs = { fun = 17, social = 3, hygiene = -5 }
+drives = { adventure = 0.45, spirituality = 0.2, autonomy = 0.25, comfort = 0.15 }
+traits = { openness = 0.4 }
+body = { activity = 0.8 }
+effort = 2.0
+habituation_h = 24
+routine = true
+lite = true
+requires = ["daytime"]
+[[action]]
+id = "explorar"
+tags = ["descoberta", "chave", "passagem", "trem"]
+label = "Explorar um canto da cidade"
+doing = "explorando a cidade"
+past = "explorou {lugar}"
+group = "lazer"
+where = ["lugar.estacao", "lugar.feira", "lugar.orla", "lugar.salao"]
+minutes = 60
+needs = { fun = 20, hygiene = -5 }
+drives = { adventure = 0.9, knowledge = 0.35, autonomy = 0.25 }
+traits = { openness = 0.7, risk_tolerance = 0.5 }
+image = { courage = 0.3 }
+effort = 2.2
+habituation_h = 36
+impulse = "novelty"
+requires = ["daytime"]
+[[action]]
+id = "musica"
+tags = ["musica", "piano", "palco"]
+label = "Praticar música"
+doing = "praticando música"
+past = "praticou música"
+group = "criação"
+where = "home"
+service = "music"
+minutes = 55
+rest = 0.3
+needs = { fun = 14 }
+drives = { creativity = 0.9, competence = 0.45, recognition = 0.15 }
+traits = { openness = 0.6, conscientiousness = 0.2 }
+habituation_h = 14
+routine = true
+[[action]]
+id = "projeto"
+label = "Avançar no projeto pessoal"
+doing = "ocupado com {projeto}"
+past = "avançou em {projeto}"
+group = "criação"
+where = "special"
+minutes = 80
+needs = { fun = 7 }
+traits = { conscientiousness = 0.5, openness = 0.3 }
+image = { diligence = 0.4 }
+effort = 0.8
+habituation_h = 24
+routine = true
+[[action]]
+id = "estudar"
+tags = ["escola", "aprendizado"]
+label = "Estudar"
+doing = "estudando"
+past = "estudou"
+group = "criação"
+where = "home"
+service = "read"
+minutes = 60
+needs = { fun = -4 }
+drives = { knowledge = 0.7, competence = 0.6 }
+traits = { conscientiousness = 0.7, openness = 0.3 }
+image = { diligence = 0.5 }
+effort = 0.8
+habituation_h = 20
+max_age = 34
+routine = true
+[[action]]
+id = "recolher_se"
+tags = ["fe", "silencio"]
+label = "Recolher-se em silêncio"
+doing = "em recolhimento"
+past = "passou um tempo em recolhimento"
+group = "espírito"
+where = "special"
+minutes = 25
+rest = 0.4
+needs = { fun = 3 }
+drives = { spirituality = 1.0, tradition = 0.2, comfort = 0.1 }
+traits = { extraversion = -0.3 }
+emotions = { stress = -0.12, hope = 0.06 }
+habituation_h = 14
+routine = true
+
+# ------------------------------------------------------------------ trabalho e dinheiro
+[[action]]
+id = "trabalhar"
+tags = ["trabalho"]
+label = "Trabalhar"
+doing = "trabalhando"
+past = "cumpriu parte do turno"
+group = "trabalho"
+where = "special"
+minutes = 240
+needs = { fun = -10, social = 6, hygiene = -8 }
+drives = { competence = 0.4, security = 0.4, wealth = 0.3, recognition = 0.1 }
+traits = { conscientiousness = 0.5 }
+image = { diligence = 0.6 }
+effort = 1.6
+min_age = 18
+routine = true
+lite = true
+requires = ["shift"]
+[[action]]
+id = "escola"
+tags = ["escola"]
+label = "Ir à escola"
+doing = "na escola"
+past = "foi à escola"
+group = "trabalho"
+where = "special"
+minutes = 270
+needs = { fun = 2, social = 18, hunger = 44, hygiene = -6 }
+drives = { knowledge = 0.5, belonging = 0.4 }
+traits = { conscientiousness = 0.3 }
+effort = 1.0
+max_age = 17
+routine = true
+lite = true
+requires = ["school"]
+[[action]]
+id = "bico"
+tags = ["trabalho", "dinheiro"]
+label = "Fazer um bico"
+doing = "fazendo um bico"
+past = "fez um bico"
+group = "trabalho"
+where = ["lugar.feira", "lugar.estacao"]
+minutes = 180
+needs = { fun = -6, social = 8, hygiene = -10 }
+drives = { security = 0.5, autonomy = 0.2 }
+image = { diligence = 0.5 }
+effort = 2.6
+wage = 5.0
+min_age = 18
+cooldown_h = 14
+fears = ["dependencia"]
+routine = true
+lite = true
+requires = ["daytime", "wants_money"]
+[[action]]
+id = "fazer_compras"
+tags = ["dinheiro"]
+label = "Comprar mantimentos"
+doing = "comprando mantimentos"
+past = "comprou mantimentos"
+group = "compra"
+where = ["lugar.feira"]
+minutes = 38
+needs = { social = 7, fun = 2 }
+drives = { family = 0.35, security = 0.2 }
+traits = { conscientiousness = 0.4 }
+image = { diligence = 0.2, generosity = 0.2 }
+effort = 1.8
+min_age = 16
+routine = true
+lite = true
+requires = ["low_pantry"]
+[[action]]
+id = "comprar_objeto"
+tags = ["dinheiro"]
+label = "Comprar {objeto}"
+doing = "comprando {objeto}"
+past = "comprou {objeto}"
+group = "compra"
+where = ["lugar.feira"]
+minutes = 50
+needs = { fun = 10 }
+drives = { comfort = 0.7, recognition = 0.25, family = 0.2 }
+traits = { impulsivity = 0.35 }
+min_age = 18
+cooldown_h = 60
+major = true
+requires = ["affordable_upgrade"]
+[[action]]
+id = "consertar"
+tags = ["telhado", "parede"]
+label = "Consertar {objeto}"
+doing = "consertando {objeto}"
+past = "consertou {objeto}"
+group = "cuidado"
+where = "home"
+minutes = 55
+drives = { competence = 0.6, family = 0.3, security = 0.2, comfort = 0.3 }
+traits = { conscientiousness = 0.5 }
+image = { diligence = 0.6 }
+effort = 2.0
+min_age = 16
+routine = true
+lite = true
+requires = ["broken_object"]
+[[action]]
+id = "vitcoin"
+tags = ["vitcoin", "aposta"]
+label = "Negociar Vitcoin"
+doing = "de olho na cotação da Vitcoin"
+past = "negociou Vitcoin"
+group = "compra"
+where = "special"
+service = "phone"
+minutes = 25
+major = true
+needs = { fun = 8 }
+drives = { wealth = 0.8, autonomy = 0.3, adventure = 0.3 }
+traits = { risk_tolerance = 0.9, conscientiousness = -0.2 }
+min_age = 18
+cooldown_h = 20
+fears = ["ruina"]
+requires = ["vitcoin"]
+[[action]]
+id = "pagar_contas"
+tags = ["divida", "dinheiro", "telhado"]
+label = "Pôr as contas em dia"
+doing = "fazendo contas"
+past = "pôs as contas em dia"
+group = "cuidado"
+where = "special"
+minutes = 25
+needs = { fun = -3 }
+drives = { security = 0.7, family = 0.3 }
+traits = { conscientiousness = 0.6, honesty = 0.3 }
+image = { honesty = 0.4, diligence = 0.3 }
+min_age = 18
+cooldown_h = 20
+routine = true
+lite = true
+requires = ["payable_debt"]
+
+# ------------------------------------------------------------------ casa e cidade
+[[action]]
+id = "cuidar_da_casa"
+label = "Arrumar a casa"
+doing = "arrumando a casa"
+past = "arrumou a casa"
+group = "cuidado"
+where = "special"
+minutes = 40
+needs = { fun = -3, hygiene = -5 }
+drives = { family = 0.5, comfort = 0.25, tradition = 0.15 }
+traits = { conscientiousness = 0.8, agreeableness = 0.2 }
+image = { diligence = 0.5, generosity = 0.2 }
+effort = 2.0
+cooldown_h = 18
+min_age = 12
+routine = true
+lite = true
+requires = ["at_home"]
+[[action]]
+id = "mutirao"
+tags = ["estacao", "comunidade", "enchente"]
+label = "Participar do mutirão"
+doing = "no mutirão da estação"
+past = "trabalhou no mutirão da estação"
+group = "cívico"
+where = ["lugar.estacao"]
+minutes = 95
+start_cost = 0.6
+needs = { social = 9, hygiene = -14 }
+drives = { justice = 0.4, belonging = 0.6, tradition = 0.35, competence = 0.2 }
+traits = { agreeableness = 0.5, conscientiousness = 0.2 }
+image = { generosity = 0.6, civic = 0.7, diligence = 0.3 }
+effort = 3.2
+cooldown_h = 44
+habituation_h = 72
+min_age = 14
+cost = 0.0
+lite = true
+requires = ["daytime"]
+[[action]]
+id = "campanha"
+tags = ["campanha", "humilhacao"]
+label = "Fazer campanha"
+doing = "fazendo campanha"
+past = "fez campanha na feira"
+group = "cívico"
+where = ["lugar.feira"]
+minutes = 75
+needs = { social = 9 }
+drives = { power = 0.9, recognition = 0.6 }
+traits = { extraversion = 0.5, assertiveness = 0.6 }
+image = { civic = 0.6, courage = 0.3 }
+effort = 1.8
+cooldown_h = 16
+min_age = 18
+fears = ["exposicao", "irrelevancia"]
+requires = ["campaigner", "vote_pending", "daytime"]
+[[action]]
+id = "protestar"
+tags = ["protesto", "greve", "injustica", "empresa"]
+label = "Protestar"
+doing = "protestando"
+past = "protestou diante de {lugar}"
+group = "cívico"
+where = "special"
+minutes = 80
+major = true
+needs = { social = 9, fun = 4, hygiene = -6 }
+drives = { justice = 1.0, recognition = 0.25, belonging = 0.3, adventure = 0.2 }
+traits = { assertiveness = 0.6, agreeableness = -0.4, risk_tolerance = 0.4 }
+image = { courage = 0.8, civic = 0.8 }
+effort = 2.0
+cooldown_h = 40
+habituation_h = 72
+min_age = 16
+fears = ["exposicao", "conflito_familiar", "conflito"]
+requires = ["grievance"]
+[[action]]
+id = "esperar"
+label = "Esperar a vez"
+doing = "esperando a vez"
+past = "esperou a vez"
+group = "rotina"
+where = "special"
+minutes = 8
+routine = true
+lite = true
+requires = ["queue"]
+[[action]]
+id = "a_toa"
+label = "Ficar à toa"
+doing = "à toa"
+past = "ficou à toa"
+group = "descanso"
+where = "special"
+minutes = 25
+rest = 0.6
+needs = { fun = 2 }
+drives = { comfort = 0.15 }
+traits = { conscientiousness = -0.3 }
+habituation_h = 4
+routine = true
+lite = true
+
+# ------------------------------------------------------------------ compromissos com hora marcada
+# Só aparecem como opção para quem foi chamado, dentro da janela do compromisso.
+[[action]]
+id = "ritual"
+label = "Ir: {compromisso}"
+doing = "em {compromisso}"
+past = "participou de {compromisso}"
+tags = ["fe", "comunidade"]
+group = "espírito"
+where = "special"
+minutes = 75
+needs = { social = 16, fun = 5 }
+drives = { spirituality = 0.9, belonging = 0.6, tradition = 0.5 }
+emotions = { stress = -0.10, loneliness = -0.16, hope = 0.08 }
+image = { sociability = 0.3 }
+routine = true
+lite = true
+requires = ["appointment"]
+[[action]]
+id = "assembleia"
+label = "Ir à assembleia da estação"
+doing = "na assembleia da estação"
+past = "foi à assembleia da estação"
+tags = ["estacao", "documento", "escritura", "greve"]
+group = "cívico"
+where = "special"
+minutes = 100
+major = true
+needs = { social = 12, hygiene = -4 }
+drives = { justice = 0.8, power = 0.6, belonging = 0.35, recognition = 0.25, tradition = 0.15 }
+traits = { assertiveness = 0.4, extraversion = 0.2 }
+image = { civic = 0.8, courage = 0.3 }
+fears = ["exposicao", "conflito_familiar", "conflito"]
+min_age = 16
+lite = true
+requires = ["appointment"]
+[[action]]
+id = "votar"
+label = "Votar sobre o futuro da estação"
+doing = "na fila da votação"
+past = "votou sobre o futuro da estação"
+tags = ["estacao", "promessa"]
+group = "cívico"
+where = "special"
+minutes = 22
+needs = { social = 5 }
+drives = { justice = 0.5, power = 0.4, belonging = 0.3, tradition = 0.2 }
+image = { civic = 0.8 }
+min_age = 18
+lite = true
+requires = ["appointment"]
+[[action]]
+id = "cena"
+label = "Comparecer: {compromisso}"
+doing = "em {compromisso}"
+past = "esteve em {compromisso}"
+group = "história"
+where = "special"
+minutes = 60
+needs = { social = 11, fun = 3 }
+lite = true
+requires = ["appointment"]
+[[action]]
+id = "turno_estacao"
+label = "Cumprir o turno da cooperativa"
+doing = "no turno da cooperativa"
+past = "cumpriu o turno da cooperativa"
+tags = ["estacao", "comunidade"]
+group = "cívico"
+where = "special"
+minutes = 120
+needs = { social = 8, fun = -4, hygiene = -10 }
+drives = { justice = 0.4, belonging = 0.6, competence = 0.2 }
+traits = { conscientiousness = 0.5, agreeableness = 0.3 }
+image = { generosity = 0.5, civic = 0.6, diligence = 0.4 }
+effort = 2.6
+min_age = 18
+routine = true
+lite = true
+requires = ["appointment"]
+[[action]]
+id = "refeicao_em_familia"
+label = "Sentar à mesa com a casa"
+doing = "à mesa com a casa"
+past = "sentou à mesa com a casa"
+tags = ["familia", "comida"]
+group = "social"
+where = "home"
+service = "dine"
+minutes = 34
+needs = { hunger = 62, social = 13, fun = 5 }
+drives = { family = 0.6, belonging = 0.3, affection = 0.2 }
+image = { sociability = 0.3 }
+routine = true
+lite = true
+requires = ["served"]
+[[action]]
+id = "insone"
+label = "Olhar para o teto"
+doing = "sem conseguir dormir"
+past = "ficou olhando para o teto"
+group = "descanso"
+where = "special"
+minutes = 25
+needs = { fun = -3 }
+routine = true
+requires = ["never"]

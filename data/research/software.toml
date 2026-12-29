@@ -1,0 +1,174 @@
+# Matriz de software avaliado para o VITS 0.2.
+# Versão, licença e Python mínimo são consultados no PyPI por scripts/verify_references.py.
+# decisao: "núcleo" | "desenvolvimento" | "análise" | "depois" | "não"
+
+[[pkg]]
+id = "mesa"
+pypi = "mesa"
+tema = "Modelagem baseada em agentes"
+contribuicao = "Agentes, espaços, coleta de dados e agenda de eventos."
+limites = "Traz dependências científicas para o núcleo e um modelo de agente próprio. Não oferece cancelamento de risco acumulado, memória episódica nem snapshot canônico."
+uso = "Não entra no núcleo. Vale reavaliar para estudos de rede com milhares de agentes."
+decisao = "depois"
+
+[[pkg]]
+id = "simpy"
+pypi = "simpy"
+tema = "Eventos discretos"
+contribuicao = "Processos como geradores, recursos com fila."
+limites = "Geradores Python não são serializáveis: salvar no meio de um processo quebraria o requisito de save e replay."
+uso = "Recusado por causa do save. A agenda própria tem cerca de cem linhas e é serializável."
+decisao = "não"
+
+[[pkg]]
+id = "ciw"
+pypi = "ciw"
+tema = "Eventos discretos"
+contribuicao = "Redes de filas com validação estatística."
+limites = "Clientes passam por estações; não é um modelo de pessoas com memória."
+uso = "Não se aplica ao cotidiano dos Vits."
+decisao = "não"
+
+[[pkg]]
+id = "numpy"
+pypi = "numpy"
+tema = "Numérico"
+contribuicao = "Vetorização."
+limites = "Binário nativo complica o runtime móvel. Com 30 Vits o custo está em lógica condicional, não em álgebra."
+uso = "Só nos testes estatísticos, como referência independente."
+decisao = "desenvolvimento"
+
+[[pkg]]
+id = "scipy"
+pypi = "scipy"
+tema = "Numérico"
+contribuicao = "Distribuições e testes de referência."
+limites = "Pesado para embarcar."
+uso = "Confere as distribuições próprias nos testes. O jogo não importa SciPy."
+decisao = "desenvolvimento"
+
+[[pkg]]
+id = "networkx"
+pypi = "networkx"
+tema = "Redes"
+contribuicao = "Métricas de grafos."
+limites = "Vínculos do jogo já são um dicionário esparso dirigido."
+uso = "Útil quando houver análise de comunidades com 1.000 agentes ou mais."
+decisao = "depois"
+
+[[pkg]]
+id = "polars"
+pypi = "polars"
+tema = "Dados"
+contribuicao = "Tabelas rápidas para lotes grandes."
+limites = "Os experimentos atuais cabem em memória com a biblioteca padrão."
+uso = "Candidato quando os logs passarem de milhões de linhas."
+decisao = "depois"
+
+[[pkg]]
+id = "pandas"
+pypi = "pandas"
+tema = "Dados"
+contribuicao = "Análise exploratória."
+limites = "Redundante com Polars; dependência pesada."
+uso = "Os CSVs exportados abrem em pandas, mas o projeto não depende dele."
+decisao = "não"
+
+[[pkg]]
+id = "pydantic"
+pypi = "pydantic"
+tema = "Contratos"
+contribuicao = "Validação declarativa."
+limites = "Extensão nativa; validação própria cobre o conteúdo e a API local."
+uso = "Adotar junto com FastAPI quando houver servidor remoto."
+decisao = "depois"
+
+[[pkg]]
+id = "fastapi"
+pypi = "fastapi"
+tema = "API"
+contribuicao = "Rotas tipadas e documentação automática."
+limites = "Exigiria instalação antes do primeiro uso. A 0.1 prometia abrir sem instalar nada."
+uso = "A camada de serviço não conhece HTTP, então um adaptador FastAPI pode ser acrescentado sem mexer na simulação."
+decisao = "depois"
+
+[[pkg]]
+id = "pytest"
+pypi = "pytest"
+tema = "Testes"
+contribuicao = "Execução e organização de testes."
+limites = "Nenhum relevante."
+uso = "Suíte automatizada."
+decisao = "desenvolvimento"
+
+[[pkg]]
+id = "hypothesis"
+pypi = "hypothesis"
+tema = "Testes"
+contribuicao = "Testes por propriedade com redução automática de casos."
+limites = "Licença MPL-2.0: uso como ferramenta não afeta a licença do jogo."
+uso = "Propriedades de distribuições, agenda, contabilidade e snapshots."
+decisao = "desenvolvimento"
+
+[[pkg]]
+id = "salib"
+pypi = "SALib"
+tema = "Sensibilidade"
+contribuicao = "Morris, Sobol e outros métodos prontos."
+limites = "Traz várias dependências para um método de trinta linhas."
+uso = "Morris foi implementado e testado contra função linear conhecida. Usar SALib se formos a Sobol."
+decisao = "depois"
+
+[[pkg]]
+id = "axelrod"
+pypi = "axelrod"
+tema = "Teoria dos jogos"
+contribuicao = "Centenas de estratégias para o dilema do prisioneiro."
+limites = "Jogos de dois; nosso telhado é bem público com seis ou mais pessoas."
+uso = "Referência conceitual para reciprocidade."
+decisao = "não"
+
+[[pkg]]
+id = "nashpy"
+pypi = "nashpy"
+tema = "Teoria dos jogos"
+contribuicao = "Equilíbrios de jogos de dois jogadores."
+limites = "Não cobre o jogo com n jogadores."
+uso = "Enumeramos os equilíbrios puros diretamente e testamos com casos conhecidos."
+decisao = "não"
+
+[[pkg]]
+id = "pettingzoo"
+pypi = "pettingzoo"
+tema = "Aprendizagem por reforço"
+contribuicao = "Interface padrão para ambientes multiagente."
+limites = "Pressupõe agentes treinados; o projeto não treina modelos."
+uso = "Só se um dia houver treino de políticas em laboratório."
+decisao = "não"
+
+[[pkg]]
+id = "matplotlib"
+pypi = "matplotlib"
+tema = "Gráficos"
+contribuicao = "Gráficos estáticos."
+limites = "Dependência pesada para poucos gráficos."
+uso = "Os relatórios geram SVG próprio, com tabela equivalente para acessibilidade."
+decisao = "não"
+
+[[pkg]]
+id = "briefcase"
+pypi = "briefcase"
+tema = "Runtime móvel"
+contribuicao = "Empacota aplicações Python para Android e iOS."
+limites = "Não testado neste projeto."
+uso = "Candidato principal para o protótipo offline, porque o núcleo é Python puro."
+decisao = "depois"
+
+[[pkg]]
+id = "playwright"
+pypi = "playwright"
+tema = "Testes"
+contribuicao = "Automação de navegador real."
+limites = "Precisa de um navegador instalado."
+uso = "Testes de interface em 375 px, 390 px e desktop, usando o Edge ou o Chrome já instalado."
+decisao = "desenvolvimento"

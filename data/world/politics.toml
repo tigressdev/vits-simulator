@@ -1,0 +1,43 @@
+# Como cada proposta para a Estação da Lua toca bolso, princípios e motivações.
+# Nenhum resultado está escrito aqui: só efeitos esperados e ligações explícitas, espelhadas entre as propostas.
+# Critério de neutralidade: somados todos os adultos, o efeito material esperado das duas propostas é praticamente igual
+# (cerca de +1,1 e +0,9 coroa por dia; scripts/politics_check.py recalcula). Quem ganha com cada uma é que muda.
+# values: peso de cada eixo político na avaliação (eixos em -1..1, ver characters).
+# drives: peso de (motivação - 0,35). material: ver society/politics.py.
+
+[[option]]
+id = "cooperativa"
+name = "Cooperativa"
+text = "A cidade administra a estação em turnos. Cai a taxa das casas; cada adulto que aderir dá duas horas por semana."
+values = { property = 0.75, distribution = 0.40 }
+drives = { belonging = 0.35, autonomy = -0.20 }
+fee_change = "coop_fee_cut"
+[[option]]
+id = "concessao"
+name = "Concessão"
+text = "Uma empresa assume a operação por dez anos. A obra anda mais rápido e a taxa continua; quem tem banca na feira passa a pagar aluguel."
+values = { property = -0.75, distribution = -0.40 }
+drives = { autonomy = 0.35, belonging = -0.20 }
+[[option]]
+id = "adiamento"
+name = "Adiamento"
+text = "Nada muda por duas semanas. A taxa continua, a rachadura também."
+values = {}
+drives = { tradition = 0.25, security = -0.15 }
+
+[calendar]
+assembly_days = [3, 5]
+assembly_hour = 19.0
+assembly_minutes = 100
+assembly_place = "lugar.estacao"
+vote_day = 7
+vote_open = 8.0
+vote_close = 17.0
+retry_days = 14
+
+[station]
+crack_mm = 14.0
+growth_mm_day = 0.12
+closing_mm = 22.0
+base_repair = 0.010
+repair_cost = 320

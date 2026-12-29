@@ -1,0 +1,204 @@
+# Fatos do mundo. truth = verdadeiro. Um fato só influencia quem o conhece.
+# secrecy 0..1: quanto quem sabe evita contar. harm: a quem a revelação prejudica.
+# policy: quanto o fato desloca a avaliação de cada proposta, sempre através de uma motivação do leitor (via).
+
+[[fact]]
+id = "fato.prataria"
+title = "A prataria vendida"
+text = "Beatriz vendeu a prataria dos Valença, e quem comprou foi Raul."
+secrecy = 0.90
+known_by = ["vit.beatriz", "vit.raul"]
+harm = { "vit.beatriz" = 0.8, "vit.amalia" = 0.5 }
+about = ["vit.beatriz", "vit.raul"]
+[[fact]]
+id = "fato.escritura_uso"
+title = "A segunda escritura"
+text = "Uma segunda escritura dá aos ferroviários e às suas famílias o uso coletivo do salão da estação."
+secrecy = 0.55
+known_by = ["vit.ines", "vit.davi"]
+harm = { "vit.otavio" = 0.5 }
+about = ["vit.davi", "vit.ines"]
+policy = [ { option = "cooperativa", via = "justice", amount = 0.55 }, { option = "concessao", via = "justice", amount = -0.35 }, { option = "cooperativa", via = "tradition", amount = 0.10 } ]
+[[fact]]
+id = "fato.selo_otavio"
+title = "O selo de Otávio"
+text = "O envelope com o selo de Otávio reserva a antiga sala real para a sede restauracionista."
+secrecy = 0.75
+known_by = ["vit.otavio", "vit.ines"]
+harm = { "vit.otavio" = 0.7 }
+about = ["vit.otavio"]
+policy = [ { option = "adiamento", via = "tradition", amount = 0.20 }, { option = "concessao", via = "justice", amount = -0.10 }, { option = "cooperativa", via = "justice", amount = 0.10 } ]
+[[fact]]
+id = "fato.laudo"
+title = "O laudo da ala norte"
+text = "O laudo de Ivo diz que a rachadura da ala norte cresce e que a obra não pode esperar."
+secrecy = 0.85
+known_by = ["vit.ivo", "vit.yara"]
+harm = { "vit.ivo" = 0.6, "vit.yara" = 0.5 }
+about = ["vit.ivo", "vit.yara"]
+policy = [ { option = "concessao", via = "security", amount = 0.40 }, { option = "adiamento", via = "security", amount = -0.70 }, { option = "cooperativa", via = "justice", amount = 0.22 } ]
+[[fact]]
+id = "fato.trem_noturno"
+title = "O trem das duas e quarenta"
+text = "A estação ainda recebe, uma noite a cada três, um trem de manutenção sem passageiros."
+secrecy = 0.50
+known_by = ["vit.ada"]
+harm = { "vit.ada" = 0.4 }
+about = ["vit.ada"]
+policy = [ { option = "cooperativa", via = "tradition", amount = 0.22 }, { option = "concessao", via = "wealth", amount = 0.18 } ]
+[[fact]]
+id = "fato.chave"
+title = "A chave do piano"
+text = "Uma chave antiga estava escondida dentro do piano dos Valença."
+secrecy = 0.70
+known_by = ["vit.lia", "vit.bento"]
+harm = {}
+about = ["vit.lia", "vit.bento"]
+[[fact]]
+id = "fato.passagem"
+title = "O corredor fora da planta"
+text = "Atrás da plataforma existe um corredor que não aparece na planta da estação."
+secrecy = 0.60
+known_by = ["vit.bento", "vit.lua"]
+harm = {}
+about = ["vit.bento", "vit.lua"]
+[[fact]]
+id = "fato.guardanapo"
+title = "A promessa no guardanapo"
+text = "Gael prometeu a Marta, por escrito num guardanapo, que retiraria a candidatura."
+secrecy = 0.60
+known_by = ["vit.marta", "vit.gael"]
+harm = { "vit.gael" = 0.6, "vit.marta" = 0.2 }
+about = ["vit.gael", "vit.marta"]
+policy = [ { option = "concessao", via = "justice", amount = -0.18 } ]
+[[fact]]
+id = "fato.banca_por_voto"
+title = "Banca em troca de apoio"
+text = "Gael ofereceu uma banca a Nina em troca de apoio eleitoral."
+secrecy = 0.55
+known_by = ["vit.nina", "vit.gael"]
+harm = { "vit.gael" = 0.8, "vit.nina" = 0.2 }
+about = ["vit.gael", "vit.nina"]
+policy = [ { option = "concessao", via = "justice", amount = -0.32 }, { option = "concessao", via = "autonomy", amount = -0.10 } ]
+[[fact]]
+id = "fato.manifesto"
+title = "O verso do manifesto"
+text = "O manifesto monarquista de Otávio foi impresso no verso de um panfleto comunista, e ainda existe uma cópia."
+secrecy = 0.40
+known_by = ["vit.celia", "vit.otavio"]
+harm = { "vit.otavio" = 0.6 }
+about = ["vit.otavio", "vit.celia"]
+[[fact]]
+id = "fato.segunda_bandeira"
+title = "A segunda bandeira"
+text = "Lídia costurou uma segunda bandeira na noite em que a Coroa caiu, com os nomes dos grevistas no avesso."
+secrecy = 0.60
+known_by = ["vit.lidia"]
+harm = {}
+about = ["vit.lidia"]
+policy = [ { option = "cooperativa", via = "tradition", amount = 0.15 } ]
+[[fact]]
+id = "fato.fotografia"
+title = "Para onde todos olham"
+text = "Na fotografia da primeira bandeira a multidão procura no chão a chave do cofre. Téo a tinha perdido."
+secrecy = 0.45
+known_by = ["vit.teo", "vit.lidia"]
+harm = { "vit.teo" = 0.3 }
+about = ["vit.teo", "vit.lidia"]
+[[fact]]
+id = "fato.cofre"
+title = "O que havia no cofre"
+text = "O cofre da estação guardava a caixa de contribuições dos ferroviários, e o livro ainda está no arquivo de bilhetes."
+secrecy = 0.20
+known_by = []
+harm = {}
+about = ["vit.teo"]
+policy = [ { option = "cooperativa", via = "justice", amount = 0.20 }, { option = "cooperativa", via = "tradition", amount = 0.20 } ]
+[[fact]]
+id = "fato.video_eva"
+title = "O fim do vídeo"
+text = "No fim do vídeo do protesto, Eva chora e pede para voltar para casa."
+secrecy = 0.85
+known_by = ["vit.nilo", "vit.eva"]
+harm = { "vit.eva" = 0.9 }
+about = ["vit.eva", "vit.nilo"]
+[[fact]]
+id = "fato.recibo"
+title = "O recibo da Vitcoin"
+text = "Tomás deve a Noa a primeira Vitcoin, e ela guarda o recibo."
+secrecy = 0.45
+known_by = ["vit.tomas", "vit.noa"]
+harm = { "vit.tomas" = 0.5, "vit.noa" = 0.2 }
+about = ["vit.tomas", "vit.noa"]
+[[fact]]
+id = "fato.vespera"
+title = "O saque da véspera"
+text = "Noa sacou tudo do Banco da Lua na véspera da corrida bancária."
+secrecy = 0.65
+known_by = ["vit.vera", "vit.noa"]
+harm = { "vit.noa" = 0.7 }
+about = ["vit.noa", "vit.vera"]
+policy = [ { option = "concessao", via = "justice", amount = -0.12 } ]
+[[fact]]
+id = "fato.obra_varela"
+title = "O custo da cobertura"
+text = "A cobertura dos Varela custou o dobro do que Raul conta, e uma parcela está atrasada."
+secrecy = 0.80
+known_by = ["vit.yara", "vit.raul"]
+harm = { "vit.raul" = 0.6 }
+about = ["vit.raul", "vit.yara"]
+policy = [ { option = "concessao", via = "security", amount = -0.22 } ]
+[[fact]]
+id = "fato.merenda"
+title = "A lista da merenda"
+text = "Rosa serve merenda a três famílias que não estão na lista oficial."
+secrecy = 0.65
+known_by = ["vit.rosa", "vit.caue"]
+harm = { "vit.rosa" = 0.6 }
+about = ["vit.rosa"]
+[[fact]]
+id = "fato.carona"
+title = "A carona na greve"
+text = "No dia da greve, Davi aceitou carona no caminhão de Raul."
+secrecy = 0.75
+known_by = ["vit.davi", "vit.raul"]
+harm = { "vit.davi" = 0.6 }
+about = ["vit.davi", "vit.raul"]
+
+# Fatos que pesam para o outro lado. Uma cidade em que toda verdade favorece a mesma proposta seria um voto escrito de antemão.
+[[fact]]
+id = "fato.baile"
+title = "A última caixa de greve"
+text = "A última caixa de greve do sindicato pagou o baile de março, e a nota fiscal da banda ainda existe."
+secrecy = 0.55
+known_by = ["vit.davi", "vit.teo", "vit.gael"]
+harm = { "vit.davi" = 0.5, "vit.teo" = 0.3 }
+about = ["vit.davi", "vit.teo"]
+policy = [ { option = "cooperativa", via = "justice", amount = -0.35 }, { option = "cooperativa", via = "security", amount = -0.25 } ]
+[[fact]]
+id = "fato.escala"
+title = "A escala de voluntários"
+text = "Na última escala de voluntários da estação, de dez nomes apareceu um: Ada."
+secrecy = 0.40
+known_by = ["vit.ada", "vit.bia", "vit.ivo"]
+harm = {}
+about = ["vit.ada"]
+policy = [ { option = "cooperativa", via = "competence", amount = -0.30 }, { option = "concessao", via = "competence", amount = 0.25 } ]
+[[fact]]
+id = "fato.garantia"
+title = "O depósito da Varela"
+text = "A proposta da empresa prevê um depósito: se a obra atrasar, o dinheiro fica com a cidade."
+secrecy = 0.35
+known_by = ["vit.yara", "vit.raul", "vit.vera"]
+harm = {}
+about = ["vit.raul", "vit.yara"]
+policy = [ { option = "concessao", via = "security", amount = 0.45 }, { option = "concessao", via = "wealth", amount = 0.15 } ]
+[[fact]]
+id = "fato.clausula_nove"
+title = "A cláusula nove"
+text = "A cláusula nove obriga a empresa a contratar doze pessoas da cidade, e deixa a empresa escolher quais."
+secrecy = 0.25
+known_by = ["vit.eva", "vit.raul"]
+harm = {}
+about = ["vit.raul"]
+policy = [ { option = "concessao", via = "security", amount = 0.25 }, { option = "concessao", via = "justice", amount = -0.20 } ]

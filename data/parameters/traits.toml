@@ -1,0 +1,69 @@
+# Correlações latentes entre traços para a geração de Vits sintéticos.
+# São hipóteses de design coerentes com a direção geral da literatura; não são estimativas.
+# A matriz é verificada e, se necessário, projetada na matriz de correlação válida mais próxima.
+
+[[pair]]
+a = "conscientiousness"
+b = "impulsivity"
+rho = -0.45
+why = "Autocontrole aparece nas duas pontas."
+[[pair]]
+a = "agreeableness"
+b = "honesty"
+rho = 0.30
+why = "Ambas reduzem exploração do outro."
+[[pair]]
+a = "agreeableness"
+b = "assertiveness"
+rho = -0.25
+why = "Quem cede mais se impõe menos."
+[[pair]]
+a = "extraversion"
+b = "assertiveness"
+rho = 0.45
+why = "Iniciativa social."
+[[pair]]
+a = "openness"
+b = "risk_tolerance"
+rho = 0.20
+why = "Curiosidade tolera incerteza."
+[[pair]]
+a = "impulsivity"
+b = "risk_tolerance"
+rho = 0.35
+why = "Busca de sensação."
+[[pair]]
+a = "emotionality"
+b = "risk_tolerance"
+rho = -0.35
+why = "Ansiedade evita perda."
+[[pair]]
+a = "honesty"
+b = "risk_tolerance"
+rho = -0.15
+why = "Menos disposição a atalhos."
+[[pair]]
+a = "extraversion"
+b = "emotionality"
+rho = -0.10
+why = "Relação fraca."
+
+# Deslocamento dos pesos motivacionais sintéticos por traço (somado a (traço - 0,5)).
+[drive_shift]
+security = { emotionality = 0.5, risk_tolerance = -0.4 }
+wealth = { honesty = -0.5, assertiveness = 0.2 }
+recognition = { honesty = -0.4, extraversion = 0.3 }
+power = { assertiveness = 0.5, honesty = -0.3 }
+autonomy = { openness = 0.2, agreeableness = -0.3 }
+affection = { agreeableness = 0.3, emotionality = 0.3 }
+belonging = { extraversion = 0.3, agreeableness = 0.2 }
+romance = { extraversion = 0.2, impulsivity = 0.2 }
+knowledge = { openness = 0.6 }
+competence = { conscientiousness = 0.5 }
+family = { agreeableness = 0.2, emotionality = 0.2 }
+justice = { honesty = 0.4, agreeableness = 0.1 }
+tradition = { openness = -0.5, conscientiousness = 0.2 }
+spirituality = { honesty = 0.2 }
+adventure = { risk_tolerance = 0.5, openness = 0.3 }
+comfort = { conscientiousness = -0.2 }
+creativity = { openness = 0.6 }
