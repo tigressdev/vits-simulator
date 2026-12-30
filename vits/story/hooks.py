@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from .. import vocab as V
 from ..society import relations
-from . import bonds, chances, chemistry, clocks, couples, dates, moves, openness, plastic, pursuit, scenes, secrets, standing, tacit, terms as T, views, visitors
+from . import bonds, carry, chances, chemistry, clocks, couples, dates, moves, openness, plastic, pursuit, scenes, secrets, standing, tacit, terms as T, views, visitors
 from .state import PEAK, begin, feel, open_story, tie
 
 REACH = 3   # generations of biological ancestry that close the door to romance
@@ -109,6 +109,7 @@ def daily(w) -> None:
     pursuit.daily(w)
     tacit.daily(w)
     views.daily(w)
+    carry.daily(w)
     chances.daily(w)
     secrets.notice(w)
     for key in [k for k, x in w.story["urge"].items() if w.time - x[0] >= clocks.LASTS]:
@@ -176,7 +177,7 @@ def problems(w) -> list[str]:
         a, b = (w.vits[x] for x in key.split("|"))
         if S["tie"][key]["rung"] >= T.KISS and not (drawn(w, a, b) and drawn(w, b, a)):
             out.append(f"{key}: intimidade fora da orientação de alguém")
-    out += plastic.problems(w) + standing.problems(w) + chemistry.problems(w) + pursuit.problems(w) + openness.problems(w) + tacit.problems(w) + views.problems(w)
+    out += plastic.problems(w) + standing.problems(w) + chemistry.problems(w) + pursuit.problems(w) + openness.problems(w) + tacit.problems(w) + views.problems(w) + carry.problems(w)
     if any(x < 0 for x in S["flow"].values()):
         out.append("fluxo de dinheiro negativo")
     for vid in S["away"]:

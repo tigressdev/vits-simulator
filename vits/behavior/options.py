@@ -604,6 +604,13 @@ def available(w, v, m, blocked: list) -> list[Option]:
     if m.critical == BLADDER and not any(o.a.id == "usar_banheiro" for o in out) and any(a.id == "usar_banheiro" and why == "ocupado" for a, why in blocked):
         m.queue = True
         out += _wait(w, v, m, w.content.actions["esperar"])
+    if w.story is not None and w.p.carry_layer >= 0.5:
+        from ..story import carry
+        why = carry.motive(w, v)
+        if why:
+            for o in out:
+                if o.a.id in carry.OWN:
+                    o.extra = (*o.extra, *why)
     out += social(w, v, m, blocked)
     if w.story is not None:
         from ..story import hooks

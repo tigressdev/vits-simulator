@@ -607,3 +607,27 @@ value = 0.3
 range = [0.05, 0.6]
 unit = "interesse"
 meaning = "Abaixo disto, ninguém se aproxima nem é percebido por interesse. Hipótese de desenho."
+[[param]]
+id = "carry_layer"
+name = "repercussão entre áreas da vida"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 deixa que ser ouvido por alguém admirado vire confiança e, às vezes, iniciativa em algo próprio. Hipótese de desenho."
+[[param]]
+id = "carry_rate"
+name = "ritmo da confiança que fica"
+group = "liberdade relacional V0.4"
+value = 0.06
+range = [0.0, 0.6]
+unit = "fração por lembrança"
+meaning = "Quanto uma hora com alguém admirado muda a confiança, antes de lembrança, admiração e leitura. Hipótese de desenho."
+[[param]]
+id = "carry_weight"
+name = "peso da confiança no trabalho próprio"
+group = "liberdade relacional V0.4"
+value = 0.9
+range = [0.0, 3.0]
+unit = "utilidade"
+meaning = "Quanto a confiança que ficou pesa na vontade de fazer algo próprio. Hipótese de desenho."

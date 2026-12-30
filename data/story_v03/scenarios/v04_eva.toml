@@ -1,0 +1,83 @@
+# Laboratório de Eva (addendum autoral da V0.4). Nada aqui é cânone: são ocasiões e uma informação hipotética.
+# Nenhuma lembrança, vínculo ou atração é escrita. Quem vai, o que acontece e o que fica são da simulação.
+[[branch]]
+id = "V4-R"
+line = "H"
+title = "Repercussão entre áreas da vida"
+kind = "controle"
+question = "Ser ouvido por alguém que se admira muda o que a pessoa faz por conta própria?"
+changes = "Liga a chave carry_layer, para todos os adultos."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+params = { carry_layer = 1.0 }
+[[branch]]
+id = "P4-MENTORIA"
+line = "H"
+title = "Tardes no inventário do leilão"
+kind = "contrafactual"
+question = "O que a convivência frequente com Beatriz deixa em Eva, e nela?"
+changes = "Uma ocasião a mais, frequente: as duas conferem o inventário do leilão. Nenhum gesto é escrito."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V4-E"]
+occasion = [ { id = "p4.inventario", title = "Tarde no inventário do leilão", place = "casa.valenca", weekdays = [1, 3, 4], hour = 16.0, minutes = 100, chance = 0.45, size = 2, guests = ["vit.eva", "vit.beatriz"], drives = { knowledge = 0.3, recognition = 0.4 }, near = 1.0, private = 0.35, pull = 1.0, basis = "Dossiê Eva, mentoria (não canônica)" } ]
+[[branch]]
+id = "P4-MOSTRA"
+line = "H"
+title = "Mostra dos móveis restaurados"
+kind = "contrafactual"
+question = "O que a convivência com Otávio deixa em Eva, e nele?"
+changes = "Uma ocasião a mais: uma mostra pequena no salão, com quatro convidados. Nenhum gesto é escrito."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V4-E"]
+occasion = [ { id = "p4.mostra", title = "Mostra dos móveis restaurados", place = "lugar.salao", weekdays = [3, 4, 5], hour = 18.0, minutes = 110, chance = 0.45, size = 4, guests = ["vit.eva", "vit.otavio", "vit.beatriz", "vit.celia"], drives = { recognition = 0.4, creativity = 0.3 }, near = 1.0, private = 0.25, pull = 1.0, basis = "Addendum Eva, cena da galeria (não canônica)" } ]
+[[branch]]
+id = "P4-LOTE"
+line = "H"
+title = "O lote da rua da gráfica"
+kind = "contrafactual"
+question = "O que Eva faz com a admiração quando descobre a quem um bom negócio prejudica?"
+changes = "Informação hipotética: um lote que Beatriz vai leiloar deixa a gráfica de Célia sem entrada. Há um papel à vista na feira e na cozinha. Descobrir, acreditar e reagir são da simulação."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+fact = [ { fact_id = "lote.beatriz", line = "H", title = "O lote da rua da gráfica", canon_status = "provisional", authorial_source = "Addendum Eva, dilema ético (hipótese de laboratório)", involved_characters = ["vit.beatriz", "vit.celia"], actual_truth = "Um dos lotes do próximo leilão fecha a passagem que serve à gráfica de Célia. Beatriz sabe e ainda não avisou.", publicly_known = false, known_by = [ { vit = "vit.beatriz", how = "viveu" } ], suspected_by = [], believed_by = [], evidence = "A planta anexada ao catálogo.", discovery_conditions = "Alguém lê a letra miúda, ou Beatriz avisa.", historical_timestamp = "neste mês", possible_consequences = "Quem admira Beatriz precisa decidir o que pensa disso.", kind = "familia", blame = ["vit.beatriz"], hurts = { "vit.celia" = 0.7 }, felt = { "vit.celia" = "Fiquei sabendo pela planta. Ela me vendeu papel a semana toda e não disse nada." }, years_ago = 0, secrecy = 0.45 } ]
+clue = [ { fact = "lote.beatriz", what = "planta", place = "lugar.cozinha", strength = 0.92, holder = "vit.beatriz", text = "No verso do catálogo havia uma planta com a rua da gráfica riscada.", days = 80 } ]
+[[branch]]
+id = "P4-PERFIL"
+line = "H"
+title = "Eva que gosta de ser vista"
+kind = "contrafactual"
+question = "O que muda se Eva gostar mais de reconhecimento, sem perder justiça nem autonomia?"
+changes = "Reconhecimento, conhecimento e romance pesam mais para Eva. Justiça, autonomia e temperamento não mudam. O gosto por prestígio não pesa na atração dela."
+drivers = "Reconhecimento, curiosidade."
+clash = "A ficha atual a descreve com medo de ser comprada e reconhecimento médio."
+chance = "não avaliado"
+sameness = "não avaliado"
+person = [ { who = "vit.eva", drives = { recognition = 0.72, knowledge = 0.56, romance = 0.42 }, why = "Dossiê de Eva, direções explícitas 1 e 2. Os graus são da equipe." } ]
+standing = [ { who = "vit.eva", glamour = 0.0 } ]
+[[branch]]
+id = "P4-ENCANTO"
+line = "H"
+title = "Eva já admira os dois"
+kind = "contrafactual"
+question = "O que cresce, muda ou acaba quando a admiração já existe no primeiro dia?"
+changes = "Condição inicial do dossiê: Eva admira Beatriz e Otávio, e os dois reparam que ela é inteligente. A atração começa em zero para todos."
+drivers = "Admiração, curiosidade."
+clash = "No cânone Eva não tem vínculo escrito com nenhum dos dois."
+chance = "não avaliado"
+sameness = "não avaliado"
+bond = [
+  { from = "vit.eva", to = "vit.beatriz", affection = 0.20, trust = 0.25, admiration = 0.50, respect = 0.50, familiarity = 0.30 },
+  { from = "vit.beatriz", to = "vit.eva", affection = 0.15, trust = 0.20, admiration = 0.30, respect = 0.35, familiarity = 0.30 },
+  { from = "vit.eva", to = "vit.otavio", affection = 0.10, trust = 0.15, admiration = 0.40, respect = 0.35, familiarity = 0.25 },
+  { from = "vit.otavio", to = "vit.eva", affection = 0.10, trust = 0.15, admiration = 0.30, respect = 0.30, familiarity = 0.25 },
+]

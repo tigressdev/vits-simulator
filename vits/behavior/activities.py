@@ -455,8 +455,12 @@ def _progressed(w, v, act, a, done, reward):
     pr = v.project
     if done < 0.35 or pr["progress"] >= 1:
         return reward
+    before = pr["progress"]
     pr["progress"] = round(min(1.0, pr["progress"] + 0.055 * done * (0.6 + 0.5 * v.traits[1] + 0.3 * reward)), 4)
     pr["sessions"] += 1
+    if w.story is not None and w.p.carry_layer >= 0.5:
+        from ..story import carry
+        carry.progressed(w, v, before, pr["progress"])
     if pr["progress"] >= 1:
         note(w, v, "projeto_pronto", 0.9, 0.82, ("orgulho",), projeto=pr["name"])
         emotions.feel(w, v, {"satisfaction": 0.5, "confidence": 0.35, "hope": 0.2})
