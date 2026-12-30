@@ -212,3 +212,17 @@ def test_a_written_start_is_moved_only_between_people_who_may_love_and_are_not_a
         assert all(clocks.may(w, w.vits[a], w.vits[b]) and w.vits[a].adult and w.vits[b].adult for a, b in (p.split("|") for p in x["escritos"]))
     again = build(200, "deep", f"v03:{lab.GAME}", None, trace=0)
     assert lab.rewrite(again, "sorteia", 200) == x
+
+
+def test_a_whole_written_record_moves_intact_and_leaves_strangers_behind():
+    plain, gone, moved = lab.world("C0", 200, trace=0), lab.world("SEM-FICHA", 200, trace=0), lab.world("FICHA-SORTEADA", 200, trace=0)
+    assert gone.lab["apagados"] == moved.lab["apagados"] and len(moved.lab["escritos"]) == len(moved.lab["apagados"]) and not set(gone.lab["apagados"]) & lab.OLD
+    for p in gone.lab["apagados"]:
+        a, b = p.split("|")
+        assert not any(gone.vits[a].rel_to(b)) and f"{a}>{b}" not in gone.story["bond"] and f"{b}>{a}" not in gone.story["bond"]
+    for p, q in zip(moved.lab["apagados"], moved.lab["escritos"]):
+        (a, b), (c, d) = p.split("|"), q.split("|")
+        for (x, y), (z, k) in (((a, b), (c, d)), ((b, a), (d, c))):
+            assert moved.vits[z].rel_to(k) == plain.vits[x].rel_to(y) and moved.story["bond"].get(f"{z}>{k}") == plain.story["bond"].get(f"{x}>{y}")
+    for w in (gone, moved):
+        assert not engine.problems(w)

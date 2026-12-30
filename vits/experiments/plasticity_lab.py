@@ -36,9 +36,9 @@ CASES = {
 }
 
 
-def one(case: str, seed: int, overrides: dict | None = None, pair=("vit.eva", "vit.nilo")) -> list[float]:
+def one(case: str, seed: int, overrides: dict | None = None, pair=("vit.eva", "vit.nilo"), cases=CASES) -> list[float]:
     """Attraction of the first towards the second at the end of each day, day 0 included."""
-    _, start, script = CASES[case]
+    _, start, script = cases[case]
     w = build(seed, "deep", "v03", overrides)
     v, x = (w.vits[k] for k in pair)
     r = v.bond(x.id)
@@ -52,6 +52,9 @@ def one(case: str, seed: int, overrides: dict | None = None, pair=("vit.eva", "v
             owed += weekly / 7
             while owed >= 1:
                 owed -= 1
+                if act == "abalo":                # a break of confidence is not a contact
+                    plastic.shock(w, v.id, x.id, q)
+                    continue
                 a = w.content.actions[act]
                 z = (0.6 if n % 2 == 0 else -0.45) if q == "alterna" else q
                 n += 1

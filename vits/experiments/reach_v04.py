@@ -60,6 +60,8 @@ ARMS: dict[str, dict] = {
     "SEM-EVA": {"what": "Eva viaja no primeiro dia e não volta: o que Beatriz e Otávio fazem sem ela", "kind": "condição", "away": (EVA,)},
     "SEM-ESCRITO": {"what": "quem não é casal começa sem a atração que a ficha escreve; afeto e história ficam", "kind": "condição", "written": "apaga"},
     "ESCRITO-SORTEADO": {"what": "a mesma quantidade de atração escrita, dada a pares sorteados que não a tinham", "kind": "condição", "written": "sorteia"},
+    "SEM-FICHA": {"what": "os pares livres com amizade escrita dos dois lados começam como desconhecidos: some a ficha inteira", "kind": "condição", "written": "apaga tudo"},
+    "FICHA-SORTEADA": {"what": "a ficha inteira desses pares, com afeto, confiança e atração, dada a pares sorteados de desconhecidos", "kind": "condição", "written": "sorteia tudo"},
     "I-laco": {"what": "boas conversas repetidas também criam registro de laço", "kind": "ablação", "swap": ("laco",)},
     "I-limiar": {"what": "o relógio da corte considera quem atrai a partir de 0,20", "kind": "ablação", "swap": ("limiar",)},
     "I-porta": {"what": "a descoberta não exige química mínima de 0,35", "kind": "ablação", "swap": ("porta",)},
@@ -73,7 +75,7 @@ ARMS: dict[str, dict] = {
 
 
 #: more lives where the question is about the whole city
-WIDE = ("C0", "SEM-EVA", "SEM-ESCRITO", "ESCRITO-SORTEADO", *(k for k in ARMS if k.startswith("I-")))
+WIDE = ("C0", "SEM-EVA", "SEM-ESCRITO", "ESCRITO-SORTEADO", "SEM-FICHA", "FICHA-SORTEADA", *(k for k in ARMS if k.startswith("I-")))
 
 
 # -- one function replaced while a life runs -----------------------------------------------------------------------------
@@ -193,6 +195,8 @@ def rewrite(w, how: str, seed: int) -> dict:
     Only pairs who may love each other and are not a couple yet. The draw depends on the seed alone, never on who would look good together."""
     who, old = sorted(v.id for v in w.vits.values() if v.adult), together(w)
     free = [(a, b) for i, a in enumerate(who) for b in who[i + 1:] if f"{a}|{b}" not in old and clocks.may(w, w.vits[a], w.vits[b]) and clocks.may(w, w.vits[b], w.vits[a])]
+    if how.endswith("tudo"):
+        return _rewrite_all(w, free, how, seed)
     look = lambda a, b: (w.vits[a].rel_to(b)[ATT], w.vits[b].rel_to(a)[ATT])  # noqa: E731
     had, bare = [p for p in free if min(look(*p)) >= 0.20], [p for p in free if max(look(*p)) < 0.05]
     given = [look(*p) for p in had]
@@ -203,6 +207,25 @@ def rewrite(w, how: str, seed: int) -> dict:
         w.vits[a].bond(b)[ATT], w.vits[b].bond(a)[ATT] = z
         ensure(w, a, b)
         ensure(w, b, a)
+    return {"apagados": [f"{a}|{b}" for a, b in had], "escritos": [f"{a}|{b}" for a, b in new]}
+
+
+def _rewrite_all(w, free: list, how: str, seed: int) -> dict:
+    """The same question for the whole written record: the seven feelings and the slow ones (attachment, desire, hope, confidences)."""
+    bond = w.story["bond"]
+    calm = lambda a, b: all(abs(z) < 0.15 for x, y in ((a, b), (b, a)) for z in w.vits[x].rel_to(y)[:6])  # noqa: E731
+    had, bare = [p for p in free if min(w.vits[p[0]].rel_to(p[1])[AFF], w.vits[p[1]].rel_to(p[0])[AFF]) >= 0.20], [p for p in free if calm(*p)]
+    cards = []
+    for a, b in had:
+        cards.append([(list(w.vits[x].rel_to(y)), bond.pop(f"{x}>{y}", None)) for x, y in ((a, b), (b, a))])
+        for x, y in ((a, b), (b, a)):
+            w.vits[x].bond(y)[:] = [0.0] * len(w.vits[x].bond(y))
+    new = random.Random(f"ficha/{seed}").sample(bare, len(had)) if how == "sorteia tudo" else []
+    for (a, b), sides in zip(new, cards):
+        for (x, y), (rel, z) in zip(((a, b), (b, a)), sides):
+            w.vits[x].bond(y)[:] = rel
+            if z is not None:
+                bond[f"{x}>{y}"] = z
     return {"apagados": [f"{a}|{b}" for a, b in had], "escritos": [f"{a}|{b}" for a, b in new]}
 
 
@@ -565,15 +588,17 @@ def minds(n: int = 24) -> dict:
     return out
 
 
-def stages(n: int = 40, days: int = 120) -> dict:
+def stages(n: int = 40, days: int = 120, ways=((EVA, BEA), (BEA, EVA), (EVA, OTA)), away=()) -> dict:
     """Four different things, dated one by one, with three confidences a week: noticing, finding out, being drawn, and only then imagining a step.
 
     Nothing is known beforehand and no orientation is changed: the discovery opens, or not, by the rules of the game."""
     out = {}
-    for a, b in ((EVA, BEA), (BEA, EVA), (EVA, OTA)):
+    for a, b in ways:
         rows = []
         for s in range(200, 200 + n):
             w = build(s, "deep", f"v03:{GAME}", None, trace=0)
+            for who in away:
+                visitors.leave(w, who, visitors.FOREVER)
             g, day, owed = w.vits[b].card["gender"], {"notou": None, "descobriu": None, "atraída": None, "imaginou um passo": None}, 0.0
             clear = clocks.may(w, w.vits[a], w.vits[b])
             for d in range(1, days + 1):
@@ -592,6 +617,13 @@ def stages(n: int = 40, days: int = 120) -> dict:
             rows.append({"seed": s, "click": round(chemistry.click(w, a, b), 3), "gosto": round(plastic.taste(w, a, b), 3), "afeto": round(w.vits[a].rel_to(b)[AFF], 3), "abre": openness.on(w) and not clear, **day})
         out[f"{a}>{b}"] = rows
     return out
+
+
+def others() -> dict:
+    """The same hours with Eva out of the city: the people Beatriz and Otávio talk to most among those they could love, and Vera, through whom Beatriz found out in whole lives.
+
+    Chosen by the talks of the control, never by who would look good together. Noa stays off the scene, as Helen asked."""
+    return stages(ways=((BEA, "vit.raul"), (BEA, "vit.luca"), (BEA, "vit.vera"), (OTA, "vit.nina"), (OTA, "vit.marta")), away=(EVA,))
 
 
 ACTS = (("conversar", 3), ("desabafar", 3), ("confidenciar", 1), ("ajudar", 1), ("ensinar", 1), ("debater", 1), ("perguntar_passado", 1))
@@ -654,6 +686,28 @@ def influence() -> dict:
         night(w, BEA, EVA)
     w.story.setdefault("stand", {}).setdefault("owes", {})[f"{EVA}>{BEA}"] = 0.6
     out["depois de doze aulas e um favor devido"] = {"muda para Eva": ask(EVA, BEA)[1] != before[0][1], "muda para Beatriz": ask(BEA, EVA)[1] != before[1][1], "antes": [round(z[1], 3) for z in before], "depois": [round(ask(EVA, BEA)[1], 3), round(ask(BEA, EVA)[1], 3)]}
+    out["chance de um sim com a dívida"] = {}
+    for says, asks in ((EVA, BEA), (EVA, OTA), (BEA, EVA), (OTA, EVA)):      # the one who owes answers; then the one who is owed
+        for debt, key in ((0.0, ""), (0.6, f"{says}>{asks}"), (0.6, f"{asks}>{says}")):
+            line = {}
+            for act in ("conversar", "convidar_cafe", "flertar", "beijar"):
+                ps = []
+                for s in range(300, 324):
+                    w = build(s, "deep", f"v03:{GAME}", None, trace=0)
+                    w.time += 13 * 60 + 30
+                    for x, y in ((asks, says), (says, asks)):
+                        if BEA in (x, y):                            # both already know, so that only the debt changes
+                            w.story.setdefault("self", {}).setdefault(x, {})["f"] = {"felt": 0.5, "known": True, "t": w.time, "by": ""}
+                        r = w.vits[x].bond(y)
+                        for i, q in zip(IX, (0.25 if x == says else 0.6, 0.4, 0.45, 0.4, 0.45, 0.0, 0.5)):
+                            r[i] = q
+                        bring(w, x)
+                        ensure(w, x, y)
+                    if key:
+                        w.story.setdefault("stand", {}).setdefault("owes", {})[key] = debt
+                    ps.append(encounters.respond(w, w.vits[says], w.vits[asks], w.content.actions[act])["p"])
+                line[act] = round(sum(ps) / len(ps), 3)
+            out["chance de um sim com a dívida"][f"{says} responde a {asks}|" + ("sem dívida" if not key else "quem responde deve" if key.startswith(says) else "quem pede deve")] = line
     return out
 
 
@@ -681,7 +735,7 @@ def consent(n: int = 24) -> dict:
     return out
 
 
-SCRIPTS = ("scripts", "absence", "fallen", "minds", "stages", "emergence", "retreat", "influence", "consent")
+SCRIPTS = ("scripts", "absence", "fallen", "minds", "stages", "others", "emergence", "retreat", "influence", "consent")
 
 
 def load(name: str) -> dict[int, dict]:
