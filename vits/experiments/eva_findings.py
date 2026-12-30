@@ -6,7 +6,7 @@ SUMMARY = (
     ("obs", "Em nenhuma vida Eva passou a desejar Beatriz ou Otávio com força. O maior interesse dela por um dos dois foi 23 de 100, e o maior de um deles por ela foi 29."),
     ("obs", "O desejo de Eva vai para Nilo e Davi, com quem ela convive mais. Em 12 das 16 vidas ela se sente atraída por duas pessoas."),
     ("obs", "Eva pediu distância a Tomás em cerca de metade das vidas, e ele respeitou sempre."),
-    ("obs", "Quando descobre que Beatriz prejudicou Célia, Eva muda de opinião em todas as vidas. A admiração cai um pouco, e a confiança cai mais."),
+    ("obs", "Quando descobre que Beatriz prejudicou Célia, Eva muda de opinião em todas as vidas. A admiração cai um pouco e as duas conversam menos. A confiança parece cair também, mas 16 vidas não bastam para afirmar."),
 )
 HOW = (
     ("prog", "Ser ouvida por alguém que ela admira, e que não mora com ela, deixa um pouco de confiança. Uma pessoa sozinha dá no máximo um quarto do total, e sem repetição some em cerca de dois meses."),
