@@ -1,8 +1,8 @@
 # As condições da V0.3 que faltavam
 
-A V0.3 planejou 19 condições que nunca rodaram. Elas rodaram agora, com o motor da V0.3 sem as chaves da V0.4, e com uma base nova de 30 vidas nas mesmas sementes. Os relatórios em `reports/v03` não foram alterados.
+A V0.3 planejou 23 condições que nunca rodaram. Elas rodaram agora, com o motor da V0.3 sem as chaves da V0.4, e com uma base nova de 30 vidas nas mesmas sementes. Os relatórios em `reports/v03` não foram alterados.
 
-Cada linha compara a condição com a base, semente por semente, no último dia da condição. O intervalo é de 95%. São 152 comparações, e 27 intervalos excluem o zero. Por acaso, sem nenhum efeito real, seriam esperados cerca de 8. Por isso um resultado isolado e próximo de zero é só uma pista.
+Cada linha compara a condição com a base, semente por semente, no último dia da condição. O intervalo é de 95%. São 184 comparações, e 32 intervalos excluem o zero. Por acaso, sem nenhum efeito real, seriam esperados cerca de 9. Por isso um resultado isolado e próximo de zero é só uma pista.
 
 A base é a mesma para todas as condições. Se as 30 vidas da base saíram por acaso com muitos impulsos de Tomás, várias condições parecem reduzi-los ao mesmo tempo. A queda de 1,1 a 1,4 impulso que se repete em ramos que não falam de Tomás deve ser lida assim, e não como efeito desses ramos.
 
@@ -26,6 +26,10 @@ A base é a mesma para todas as condições. Se as 30 vidas da base saíram por 
 | `tomas_image_davi` | Tomás com autoimagem de Davi | 30 | 30 | 0 | Noa: confiança em Tomás: −0,10 (−0,18 a −0,02) |
 | `tomas_fears_davi` | Tomás com medos de Davi | 30 | 30 | 0 | nenhuma diferença clara |
 | `tomas_tudo_davi` | Tomás com as quatro coisas de Davi | 30 | 30 | 0 | Raul e Yara: satisfação: −0,03 (−0,05 a −0,01); Noa: confiança em Tomás: +0,16 (+0,08 a +0,24); Impulsos de Tomás: −3,27 (−3,97 a −2,60) |
-| `tomas_traits_nilo` | Tomás com temperamento de Nilo | 30 | 20 | 0 | Impulsos de Tomás: −2,35 (−3,10 a −1,60); Crenças falsas: −2,10 (−3,50 a −0,80) |
+| `tomas_traits_nilo` | Tomás com temperamento de Nilo | 30 | 30 | 0 | Impulsos de Tomás: −2,60 (−3,33 a −1,93); Crenças falsas: −1,60 (−2,73 a −0,63) |
+| `tomas_drives_nilo` | Tomás com motivações de Nilo | 30 | 30 | 0 | Impulsos de Tomás: −1,20 (−2,00 a −0,40) |
+| `tomas_image_nilo` | Tomás com autoimagem de Nilo | 30 | 30 | 0 | nenhuma diferença clara |
+| `tomas_fears_nilo` | Tomás com medos de Nilo | 30 | 30 | 0 | Impulsos de Tomás: −1,10 (−1,80 a −0,33) |
+| `tomas_tudo_nilo` | Tomás com as quatro coisas de Nilo | 30 | 30 | 0 | Raul e Yara: satisfação: −0,03 (−0,06 a 0,00); Noa: confiança em Tomás: +0,13 (+0,06 a +0,20); Impulsos de Tomás: −3,40 (−4,17 a −2,70) |
 
 Para refazer: `python -m vits.experiments.romance NOME` e depois `python -m vits.experiments.pending_v03`.
