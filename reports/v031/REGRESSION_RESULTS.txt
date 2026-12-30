@@ -20,3 +20,10 @@ Versão testada: commit 7bc9fb5 mais relatórios e módulos de análise. Nenhum 
 3. Integridade dos experimentos: 200 vidas de 60 dias em 20 versões, 0 com problema.
 
 Limite: a compatibilidade de jogo salvo foi testada em trechos de dias, não em meses.
+
+4. Versão reunida (V0.3 e V0.3.1), 30 de dezembro de 2026, três partes ao mesmo tempo:
+   141 + 191 + 241 = 573 testes, 0 falhas.
+
+5. Confirmação: 90 vidas de 90 dias em 3 versões, 0 com problema.
+
+6. Limites: 44 postos em 16 vidas de 60 dias, 0 ultrapassagens (LIMITS_CHECK.json).

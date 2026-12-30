@@ -1,12 +1,13 @@
 # Registro de branches
 
-Atualize ao abrir, pausar ou encerrar uma frente. Situação em 29 de dezembro de 2026.
+Atualize ao abrir, pausar ou encerrar uma frente. Situação em 30 de dezembro de 2026.
 
 | Branch | Papel | Estado |
 |---|---|---|
 | `main` | Linha de base estável, igual a `v0.2.0` | Congelada |
 | `develop` | Integração | Aberta para novas frentes |
 | `feature/v03-romance-story-lab` | Romance, relações, memória e histórias | Ativa |
+| `experiment/v031-human-relationships` | Revisão V0.3.1: atração, dinheiro, prestígio e memória. Contém a branch acima | Em revisão, sem integrar |
 
 ## Reservado por `feature/v03-romance-story-lab`
 
@@ -15,8 +16,8 @@ Assuntos: comportamento romântico, novas dimensões de relação, camadas e ram
 Pastas e arquivos exclusivos:
 
 - `vits/story/`, `data/story_v03/`, `reports/v03/`, `docs/v03/`, `stories/v03/`
-- `vits/experiments/romance.py` (ainda não existe)
-- `VITS_CRONICAS_*.html`, `VITS_ROMANCE_*.html`, `VITS_STORY_*.html` (ainda não existem)
+- `vits/experiments/romance.py`
+- `VITS_CRONICAS_*.html`, `VITS_ROMANCE_*.html`, `VITS_STORY_*.html`
 
 Arquivos compartilhados que esta branch já alterou. Mexer neles em outra frente tende a gerar conflito:
 

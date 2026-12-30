@@ -1,6 +1,6 @@
 # Estado do projeto
 
-Atualizado em 29 de dezembro de 2026. Leia primeiro ao retomar o trabalho.
+Atualizado em 30 de dezembro de 2026. Leia primeiro ao retomar o trabalho.
 
 ## Pronto na 0.2.0
 
@@ -12,16 +12,17 @@ Atualizado em 29 de dezembro de 2026. Leia primeiro ao retomar o trabalho.
 
 | Parte | Estado |
 |---|---|
-| Linha de base e camadas de cânone | Pronto |
-| Relações, memória, segredos e narrador | Funcionando; calibração inicial feita |
-| 59 ramos experimentais | Escritos; todos carregam sem erro |
-| Cenas | Escritas para as histórias A a M e um boato; pesos medidos em simulação |
-| Testes próprios da camada | Composição, integridade e proteção de menores; faltam conhecimento, consentimento e narrador |
-| Experimentos EXP-R01 a EXP-R15 | Não executados; só pilotos de calibração |
-| Crônicas, relatório e revisão autoral | Falta fazer |
-| Interface, documentação da 0.3 e pacote | Falta fazer |
+| Relações, memória, segredos, narrador e cenas | Pronto |
+| Íris: ficha, estados, lembranças e testes | Pronto; parte do cânone é provisória |
+| Experimentos EXP-R01 a EXP-R15 | 23 condições ainda por rodar |
+| Crônicas, relatório, Íris e revisão autoral | Gerados com os dados atuais; gerar de novo ao fim das rodadas |
+| Pacote e versão final | Falta fazer |
 
-Na branch, 399 testes passaram e as 10 assinaturas do motor conferiram em 29 de dezembro de 2026.
+## 0.3.1, em `experiment/v031-human-relationships`
+
+Atração aprendida, ambição, papéis nas lembranças, dinheiro e prestígio. Tudo começa desligado e espera revisão da autora. Resultados em `reports/v031/`.
+
+O relato completo, com constatações e decisões, está em [docs/RELATORIO_GERAL_2026-12-30.md](docs/RELATORIO_GERAL_2026-12-30.md).
 
 ## Limitações conhecidas
 
