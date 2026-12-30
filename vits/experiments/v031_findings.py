@@ -13,7 +13,7 @@ SURPRISES = [
     ("obs", "Eva ambiciosa volta a criar, mas não protesta mais", "Com a regra atual, a ambição custa a ela vinte minutos por dia de criação. Sem a supressão, a criação volta. As horas cívicas não voltam. Tirar a supressão resolve uma parte, não tudo."),
 ]
 EGGS = [
-    ("obs", "Téo e o alfinete de Lídia", "Em quatro vidas, o homem que escreve cartas a Amália terminou também com atração por Lídia. Em uma delas, chegou a 82 em 100. Ele não contou a ninguém nas cartas que lemos."),
+    ("obs", "Téo e o alfinete de Lídia", "Em quatro vidas, o homem que escreve cartas a Amália terminou também com atração por Lídia. Em uma delas, chegou a 82 em 100."),
     ("obs", "O maquinista errado", "Davi, que defende a estação, passou a reparar em quem dirige o trem das duas e quarenta. O motivo principal é convivência."),
     ("obs", "Eva lê o contrato", "Do pai, Eva recusou dinheiro em sete de dez vidas. Do edital da escola, aceitou em sete de dez. Do convite de Otávio, recusou cinco e pediu contrato em quatro."),
 ]
