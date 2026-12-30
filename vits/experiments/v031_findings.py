@@ -1,9 +1,10 @@
 """What a person wrote after reading reports/v031. Rewrite it whenever the runs change. Each entry: (label, title, text)."""
-ANSWER = "Mudam, e nem sempre para mais perto. Com a regra nova, Noa às vezes deixa de se atrair por Tomás, e Davi às vezes repara em Ada. A atração se move por motivos que o registro mostra. Ainda não apareceu um casal novo que a regra atual não formasse."
+ANSWER = "Mudam, e nem sempre para mais perto. Com a regra nova, Noa às vezes deixa de se atrair por Tomás, e Davi às vezes repara em Ada. A atração se move por motivos que o registro mostra. Em trinta vidas mais longas, um par sem história escrita, Cauê e Marta, passou a se atrair. Aconteceu uma vez, e nenhum dos dois fez nada a respeito."
 FOUND = [
     ("obs", "Agora a atração pode acabar", "Em dez vidas de sessenta dias, a regra atual não encerrou nenhum interesse. O modelo completo encerrou oito: seis vezes Noa por Tomás, uma vez Yara por Raul, uma vez Tomás por Eva."),
     ("obs", "Também pode nascer", "Davi passou a se interessar por Ada em cinco vidas de dez, contra uma. Téo por Lídia, em quatro contra duas. Nenhum dos dois foi correspondido."),
-    ("obs", "Nenhum casal inédito", "O único par novo com atração dos dois lados foi Nina e Cauê, e ele já aparece com a regra atual. Sessenta dias talvez sejam pouco; pode ser também que os casais desta cidade já estejam quase todos escritos."),
+    ("obs", "A confirmação repetiu o resultado", "Em trinta vidas de noventa dias, a regra atual não encerrou nenhum interesse. A atração aprendida sozinha encerrou 41, e o modelo completo, 40. Noa deixou de se atrair por Tomás em 18 vidas do modelo completo."),
+    ("obs", "Um par que ninguém escreveu", "Em sessenta dias, o único par novo e recíproco foi Nina e Cauê, que a regra atual também forma. Em noventa, em 1 de 30 vidas, Cauê e Marta passaram de zero a pouco mais de 30, por convivência. Marta é casada com Ivo. Nenhum gesto entre os dois foi registrado."),
     ("calc", "Recíproco ficou um pouco mais raro", "A parte dos interesses que tem volta caiu cerca de seis pontos. Mais gente gostando sozinha não é mais romance, e não contamos como melhora."),
 ]
 SURPRISES = [
@@ -23,14 +24,14 @@ HYPOTHESES = [
 ]
 DECISIONS = [
     ("prop", "Papéis nas lembranças: recomendo ligar", "Corrige um defeito que já existe no cânone e quase não mexeu no resto. Pede sua leitura dos papéis."),
-    ("prop", "Atração aprendida: recomendo não ligar ainda", "Ela nasce e acaba com motivo, mas consolida pouco. Precisa de calibração e de uma confirmação com trinta vidas de noventa dias."),
+    ("prop", "Atração aprendida: recomendo não ligar ainda", "Ela nasce e acaba com motivo, mas consolida pouco. A confirmação com trinta vidas mostrou os mesmos efeitos. Falta calibrar."),
     ("prop", "Ambição sem supressão: ligar inteira ou pela metade?", "Inteira, a pessoa ambiciosa não perde nada, mas ganha um terço a mais de vontade de agir. Pela metade, perde 14% e ganha 14%."),
     ("prop", "Dinheiro e prestígio: recomendo não ligar ainda", "Os limites funcionam, mas o motor nota interesse demais e abre obrigação por qualquer favor. Precisa de calibração."),
     ("prop", "Orientação de Bia, Célia, Lídia e Rosa", "Sem ela, essas quatro nunca começam um romance."),
 ]
 LIMITS = [
     ("calc", "O sentimento novo guarda pouco", "No laboratório, um mês bom seguido de sessenta dias sem contato deixa 2 pontos de atração a mais. Na regra atual, deixa 6. A persistência pedida ainda não foi atingida."),
-    ("calc", "Dez vidas são poucas", "Servem para achar defeitos e efeitos grandes. Diferença pequena aqui não prova nada."),
+    ("calc", "Dez vidas são poucas", "Só três versões foram repetidas com trinta vidas: a atual, a atração aprendida e o modelo completo. Nas outras, diferença pequena não prova nada."),
     ("prog", "Os ritmos são desenho", "Quanto tempo leva para aprender ou esquecer foi escolhido por nós. Não vem de medida de pessoas reais."),
     ("obs", "As explicações são repetitivas", "Quando a atração sobe, a primeira causa é quase sempre a convivência. Admiração, respeito e confidências aparecem como segunda causa."),
     ("prog", "Ficou de fora", "Inveja social, patronagem no dia a dia e papéis para lembranças criadas durante o jogo."),

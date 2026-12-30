@@ -24,6 +24,6 @@ Este trabalho partiu da linha local da V0.3. O outro laboratório trabalha no sn
 
 ## Riscos de história
 
-- Noa deixa de se atrair por Tomás em seis de dez vidas do modelo completo. Se o casal deve resistir na maioria, a regra está dura demais com ele.
+- Noa deixa de se atrair por Tomás em 6 de 10 vidas de sessenta dias e em 18 de 30 vidas de noventa, no modelo completo. Se o casal deve resistir na maioria, a regra está dura demais com ele.
 - Papéis das lembranças são leitura da equipe.
 - Os cenários de Eva não são cânone. O bloqueio por idade entre ela e Otávio continua, e Eva continua com 19 anos.

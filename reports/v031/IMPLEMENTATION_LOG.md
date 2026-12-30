@@ -24,7 +24,7 @@ Todas as chaves começam em 0. Com elas em 0, dez assinaturas da V0.2 e quatro v
 4. Primeira rodada da cidade. Mostrou mágoa antiga contando como novidade.
 5. Revisão do próprio teste. Mostrou que presente e dinheiro ensinavam atração. A rodada foi interrompida, a peça corrigida e tudo recomeçou.
 6. Vinte versões, dez sementes pareadas, sessenta dias. Nenhum problema de integridade.
-7. Sensibilidade, suíte completa e confirmação com trinta sementes e noventa dias. Ver `EXECUTION_STATUS` no fim de `REGRESSION_RESULTS.txt`.
+7. Sensibilidade, suíte completa e confirmação com trinta sementes e noventa dias. Ver `REGRESSION_RESULTS.txt`, `SENSITIVITY_ANALYSIS.json` e `CONFIRMATION.json`.
 
 ## Um teste que afrouxei
 
