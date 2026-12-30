@@ -66,9 +66,15 @@ def can_romance(w, a, b) -> bool:
 
 
 def compatibility(w, a: str, b: str) -> float:
-    """Symmetric fit between two temperaments and world views, -1..1. Static, so it is cached."""
+    """Symmetric fit between two temperaments and world views, -1..1. Cached."""
     key = (a, b) if a < b else (b, a)
-    c = w.compat.get(key)
+    if w.story is not None and w.p.echo_exact >= 0.5:      # V0.4: somebody may join another community along the way
+        return _fit(w, key, (*key, w.vits[key[0]].faith["community"], w.vits[key[1]].faith["community"]))
+    return _fit(w, key, key)
+
+
+def _fit(w, key, slot) -> float:
+    c = w.compat.get(slot)
     if c is None:
         x, y = w.vits[key[0]], w.vits[key[1]]
         tx, ty = x.traits0, y.traits0
@@ -82,7 +88,7 @@ def compatibility(w, a: str, b: str) -> float:
         if x.faith["community"] != y.faith["community"]:
             # distance between communities only matters through intolerance, whatever their names are
             c -= 0.25 * (1.0 - 0.5 * (x.faith["tolerance"] + y.faith["tolerance"]))
-        c = w.compat[key] = clamp(c + 0.18 + 0.30 * (w.rng.fixed("afinidade", *key) - 0.5), -1.0, 1.0)
+        c = w.compat[slot] = clamp(c + 0.18 + 0.30 * (w.rng.fixed("afinidade", *key) - 0.5), -1.0, 1.0)
     return c
 
 

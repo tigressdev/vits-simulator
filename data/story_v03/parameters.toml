@@ -520,6 +520,14 @@ range = [0.0, 1.0]
 unit = "chave"
 meaning = "1 registra qual contato mudou a atração e reconhece empréstimos e presentes como coisas materiais. Hipótese de desenho."
 [[param]]
+id = "echo_exact"
+name = "contas guardadas sempre em dia"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 refaz a conta de uma lembrança quando ela é usada, e a afinidade entre duas pessoas quando uma muda de comunidade. Com 0, uma vida longa muda se for salva e reaberta, como nas versões anteriores. Correção de defeito."
+[[param]]
 id = "pull_consolidation"
 name = "consolidação da atração"
 group = "liberdade relacional V0.4"

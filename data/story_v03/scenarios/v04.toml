@@ -6,13 +6,13 @@ line = "H"
 title = "Causas específicas"
 kind = "controle"
 question = "O que muda quando só esta peça do modelo muda?"
-changes = "Liga a chave cause_ledger."
+changes = "Liga a chave cause_ledger e a correção echo_exact, para que uma vida salva continue igual."
 drivers = "O mesmo elenco."
 clash = "Nenhuma: é condição experimental, fora do cânone."
 chance = "não avaliado"
 sameness = "não avaliado"
 requires = ["V31-P"]
-params = { cause_ledger = 1.0 }
+params = { cause_ledger = 1.0, echo_exact = 1.0 }
 [[branch]]
 id = "V4-C"
 line = "H"

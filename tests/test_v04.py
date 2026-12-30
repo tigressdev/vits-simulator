@@ -18,7 +18,7 @@ from vits.story.state import ensure, tie
 
 V31 = "V31-P+V31-N+V31-M+V31-S"
 ALL = f"v03:{V31}+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F"
-FLAGS = ("chemistry_layer", "chance_layer", "pursuit_layer", "private_memory", "adult_ages", "openness_layer", "tacit_layer", "status_calibration", "cause_ledger", "pull_consolidation")
+FLAGS = ("chemistry_layer", "chance_layer", "pursuit_layer", "private_memory", "adult_ages", "openness_layer", "tacit_layer", "status_calibration", "cause_ledger", "pull_consolidation", "echo_exact")
 EVA, IRIS, RAUL, YARA, OTAVIO, NILO, TOMAS, NOA, NINA, BEATRIZ, ADA, LUCA, CAUE, SOL = (f"vit.{x}" for x in ("eva", "iris", "raul", "yara", "otavio", "nilo", "tomas", "noa", "nina", "beatriz", "ada", "luca", "caue", "sol"))
 
 
@@ -406,3 +406,42 @@ def test_the_dinner_scene_forces_nothing():
         kinds.add(t["rung"] if t else 0)
     assert min(kinds) < T.KISS
     assert chances.catalogue(w)
+
+
+# -- a saved life goes on being the same one ----------------------------------------------------------------------
+def test_an_old_and_well_used_memory_is_counted_again_when_it_is_used():
+    """Uses stop being counted at 12. Before, a running life kept yesterday's weight and a loaded one did not."""
+    from vits.psychology.memory import reinforce, remember
+    from vits.story import echo
+    for scenario, right in ((ALL, True), (f"v03:{V31}", False)):
+        w = build(3, "deep", scenario, trace=0)
+        v = w.vits[EVA]
+        m = remember(w, v, "uma tarde", 0.8, 0.3, [NILO], ["afeto"])
+        m["n"] = 12
+        w.time += 30 * 1440
+        echo.recall(w, v, NILO)
+        reinforce(w, v, m)
+        kept = echo.recall(w, v, NILO).pos
+        w.echoes.clear()
+        assert (kept == echo.recall(w, v, NILO).pos) is right
+
+
+def test_joining_a_community_changes_the_fit_between_two_people_at_once():
+    from vits.society import relations
+    for scenario, right in ((ALL, True), (f"v03:{V31}", False)):
+        w = build(3, "deep", scenario, trace=0)
+        a, b = "vit.celia", NILO
+        relations.compatibility(w, a, b)
+        w.vits[a].faith["community"] = "inst.farol" if w.vits[a].faith["community"] != "inst.farol" else ""
+        kept = relations.compatibility(w, a, b)
+        w.compat.clear()
+        assert (kept == relations.compatibility(w, a, b)) is right
+
+
+def test_a_life_saved_after_a_month_has_the_same_future():
+    w = build(143, "deep", ALL, trace=0)
+    engine.run_days(w, 40)                       # by then somebody joined a community and some memories were used twelve times
+    z, _ = snapshot.load(snapshot.to_json(w))
+    engine.run_days(w, 1)
+    engine.run_days(z, 1)
+    assert snapshot.digest(w) == snapshot.digest(z)

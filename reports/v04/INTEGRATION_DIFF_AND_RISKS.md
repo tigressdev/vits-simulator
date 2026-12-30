@@ -41,3 +41,20 @@ Tudo da V0.4 nasce desligado, então há três níveis, do mais leve ao mais com
 3. **Desfazer a integração:** se a branch já tiver entrado, `git revert` do commit de integração. Nenhum arquivo de dados antigo foi removido ou renomeado, então não há migração para desfazer.
 
 Vidas salvas com a V0.4 ligada guardam a lista de cenários. Elas não abrem em uma versão sem esses cenários. Exporte antes o que quiser guardar.
+
+## Defeito achado: salvar e reabrir mudava vidas longas
+
+A checagem de 180 dias mostrou que uma vida salva no dia 90 e reaberta não era a mesma que continuava sem salvar. Os testes antigos só cobriam poucos dias. São duas causas, as duas anteriores à V0.4 e presentes na `main`:
+
+| Onde | O que acontecia | Aparece |
+|---|---|---|
+| `story/echo.py`, `recall` | O peso de uma lembrança ficava guardado e só era refeito quando mudava a contagem de usos. A contagem para em 12, então depois disso o valor envelhecia | V0.3 e V0.3.1, perto do dia 30 em diante |
+| `society/relations.py`, `compatibility` | A afinidade entre duas pessoas ficava guardada. Quando Célia entrava para uma comunidade religiosa, o valor antigo continuava valendo | qualquer versão em que alguém mude de comunidade; visto na V0.4 e não procurado na V0.2 |
+
+O efeito em cada escolha é pequeno, na terceira casa decimal, mas basta para a vida seguir outro caminho.
+
+**Na V0.4** os dois estão corrigidos pela chave `echo_exact`, ligada junto com `V4-L`. Oito vidas de 60 dias, salvas a cada 15, seguiram iguais. Há três testes em `tests/test_v04.py`.
+
+**Na V0.3 e na V0.3.1** nada mudou, para que os resultados publicados continuem reproduzíveis. Corrigir a `main` é decisão de Helen: muda o futuro de vidas longas.
+
+A matriz de 29 condições rodou antes da correção. As vidas dela são válidas e reproduzíveis no commit `68a24f0`, porque nenhuma foi salva no meio.

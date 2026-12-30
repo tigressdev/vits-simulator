@@ -60,6 +60,8 @@ def recall(w, v, about: str = "", theme: str = "") -> Echo:
     cache, day = w.echoes, w.time // DAY + 1
     key = (v.id, about, theme)
     stamp = (day, len(v.memories), v.memories[-1]["id"], sum(m["n"] for m in v.memories))
+    if w.p.echo_exact >= 0.5:      # uses stop being counted at 12, but the day of the last use still changes the answer
+        stamp += (sum(m["last"] for m in v.memories),)
     got = cache.get(key)
     if got is not None and got[0] == stamp:
         return got[1]
