@@ -20,7 +20,7 @@ Cada item diz o que o código faz (observado), o que isso causa e o que a V0.4 m
 | 11 | `story/moves.py:639-659`, `remember_contact` | Os dois guardam a mesma frase, com a mesma cor de fundo | Não existem versões diferentes de um fato | `private_memory` |
 | 12 | `story/roles.py:33` | Só lembranças escritas pela autora têm papéis. As geradas não têm | Uma pessoa citada pode levar crédito pelo que outra fez | As lembranças da V0.4 nascem com papéis |
 | 13 | `story/standing.py:122` | Um favor sem dinheiro vale 0,05 de dívida, e a dívida dura 45 dias | Dezenas de obrigações por vida | `status_calibration`: piso para virar dívida |
-| 14 | `story/standing.py:137` | Qualquer interesse acima de 0,05 aproxima alguém por portas abertas | Dezenas de interesses percebidos por vida | `status_calibration`: piso 0,22 e um aviso a cada 60 dias por par |
+| 14 | `story/standing.py:137` | Qualquer interesse acima de 0,05 aproxima alguém por portas abertas | Dezenas de interesses percebidos por vida | `status_calibration`: piso 0,30 (era 0,22 antes da calibração) e um aviso a cada 60 dias por par |
 
 ## Onde o código contradiz os documentos
 

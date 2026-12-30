@@ -101,6 +101,15 @@ def collect(tag: str = "") -> dict:
     return out
 
 
+def plain(x):
+    """No NaN in the file: what was not measured is null."""
+    if isinstance(x, dict):
+        return {k: plain(z) for k, z in x.items()}
+    if isinstance(x, (list, tuple)):
+        return [plain(z) for z in x]
+    return None if isinstance(x, float) and math.isnan(x) else x
+
+
 def main(argv=None) -> None:
     q = argparse.ArgumentParser()
     q.add_argument("folder", type=Path)
@@ -109,7 +118,7 @@ def main(argv=None) -> None:
     q.folder.mkdir(parents=True, exist_ok=True)
     data = collect(q.tag)
     name = f"EXPERIMENT_RESULTS{'_' + q.tag.upper() if q.tag else ''}.json"
-    (q.folder / name).write_text(json.dumps({"medidas": MEASURES, "bracos": {k: ARMS[k] for k in data["arms"]}, **data}, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    (q.folder / name).write_text(json.dumps(plain({"medidas": MEASURES, "bracos": {k: ARMS[k] for k in data["arms"]}, **data}), ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     print(name, {k: a["vidas"] for k, a in data["arms"].items()})
 
 

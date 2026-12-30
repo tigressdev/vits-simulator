@@ -43,7 +43,7 @@ def sentence(ev: list, who: dict) -> str:
     if k == "quimica":
         return f"{a} reparou em {b}. O que chamou atenção: {cause}."
     if k == "desistencia":
-        return f"{a} parou de procurar {b}. Causa: {cause}. Tinha tentado {z['go']} vezes, com {z['no']} recusas."
+        return f"{a} parou de procurar {b}. Causa: {cause}. Tentativas: {z['go']}. Recusas: {z['no']}."
     if k == "ausencia":
         return f"{b} deixou de procurar, e {a} sentiu: {cause}."
     if k == "passo":
@@ -51,7 +51,7 @@ def sentence(ev: list, who: dict) -> str:
     if k == "convivio":
         return f"{cause}: {', '.join(who.get(x, x) for x in p)}."
     if k == "limite":
-        return f"{b} pediu distância de {a}. Causa: {cause}."
+        return f"{cause}. Durante um tempo, {b} não propõe nada a {a}."      # [who asked, who has to respect it]
     if k == "releitura":
         return f"{a} passou a lembrar de outro jeito uma cena com {b}: {cause}."
     if k == "descoberta":
@@ -88,7 +88,7 @@ def build_page() -> str:
     ev = events(who)
     said = lambda rows: "".join(f"<p>{tag(k)} {e(t)}</p>" for k, t in rows)  # noqa: E731
     names = sorted({p for x in ev for p in x[4]})
-    pick = lambda i, label, opts: f'<label>{label}<select id="{i}"><option value="">Todos</option>{"".join(f"<option value={json.dumps(str(v))}>{e(t)}</option>" for v, t in opts)}</select></label>'  # noqa: E731
+    pick = lambda i, label, opts: f'<label>{label}<select id="{i}"><option value="">Todos</option>{"".join(f"<option value={json.dumps(str(v))}>{e(str(t))}</option>" for v, t in opts)}</select></label>'  # noqa: E731
     body = f"""<header class="hero"><div class="wide"><h1>Liberdade relacional</h1><p>VITS V0.4, experimental. O que muda em Porto da Lua quando ninguém tem par marcado.</p></div></header>
 <main class="wide"><section><h2>Em resumo</h2>{said(F.SUMMARY)}<p class="small">{" ".join(f"{t[0].capitalize()}: {t[1]}." for t in LEVEL.values())}</p></section>
 <section><h2>O que mudou no motor</h2>{tag("prog")}{table(["Peça", "Antes", "Agora"], [[e(x) for x in r] for r in F.PIECES])}</section>

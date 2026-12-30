@@ -1,0 +1,178 @@
+{
+ "matriz": {
+  "commit": "68a24f00e31c9a1944e4be223ba8e724a8b07c41",
+  "base": "8361f46d74e3006ec66604f60cd12cacadd4244a",
+  "conteudo": "252127387ab63dd6+60eefb894188:",
+  "parametros": {
+   "chemistry_layer": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "química física"
+   },
+   "chance_layer": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "ocasiões de convivência"
+   },
+   "pursuit_layer": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "iniciativa e cansaço"
+   },
+   "private_memory": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "um fato, várias lembranças"
+   },
+   "adult_ages": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "sem teto de idade entre adultos"
+   },
+   "openness_layer": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "orientação em descoberta"
+   },
+   "tacit_layer": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "entendimento tácito"
+   },
+   "status_calibration": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "status com limiares"
+   },
+   "cause_ledger": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     1.0
+    ],
+    "nome": "causas específicas"
+   },
+   "pull_consolidation": {
+    "valor": 0.0,
+    "faixa": [
+     0.0,
+     0.2
+    ],
+    "nome": "consolidação da atração"
+   },
+   "chemistry_weight": {
+    "valor": 0.45,
+    "faixa": [
+     0.1,
+     1.2
+    ],
+    "nome": "peso da química no que se aprende"
+   },
+   "chemistry_spark": {
+    "valor": 0.15,
+    "faixa": [
+     0.05,
+     0.5
+    ],
+    "nome": "força da impressão física"
+   },
+   "pursuit_limit": {
+    "valor": 0.6,
+    "faixa": [
+     0.3,
+     0.95
+    ],
+    "nome": "limite do cansaço"
+   },
+   "pursuit_weight": {
+    "valor": 2.0,
+    "faixa": [
+     0.0,
+     5.0
+    ],
+    "nome": "peso do cansaço na decisão"
+   },
+   "view_spread": {
+    "valor": 1.0,
+    "faixa": [
+     0.0,
+     2.0
+    ],
+    "nome": "distância entre versões"
+   },
+   "age_weight": {
+    "valor": 1.1,
+    "faixa": [
+     0.0,
+     3.0
+    ],
+    "nome": "peso da diferença de idade"
+   },
+   "openness_rate": {
+    "valor": 0.45,
+    "faixa": [
+     0.05,
+     1.5
+    ],
+    "nome": "ritmo de uma descoberta"
+   },
+   "tacit_rate": {
+    "valor": 0.03,
+    "faixa": [
+     0.005,
+     0.1
+    ],
+    "nome": "ritmo de um entendimento"
+   },
+   "favour_floor": {
+    "valor": 0.02,
+    "faixa": [
+     0.0,
+     0.3
+    ],
+    "nome": "tamanho mínimo de um favor"
+   },
+   "interest_floor": {
+    "valor": 0.3,
+    "faixa": [
+     0.05,
+     0.6
+    ],
+    "nome": "interesse mínimo por portas abertas"
+   }
+  },
+  "tudo": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F"
+ },
+ "laboratorio_eva": {
+  "commit": "6baabe7d4b6f2864de3069b74054f244b8027f64",
+  "parametros_novos": {
+   "carry_layer": 0.0,
+   "carry_rate": 0.06,
+   "carry_weight": 0.9
+  }
+ }
+}
