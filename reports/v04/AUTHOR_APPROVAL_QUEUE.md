@@ -58,6 +58,18 @@ Nada desta lista virou cânone. Cada item diz o que existe no código e o que fa
 12. **O dilema do lote (`P4-LOTE`).** A gráfica de Célia serve como terceiro prejudicado, ou você prefere outro?
 13. **Desejo entre Eva e Otávio ou Beatriz.** Não apareceu em 112 vidas de 90 dias. Deve ser possível nesse prazo? O caminho seria criar mais encontros pessoais, sem aumentar a atração.
 
+## Da auditoria de alcançabilidade
+
+As dez decisões estão na seção 14 de [VITS_V04_EVA_STORYLINE_REACHABILITY_AUDIT.md](../../VITS_V04_EVA_STORYLINE_REACHABILITY_AUDIT.md). As sete mudanças em `propostas/` não foram aplicadas:
+
+| Proposta | Recomendação |
+|---|---|
+| `4-admira.patch` | pronta para revisão |
+| `1-laco.patch` | ajustar antes de aprovar |
+| `5-pergunta.patch` | refazer |
+| `3-porta.patch` | adiar |
+| `2-limiar.patch`, `6-procura.patch`, `7-juntos.patch` | não aprovar nesta forma |
+
 ## Os treze vínculos de mão única
 
 Quem está à esquerda tem algo escrito sobre quem está à direita. O contrário não está escrito, e o motor começa do zero.
