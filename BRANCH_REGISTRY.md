@@ -4,10 +4,11 @@ Atualize ao abrir, pausar ou encerrar uma frente. Situação em 30 de dezembro d
 
 | Branch | Papel | Estado |
 |---|---|---|
-| `main` | Linha de base estável, igual a `v0.2.0` | Congelada |
+| `main` | Linha de base. Desde o commit `8361f46` contém a V0.3 e a V0.3.1 | Muda só por pull request |
 | `develop` | Integração | Aberta para novas frentes |
-| `feature/v03-romance-story-lab` | Romance, relações, memória e histórias | Ativa |
-| `experiment/v031-human-relationships` | Revisão V0.3.1: atração, dinheiro, prestígio e memória. Contém a branch acima | Em revisão, sem integrar |
+| `feature/v03-romance-story-lab` | Romance, relações, memória e histórias | Integrada na `main` |
+| `experiment/v031-human-relationships` | Revisão V0.3.1: atração, dinheiro, prestígio e memória. Contém a branch acima | Integrada na `main` |
+| `feature/v04-relational-freedom` | V0.4: química, ocasiões, iniciativa, memória subjetiva, idade adulta, status | Ativa, saiu da `main` |
 
 ## Reservado por `feature/v03-romance-story-lab`
 
@@ -30,6 +31,12 @@ Arquivos compartilhados que esta branch já alterou. Mexer neles em outra frente
 - `tests/golden.py`, `tests/data/engine_digests.json`, `tests/test_narrative.py`
 
 Ainda serão alterados por ela: `vits/__main__.py`, `vits/api/` e o laboratório em `frontend/src/pages/`.
+
+## Reservado por `feature/v04-relational-freedom`
+
+Pastas e arquivos exclusivos: `vits/story/{chances,chemistry,openness,pursuit,tacit,views}.py`, `vits/experiments/v04.py`, `data/story_v03/**/v04*.toml`, `reports/v04/`, `tests/test_v04.py`, `tests/data/story_digests.json`.
+
+Compartilhados que esta branch alterou, sempre atrás de chaves desligadas: `vits/story/{clocks,dates,hooks,moves,overlay,plastic,roles,standing}.py`, `vits/society/{institutions,relations}.py`, `vits/behavior/{activities,options}.py`, `data/story_v03/parameters.toml`, `data/story_v03/relationships/moves.toml`.
 
 ## Modelo para uma frente nova
 
