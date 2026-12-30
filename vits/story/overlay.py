@@ -19,7 +19,7 @@ from functools import lru_cache
 
 from .. import vocab as V
 from ..content import DATA, Action, Content, ContentError, load, validate
-from . import narrator, phases, scenes, terms as T
+from . import narrator, phases, roles, scenes, terms as T
 
 ROOT = DATA / "story_v03"
 NAME = "v03"
@@ -27,7 +27,7 @@ FOLDERS = ("canon", "approved", "scenarios", "relationships", "memories", "secre
 KINDS = {"ramo": "Ramo experimental", "contrafactual": "Contrafactual", "controle": "Condição de controle"}
 FACT_FIELDS = ("canon_status", "authorial_source", "involved_characters", "actual_truth", "publicly_known", "known_by", "suspected_by", "believed_by",
                "evidence", "discovery_conditions", "historical_timestamp", "possible_consequences")
-PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "orientation", "drop_memory", "drop_tie", "drop_debt", "drop_clue", "rhythm", "drop_rhythm", "awakening", "drop_awakening", "phase")
+PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "orientation", "drop_memory", "drop_tie", "drop_debt", "drop_clue", "rhythm", "drop_rhythm", "awakening", "drop_awakening", "phase", "standing")
 
 
 class Story:
@@ -59,6 +59,9 @@ class Story:
         self.pairs: set[str] = set()              # adult pairs the author allows beyond the usual age gap
         self.biology: dict[str, list[str]] = {}   # biological parents, known or not
         self.drawn: dict[str, dict] = {}          # orientation: whom each adult can feel attracted to
+        self.reference: dict[str, list[float]] = {}   # drives as approved, before any scenario changes them (V0.3.1)
+        self.roles: dict[tuple[str, str], dict] = {}  # who is who inside authored memories (V0.3.1)
+        self.standings: dict[str, dict] = {}          # name of a house, ambition and glamour of a person (V0.3.1)
         self.templates: dict[str, dict] = {}
         self.styles: dict[str, dict] = {}
         self.lines_by: dict[str, list[dict]] = {}  # sentences of the narrator, by the kind of entry they tell
@@ -168,6 +171,9 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
                           ("rhythm", "psychology"), ("awakening", "psychology")):
         for x in gather(raw, group, folder):
             _apply(c, s, group, x)
+    s.reference = {k: [float(v["drives"].get(d, 0.0 if d == "romance" and v["age"] < 18 else 0.12)) for d in V.DRIVES] for k, v in c.vits.items()}
+    s.roles = {roles.key(x["who"], x["text"]): x for x in gather(raw, "role", "memories")}
+    s.standings = {x["who"]: x for x in gather(raw, "standing", "relationships")}
     pool = {x["id"]: x for x in gather(raw, "external", "scenarios")}
     for b in chosen:
         for group in PATCHES:
@@ -205,7 +211,7 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
     if s.externals:
         _lodge(c, s, raw)
     if check:
-        problems = validate(c) + inspect(c) + phases.inspect(c) + scenes.inspect(c) + narrator.inspect(c)
+        problems = validate(c) + inspect(c) + phases.inspect(c) + scenes.inspect(c) + narrator.inspect(c) + roles.inspect(c)
         if problems:
             raise ContentError(problems)
     return c
@@ -278,6 +284,8 @@ def _apply(c: Content, s: Story, group: str, x, pool: dict | None = None) -> Non
         s.awakenings[k] = {**s.awakenings.get(k, {}), **x}
     elif group == "drop_awakening":
         s.awakenings.pop(T.way(x["who"], x["to"]), None)
+    elif group == "standing":
+        s.standings[x["who"]] = {**s.standings.get(x["who"], {}), **x}
     elif group == "departure":
         s.departures.append(x)
     elif group == "flag":

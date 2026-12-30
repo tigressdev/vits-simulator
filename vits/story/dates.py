@@ -15,7 +15,7 @@ from ..behavior.moment import Moment
 from ..psychology import drives, emotions
 from ..simulation.clock import DAY, day_of, weekday
 from ..society import relations, schedule
-from . import bonds, clocks, couples, echo, moves, secrets, terms as T
+from . import bonds, clocks, couples, echo, moves, plastic, secrets, terms as T
 from .state import count, ensure, feel, log, mate, tie
 
 HOURS = {"cafe": (16.5, 10.0, 18.0), "jantar": (19.5, 20.0), "passeio": (17.0, 9.0)}
@@ -147,6 +147,7 @@ def went(w, v, x, d: dict) -> None:
         relations.change(w, me, o.id, a.good if z >= 0 else a.bad, size)
         relations.touch(w, me, o.id)
         bonds.meet(w, me.id, o.id, z, 1.0, 1.0)
+        plastic.lived(w, me, o, z, 1.0, 0.8, 0.5)
         emotions.feel(w, me, {"satisfaction": 0.4 * z, "loneliness": -0.35, "hope": 0.2 * z, "boredom": -0.3} if z > 0 else {"frustration": -0.35 * z, "loneliness": -0.1, "satisfaction": 0.3 * z})
         drives.satisfy(me, w.time, w.p, a.drives, 0.6 + 0.6 * max(0.0, z))
         if z > 0.25 and mate(w, me.id) != o.id:

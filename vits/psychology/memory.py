@@ -57,12 +57,19 @@ def recall(w, v) -> tuple[dict, dict]:
     c = v._cache.recall
     if c is not None and c[0] == day:
         return c[1], c[2]
+    parts = None
+    if w.story is not None and w.p.memory_roles >= 0.5:
+        from ..story import roles as parts
     person: dict[str, float] = {}
     theme: dict[str, float] = {}
     for m in v.memories:
         pull = m["val"] * m["imp"] * m["conf"] * salience(m, day, w.p)
         for who in m["about"]:
-            person[who] = person.get(who, 0.0) + pull
+            if parts is None:
+                person[who] = person.get(who, 0.0) + pull
+            else:
+                k, a, b = parts.share(w, v, m, who)
+                person[who] = person.get(who, 0.0) + k * (a - b) * m["imp"] * m["conf"] * salience(m, day, w.p)
         for tag in m["tags"]:
             theme[tag] = theme.get(tag, 0.0) + pull
     for group in (person, theme):
@@ -77,13 +84,21 @@ def strongest(w, v, target: str, tags, sign: float = 0.0) -> dict | None:
     day = w.time // DAY + 1
     best, top = None, 0.0
     for m in v.memories:
-        if (target and target in m["about"]) or any(t in m["tags"] for t in tags):
+        if (target and target in m["about"] and _speaks(w, v, m, target)) or any(t in m["tags"] for t in tags):
             x = m["val"] * m["imp"] * m["conf"] * salience(m, day, w.p)
             if sign and x * sign <= 0:
                 continue
             if abs(x) > top:
                 best, top = m, abs(x)
     return best
+
+
+def _speaks(w, v, m: dict, who: str) -> bool:
+    """Is this memory an opinion about that person, or does it only name them?"""
+    if w.story is None or w.p.memory_roles < 0.5:
+        return True
+    from ..story import roles
+    return roles.share(w, v, m, who)[0] > 0
 
 
 def reinforce(w, v, m: dict | None) -> None:

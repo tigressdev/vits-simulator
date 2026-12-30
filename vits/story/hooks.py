@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from .. import vocab as V
 from ..society import relations
-from . import bonds, clocks, couples, dates, moves, scenes, secrets, terms as T, visitors
+from . import bonds, clocks, couples, dates, moves, plastic, scenes, secrets, standing, terms as T, visitors
 from .state import PEAK, begin, feel, open_story, tie
 
 REACH = 3   # generations of biological ancestry that close the door to romance
@@ -71,9 +71,9 @@ def answer(w, x, v, a, terms: list) -> list:
     """Adds what the story layer knows about the person answering."""
     s = moves.spec(w, a)
     if s is None:
-        return terms
+        return terms + standing.answer(w, x, v, a)
     drop = ("compromisso com outra pessoa", "lembranças")
-    return [t for t in terms if t[0] not in drop] + moves.answer(w, x, v, a, s)
+    return [t for t in terms if t[0] not in drop] + moves.answer(w, x, v, a, s) + standing.answer(w, x, v, a)
 
 
 def declined(w, v, x, a, unanswered: bool) -> bool:
@@ -103,6 +103,8 @@ def seen_together(w, v, x, seen: list, act) -> None:
 # -- time ----------------------------------------------------------------------------------------------------------
 def daily(w) -> None:
     bonds.daily(w)
+    plastic.daily(w)
+    standing.daily(w)
     couples.daily(w)
     secrets.notice(w)
     for key in [k for k, x in w.story["urge"].items() if w.time - x[0] >= clocks.LASTS]:
@@ -169,6 +171,7 @@ def problems(w) -> list[str]:
         a, b = (w.vits[x] for x in key.split("|"))
         if S["tie"][key]["rung"] >= T.KISS and not (drawn(w, a, b) and drawn(w, b, a)):
             out.append(f"{key}: intimidade fora da orientação de alguém")
+    out += plastic.problems(w) + standing.problems(w)
     if any(x < 0 for x in S["flow"].values()):
         out.append("fluxo de dinheiro negativo")
     for vid in S["away"]:

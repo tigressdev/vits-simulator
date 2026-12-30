@@ -34,7 +34,7 @@ def emotion_baseline(tr) -> list[float]:
 
 class Cache:
     """Pure function of saved state; never persisted."""
-    __slots__ = ("rates", "affinity", "baseline", "temperature", "shift", "fear", "control", "recall", "wants", "top", "dread")
+    __slots__ = ("rates", "affinity", "baseline", "temperature", "shift", "fear", "control", "recall", "wants", "top", "dread", "ref")
 
 
 def refresh(w, v) -> None:
@@ -58,6 +58,7 @@ def refresh(w, v) -> None:
     c.wants = v.wants
     order = sorted(range(len(v.drives)), key=lambda i: (-v.drives[i], i))
     c.top = tuple(order[:3])
+    c.ref = w.content.story.reference.get(v.id) if getattr(w.content, "story", None) is not None else None
     v._cache = c
 
 

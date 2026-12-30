@@ -15,7 +15,7 @@ from ..psychology import emotions
 from ..society import relations, schedule
 from ..simulation.clock import DAY
 from ..simulation.scheduler import P_IMPULSE
-from . import bonds, clocks, couples, echo, phases, secrets, terms as T
+from . import bonds, clocks, couples, echo, phases, plastic, secrets, standing, terms as T
 from .state import climate, climb, count, ensure, feel, log, mate, other, over, shift, tie, ties_of, years
 
 PRIVATE = frozenset(("beijar", "noite_juntos"))
@@ -488,6 +488,7 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
     if a.adult:
         n = w.story["count"][f"nao:{key}"] = w.story["count"].get(f"nao:{key}", 0) + 1
         phases.refused(w, v, x, a, n)
+        plastic.refused(w, v, x, 1.0 - reply["p"])
         clear = 1.0 - reply["p"]
         days = min(45.0, (0.8 + 1.1 * (n - 1)) * (0.6 + 2.2 * clear))
         w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(days * DAY))  # never shortens a limit already set
@@ -517,6 +518,9 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     known = tie(w, v.id, x.id) is not None or f"{v.id}>{x.id}" in w.story["bond"] or f"{x.id}>{v.id}" in w.story["bond"]
     if s is None:
         phases.befriended(w, v, x, a, q, done)
+        for me, o in ((v, x), (x, v)):
+            plastic.lived(w, me, o, q[me.id], done, INNER.get(a.id, 0.0))
+        standing.lived(w, v, x, a, q, done)
         if known:
             for me, o in ((v, x), (x, v)):
                 bonds.meet(w, me.id, o.id, q[me.id], done, 0.0)
@@ -555,11 +559,16 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     burden = s.get("breach", 0.0) * (0.15 + 0.55 * v.traits[5]) if a.adult and s.get("breach", 0) >= 0.4 and relations.breaches(w, v, x.id) else 0.0
     phases.lived(w, v, x, a, s, q, done, burden)
     phases.awaken(w, v, x, a, s, q, done)
+    if a.id not in ENDING:
+        for me, o in ((v, x), (x, v)):
+            plastic.lived(w, me, o, q[me.id], done, max(INNER.get(a.id, 0.0), warm, 0.35 if a.adult else 0.0), 0.8 if me is x and s.get("theme") in phases.ATTENTIVE else 0.0)
+    standing.lived(w, v, x, a, q, done)
     remember_contact(w, v, x, a, s, q, e, act)
     couples.after_contact(w, v.id, x.id, a.id, q[x.id], act.id)
     return e
 
 
+INNER = {"desabafar": 0.45, "confidenciar": 0.45, "perguntar_passado": 0.40, "conversa_franca": 0.35, "ensinar": 0.25, "ajudar": 0.25, "debater": 0.20, "relembrar": 0.30}   # how private an hour is, without being romantic
 CHATTY = frozenset(("puxar_assunto", "relembrar", "mensagem", "sair_juntos", "encontro", "perguntar_passado"))
 
 
@@ -664,6 +673,7 @@ def _gift(w, v, x, act, q, both, others, e):
     """A thing given. What it means is up to whoever receives it."""
     pos, neg, r = echo.appraise(w, x, v.id, "presente")
     receive(w, v, x, pos, neg, 0.10)
+    standing.benefit(w, v.id, x.id, w.content.actions[act.key].cost, "presente", neg)
     e["sense"], e["pos"], e["neg"] = r["sense"], round(pos, 2), round(neg, 2)
 
 
@@ -683,6 +693,7 @@ def _money(w, v, x, act, q, both, others, e):
     flow[f"{v.id}>{x.id}"] = flow.get(f"{v.id}>{x.id}", 0.0) + amount
     pos, neg, r = echo.appraise(w, x, v.id, "dinheiro")
     receive(w, v, x, pos, neg, 0.12)
+    standing.benefit(w, v.id, x.id, amount, "dinheiro", neg)
     e["amount"], e["sense"], e["pos"], e["neg"] = amount, r["sense"], round(pos, 2), round(neg, 2)
     count(w, "dinheiro_dado", amount)
     if mate(w, v.id) and mate(w, v.id) != x.id:

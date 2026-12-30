@@ -50,6 +50,8 @@ def daily(w) -> None:
     p = w.p
     keep_desire, keep_hope = math.exp(-1 / p.desire_days), math.exp(-1 / p.hope_days)
     keep_jealousy, keep_scar, keep_attachment = math.exp(-1 / p.jealousy_days), math.exp(-1 / p.scar_days), math.exp(-1 / p.attachment_days)
+    from . import plastic
+    learns = plastic.on(w)
     for key in sorted(w.story["bond"]):
         a, b = key.split(">")
         va, r, x = w.vits[a], w.vits[a].rel_to(b), w.story["bond"][key]
@@ -83,7 +85,7 @@ def daily(w) -> None:
         for i in range(8):
             x[i] = min(1.0, max(0.0, x[i]))
         if b in va.rel:  # strangers share one read-only default: nothing of theirs to settle
-            settle(w, key, r, x)
+            settle(w, key, r, x, plastic.of(w, a, b) is not None if learns else False)
     often, less = w.story["often"], math.exp(-1 / 5.0)
     for k in sorted(often):
         often[k] *= less
@@ -97,7 +99,7 @@ def daily(w) -> None:
             del flow[k]
 
 
-def settle(w, key: str, r: list, x: list) -> None:
+def settle(w, key: str, r: list, x: list, learned: bool = False) -> None:
     """Adaptation: people get used to each other, for better and for worse.
 
     Affection, trust, attraction, admiration and respect are pulled back to a usual level, and the
@@ -108,6 +110,8 @@ def settle(w, key: str, r: list, x: list) -> None:
     if level is None:
         level = w.story["level"][key] = [round(z, 6) for z in r[:5]]
     for i in range(5):
+        if learned and i == ATT:  # attraction with its own record: see plastic.py
+            continue
         gap = r[i] - level[i]
         if gap < 0:
             level[i] += gap / p.level_days * (1.0 + 6.0 * x[T.SCAR])
@@ -254,6 +258,8 @@ def wound(w, a: str, b: str, depth: float) -> float:
     x[PEAK] = max(x[PEAK], x[T.SCAR])
     r = w.vits[a].bond(b)
     r[TRU] = min(r[TRU], ceiling(w, a, b))
+    from . import plastic
+    plastic.shock(w, a, b, depth)
     return depth
 
 

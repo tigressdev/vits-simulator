@@ -5,6 +5,11 @@ share_d    = pressure_d^g / sum(pressure^g)          (divisive normalisation)
 
 No drive has a script attached. Two people with the same dominant drive still diverge
 because the remaining sixteen, the traits and the situation also enter the sum.
+
+Since the shares add up to one, raising a drive takes push from all the others, even when no choice
+puts them in conflict. ``drive_independence`` (V0.3.1, 0 by default) measures the sum against the
+person as written instead of as they are now: a new ambition adds its own push and competes for
+hours, money and satiation, not for the right of the others to exist.
 """
 from __future__ import annotations
 
@@ -32,7 +37,11 @@ def push(v, t: int, p, full: bool) -> list[float]:
     f = math.exp(-(t - v.sat_t) / (p.drive_recovery_days * DAY)) if t > v.sat_t else 1.0
     k = p.drive_satiation * f
     raw = [(x * (1.0 - k * s)) ** g for x, s in zip(w, v.satiation)]
-    scale = p.drive_weight / (sum(raw) or 1.0)
+    total = sum(raw)
+    free = getattr(p, "drive_independence", 0.0)
+    if free and v._cache.ref:
+        total = (1.0 - free) * total + free * sum((x * (1.0 - k * s)) ** g for x, s in zip(v._cache.ref, v.satiation))
+    scale = p.drive_weight / (total or 1.0)
     return [x * scale for x in raw]
 
 

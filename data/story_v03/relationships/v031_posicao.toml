@@ -1,0 +1,22 @@
+# Nome das casas na cidade (V0.3.1, experimental). 0..1. É como a cidade fala, não quanto a casa tem.
+# Hipótese da equipe, a partir de public_history e wealth_origin em families.toml. Só tem efeito com status_layer ligada.
+[[standing]]
+who = "casa.valenca"
+name = 0.80
+basis = "Quatro gerações na Coroa, terreno da praça e biblioteca. A hipoteca não é pública."
+[[standing]]
+who = "casa.varela"
+name = 0.55
+basis = "Emprega um quarto do bairro. Dinheiro novo, um pouco à frente nas fotografias."
+[[standing]]
+who = "casa.monteiro"
+name = 0.42
+basis = "Padaria, sindicato e merenda. Respeito de bairro."
+[[standing]]
+who = "casa.salles"
+name = 0.50
+basis = "Gráfica e cadeira na Câmara."
+[[standing]]
+who = "casa.prado"
+name = 0.42
+basis = "Ferrovia, Sino e ambulatório."

@@ -26,7 +26,7 @@ TENS = {0: "", 5: " e cinco", 10: " e dez", 15: " e quinze", 20: " e vinte", 25:
 UNITS = ("zero", "uma", "duas", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze", "treze", "catorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove")
 DOZENS = ("", "", "vinte", "trinta", "quarenta", "cinquenta", "sessenta", "setenta", "oitenta", "noventa")
 CRISIS = frozenset((T.CONFLICT, T.DISTANT, T.SUSPICIOUS, T.APART))
-SILENT_KINDS = frozenset(("impulso", "vinculo", "marcou", "sem_agenda", "marca", "pergunta", "contou"))   # recorded; told by another entry, or not at all
+SILENT_KINDS = frozenset(("atracao", "interesse_percebido", "apoio", "impulso", "vinculo", "marcou", "sem_agenda", "marca", "pergunta", "contou"))   # recorded; told by another entry, or not at all
 # Portuguese marks the gender of a pair: two women are "as duas". The author writes the usual form and this table does the rest.
 PAIRS = tuple((re.compile(rf"\b{m}\b"), f"{{p:{m}/{f}}}") for m, f in (
     ("Nenhum dos dois", "Nenhuma das duas"), ("nenhum dos dois", "nenhuma das duas"), ("Um dos dois", "Uma das duas"), ("um dos dois", "uma das duas"), ("Os dois", "As duas"), ("os dois", "as duas"),

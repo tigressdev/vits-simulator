@@ -1,0 +1,303 @@
+# Papéis dentro das lembranças que citam mais de uma pessoa (V0.3.1, experimental).
+# Leitura proposta pela equipe, não cânone. Só tem efeito com a chave memory_roles ligada.
+# text: as primeiras 24 letras da lembrança. pos e neg, quando existem, são o lado bom e o ruim só para aquela pessoa.
+[[role]]
+who = "vit.davi"
+text = "Inês segurou minha mão n"
+of = { "vit.ines" = { role = "actor" }, "vit.otavio" = { role = "mentioned" } }
+[[role]]
+who = "vit.ines"
+text = "Segurei a mão de Davi na"
+of = { "vit.davi" = { role = "recipient", pos = 0.3, neg = 0.2 }, "vit.otavio" = { role = "responsible", pos = 0.0, neg = 0.45 } }
+[[role]]
+who = "vit.tomas"
+text = "Apresentei Noa à minha a"
+of = { "vit.noa" = { role = "recipient", pos = 0.0, neg = 0.3 }, "vit.amalia" = { role = "witness" } }
+[[role]]
+who = "vit.lia"
+text = "Mamãe esqueceu a apresen"
+of = { "vit.beatriz" = { role = "responsible" }, "vit.amalia" = { role = "actor", pos = 0.6, neg = 0.0 } }
+[[role]]
+who = "vit.noa"
+text = "Tomás me apresentou à av"
+of = { "vit.tomas" = { role = "responsible" }, "vit.amalia" = { role = "witness" } }
+[[role]]
+who = "vit.caue"
+text = "Rosa levou sopa ao hospi"
+of = { "vit.rosa" = { role = "actor", pos = 0.8, neg = 0.0 }, "vit.raul" = { role = "responsible", pos = 0.0, neg = 0.6 } }
+[[role]]
+who = "vit.eva"
+text = "Nilo me filmou protestan"
+of = { "vit.nilo" = { role = "actor" }, "vit.raul" = { role = "mentioned" } }
+[[role]]
+who = "vit.otavio"
+text = "A mãe dos meninos saiu s"
+of = { "vit.ines" = { role = "mentioned" }, "vit.tomas" = { role = "mentioned" } }
+[[role]]
+who = "vit.bia"
+text = "Íris tinha onze anos e p"
+of = { "vit.iris" = { role = "recipient" }, "vit.luca" = { role = "mentioned" } }
+[[role]]
+who = "vit.caue"
+text = "Ouvi a mala de mamãe no "
+of = { "vit.yara" = { role = "target_of_emotion" }, "vit.raul" = { role = "mentioned" } }
+[[role]]
+who = "vit.yara"
+text = "Terminamos no dia do tes"
+of = { "vit.ivo" = { role = "target_of_emotion" }, "vit.raul" = { role = "mentioned" } }
+[[role]]
+who = "vit.ivo"
+text = "Voltei para casa no dia "
+of = { "vit.marta" = { role = "actor", pos = 0.6, neg = 0.3 }, "vit.yara" = { role = "mentioned" } }
+[[role]]
+who = "vit.noa"
+text = "No cartório perguntaram "
+of = { "vit.raul" = { role = "responsible" }, "vit.sol" = { role = "mentioned" } }
+[[role]]
+who = "vit.raul"
+text = "Mandei deixar a linha em"
+of = { "vit.noa" = { role = "recipient" }, "vit.sol" = { role = "mentioned" } }
+[[role]]
+who = "vit.beatriz"
+text = "Contei a verdade sobre a"
+of = { "vit.amalia" = { role = "recipient" }, "vit.raul" = { role = "witness" } }
+[[role]]
+who = "vit.lia"
+text = "No jantar todo mundo com"
+of = { "vit.beatriz" = { role = "actor" }, "vit.amalia" = { role = "witness" } }
+[[role]]
+who = "vit.amalia"
+text = "Comi com as mãos diante "
+of = { "vit.beatriz" = { role = "actor" }, "vit.raul" = { role = "witness" } }
+[[role]]
+who = "vit.amalia"
+text = "Dei meu talher ao convid"
+of = { "vit.beatriz" = { role = "responsible" }, "vit.raul" = { role = "witness" } }
+[[role]]
+who = "vit.amalia"
+text = "Soube da prata na frente"
+of = { "vit.beatriz" = { role = "responsible" }, "vit.raul" = { role = "witness" } }
+[[role]]
+who = "vit.ines"
+text = "Li a escritura em voz al"
+of = { "vit.davi" = { role = "mentioned" }, "vit.otavio" = { role = "mentioned" } }
+[[role]]
+who = "vit.ines"
+text = "Passei o envelope adiant"
+of = { "vit.davi" = { role = "recipient" }, "vit.otavio" = { role = "mentioned" } }
+[[role]]
+who = "vit.marta"
+text = "Troquei um guardanapo po"
+of = { "vit.gael" = { role = "actor" }, "vit.iris" = { role = "beneficiary" } }
+[[role]]
+who = "vit.nina"
+text = "Paguei o gás com a porta"
+of = { "vit.davi" = { role = "mentioned" }, "vit.rosa" = { role = "mentioned" } }
+[[role]]
+who = "vit.davi"
+text = "Nina recusou a banca e m"
+of = { "vit.nina" = { role = "actor" }, "vit.gael" = { role = "mentioned" } }
+[[role]]
+who = "vit.iris"
+text = "Célia me ligou com uma p"
+of = { "vit.celia" = { role = "responsible" }, "vit.ivo" = { role = "mentioned" } }
+[[role]]
+who = "vit.bento"
+text = "Toquei e ninguém parou d"
+of = { "vit.luca" = { role = "actor" }, "vit.lia" = { role = "witness" } }
+[[role]]
+who = "vit.beatriz"
+text = "Paguei o telhado com a m"
+of = { "vit.otavio" = { role = "mentioned" }, "vit.amalia" = { role = "mentioned" } }
+[[role]]
+who = "vit.beatriz"
+text = "Mostrei a caderneta e di"
+of = { "vit.otavio" = { role = "witness" }, "vit.amalia" = { role = "witness" } }
+[[role]]
+who = "vit.teo"
+text = "Contei à menina o que eu"
+of = { "vit.iris" = { role = "actor" }, "vit.bia" = { role = "mentioned" } }
+[[role]]
+who = "vit.iris"
+text = "Vovô me mandou perguntar"
+of = { "vit.teo" = { role = "responsible" }, "vit.bia" = { role = "mentioned" } }
+[[role]]
+who = "vit.ada"
+text = "Íris disse a palavra na "
+of = { "vit.iris" = { role = "actor" }, "vit.bia" = { role = "witness" } }
+[[role]]
+who = "vit.iris"
+text = "Mamãe serviu Ada primeir"
+of = { "vit.bia" = { role = "actor" }, "vit.ada" = { role = "recipient" } }
+[[role]]
+who = "vit.ada"
+text = "A mãe de Íris perguntou "
+of = { "vit.bia" = { role = "actor" }, "vit.iris" = { role = "mentioned" } }
+[[role]]
+who = "vit.iris"
+text = "Mamãe guardou dois lugar"
+of = { "vit.bia" = { role = "actor" }, "vit.ada" = { role = "recipient" } }
+[[role]]
+who = "vit.noa"
+text = "Prometi à Sol uma data. "
+of = { "vit.sol" = { role = "recipient" }, "vit.gael" = { role = "mentioned", pos = 0.0, neg = 0.4 } }
+[[role]]
+who = "vit.noa"
+text = "Ela só quis saber se ele"
+of = { "vit.sol" = { role = "actor" }, "vit.gael" = { role = "mentioned" } }
+[[role]]
+who = "vit.gael"
+text = "Tenho um recibo de dois "
+of = { "vit.sol" = { role = "actor" }, "vit.lua" = { role = "mentioned" } }
+[[role]]
+who = "vit.lua"
+text = "A orelha da Sol tem a me"
+of = { "vit.sol" = { role = "target_of_emotion" }, "vit.gael" = { role = "mentioned" } }
+[[role]]
+who = "vit.gael"
+text = "Raul pôs a minha filha n"
+of = { "vit.raul" = { role = "responsible" }, "vit.sol" = { role = "mentioned" } }
+[[role]]
+who = "vit.raul"
+text = "Cortei o dinheiro de Gae"
+of = { "vit.gael" = { role = "recipient" }, "vit.sol" = { role = "mentioned" } }
+[[role]]
+who = "vit.raul"
+text = "Gael disse duas palavras"
+of = { "vit.gael" = { role = "actor" }, "vit.sol" = { role = "mentioned" }, "vit.noa" = { role = "mentioned" } }
+[[role]]
+who = "vit.gael"
+text = "Eu disse. Não sinalizei."
+of = { "vit.sol" = { role = "target_of_emotion" }, "vit.raul" = { role = "witness" } }
+[[role]]
+who = "vit.raul"
+text = "Perguntei de sangue e el"
+of = { "vit.gael" = { role = "responsible" }, "vit.sol" = { role = "mentioned" } }
+[[role]]
+who = "vit.noa"
+text = "O envelope veio assinado"
+of = { "vit.gael" = { role = "actor" }, "vit.sol" = { role = "beneficiary" } }
+[[role]]
+who = "vit.gael"
+text = "Usei o envelope no som. "
+of = { "vit.sol" = { role = "mentioned" }, "vit.noa" = { role = "mentioned" } }
+[[role]]
+who = "vit.noa"
+text = "Podia esconder e não esc"
+of = { "vit.sol" = { role = "recipient" }, "vit.gael" = { role = "mentioned" } }
+[[role]]
+who = "vit.noa"
+text = "Ele disse namorada com a"
+of = { "vit.tomas" = { role = "actor" }, "vit.amalia" = { role = "witness", pos = 0.6, neg = 0.0 } }
+[[role]]
+who = "vit.tomas"
+text = "Eu disse a palavra. O lu"
+of = { "vit.noa" = { role = "target_of_emotion" }, "vit.amalia" = { role = "witness" } }
+[[role]]
+who = "vit.noa"
+text = "Contadora, pela segunda "
+of = { "vit.tomas" = { role = "responsible" }, "vit.amalia" = { role = "witness" } }
+[[role]]
+who = "vit.tomas"
+text = "Recolhi vinte e dois tor"
+of = { "vit.noa" = { role = "actor" }, "vit.amalia" = { role = "witness" } }
+[[role]]
+who = "vit.noa"
+text = "Eu me apresentei sozinha"
+of = { "vit.amalia" = { role = "witness" }, "vit.tomas" = { role = "mentioned" } }
+[[role]]
+who = "vit.eva"
+text = "Perguntei de Noa e Tomás"
+of = { "vit.tomas" = { role = "responsible" }, "vit.noa" = { role = "mentioned" } }
+[[role]]
+who = "vit.eva"
+text = "Não contei a Noa. Escrev"
+of = { "vit.noa" = { role = "target_of_emotion" }, "vit.tomas" = { role = "responsible", pos = 0.0, neg = 0.5 } }
+[[role]]
+who = "vit.eva"
+text = "Contei a verdade e ela m"
+of = { "vit.noa" = { role = "responsible" }, "vit.tomas" = { role = "mentioned" } }
+[[role]]
+who = "vit.noa"
+text = "Culpei Eva por uma coisa"
+of = { "vit.eva" = { role = "recipient", pos = 0.0, neg = 0.1 }, "vit.tomas" = { role = "responsible", pos = 0.0, neg = 0.76 } }
+[[role]]
+who = "vit.tomas"
+text = "Dora perguntou se tinha "
+of = { "vit.dora" = { role = "actor" }, "vit.noa" = { role = "mentioned" } }
+[[role]]
+who = "vit.tomas"
+text = "Sílvia pagou um jantar d"
+of = { "vit.silvia" = { role = "actor" }, "vit.noa" = { role = "mentioned" } }
+[[role]]
+who = "vit.yara"
+text = "Raul achou a passarela e"
+of = { "vit.raul" = { role = "actor" }, "vit.ivo" = { role = "mentioned" } }
+[[role]]
+who = "vit.raul"
+text = "Yara me contou tudo. Per"
+of = { "vit.yara" = { role = "actor" }, "vit.ivo" = { role = "responsible", pos = 0.0, neg = 0.7 } }
+[[role]]
+who = "vit.raul"
+text = "Ela disse que acabou. Fi"
+of = { "vit.yara" = { role = "actor" }, "vit.ivo" = { role = "mentioned" } }
+[[role]]
+who = "vit.ivo"
+text = "Contei a Marta. Ela corr"
+of = { "vit.marta" = { role = "actor" }, "vit.yara" = { role = "mentioned" } }
+[[role]]
+who = "vit.yara"
+text = "O guarda-chuva da minha "
+of = { "vit.raul" = { role = "responsible" }, "vit.iris" = { role = "mentioned" } }
+[[role]]
+who = "vit.iris"
+text = "A mulher de Raul saiu da"
+of = { "vit.yara" = { role = "actor" }, "vit.raul" = { role = "mentioned" } }
+[[role]]
+who = "vit.yara"
+text = "Pus o guarda-chuva no lu"
+of = { "vit.raul" = { role = "responsible" }, "vit.iris" = { role = "mentioned" } }
+[[role]]
+who = "vit.yara"
+text = "A médica me devolveu o g"
+of = { "vit.iris" = { role = "actor", pos = 0.5, neg = 0.0 }, "vit.raul" = { role = "responsible", pos = 0.0, neg = 0.5 } }
+[[role]]
+who = "vit.raul"
+text = "Dois relógios marcavam a"
+of = { "vit.iris" = { role = "actor" }, "vit.yara" = { role = "mentioned" } }
+[[role]]
+who = "vit.davi"
+text = "Defendi Inês para a tia "
+of = { "vit.ines" = { role = "beneficiary" }, "vit.vera" = { role = "mentioned" } }
+[[role]]
+who = "vit.davi"
+text = "Tia Vera me deu uma folh"
+of = { "vit.vera" = { role = "advisor" }, "vit.ines" = { role = "mentioned" } }
+[[role]]
+who = "vit.vera"
+text = "Tenho por escrito que Ot"
+of = { "vit.otavio" = { role = "actor" }, "vit.davi" = { role = "beneficiary" } }
+[[role]]
+who = "vit.ines"
+text = "Disse a Tomás que eram c"
+of = { "vit.tomas" = { role = "recipient" }, "vit.otavio" = { role = "mentioned" } }
+[[role]]
+who = "vit.tomas"
+text = "Mamãe escreveu para perg"
+of = { "vit.ines" = { role = "actor", pos = 0.6, neg = 0.0 }, "vit.otavio" = { role = "mentioned" } }
+[[role]]
+who = "vit.tomas"
+text = "Defendi meu pai antes de"
+of = { "vit.otavio" = { role = "responsible" }, "vit.ines" = { role = "mentioned" } }
+[[role]]
+who = "vit.ines"
+text = "Ela disse que devia ter "
+of = { "vit.cecilia" = { role = "actor" }, "vit.otavio" = { role = "mentioned", pos = 0.0, neg = 0.3 } }
+[[role]]
+who = "vit.eva"
+text = "Íris me explicou como el"
+of = { "vit.iris" = { role = "advisor" }, "vit.raul" = { role = "mentioned" } }
+[[role]]
+who = "vit.eva"
+text = "Beatriz me levou para ve"
+of = { "vit.beatriz" = { role = "advisor" }, "vit.raul" = { role = "mentioned" } }
