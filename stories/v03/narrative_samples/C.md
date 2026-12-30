@@ -11,7 +11,7 @@ Convém demorar aqui, porque a cidade não demorou. Um homem acostumado a compra
 
 Há registro do que fez em casa. No dia vinte e seis, Yara olhou a porta por quarenta minutos. Entraram onze pessoas, e nenhuma era Raul [29355]. O motor só diz que não apareceu.
 
-No dia seguinte, foi Íris quem o chamou para um café, e ele foi. O limite era dela, e quem põe a cerca pode abrir o portão. Ela o elogiou. Depois disso, o registro não traz outro encontro dos dois.
+No dia seguinte, foi Íris quem o chamou para um café, e ele foi. O limite era dela, e quem põe a cerca pode abrir o portão. Ela o elogiou. Depois disso, até o dia sessenta, o registro não traz outro encontro dos dois.
 
 Na véspera, Íris e Ada tinham combinado: só as duas [28257]. A decisão de não haver ninguém durou dezenove dias, o que é bastante para uma decisão por escrito.
 

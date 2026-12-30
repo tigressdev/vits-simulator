@@ -5,7 +5,7 @@ Dom Otário não é um título herdado. Tomás conquistou.
 
 Eva cola cartazes com nota de rodapé. Tomás apareceu três vezes onde ela colava, com um balde. No quinto dia, ela concluiu que três acasos com um balde não são acaso [5223], e disse que era só ajuda. Ficou combinado que não. Ele tirou o nome dela do começo das frases [5228].
 
-Não chegou mais perto. Mandou três mensagens ao longo de dois meses, e Eva recusou as três. Noa saberia disso pela irmã, não por ele.
+Não chegou mais perto. Entre o dia trinta e três e o cinquenta e seis, mandou três mensagens. Eva recusou as três.
 
 No décimo dia, Inês lhe mostrou as cartas da mãe, e a história que o pai repete há doze anos deixou de ser bem assim [11042]. Pode-se usar isso como desculpa. Tomás teve a decência ou a distração de não usar.
 
