@@ -1,0 +1,67 @@
+{
+ "platform": {
+  "system": "Windows",
+  "machine": "AMD64",
+  "python": "3.12",
+  "compiler": "MSC v.1944 64 bit (AMD64)"
+ },
+ "source": "main 8361f46, antes da V0.4",
+ "runs": [
+  {
+   "seed": 0,
+   "mode": "deep",
+   "scenario": "v03",
+   "days": 9,
+   "digest": "deb70bb3729b569f"
+  },
+  {
+   "seed": 0,
+   "mode": "deep",
+   "scenario": "v03:V31-P+V31-N+V31-M+V31-S",
+   "days": 9,
+   "digest": "a6b600cb0a60b9c2"
+  },
+  {
+   "seed": 4,
+   "mode": "deep",
+   "scenario": "v03:V31-P",
+   "days": 9,
+   "digest": "11c4ec6af1a12a88"
+  },
+  {
+   "seed": 4,
+   "mode": "deep",
+   "scenario": "v03:V31-S",
+   "days": 9,
+   "digest": "0f674effa2223750"
+  },
+  {
+   "seed": 1,
+   "mode": "deep",
+   "scenario": "v03",
+   "days": 9,
+   "digest": "53c51d6535fd913c"
+  },
+  {
+   "seed": 2,
+   "mode": "deep",
+   "scenario": "v03",
+   "days": 9,
+   "digest": "8d82ab220792bb3a"
+  },
+  {
+   "seed": 3,
+   "mode": "deep",
+   "scenario": "v03",
+   "days": 30,
+   "digest": "aea63f13b361c44f"
+  },
+  {
+   "seed": 1,
+   "mode": "deep",
+   "scenario": "v03:V31-P+V31-N+V31-M+V31-S",
+   "days": 9,
+   "digest": "37e3d6e75c08c5fe"
+  }
+ ]
+}

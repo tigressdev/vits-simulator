@@ -25,7 +25,7 @@ ALARM = {BLADDER: 5.0, HUNGER: 3.0, ENERGY: 2.5}
 SURVIVAL = frozenset(("dormir", "cochilar", "usar_banheiro", "comer_em_casa", "lanchar", "comer_fora", "refeicao_comunitaria",
                       "almoco_no_trabalho", "refeicao_em_familia", "esperar"))
 MORNING = 42  # minutes between the alarm and the moment of leaving
-FIXED = frozenset(("trabalhar", "escola", "ritual", "assembleia", "cena", "turno_estacao", "dormir", "esperar", "usar_banheiro", "encontro"))
+FIXED = frozenset(("trabalhar", "escola", "ritual", "assembleia", "cena", "turno_estacao", "dormir", "esperar", "usar_banheiro", "encontro", "convivio"))
 
 
 def free(w, v) -> None:
@@ -590,7 +590,7 @@ def _enter_booth(w, v, a, info):
 
 
 START = {"comer_em_casa": _take_portion, "lanchar": _nibble, "cozinhar": _check_pantry, "refeicao_comunitaria": _public_meal,
-         "ritual": _join_gathering, "assembleia": _join_gathering, "cena": _join_gathering, "encontro": _join_gathering, "consertar": _pick_repair,
+         "ritual": _join_gathering, "assembleia": _join_gathering, "cena": _join_gathering, "encontro": _join_gathering, "convivio": _join_gathering, "consertar": _pick_repair,
          "votar": _enter_booth, "turno_estacao": lambda w, v, a, info: schedule.drop(v, info.get("appt"))}
 
 

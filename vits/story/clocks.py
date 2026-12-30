@@ -27,7 +27,7 @@ from ..simulation.clock import DAY
 from ..simulation.hazard import HazardClock
 from ..simulation.scheduler import P_IMPULSE
 from ..society import relations
-from . import bonds, echo, phases, secrets, terms as T
+from . import bonds, echo, phases, pursuit, secrets, terms as T
 from .state import count, feel, log, mate, other, tie, ties_of
 
 SHAPE = {T.CARE: 1.2, T.CHECK: 1.0, T.CONFESS: 0.8, T.DECIDE: 2.2}
@@ -69,7 +69,7 @@ def prospects(w, v) -> list[str]:
         t = tie(w, v.id, o)
         close = t is not None and t["kind"] in (T.AFFAIR, T.COURTSHIP, T.DATING) and t["climate"] != T.ENDED
         if o != m and (v.rel[o][V.ATTRACTION] >= 0.30 or close) and possible(w, v, w.vits[o]):
-            if t is None or t["climate"] != T.ENDED:
+            if (t is None or t["climate"] != T.ENDED) and not pursuit.resting(w, v.id, o):
                 out.append(o)
     return out
 
@@ -246,6 +246,8 @@ def ring(w, data: dict) -> None:
         return
     S["urge"][key] = [w.time, who]
     count(w, f"impulso_{k}")
+    if k == T.COURT:
+        pursuit.wanted(w, vid, who)
     log(w, "impulso", [vid, who], T.CLOCK_PT[k], clock=k)
 
 
@@ -253,7 +255,7 @@ def target(w, v, k: str) -> str:
     """Competing risks: each possible person has a cause-specific intensity; one of them is drawn."""
     if k == T.COURT:
         pool = [(o, 1.9 * v.rel_to(o)[V.ATTRACTION] + 1.0 * feel(w, v.id, o, T.NOVELTY) + 1.4 * feel(w, v.id, o, T.DESIRE) + 0.9 * feel(w, v.id, o, T.HOPE) + 0.5 * v.rel_to(o)[V.ADMIRATION]
-                 - 1.6 * v.rel_to(o)[V.RESENTMENT]) for o in prospects(w, v)]
+                 - 1.6 * v.rel_to(o)[V.RESENTMENT] - 1.4 * pursuit.tired(w, v.id, o)) for o in prospects(w, v)]
     elif k == T.CARE:
         m = mate(w, v.id)
         return m if m and m not in w.story["away"] else ""

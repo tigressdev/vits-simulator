@@ -378,7 +378,7 @@ SPECIAL = {
     "recolher_se": _retreat, "trabalhar": _shift, "escola": _shift, "bico": _odd_job, "fazer_compras": _groceries,
     "comprar_objeto": _upgrade, "consertar": _repair, "vitcoin": _vitcoin, "pagar_contas": _pay_debts, "cuidar_da_casa": _tidy,
     "campanha": _campaign, "mutirao": _joint_effort, "protestar": _protest, "esperar": _wait, "a_toa": _idle,
-    "ritual": _appointments, "assembleia": _appointments, "votar": _appointments, "cena": _appointments, "turno_estacao": _appointments,
+    "ritual": _appointments, "convivio": _appointments, "assembleia": _appointments, "votar": _appointments, "cena": _appointments, "turno_estacao": _appointments,
     "refeicao_em_familia": lambda *_: "", "insone": lambda *_: "",
     **{k: (lambda w, v, m, a: _story_alone(w, v, m, a)) for k in ("encontro", "verificar", "rever_lembranca", "carta", "escolher_a_si")},
 }

@@ -1,0 +1,18 @@
+# Quem ainda pode descobrir por quem se sente atraído (V0.4). Só tem efeito com openness_layer ligada.
+# Não muda a orientação escrita em orientations.toml. open: quanto a porta está aberta, 0..1. shown: quem sabe.
+# Só entram aqui as aberturas que a autora decidiu (A). Bia, Célia, Lídia, Rosa e Luca continuam sem definição.
+
+[[horizon]]
+who = "vit.eva"
+open = { f = 0.45 }
+named = "ainda não deu nome"
+shown = "privado"
+canon = "approved"
+basis = "Kit V0.4, decisões autorais: abrir interesses de Eva por diferentes gêneros adultos. O grau é calibração da equipe."
+[[horizon]]
+who = "vit.beatriz"
+open = { f = 0.35 }
+named = "nunca pensou nisso"
+shown = "privado"
+canon = "approved"
+basis = "Kit V0.4, decisões autorais: Beatriz pode descobrir inesperadamente atração por mulheres. O grau é calibração da equipe."

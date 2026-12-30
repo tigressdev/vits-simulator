@@ -57,7 +57,7 @@ def can_romance(w, a, b) -> bool:
         from ..story import hooks
         if hooks.blood(w, a.id, b.id):
             return False
-        if gap > 16 and hooks.allowed_gap(w, a, b):
+        if gap > 16 and hooks.allowed_gap(w, a, b) or w.p.adult_ages >= 0.5:  # V0.4: between adults the difference weighs, it does not forbid
             gap = 0
     if gap > 16 or (min(a.age, b.age) < 21 and gap > 6):
         return False

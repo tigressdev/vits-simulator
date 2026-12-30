@@ -37,6 +37,24 @@ WHY_PT = {"convivio": "a convivência", "admiracao": "admiração", "respeito": 
 
 #: A thing of value changed hands. Accepting it teaches nothing about wanting the giver; feeling bought still can put somebody off.
 MATERIAL = frozenset(("dar_dinheiro", "pedir_emprestimo", "oferecer_presente"))
+#: With ``cause_ledger`` the company of an hour is told by what filled it, never by a word that fits everything.
+HOUR = {"conversar": "uma conversa que fluiu ou não", "puxar_assunto": "o assunto que um puxou", "desabafar": "um desabafo", "confidenciar": "um segredo dividido", "ajudar": "ajuda no dia a dia", "ensinar": "o que um ensinou ao outro",
+        "debater": "um debate", "fofocar": "rir dos outros juntos", "telefonar": "ligações", "mensagem": "mensagens", "relembrar": "lembranças em comum", "elogiar": "elogios", "flertar": "um flerte", "sair_juntos": "um passeio a dois",
+        "encontro": "uma saída combinada", "convivio": "uma noite entre muita gente", "beijar": "um beijo", "noite_juntos": "a noite que passaram", "cuidar_do_outro": "cuidado recebido", "conversa_franca": "uma conversa franca",
+        "perguntar_passado": "perguntas sobre a vida do outro", "convidar_cafe": "um convite para café", "convidar_jantar": "um convite para jantar", "discutir": "uma discussão", "confrontar": "um confronto", "cobrar": "uma cobrança",
+        "pedir_desculpas": "um pedido de desculpas", "presentear": "um presente", "oferecer_presente": "um presente", "dar_dinheiro": "dinheiro dado", "pedir_emprestimo": "um empréstimo", "declarar_se": "uma declaração",
+        "falar_do_que_somos": "a pergunta sobre o que eram", "tentar_reconciliacao": "uma tentativa de reatar", "perdoar": "um perdão", "contar_a_verdade": "uma verdade contada", "assumir_em_publico": "ser apresentado diante de todos"}
+GIFTS = MATERIAL | {"presentear"}
+
+
+def why_pt(k: str) -> str:
+    if k in WHY_PT:
+        return WHY_PT[k]
+    group, _, x = k.partition(":")
+    if group == "quimica":
+        from .chemistry import PT
+        return PT[x]
+    return HOUR.get(x, x.replace("_", " "))
 
 
 def on(w) -> bool:
@@ -64,7 +82,9 @@ def ensure(w, v, x) -> dict | None:
 
 def taste(w, a: str, b: str) -> float:
     """Percentile of the fixed chemistry of a for b, 0..1."""
-    return w.rng.fixed("quimica", a, b)
+    u = w.rng.fixed("quimica", a, b)
+    from . import chemistry
+    return 0.45 * u + 0.55 * chemistry.click(w, a, b) if chemistry.on(w) else u
 
 
 def reach(w, a: str, b: str, s: dict, good: float) -> float:
@@ -93,6 +113,10 @@ def appraise(w, me, o, q: float, attention: float) -> tuple[float, dict[str, flo
     if w.p.status_layer >= 0.5:
         from . import standing
         part["prestigio"] = (0.45 * standing.glamour(w, me), 2.0 * standing.prestige(w, o.id) - 0.7)
+    from . import chemistry
+    spark = chemistry.part(w, me, o) if chemistry.on(w) else None
+    if spark:
+        part[spark[0]] = spark[1:]
     total = sum(k for k, _ in part.values())
     share = {n: k * max(-1.0, min(1.0, z)) / total for n, (k, z) in part.items() if k > 0}
     return sum(share.values()), share
@@ -111,7 +135,9 @@ def lived(w, me, o, q: float, done: float, romantic: float, attention: float = 0
     weight = done * (0.30 + 0.70 * romantic) * (fresh(w, me.id, o.id) if good > 0 else 1.0)
     s["n"] += 1
     line = min(p.pull_line, s["x"] - 0.08)        # an old flaw is not news: only worse than expected disappoints
-    if act in MATERIAL and good >= line:
+    if act and w.p.cause_ledger >= 0.5:
+        share[f"hora:{act}"] = share.pop("convivio")
+    if act in (GIFTS if w.p.cause_ledger >= 0.5 else MATERIAL) and good >= line:
         return
     s["x"] += 0.03 * weight * (good - s["x"])
     if good >= line:                              # worth something: can only bring closer to what it is worth
@@ -166,8 +192,20 @@ def _move(w, a: str, b: str, s: dict, step: float, cause: str = "") -> None:
         up = new > s["told"]
         why = {k: z for k, z in s["why"].items() if (z > 0) == up}
         top = sorted(why, key=lambda k: (-abs(why[k]), k))[:2] or ([cause] if cause else [])
-        log(w, "atracao", [a, b], " e ".join(WHY_PT[k] for k in top) or "sem motivo claro", frm=round(s["told"], 3), to=round(new, 3), causes=[[k, round(why.get(k, 0.0), 4)] for k in top], n=s["n"])
+        log(w, "atracao", [a, b], " e ".join(why_pt(k) for k in top) or "sem motivo claro", frm=round(s["told"], 3), to=round(new, 3), causes=[[k, round(why.get(k, 0.0), 4)] for k in top], n=s["n"])
         s["told"] = new
+
+
+def settle_in(w, v, a: str, b: str, s: dict, r: list) -> None:
+    """What keeps being felt becomes a habit (V0.4). Only while they keep meeting, and never past how far it can go."""
+    met = v.met.get(b)
+    if s["n"] < 5 or met is None or w.time - met[0] > 5 * DAY or r[V.RESENTMENT] > 0.35 or s["e"] < 0:
+        return
+    room = min(r[ATT], reach(w, a, b, s, 0.0)) - s["h"]
+    if room > 0.01:
+        now = r[ATT]
+        _move(w, a, b, s, w.p.pull_consolidation * room)
+        r[ATT] = now                       # the same feeling, now part of the habit: nothing is added
 
 
 def daily(w) -> None:
@@ -189,6 +227,8 @@ def daily(w) -> None:
         a, b = key.split(">")
         v = w.vits[a]
         r = v.bond(b)
+        if p.pull_consolidation > 0:
+            settle_in(w, v, a, b, s, r)
         r[ATT] = min(1.0, max(0.0, s["h"] + (r[ATT] - s["h"]) * keep))
         size, side = abs(s["e"]), 1 if s["e"] > 0 else -1
         gate = p.pull_threshold * (1.0 + (p.pull_reversal if s["dir"] and side != s["dir"] else 0.0))

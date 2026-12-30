@@ -986,3 +986,16 @@ fears = ["exposicao"]
 cooldown_h = 72
 min_age = 18
 requires = ["never"]
+# V0.4: ir a uma ocasião de convivência. Só aparece quando há convite na agenda.
+[[move]]
+id = "convivio"
+solo = true
+label = "Ir: {compromisso}"
+doing = "conversando com quem apareceu"
+past = "foi a uma noite com outras pessoas"
+group = "social"
+where = "special"
+minutes = 120
+needs = { social = 22, fun = 16, hunger = 6 }
+drives = { belonging = 0.5, affection = 0.2, recognition = 0.2 }
+requires = ["appointment"]

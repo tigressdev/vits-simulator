@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from .. import vocab as V
 from ..society import relations
-from . import bonds, clocks, couples, dates, moves, plastic, scenes, secrets, standing, terms as T, visitors
+from . import bonds, chances, chemistry, clocks, couples, dates, moves, openness, plastic, pursuit, scenes, secrets, standing, tacit, terms as T, views, visitors
 from .state import PEAK, begin, feel, open_story, tie
 
 REACH = 3   # generations of biological ancestry that close the door to romance
@@ -39,7 +39,7 @@ def allowed_gap(w, a, b) -> bool:
 
 def drawn(w, v, x) -> bool:
     """Can v feel attracted to somebody like x? Used for attraction only, never to judge anybody."""
-    return x.card["gender"] in w.content.story.drawn.get(v.id, {}).get("to", ())
+    return x.card["gender"] in w.content.story.drawn.get(v.id, {}).get("to", ()) or openness.on(w) and openness.includes(w, v.id, x.card["gender"])
 
 
 def root(w, a: str, b: str) -> float:
@@ -106,6 +106,10 @@ def daily(w) -> None:
     plastic.daily(w)
     standing.daily(w)
     couples.daily(w)
+    pursuit.daily(w)
+    tacit.daily(w)
+    views.daily(w)
+    chances.daily(w)
     secrets.notice(w)
     for key in [k for k, x in w.story["urge"].items() if w.time - x[0] >= clocks.LASTS]:
         del w.story["urge"][key]
@@ -118,6 +122,7 @@ def daily(w) -> None:
 
 def context(w) -> None:
     clocks.refresh(w)
+    chemistry.crossings(w)
 
 
 HANDLERS = {"story_urge": clocks.ring, "story_letter": moves.deliver, "story_word": moves.word_read, "story_visitor": visitors.arrive, "story_departure": visitors.depart}
@@ -171,7 +176,7 @@ def problems(w) -> list[str]:
         a, b = (w.vits[x] for x in key.split("|"))
         if S["tie"][key]["rung"] >= T.KISS and not (drawn(w, a, b) and drawn(w, b, a)):
             out.append(f"{key}: intimidade fora da orientação de alguém")
-    out += plastic.problems(w) + standing.problems(w)
+    out += plastic.problems(w) + standing.problems(w) + chemistry.problems(w) + pursuit.problems(w) + openness.problems(w) + tacit.problems(w) + views.problems(w)
     if any(x < 0 for x in S["flow"].values()):
         out.append("fluxo de dinheiro negativo")
     for vid in S["away"]:

@@ -1,0 +1,149 @@
+# Ocasiões de convivência (V0.4). Só existem com chance_layer ligada. São oportunidade, não acontecimento obrigatório.
+# chance: probabilidade por dia possível. size: quantos recebem convite. near: quanto o ambiente aproxima. private: quanto dá para falar de si, 0..1.
+# Ninguém é convidado por formar par com alguém. Hora, frequência e tamanho são calibração da equipe.
+
+[[occasion]]
+id = "orla.fim_de_tarde"
+title = "Fim de tarde na orla"
+place = "lugar.orla"
+weekdays = [5, 6]
+hour = 17.5
+minutes = 110
+chance = 0.45
+size = 6
+drives = { adventure = 0.5, belonging = 0.4 }
+near = 1.0
+private = 0.15
+basis = "Kit V0.4, catálogo de oportunidades: encontros casuais de rua, transporte e vida cívica"
+
+[[occasion]]
+id = "cafe.depois_do_plantao"
+title = "Café depois de um dia difícil no ambulatório"
+place = "lugar.cafe"
+weekdays = [0, 1, 2, 3, 4]
+hour = 17.5
+minutes = 90
+chance = 0.12
+size = 4
+drives = { affection = 0.5, security = 0.2 }
+near = 1.1
+private = 0.35
+after = "lugar.ambulatorio"
+basis = "Kit V0.4, catálogo de oportunidades: evento 1"
+
+[[occasion]]
+id = "salao.show"
+title = "Show de Luca no Salão do Sino"
+place = "lugar.salao"
+weekdays = [4, 5]
+hour = 19.5
+minutes = 130
+chance = 0.4
+size = 8
+drives = { adventure = 0.6, creativity = 0.5 }
+near = 1.2
+private = 0.2
+hosts = ["vit.luca"]
+basis = "Kit V0.4, catálogo de oportunidades: evento 3"
+
+[[occasion]]
+id = "salao.noite_cultural"
+title = "Noite cultural no Salão do Sino"
+place = "lugar.salao"
+weekdays = [2, 3]
+hour = 19.0
+minutes = 130
+chance = 0.22
+size = 8
+drives = { knowledge = 0.5, creativity = 0.5, belonging = 0.3 }
+near = 1.0
+private = 0.15
+basis = "Kit V0.4, catálogo de oportunidades: evento 5"
+
+[[occasion]]
+id = "cozinha.panela_grande"
+title = "Panela grande na Cozinha Comunitária"
+place = "lugar.cozinha"
+weekdays = [1, 4, 6]
+hour = 18.0
+minutes = 120
+chance = 0.25
+size = 6
+drives = { belonging = 0.5, affection = 0.4 }
+near = 1.0
+private = 0.2
+hosts = ["vit.caue"]
+basis = "Kit V0.4, catálogo de oportunidades: evento 4"
+
+[[occasion]]
+id = "valenca.leilao"
+title = "Leilão na casa Valença"
+place = "casa.valenca"
+weekdays = [5]
+hour = 16.0
+minutes = 150
+chance = 0.35
+size = 7
+drives = { wealth = 0.5, recognition = 0.5, tradition = 0.3 }
+near = 1.0
+private = 0.1
+hosts = ["vit.beatriz", "vit.otavio"]
+basis = "Kit V0.4, catálogo de oportunidades: evento 2"
+
+[[occasion]]
+id = "cafe.convite_de_otavio"
+title = "Mesa de Otávio no Café Dois Relógios"
+place = "lugar.cafe"
+weekdays = [3, 4, 5]
+hour = 19.0
+minutes = 130
+chance = 0.18
+size = 5
+drives = { recognition = 0.5, comfort = 0.4, adventure = 0.2 }
+near = 1.2
+private = 0.25
+hosts = ["vit.otavio"]
+basis = "Kit V0.4, catálogo de oportunidades: evento 8"
+
+[[occasion]]
+id = "estacao.chuva"
+title = "Chuva e trem atrasado na estação"
+place = "lugar.estacao"
+weekdays = [0, 1, 2, 3, 4]
+hour = 17.8
+minutes = 70
+chance = 0.1
+size = 5
+drives = { security = 0.2, adventure = 0.2 }
+near = 1.2
+private = 0.25
+basis = "Kit V0.4, catálogo de oportunidades: encontros casuais de rua, transporte e vida cívica"
+
+[[occasion]]
+id = "camara.reuniao"
+title = "Conversa aberta na Câmara"
+place = "lugar.camara"
+weekdays = [1, 3]
+hour = 17.5
+minutes = 110
+chance = 0.18
+size = 7
+drives = { justice = 0.6, power = 0.4 }
+near = 0.8
+private = 0.05
+basis = "Kit V0.4, catálogo de oportunidades: encontros casuais de rua, transporte e vida cívica"
+
+[[occasion]]
+id = "varela.mesa"
+title = "Mesa grande na casa Varela"
+place = "casa.varela"
+weekdays = [6]
+hour = 12.5
+minutes = 150
+chance = 0.25
+size = 7
+drives = { family = 0.6, affection = 0.3 }
+near = 0.9
+private = 0.15
+hosts = ["vit.raul", "vit.yara"]
+basis = "Kit V0.4, catálogo de oportunidades: evento 6"

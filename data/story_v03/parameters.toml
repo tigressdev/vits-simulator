@@ -445,3 +445,165 @@ value = 0.4
 range = [0.1, 1.0]
 unit = "fração por contato"
 meaning = "Quanto do que falta aprender um único contato acrescenta à evidência. Hipótese de desenho."
+
+# V0.4, experimental. Com as chaves em 0, o motor é o da V0.3.1.
+[[param]]
+id = "chemistry_layer"
+name = "química física"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 liga presença, voz, aparência, proximidade e humor como impressão própria de cada direção. Exige plastic_attraction. Hipótese de desenho."
+[[param]]
+id = "chance_layer"
+name = "ocasiões de convivência"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 cria noites, trabalhos e festas em que pessoas de casas diferentes podem conversar. Nenhuma forma par. Hipótese de desenho."
+[[param]]
+id = "pursuit_layer"
+name = "iniciativa e cansaço"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 separa vontade, tentativa, resposta, limite, desistência e novo interesse. Um não nunca aumenta o desejo. Hipótese de desenho."
+[[param]]
+id = "private_memory"
+name = "um fato, várias lembranças"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 guarda o fato uma vez só e uma versão por pessoa. Exige memory_roles. Hipótese de desenho."
+[[param]]
+id = "adult_ages"
+name = "sem teto de idade entre adultos"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 deixa de proibir romance pela diferença de idade entre adultos. A diferença passa a pesar na decisão. Decisão autoral da V0.4."
+[[param]]
+id = "openness_layer"
+name = "orientação em descoberta"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 permite que alguém descubra uma atração nova, só onde a autora abriu essa possibilidade. Hipótese de desenho."
+[[param]]
+id = "tacit_layer"
+name = "entendimento tácito"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 permite que um casamento longo chegue a um silêncio aceito pelos dois, com limites. Hipótese de desenho."
+[[param]]
+id = "status_calibration"
+name = "status com limiares"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 ignora favores pequenos e interesses fracos na camada de prestígio. Hipótese de desenho."
+[[param]]
+id = "cause_ledger"
+name = "causas específicas"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 registra qual contato mudou a atração e reconhece empréstimos e presentes como coisas materiais. Hipótese de desenho."
+[[param]]
+id = "pull_consolidation"
+name = "consolidação da atração"
+group = "liberdade relacional V0.4"
+value = 0.0
+range = [0.0, 0.2]
+unit = "fração por dia"
+meaning = "Quanto da impressão que se repete vira hábito em um dia de convivência. 0 mantém a V0.3.1. Hipótese de desenho."
+[[param]]
+id = "chemistry_weight"
+name = "peso da química no que se aprende"
+group = "liberdade relacional V0.4"
+value = 0.45
+range = [0.1, 1.2]
+unit = "peso"
+meaning = "Peso da impressão física na avaliação de um contato. Hipótese de desenho."
+[[param]]
+id = "chemistry_spark"
+name = "força da impressão física"
+group = "liberdade relacional V0.4"
+value = 0.22
+range = [0.05, 0.5]
+unit = "fração por contato"
+meaning = "Quanto a impressão física aparece na atração do momento. Hipótese de desenho."
+[[param]]
+id = "pursuit_limit"
+name = "limite do cansaço"
+group = "liberdade relacional V0.4"
+value = 0.6
+range = [0.3, 0.95]
+unit = "cansaço"
+meaning = "Cansaço em que alguém para de procurar. Hipótese de desenho."
+[[param]]
+id = "pursuit_weight"
+name = "peso do cansaço na decisão"
+group = "liberdade relacional V0.4"
+value = 2.0
+range = [0.0, 5.0]
+unit = "utilidade"
+meaning = "Quanto o cansaço desanima uma nova tentativa. Hipótese de desenho."
+[[param]]
+id = "view_spread"
+name = "distância entre versões"
+group = "liberdade relacional V0.4"
+value = 1.0
+range = [0.0, 2.0]
+unit = "fração"
+meaning = "Quanto a leitura de cada um afasta a lembrança do que a hora foi. Hipótese de desenho."
+[[param]]
+id = "age_weight"
+name = "peso da diferença de idade"
+group = "liberdade relacional V0.4"
+value = 1.1
+range = [0.0, 3.0]
+unit = "utilidade"
+meaning = "Quanto momentos diferentes da vida e poder desigual pesam contra um passo romântico. Hipótese de desenho."
+[[param]]
+id = "openness_rate"
+name = "ritmo de uma descoberta"
+group = "liberdade relacional V0.4"
+value = 0.45
+range = [0.05, 1.5]
+unit = "fração por contato"
+meaning = "Velocidade com que horas boas com química revelam uma atração nova. Hipótese de desenho."
+[[param]]
+id = "tacit_rate"
+name = "ritmo de um entendimento"
+group = "liberdade relacional V0.4"
+value = 0.03
+range = [0.005, 0.1]
+unit = "fração por dia"
+meaning = "Velocidade com que um silêncio vira acordo tácito. Hipótese de desenho."
+[[param]]
+id = "favour_floor"
+name = "tamanho mínimo de um favor"
+group = "liberdade relacional V0.4"
+value = 0.02
+range = [0.0, 0.3]
+unit = "obrigação"
+meaning = "Abaixo disto, um favor não deixa ninguém devendo. Hipótese de desenho."
+[[param]]
+id = "interest_floor"
+name = "interesse mínimo por portas abertas"
+group = "liberdade relacional V0.4"
+value = 0.3
+range = [0.05, 0.6]
+unit = "interesse"
+meaning = "Abaixo disto, ninguém se aproxima nem é percebido por interesse. Hipótese de desenho."
