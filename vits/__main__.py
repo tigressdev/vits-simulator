@@ -10,6 +10,7 @@ import webbrowser
 from pathlib import Path
 
 from . import __version__
+from .compute.profiles import PROFILES, environment
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -220,7 +221,7 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--json", action="store_true", help="imprime todas as medidas")
     q.set_defaults(run=cmd_run)
     q = sub.add_parser("experiment", help="roda um experimento, ou todos")
-    q.add_argument("id", nargs="?", default="lista", help="EXP-01 a EXP-10, EXP-S ou todos")
+    q.add_argument("id", nargs="?", default="lista", help="EXP-01 a EXP-16, EXP-S ou todos")
     q.add_argument("--n", type=int, default=0, help="tamanho da amostra (padrão: o do pacote)")
     q.add_argument("--quick", action="store_true", help="versão curta, sem gravar")
     q.add_argument("--jobs", type=int, default=0, help="processos em paralelo")
@@ -246,13 +247,19 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--json", action="store_true")
     q.add_argument("--jobs", type=int, default=0, help="só no estudo: processos em paralelo, no máximo 4")
     q.set_defaults(run=cmd_story)
+    from .compute import cli
+    cli.add(sub, str(ROOT / "reports"))
+    for name in ("experiment", "benchmark", "story", "compute"):
+        sub.choices[name].add_argument("--profile", choices=tuple(PROFILES), help="quanto do computador usar (padrão: balanced)")
+
     q = sub.add_parser("check", help="confere se esta instalação funciona")
     q.set_defaults(run=cmd_check)
     args = list(sys.argv[1:] if argv is None else argv)
     if not args or args[0].startswith("-") and args[0] not in ("-h", "--help", "--version"):
         args.insert(0, "serve")
     a = p.parse_args(args)
-    return a.run(a)
+    with environment(getattr(a, "profile", None)):
+        return a.run(a)
 
 
 if __name__ == "__main__":

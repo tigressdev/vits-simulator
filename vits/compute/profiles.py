@@ -115,6 +115,15 @@ def settle(priority: str = "below", threads: int = 1) -> None:
         full_speed()
 
 
+def settle_main(threads: int = 4) -> None:
+    """The parent process keeps its priority and the card, but its numerical libraries stay small.
+
+    Only works before NumPy is imported, and never overrides what the user already chose.
+    """
+    for k in THREAD_VARIABLES:
+        os.environ.setdefault(k, str(threads))
+
+
 @contextlib.contextmanager
 def environment(profile: str | None):
     """Set VITS_PROFILE for a block, so processes started inside it inherit the same choice."""
