@@ -126,6 +126,18 @@ def test_chemistry_is_individual_uneven_and_rare():
     assert max(statistics.fmean(z) for z in best.values()) < 0.5                # no universal beauty, not even an authored one
 
 
+def test_chemistry_changes_who_and_not_how_much():
+    """The first draft cooled everybody down, because strong chemistry is rare. The middle of all tastes has to stay."""
+    old, new = [], []
+    for seed in range(4):
+        a, b = fresh("v03:V31-P", seed), fresh("v03:V31-P+V4-Q", seed)
+        A = [v.id for v in a.vits.values() if v.adult]
+        old += [plastic.taste(a, x, y) for x in A for y in A if x != y]
+        new += [plastic.taste(b, x, y) for x in A for y in A if x != y]
+    assert abs(statistics.fmean(old) - statistics.fmean(new)) < 0.03 and abs(statistics.pstdev(old) - statistics.pstdev(new)) < 0.04
+    assert statistics.correlation(old, new) < 0.85
+
+
 def test_an_authored_presence_moves_the_odds_and_decides_nothing():
     plain, card = [], []
     for seed in range(30):
@@ -162,6 +174,19 @@ def test_an_occasion_pairs_nobody_and_can_be_declined():
                 came += len(e["who"])
         assert not [e for e in w.story["log"] if e["kind"] == "convivio" and any(k in e for k in ("rung", "step"))]
     assert 0 < came < invited
+
+
+def test_a_good_evening_may_leave_a_wish_and_never_a_step():
+    w = fresh("v03:V31-P+V4-E+V4-I")
+    a, b = w.vits[EVA], w.vits[NILO]
+    a.bond(NILO)[V.ATTRACTION] = 0.7
+    before = tie(w, EVA, NILO)["rung"] if tie(w, EVA, NILO) else 0
+    left = [chances.stirred(w, a, b, 0.6) for _ in range(40)]
+    assert any(left) and sum(left) == 1                                        # one wish at a time
+    assert (tie(w, EVA, NILO)["rung"] if tie(w, EVA, NILO) else 0) == before
+    pursuit.limit(w, EVA, NILO)
+    w.story["urge"].clear()
+    assert not any(chances.stirred(w, a, b, 0.6) for _ in range(40))            # nobody goes back over a limit
 
 
 def test_written_guests_live_only_in_named_scenarios():

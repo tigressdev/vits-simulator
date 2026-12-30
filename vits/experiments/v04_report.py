@@ -20,7 +20,7 @@ MEASURES = {
     "casais_novos": "Pares que chegaram ao beijo e não existiam no começo, por vida",
     "pares_que_conversam": "Pares de casas diferentes que conversaram, por vida",
     "concentracao": "Parte das conversas que fica com os 10 pares mais frequentes",
-    "insistencia": "Avanços depois de três recusas da mesma pessoa, por vida",
+    "insistencia": "Avanços depois de três recusas, entre pessoas que não são um casal, por vida",
     "maior_busca": "Maior número de avanços sem um sim na mesma direção",
     "desistencias": "Vezes em que alguém parou de procurar, por vida",
     "retornos": "Vezes em que quem era procurado veio por vontade própria",
@@ -42,7 +42,7 @@ def measure(r: dict) -> dict[str, float]:
     tried = r["tried"].values()
     alone = [x["go"] for x in tried if not x["yes"]]
     k = r["kinds"]
-    return {"casais_novos": sum(p not in r["old"] for p in r["close"]), "pares_que_conversam": r["reach"], "concentracao": r["top10"], "insistencia": sum(x["after3"] for x in tried), "maior_busca": max(alone, default=0),
+    return {"casais_novos": sum(p not in r["old"] for p in r["close"]), "pares_que_conversam": r["reach"], "concentracao": r["top10"], "insistencia": sum(x["after3"] for d, x in r["tried"].items() if T.pair(*d.split(">")) not in r["close"]), "maior_busca": max(alone, default=0),
             "desistencias": k.get("desistencia", 0), "retornos": k.get("interesse_renovado", 0), "interesses_percebidos": k.get("interesse_percebido", 0), "obrigacoes": r["owes"], "viradas": r["turns"], "quedas": r["shocks"],
             "atracoes_que_cruzam": sum(z >= 0.30 and r["start"].get(p, 0) < 0.30 for p, z in r["end"].items()), "atracoes_que_somem": sum(z >= 0.30 and r["end"].get(p, 0) < 0.30 for p, z in r["start"].items()),
             "versoes_diferentes": r["differ"] / r["shared"] if r["shared"] else math.nan, "casamentos_em_crise": len(r["apart"]), "satisfacao_dos_casamentos": fmean(r["satisfaction"].values()) if r["satisfaction"] else math.nan,

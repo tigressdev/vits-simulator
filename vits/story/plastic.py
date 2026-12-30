@@ -84,7 +84,7 @@ def taste(w, a: str, b: str) -> float:
     """Percentile of the fixed chemistry of a for b, 0..1."""
     u = w.rng.fixed("quimica", a, b)
     from . import chemistry
-    return 0.45 * u + 0.55 * chemistry.click(w, a, b) if chemistry.on(w) else u
+    return chemistry.blend(w, a, b, u) if chemistry.on(w) else u
 
 
 def reach(w, a: str, b: str, s: dict, good: float) -> float:

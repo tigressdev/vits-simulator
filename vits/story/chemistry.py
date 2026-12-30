@@ -54,14 +54,29 @@ def felt(w, a: str, b: str) -> list[float]:
     return [min(1.0, max(0.0, w.rng.fixed("sentido", a, b, s) + 0.5 * (show.get(s, 0.5) - 0.5))) for s in SENSES]
 
 
-def click(w, a: str, b: str) -> float:
-    """Chemistry of a for b once fully noticed, 0..1. b for a is another draw. Most pairs have little."""
+def _z(w, a: str, b: str) -> float:
+    """Where b stands for a, in standard deviations from the middle."""
     key = ("quimica fisica", a, b)
     got = w.compat.get(key)
     if got is None:
-        z = (sum(k * x for k, x in zip(_tastes(w, a), felt(w, a, b))) - 0.5) / SPREAD
-        got = w.compat[key] = 1.0 / (1.0 + math.exp(-1.7 * (z - 1.5 + 1.2 * ease(w, w.vits[a]))))
+        got = w.compat[key] = (sum(k * x for k, x in zip(_tastes(w, a), felt(w, a, b))) - 0.5) / SPREAD
     return got
+
+
+def click(w, a: str, b: str) -> float:
+    """Chemistry of a for b once fully noticed, 0..1. b for a is another draw. Most pairs have little."""
+    return 1.0 / (1.0 + math.exp(-1.7 * (_z(w, a, b) - 1.5 + 1.2 * ease(w, w.vits[a]))))
+
+
+def rank(w, a: str, b: str) -> float:
+    """The same impression as a position among all, 0..1, half of the people above the middle."""
+    return 1.0 / (1.0 + math.exp(-1.7 * _z(w, a, b)))
+
+
+def blend(w, a: str, b: str, other: float) -> float:
+    """Body and everything else in one taste. It changes who, not how much people like each other on the whole."""
+    u = min(0.995, max(0.005, other))
+    return 1.0 / (1.0 + math.exp(-1.7 * (0.60 * math.log(u / (1.0 - u)) / 1.7 + 0.80 * _z(w, a, b))))
 
 
 def strongest(w, a: str, b: str) -> str:
@@ -79,12 +94,11 @@ def level(w, a: str, b: str) -> float:
 
 
 def part(w, me, o) -> tuple[str, float, float] | None:
-    """(name, weight, value) for the appraisal of an hour. Below the middle it says "nice person, no spark"."""
+    """(name, weight, value) for the appraisal of an hour. Below the middle it says "nice person, no spark", above it adds."""
     n = noticed(w, me.id, o.id)
     if n < 0.15:
         return None
-    c = click(w, me.id, o.id)
-    value = (c - 0.35) / 0.65 if c >= 0.35 else (c - 0.35) / 0.70
+    value = 2.0 * rank(w, me.id, o.id) - 1.0
     return f"quimica:{strongest(w, me.id, o.id)}", w.p.chemistry_weight * (0.35 + 0.65 * ease(w, me)) * n, value * n
 
 

@@ -18,7 +18,7 @@ from .. import vocab as V
 from ..simulation import clock
 from ..society import relations, schedule
 from ..psychology import drives, emotions
-from . import bonds, chemistry, echo, openness, plastic, terms as T
+from . import bonds, chemistry, echo, openness, plastic, pursuit, terms as T
 from .state import count, log, tie
 
 KIND = "convivio"
@@ -117,6 +117,21 @@ def pairs(w, here: list) -> list[tuple]:
     return out
 
 
+def stirred(w, me, o, z: float) -> bool:
+    """A good conversation with somebody who attracts me may leave the wish to see them again. A wish, not a step:
+    it takes the place of an urge that would have come from the clock, and each later move is weighed as always."""
+    from . import clocks
+    pull, key = me.rel_to(o.id)[V.ATTRACTION], f"{me.id}|{T.COURT}"
+    if z < 0.25 or pull < 0.30 or not w.on["impulses"] or clocks.strength(w, me.id, T.COURT) > 0 or o.id not in clocks.prospects(w, me):
+        return False
+    if w.rng.uniform("vontade", me.id) >= 0.8 * pull * (0.4 + 0.6 * chemistry.ease(w, me)):
+        return False
+    w.story["urge"][key] = [w.time, o.id]
+    log(w, "impulso", [me.id, o.id], "Uma noite boa deixou vontade de ver de novo", clock=T.COURT)
+    pursuit.wanted(w, me.id, o.id)
+    return True
+
+
 def close(w, g: dict, here: list) -> None:
     """The evening ends. What stays is what each conversation was for each of the two."""
     c, b = w.content.story.chances[g["ref"]], _book(w)
@@ -141,6 +156,7 @@ def close(w, g: dict, here: list) -> None:
             chemistry.meet(w, me, o, "roda", z, 1.0, c.get("near", 1.0))
             plastic.lived(w, me, o, z, 0.9, c.get("private", 0.15), 0.0, KIND)
             openness.explore(w, me, o, z, 0.9, c.get("private", 0.15))
+            stirred(w, me, o, z)
             drives.satisfy(me, w.time, w.p, talk.drives, 0.5 if z > 0 else 0.15)
             if abs(z) >= 0.62:
                 echo.keep(w, me, f"{c['title']}. {'Fiquei conversando com' if z > 0 else 'Não me entendi com'} {o.name}.", max(0.0, z), max(0.0, -z), 0.30 + 0.25 * abs(z), (o.id,), ("convivio",), "", "", KIND)
