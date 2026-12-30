@@ -55,9 +55,12 @@ def security(w, vid: str) -> float:
 
 
 def prestige(w, vid: str) -> float:
-    """How the city looks at somebody, 0..1: the name of the house and the regard of those who know them. Not money."""
+    """How the city looks at somebody, 0..1: the name of the house and the regard of those who know them. Not money.
+
+    Summed in name order: a loaded world lists people in another order, and the last digit would differ.
+    """
     v = w.vits[vid]
-    seen = [0.5 * (r[V.ADMIRATION] + r[V.RESPECT]) for x in w.vits.values() if x.house != v.house for r in (x.rel.get(vid),) if r is not None and r[V.FAMILIARITY] >= 0.2]
+    seen = [0.5 * (r[V.ADMIRATION] + r[V.RESPECT]) for x in (w.vits[k] for k in sorted(w.vits)) if x.house != v.house for r in (x.rel.get(vid),) if r is not None and r[V.FAMILIARITY] >= 0.2]
     regard = sum(seen) / len(seen) if seen else 0.2
     name = w.content.story.standings.get(v.house, {}).get("name", 0.4)
     return min(1.0, 0.5 * name + 0.9 * regard)

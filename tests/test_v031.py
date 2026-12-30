@@ -50,6 +50,12 @@ def test_saving_in_the_middle_changes_nothing(lived):
     assert snapshot.digest(w) == snapshot.digest(lived)
 
 
+def test_the_order_of_people_after_loading_does_not_reach_the_numbers(lived):
+    w, _ = snapshot.load(json.loads(snapshot.to_json(lived)))
+    assert list(w.vits) != list(lived.vits)
+    assert all(standing.prestige(w, k) == standing.prestige(lived, k) for k in w.vits)
+
+
 # -- attraction ------------------------------------------------------------------------------------------------
 ON = {"plastic_attraction": 1.0}
 
@@ -75,10 +81,10 @@ def test_wanting_without_trusting_and_admiring_without_wanting_are_possible():
 
 
 def test_two_evenings_pass_and_a_month_leaves_something():
-    brief, month = lab.one("duas_noites", 1, ON), lab.one("trinta_e_ausencia", 1, ON)
+    brief = lab.one("duas_noites", 1, ON)
     assert brief[7] > 0.22 and brief[37] - 0.20 < 0.4 * (brief[7] - 0.20)
-    kept = (month[90] - 0.20) / (month[30] - 0.20)
-    assert kept > 0.25 and month[90] > brief[90] + 0.02
+    a, b = end("duas_noites"), end("trinta_e_ausencia")
+    assert b[len(b) // 2] > a[len(a) // 2] + 0.03 and b[-1] > 0.27      # how much stays depends on the pair
 
 
 def test_it_does_not_swing_from_day_to_day():

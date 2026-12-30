@@ -13,11 +13,12 @@ With ``plastic_attraction = 1`` attraction has three layers, each with its own c
 Every contact is appraised by the one who lived it. The appraisal is a weighted mean of what a can
 perceive (how the hour went, admiration, respect, trust, confidences, attention, novelty, values,
 resentment), and the weights come from a's own drives and traits: the same evening teaches
-different things to different people. Evidence accumulates and leaks. It moves the habitual level
+different things to different people. It is compared with what a already expected of b, so an old
+resentment is not a new disappointment every day. Evidence accumulates and leaks. It moves the habitual level
 only after a threshold, which is higher when it contradicts the last change (hysteresis). A break
 of confidence acts at once. Nothing here chooses a partner, and nobody ineligible gets a record.
 
-    w.story["pull"]["a>b"] = {h, h0, e, dir, n, why, told, best, t}
+    w.story["pull"]["a>b"] = {h, h0, x, e, dir, n, why, told, best, t}
 """
 from __future__ import annotations
 
@@ -52,7 +53,8 @@ def ensure(w, v, x) -> dict | None:
         if not may(w, v, x):
             return None
         h = v.rel_to(x.id)[ATT]
-        s = book[k] = {"h": h, "h0": h, "e": 0.0, "dir": 0, "n": 0, "why": {}, "told": h, "best": h, "t": w.time}
+        s = book[k] = {"h": h, "h0": h, "e": 0.0, "dir": 0, "n": 0, "why": {}, "told": h, "best": h, "t": w.time,
+                       "x": appraise(w, v, x, 0.2, 0.0)[0]}      # what v already knew, and felt drawn in spite of
     return s
 
 
@@ -104,16 +106,21 @@ def lived(w, me, o, q: float, done: float, romantic: float, attention: float = 0
     good, share = appraise(w, me, o, q, attention)
     weight = done * (0.30 + 0.70 * romantic) * (fresh(w, me.id, o.id) if good > 0 else 1.0)
     s["n"] += 1
-    if good >= p.pull_line:                       # worth something: can only bring closer to what it is worth
+    line = min(p.pull_line, s["x"] - 0.08)        # an old flaw is not news: only worse than expected disappoints
+    s["x"] += 0.03 * weight * (good - s["x"])
+    if good >= line:                              # worth something: can only bring closer to what it is worth
         # good company is not courtship: without romance in the hour, what it teaches depends on chemistry
         warm = romantic + (1.0 - romantic) * (0.30 + 0.70 * taste(w, me.id, o.id) ** 2)
-        goal = reach(w, me.id, o.id, s, good) * min(1.0, good / 0.75) * warm
+        goal = reach(w, me.id, o.id, s, good) * min(1.0, max(0.0, good) / 0.75) * warm
         gap = max(0.0, goal - s["h"])
         if gap and q > 0:                         # a quality discovered now also shows now, and fades unless it repeats
             r[ATT] = min(1.0, r[ATT] + p.spark_step * weight * q * max(0.0, goal - r[ATT]))
     else:                                         # image against reality: the higher it stood, the more there is to lose
-        gap = -(p.pull_line - good) * (0.35 + s["h"]) * w.p.negativity
-    s["e"] += weight * gap
+        gap = -(line - good) * (0.35 + s["h"]) * w.p.negativity
+    if gap > 0:                                   # evidence never says more than what is left to learn: many good talks do not add up to a passion
+        s["e"] = max(s["e"], min(s["e"] + p.pull_gain * weight * gap, gap))
+    elif gap < 0:                                 # and a loss cannot be larger than what there was
+        s["e"] = min(s["e"], max(s["e"] + weight * gap, -s["h"]))
     if gap:
         side = 1.0 if gap > 0 else -1.0
         for n, z in share.items():
@@ -180,7 +187,7 @@ def daily(w) -> None:
         size, side = abs(s["e"]), 1 if s["e"] > 0 else -1
         gate = p.pull_threshold * (1.0 + (p.pull_reversal if s["dir"] and side != s["dir"] else 0.0))
         if size > gate:                           # enough of the same evidence: the habit itself moves, and spends it
-            step = min(0.05, p.pull_rate * (size - gate))
+            step = min(0.03, p.pull_rate * (size - gate))
             s["e"] -= side * step
             s["dir"] = side
             _move(w, a, b, s, side * step)
