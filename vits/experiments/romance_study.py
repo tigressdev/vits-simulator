@@ -206,12 +206,14 @@ def r02():
         data[name] = est
         series.append({"label": name, "y": [e["value"] for e in est], "lo": [e["lo"] for e in est], "hi": [e["hi"] for e in est], "hue": HUES[i]})
     to_iris = each("base", lambda r: sum(deeds(r, a, "vit.raul", "vit.iris") for a in ("mensagem", "convidar_cafe", "convidar_jantar", "puxar_assunto", "flertar", "oferecer_presente", "dar_dinheiro")))
+    # a message or a coffee may be friendship: only these are counted as courtship
+    court = each("base", lambda r: sum(deeds(r, a, "vit.raul", "vit.iris") for a in ("flertar", "convidar_jantar", "sair_juntos", "declarar_se", "beijar")))
     yes = sum(deeds(r, a, "vit.raul", "vit.iris", ("sim", "mal")) for r in base for a in ("mensagem", "convidar_cafe", "convidar_jantar"))
     tried = sum(deeds(r, a, "vit.raul", "vit.iris") for r in base for a in ("mensagem", "convidar_cafe", "convidar_jantar"))
     care = each("base", lambda r: deeds(r, "cuidar_do_outro", "vit.raul", "vit.yara", ("sim", "mal")))
-    data |= {"gestos para Íris": to_iris, "cuidados com Yara": care, "respostas": [yes, tried]}
+    data |= {"gestos para Íris": to_iris, "gestos românticos para Íris": court, "cuidados com Yara": care, "respostas": [yes, tried]}
     f = [f"Aos 90 dias, Raul sente por Íris atração {number(data['Atração por Íris'][-1]['value'])} e apego {number(data['Apego a Íris'][-1]['value'])}. Por Yara, atração {number(data['Atração por Yara'][-1]['value'])} e apego {number(data['Apego a Yara'][-1]['value'])}.",
-         f"Em 90 dias ele procura Íris {say(to_iris, 0)} vezes e cuida de Yara {say(care, 0)} vezes.",
+         f"Em 90 dias ele procura Íris {say(to_iris, 0)} vezes, contando mensagens e cafés. Gestos claramente românticos são {say(court, 1)}. Ele cuida de Yara {say(care, 0)} vezes.",
          f"Íris aceitou ou respondeu {number(100 * yes / max(1, tried), 0)}% das {tried} mensagens e convites dele, somando todas as vidas.",
          f"Os dois chegaram a um beijo em {pct(rate('base', lambda r: rung(r, IR, 90) >= T.KISS))}."]
     if runs("sem_apego"):
@@ -417,13 +419,13 @@ def r12(mirror: dict | None = None):
     return result("Quem se ama não diz como se é", "Gênero e orientação mudam o caráter ou o comportamento de alguém neste modelo?", [], f, [], mirror)
 
 
-ROMANTIC = ("mensagem", "flertar", "elogiar", "convidar_cafe", "convidar_jantar", "puxar_assunto", "declarar_se", "beijar", "falar_do_que_somos", "combinar_exclusividade", "assumir_em_publico", "oferecer_presente", "cuidar_do_outro", "conversa_franca", "contar_boato", "relembrar", "interrogar", "sair_juntos")
+GESTURES = ("mensagem", "flertar", "elogiar", "convidar_cafe", "convidar_jantar", "puxar_assunto", "declarar_se", "beijar", "falar_do_que_somos", "combinar_exclusividade", "assumir_em_publico", "oferecer_presente", "cuidar_do_outro", "conversa_franca", "contar_boato", "relembrar", "interrogar", "sair_juntos")
 
 
 def r13():
     arms = [f"tomas_{p}_{d}" for p in ("traits", "drives", "image", "fears", "tudo") for d in ("davi", "nilo")]
     arms = [a for a in arms if runs(a)]
-    vec = lambda r: [deeds(r, a, "vit.tomas") for a in ROMANTIC] + [sum(1 for d, w, _ in r["courts"] if w == "vit.tomas" and d <= 30)]
+    vec = lambda r: [deeds(r, a, "vit.tomas") for a in GESTURES] + [sum(1 for d, w, _ in r["courts"] if w == "vit.tomas" and d <= 30)]
     def upto30(r):  # transplants run for 30 days; the base goes on, so only its impulses can be cut to the same length
         return sum(1 for d, w, _ in r["courts"] if w == "vit.tomas" and d <= 30)
     n = {a: versus(a, upto30) for a in arms}
