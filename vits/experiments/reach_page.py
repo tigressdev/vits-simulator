@@ -117,14 +117,14 @@ def pairs(d: dict, who: dict) -> str:
     v, n = d["diversidade"], d["diversidade"]["vidas"]
     name = lambda p: " e ".join(who[z] for z in p.split("|"))  # noqa: E731
     rows = [t for t in v["tabela"] if not t["ja_juntos"] and t["tipo"] == "aberto nos dois sentidos" and (t["perto"] or t["avancos"] or max(t["inicio"]) >= 0.2)]
-    return table(["Par", "Escrito no início", "Vidas em que virou casal", "Ainda juntos no fim", "Avanços somados"], [[f"<b>{name(t['par'])}</b>", " e ".join(number(100 * z, 0) for z in t["inicio"]), f"{t['perto']} de {n}", str(t["ainda_perto_no_fim"]), str(t["avancos"])] for t in sorted(rows, key=lambda t: (-t["perto"], -t["avancos"]))])
+    return table(["Par", "Atração escrita no início", "Vidas em que virou casal", "Ainda juntos no fim", "Avanços somados"], [[f"<b>{name(t['par'])}</b>", " e ".join(number(100 * z, 0) for z in t["inicio"]), f"{t['perto']} de {n}", str(t["ainda_perto_no_fim"]), str(t["avancos"])] for t in sorted(rows, key=lambda t: (-t["perto"], -t["avancos"]))])
 
 
 def start(d: dict) -> str:
     x = d["inicio_escrito"]
-    label = {"C0": "como a ficha escreve", "SEM-ESCRITO": "sem a atração escrita", "ESCRITO-SORTEADO": "a mesma atração em pares sorteados"}
+    label = {"C0": "como a ficha escreve", "SEM-ESCRITO": "sem a atração escrita", "ESCRITO-SORTEADO": "a mesma atração em pares sorteados", "SEM-FICHA": "sem a ficha inteira: afeto, confiança e atração", "FICHA-SORTEADA": "a ficha inteira em pares sorteados"}
     rows = [[f"<b>{label[k]}</b>", tag("obs" if k == "C0" else "ctl"), str(z["vidas"]), str(z["pares_unicos"]), str(z["formacoes"]), f"{ci(z['vidas_com_algum'])}%", str(z["entre_os_pares_da_ficha"]), str(z["entre_os_pares_sorteados"]) if z["sorteados_somados"] else "não se aplica", str(z["fora_dos_dois"])] for k, z in x.items() if k != "origem"]
-    return table(["No primeiro dia", "Origem", "Vidas", "Pares únicos", "Formações", "Vidas com casal novo", "Nos pares da ficha", "Nos pares sorteados", "Em outros pares"], rows) if rows else ""
+    return table(["No primeiro dia", "Origem", "Vidas", "Pares únicos", "Formações", "Vidas com casal novo", "Nos 7 pares com amizade escrita", "Nos pares sorteados", "Em outros pares"], rows) if rows else ""
 
 
 def answers(d: dict, who: dict) -> str:
@@ -143,8 +143,19 @@ def alone(d: dict, who: dict) -> str:
             continue
         v, arm = k.split(" | ")
         few = lambda x, m=4: ", ".join(f"{who.get(o, o)} ({t})" for o, t in list(x.items())[:m]) or "ninguém"  # noqa: E731
-        rows.append([f"<b>{who[v]}</b><br><small>{'com Eva na cidade' if arm == 'C0' else 'sem Eva'}</small>", tag("obs" if arm == "C0" else "ctl"), ci(z["projetos_terminados"], 1, 1), ci(z["conversas_sem_contar_eva"], 0, 1), few(z["com_quem"]), few(z["sente_alguma_coisa_por"]), few(z["intimidade_com"]), f"{ci(z['vidas_sem_ninguem'])}%"])
-    return table(["Pessoa", "Origem", "Projetos por vida", "Conversas com outros", "Com quem mais", "Sente algo por (vidas)", "Intimidade com (vidas)", "Vidas sem ninguém"], rows) if rows else ""
+        rows.append([f"<b>{who[v]}</b><br><small>{'a protagonista' if v == lab.EVA else 'com Eva na cidade' if arm == 'C0' else 'sem Eva'}</small>", tag("obs" if arm == "C0" else "ctl"), ci(z["projetos_terminados"], 1, 1), ci(z["conversas_sem_contar_eva"], 0, 1), few(z["com_quem"]), few(z["sente_alguma_coisa_por"]), few(z["intimidade_com"]), f"{ci(z['vidas_sem_ninguem'])}%"])
+    return table(["Pessoa", "Origem", "Projetos por vida", "Conversas com outros", "Com quem mais (conversas somadas)", "Sente algo por (vidas)", "Intimidade com (vidas)", "Vidas sem ninguém"], rows) if rows else ""
+
+
+def apart(d: dict, who: dict) -> str:
+    rows = []
+    for way, x in d["autonomia_afetiva"].items():
+        if way == "origem":
+            continue
+        a, b = (who[z] for z in way.split(">"))
+        n, y = x["sementes"], x["atraída"]
+        rows.append([f"<b>{a} por {b}</b>", f"{x['descobriu']['vezes']} de {n}" if x["precisa_descobrir"] else "não precisa", f"{y['vezes']} de {n}", str(y["dia_mediano"] or "nenhum"), f"{n - y['vezes']} de {n}"])
+    return table(["Com Eva fora da cidade", "Descobriu algo sobre si", "Sentiu atração", "Dia mediano", "Não sentiu"], rows)
 
 
 def seven(d: dict) -> str:
@@ -162,10 +173,10 @@ def seven(d: dict) -> str:
             t = f"{number(x[0], dig(m), True)} <small>({number(x[1], dig(m), True)} a {number(x[2], dig(m), True)})</small>"
             return f"<b>{t}</b>" if x[1] > 0 or x[2] < 0 else t
         rows = [[e(m[0].upper() + m[1:]), number(z["antes"][m][0], dig(m)), cell(m)] for m in z["antes"]]
-        c, t = z["custo_relativo"], z["segundos_de_processador"]
+        c, t = z["custo_relativo"], z["custo_do_motor_contra_ele_mesmo"]
         out.append(f"""<details class="chg"><summary><b>{e(F.NAMES[k])}</b> <span class="tag v-{f['mark']}">{e(f['verdict'])}</span></summary>
 <p><b>Hipótese.</b> {e(f['why'])}</p><p><b>O que se viu.</b> {tag("ctl")} {e(f['saw'])}</p><p><b>O resto da cidade.</b> {e(f['city'])}</p><p><b>Regressões.</b> {e(f['risk'])} Problemas de integridade: {z['problemas_de_integridade']} em {z['sementes_pareadas']} vidas. Atração onde não podia haver: {z['atracao_onde_nao_podia']}.</p>
-<p><b>Custo.</b> {number(100 * c[0], 1, True)}% de processador por vida ({number(100 * c[1], 1, True)} a {number(100 * c[2], 1, True)}); {number(t[0], 0)} segundos por vida de 60 dias.</p><p><b>Recomendação.</b> {tag("hip")} {e(f['advice'])}</p>
+<p><b>Custo.</b> {number(100 * c[0], 1, True)}% de processador por vida ({number(100 * c[1], 1, True)} a {number(100 * c[2], 1, True)}). O mesmo motor medido duas vezes deu {number(100 * t[0], 1, True)}% ({number(100 * t[1], 1, True)} a {number(100 * t[2], 1, True)}). {"Não dá para distinguir da variação do próprio motor." if c[1] <= 0 <= c[2] else ""}</p><p><b>Recomendação.</b> {tag("hip")} {e(f['advice'])}</p>
 {table(["Média por vida", "Sem a mudança", "Diferença, nas mesmas sementes"], rows)}<p>Pares únicos que viraram casal: {z['pares_unicos'][0]} antes, {z['pares_unicos'][1]} depois.</p>
 <details><summary>Ver o diff proposto, ainda não aplicado</summary><pre tabindex="0">{e(body)}</pre></details></details>""")
     return "".join(out)
@@ -189,10 +200,10 @@ def build_page(d: dict) -> str:
 <section id="origem"><h2>Como ler esta página</h2><dl class="key">{"".join(f"<dt>{tag(k)}</dt><dd>{e(x)}</dd>" for k, x in F.KEY)}</dl></section>
 <section id="listas"><h2>O que está confirmado e o que segue aberto</h2>{three}<p>As decisões que dependem de Helen estão <a href="#decisoes">no fim da página</a>.</p></section>
 <section id="zero"><h2>Um vínculo pode nascer do zero?</h2>{tag("ctl")}<p>Dois adultos que mal se conhecem, 90 dias, sempre o mesmo tipo de hora. O primeiro número é o motor de hoje. O número pequeno é o mesmo teste com registro de laço e admiração por conversa.</p>{zero(d)}{said(F.ZERO)}<h3>Onde o caminho se interrompe</h3>{table(["Passo", "O que acontece", "Onde está"], [[f"<b>{e(a)}</b>", e(b), f"<code>{e(c)}</code>"] for a, b, c in F.BREAKS])}</section>
-<section id="casais"><h2>Por que os casais se repetem</h2>{tag("obs")}{pairs(d, who)}{born}{said(F.COUPLES)}<h3>E se a ficha não escrevesse a atração?</h3>{start(d)}{said(F.START)}</section>
+<section id="casais"><h2>Por que os casais se repetem</h2>{tag("obs")}{pairs(d, who)}{born}{said(F.COUPLES)}<h3>E se a ficha não escrevesse esse começo?</h3>{start(d)}{said(F.START)}</section>
 <section id="camadas"><h2>Poder sentir, saber, sentir e agir</h2>{tag("ctl")}<p>Três confidências por semana durante 120 dias, em 40 sementes. Ninguém teve a orientação mudada.</p>{funnel(d, who)}{said(F.LAYERS)}</section>
 <section id="prudencia"><h2>Desejo, prudência e recuo</h2>{tag("calc")}{answers(d, who)}{said(F.CARE)}</section>
-<section id="autonomia"><h2>Beatriz, Otávio e Eva sem depender uns dos outros</h2>{alone(d, who)}{said(F.ALONE)}</section>
+<section id="autonomia"><h2>Beatriz, Otávio e Eva sem depender uns dos outros</h2>{alone(d, who)}{said(F.ALONE)}<h3>Eles podem se interessar por outra pessoa?</h3>{tag("ctl")}<p>Três confidências por semana durante 120 dias, em 40 sementes, com Eva fora. As pessoas foram escolhidas por serem aquelas com quem os dois mais conversam, entre as que poderiam amar, e Vera por ter aparecido nas vidas inteiras.</p>{apart(d, who)}</section>
 <section id="mudancas"><h2>As sete mudanças em teste</h2><p>Nenhuma foi aplicada ao jogo. Mais romance não conta como melhora. Em negrito, as diferenças que passaram do acaso.</p>{seven(d)}{said(F.EFFECTS)}</section>
 <section id="direcoes"><h2>As quatro direções</h2><p>Cada sentimento tem dono. O que Eva sente por Beatriz não diz nada sobre o que Beatriz sente por Eva.</p>{"".join(direction(x, d, who) for x in R.WAYS)}</section>
 <section id="vidas"><h2>Compare duas vidas</h2><p>Escolha um cenário e duas sementes. Tudo o que não é o controle é uma intervenção controlada, e não existe no jogo.</p>

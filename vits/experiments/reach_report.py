@@ -16,7 +16,7 @@ from ..compute.backend import ROOT
 from ..simulation.scenario import build
 from ..society import relations
 from ..story import clocks
-from . import eva_v04 as eva, reach_v04 as lab, v04
+from . import eva_v04 as eva, reach_findings as said, reach_v04 as lab, v04
 from .reach_v04 import BEA, EVA, FOUR, LINE, OLD, OTA
 from .v04_report import interval, share
 
@@ -78,7 +78,7 @@ def diversity(m: dict, arm: str = "TUDO@exato") -> dict:
         a, b = p.split("|")
         table.append({"par": p, "tipo": kind, "inicio": [x, y], "ja_juntos": p in old, "perto": close[p], "ainda_perto_no_fim": stayed[p], "avancos": advances[p], "avancos_aceitos": accepted[p], "atracao_nos_dois_fim": both[f"{a}>{b}"], "so_um_fim": one[f"{a}>{b}"] + one[f"{b}>{a}"]})
     free = [t for t in table if t["tipo"] in ("aberto nos dois sentidos", "aberto se houver descoberta") and not t["ja_juntos"]]
-    group = lambda t: "os dois lados escritos (0,20 ou mais)" if min(t["inicio"]) >= 0.20 else "um lado escrito" if max(t["inicio"]) >= 0.20 else "nenhum lado escrito"  # noqa: E731
+    group = lambda t: "atração escrita dos dois lados" if min(t["inicio"]) >= 0.20 else "atração escrita de um lado" if max(t["inicio"]) >= 0.20 else "sem atração escrita"  # noqa: E731
     by = {}
     for t in free:
         g = by.setdefault(group(t), {"pares": 0, "formaram_alguma_vez": 0, "formacoes": 0, "vidas_possiveis": 0})
@@ -141,13 +141,15 @@ def arm(name: str, base: dict[int, dict]) -> dict:
 
 
 def written(base: dict[int, dict]) -> dict:
-    """Does the attraction written on the first day decide who becomes a couple? The same seeds, with it erased or moved."""
+    """Does what is written on the first day decide who becomes a couple? The same seeds, with the attraction, then the whole record, erased or moved.
+
+    ``da_ficha`` are the seven free pairs whose affection is written on both sides."""
     out = {"origem": "controlado"}
-    for name in ("C0", "SEM-ESCRITO", "ESCRITO-SORTEADO"):
+    for name in ("C0", "SEM-ESCRITO", "ESCRITO-SORTEADO", "SEM-FICHA", "FICHA-SORTEADA"):
         rows = {s: r for s, r in lab.load(name).items() if s in base}
         if not rows:
             continue
-        w0 = next((r["written"] for r in lab.load("SEM-ESCRITO").values() if r.get("written")), {"apagados": []})
+        w0 = next((r["written"] for r in lab.load("SEM-FICHA").values() if r.get("written")), {"apagados": []})
         first = set(w0["apagados"])
         new = {s: [k for k in r["city"]["kissed"] if k not in OLD] for s, r in rows.items()}
         drawn = {s: set((r.get("written") or {}).get("escritos", ())) for s, r in rows.items()}
@@ -158,9 +160,9 @@ def written(base: dict[int, dict]) -> dict:
     return out
 
 
-def layers() -> dict:
+def layers(script: str = "stages") -> dict:
     """Orientation, awareness, attraction and the decision to act, counted apart."""
-    read = _read("stages")
+    read = _read(script)
     out = {"origem": "roteirizado"}
     for k, rows in read.items():
         n, day = len(rows), lambda q: sorted(r[q] for r in rows if r[q])  # noqa: E731
@@ -170,7 +172,7 @@ def layers() -> dict:
 
 
 def autonomy() -> dict:
-    """What each of the three does with ninety free days, with Eva in the city and without her."""
+    """What each of the three does with sixty free days, with Eva in the city and without her."""
     out = {"origem": "controlado"}
     for name in ("C0", "SEM-EVA"):
         rows = {s: r for s, r in lab.load(name).items() if "people" in r}
@@ -207,7 +209,7 @@ def change(name: str, base: dict[int, dict]) -> dict:
     spread = lambda c: round(1 / sum((z / sum(c.values())) ** 2 for z in c.values()), 2) if c else 0.0  # noqa: E731
     a, b = var(rows.values()), var([base[s] for s in rows])
     return {"sementes_pareadas": len(rows), "antes": {k: interval([y[k] for y in ys.values()]) for k in next(iter(ys.values()))}, "diferenca": {k: interval([xs[s][k] - ys[s][k] for s in xs]) for k in next(iter(xs.values()))}, "pares_unicos": [len(b), len(a)], "pares_efetivos": [spread(b), spread(a)], "casais_antes": dict(b.most_common()), "casais_depois": dict(a.most_common()),
-            "problemas_de_integridade": sum(bool(r["problems"]) for r in rows.values()), "atracao_onde_nao_podia": sum(bool(r["barred"]) for r in rows.values()), "segundos_de_processador": interval([r["cpu"] for r in rows.values()]), "custo_relativo": interval([r["cpu"] / base[s]["cpu"] - 1 for s, r in rows.items()])}
+            "problemas_de_integridade": sum(bool(r["problems"]) for r in rows.values()), "atracao_onde_nao_podia": sum(bool(r["barred"]) for r in rows.values()), "custo_relativo": _read("custo").get("relativo", {}).get(name), "custo_do_motor_contra_ele_mesmo": _read("custo").get("relativo", {}).get("motor de novo")}
 
 
 def _read(k: str) -> dict:
@@ -235,9 +237,10 @@ def collect() -> dict:
     base = lab.load("C0")
     arms = {k: a for k in lab.ARMS if (a := arm(k, base))}
     paths = {k: {str(s): [[d, [_at(r, x, i, j) for x in WAYS for i in range(4)]] for j, (d, *_ ) in enumerate(r["shots"])] for s, r in lab.load(k).items()} for k in arms}
-    return {"versao": "V0.4 experimental, branch feature/v04-relational-freedom", "linha": LINE, "origens": {"observado": "vidas inteiras, sem nada imposto além do cenário", "controlado": "uma condição escrita no primeiro dia ou uma função trocada", "calculado": "as regras perguntadas direto, sem rodar a cidade", "roteirizado": "horas impostas entre duas pessoas"},
-            "calculado": read("fixed"), "roteirizado": {k: read(k) for k in ("scripts", "absence", "fallen")}, "estados_posados": read("minds"), "pares_da_cidade": m, "diversidade": diversity(m), "inicio_escrito": written(base), "orientacao_em_camadas": layers(), "vinculos_do_zero": read("emergence"), "recuo": read("retreat"), "influencia": read("influence"), "consentimento": read("consent"), "autonomia": autonomy(),
-            "sete_mudancas": {k: z for k in CHANGES if (z := change(k, base))}, "diffs_conferidos": read("equiv"), "trabalho": work(), "bracos": arms, "trajetorias": paths}
+    return {"achados_confirmados": [{"origem": k, "achado": x} for k, x in said.CONFIRMED], "hipoteses_abertas": said.OPEN, "decisoes_da_autora": said.DECISIONS, "limites": said.LIMITS,
+            "versao": "V0.4 experimental, branch feature/v04-relational-freedom", "linha": LINE, "origens": {"observado": "vidas inteiras, sem nada imposto além do cenário", "controlado": "uma condição escrita no primeiro dia ou uma função trocada", "calculado": "as regras perguntadas direto, sem rodar a cidade", "roteirizado": "horas impostas entre duas pessoas"},
+            "calculado": read("fixed"), "roteirizado": {k: read(k) for k in ("scripts", "absence", "fallen")}, "estados_posados": read("minds"), "pares_da_cidade": m, "diversidade": diversity(m), "inicio_escrito": written(base), "orientacao_em_camadas": layers(), "vinculos_do_zero": read("emergence"), "recuo": read("retreat"), "influencia": read("influence"), "consentimento": read("consent"), "autonomia": autonomy(), "autonomia_afetiva": layers("others"),
+            "sete_mudancas": {k: z for k in CHANGES if (z := change(k, base))}, "recomendacoes": {k: {"diff": f"reports/v04/propostas/{z['patch']}", "hipotese": z["why"], "recomendacao": z["verdict"]} for k, z in said.CHANGES.items()}, "diffs_conferidos": read("equiv"), "salvar_e_reabrir": read("reabre"), "custo_medido": read("custo"), "trabalho": work(), "bracos": arms, "trajetorias": paths}
 
 
 def main() -> None:
