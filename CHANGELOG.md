@@ -5,6 +5,7 @@
 - Química individual, ocasiões de convivência, limite para a insistência, lembranças diferentes da mesma cena, descoberta de atração, entendimento tácito e confiança que passa de uma área da vida para outra. Tudo desligado por padrão.
 - Correções de causa: prestígio e favores com limiares, e causa específica no lugar de "convívio".
 - Laboratório de Eva com dezenove perguntas, em `reports/v04/`.
+- Correção: na V0.4, uma vida longa salva e reaberta continua a mesma. Na V0.3 e na V0.3.1 o defeito permanece, para não mudar os resultados publicados.
 
 ## Em revisão: 0.3.1 (`experiment/v031-human-relationships`)
 

@@ -172,5 +172,47 @@
   "descricao": "V0.4 e a proposta: Eva e Beatriz no leilão",
   "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-EVABEA",
   "parametros": "{}"
+ },
+ {
+  "braco": "EVA-V031",
+  "descricao": "Laboratório de Eva: V0.3.1",
+  "ramos": "V31-P+V31-N+V31-M+V31-S",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-V04",
+  "descricao": "Laboratório de Eva: V0.4",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-R",
+  "descricao": "Laboratório de Eva: V0.4 com repercussão",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-TUDO",
+  "descricao": "Laboratório de Eva: Eva do jogo, com ocasiões",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-DOSSIE",
+  "descricao": "Laboratório de Eva: Eva do dossiê, com ocasiões",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-DILEMA",
+  "descricao": "Laboratório de Eva: Eva do dossiê, com o dilema",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO+P4-LOTE",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-SEM-R",
+  "descricao": "Laboratório de Eva: Eva do dossiê, sem repercussão",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO",
+  "parametros": "{}"
  }
 ]

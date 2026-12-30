@@ -28,3 +28,10 @@ N5,"V0.4 com drive_independence em 0,5",V31-P+V31-M+V31-S+V4-N5+V4-L+V4-C+V4-Q+V
 P-JANTAR,V0.4 e a proposta: jantar de Íris e Raul,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-JANTAR,{}
 P-LUCA,V0.4 e a proposta: Luca em descoberta,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-LUCA,{}
 P-EVABEA,V0.4 e a proposta: Eva e Beatriz no leilão,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-EVABEA,{}
+EVA-V031,Laboratório de Eva: V0.3.1,V31-P+V31-N+V31-M+V31-S,{}
+EVA-V04,Laboratório de Eva: V0.4,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+EVA-R,Laboratório de Eva: V0.4 com repercussão,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R,{}
+EVA-TUDO,"Laboratório de Eva: Eva do jogo, com ocasiões",V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA,{}
+EVA-DOSSIE,"Laboratório de Eva: Eva do dossiê, com ocasiões",V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO,{}
+EVA-DILEMA,"Laboratório de Eva: Eva do dossiê, com o dilema",V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO+P4-LOTE,{}
+EVA-SEM-R,"Laboratório de Eva: Eva do dossiê, sem repercussão",V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO,{}

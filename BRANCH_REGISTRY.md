@@ -34,9 +34,9 @@ Ainda serão alterados por ela: `vits/__main__.py`, `vits/api/` e o laboratório
 
 ## Reservado por `feature/v04-relational-freedom`
 
-Pastas e arquivos exclusivos: `vits/story/{carry,chances,chemistry,openness,pursuit,tacit,views}.py`, `vits/experiments/{v04,eva}_*.py`, `vits/experiments/{v04,eva_v04}.py`, `data/story_v03/**/v04*.toml`, `reports/v04/`, `tests/test_v04.py`, `tests/test_v04_eva.py`, `tests/data/story_digests.json`.
+Pastas e arquivos exclusivos: `vits/story/{carry,chances,chemistry,openness,pursuit,tacit,views}.py`, `vits/experiments/{v04,eva}_*.py`, `vits/experiments/{v04,eva_v04,persistence_v04}.py`, `data/story_v03/**/v04*.toml`, `reports/v04/`, `tests/test_v04.py`, `tests/test_v04_eva.py`, `tests/data/story_digests.json`.
 
-Compartilhados que esta branch alterou, sempre atrás de chaves desligadas: `vits/story/{clocks,dates,hooks,moves,overlay,plastic,roles,secrets,standing}.py`, `vits/society/{institutions,relations}.py`, `vits/behavior/{activities,options}.py`, `data/story_v03/parameters.toml`, `data/story_v03/relationships/moves.toml`.
+Compartilhados que esta branch alterou, sempre atrás de chaves desligadas: `vits/story/{clocks,dates,echo,hooks,moves,overlay,plastic,roles,secrets,standing}.py`, `vits/society/{institutions,relations}.py`, `vits/behavior/{activities,options}.py`, `data/story_v03/parameters.toml`, `data/story_v03/relationships/moves.toml`.
 
 ## Modelo para uma frente nova
 

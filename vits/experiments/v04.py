@@ -163,6 +163,8 @@ def load(name: str) -> dict[int, dict]:
 def matrix(folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     rows = [{"braco": k, "descricao": a["what"], "ramos": a["branches"] or "nenhum", "parametros": json.dumps(a.get("overrides", {}))} for k, a in ARMS.items()]
+    from . import eva_v04
+    rows += [{"braco": f"EVA-{k}", "descricao": f"Laboratório de Eva: {eva_v04.LABEL[k]}", "ramos": b, "parametros": "{}"} for k, b in eva_v04.ARMS.items()]
     (folder / "EXPERIMENT_MATRIX.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     with (folder / "EXPERIMENT_MATRIX.csv").open("w", encoding="utf8", newline="") as f:
         c = csv.DictWriter(f, rows[0], lineterminator="\n")

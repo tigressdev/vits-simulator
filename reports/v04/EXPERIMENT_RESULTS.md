@@ -24,6 +24,26 @@ Nenhuma das vidas teve problema de integridade, segredo vazado ou contato barrad
 - **Orientação em descoberta:** só Beatriz passou por isso, em 6 de 40 vidas. As outras medidas não mudam de forma clara.
 - **Cauê por Rosa:** sem o teto de idade, a atração dele por ela chega em média a 0,52. A orientação de Rosa está em aberto, então ela não corresponde e nada acontece. Vale a sua revisão.
 
+## Depois da correção de salvar e reabrir
+
+A correção descrita em [INTEGRATION_DIFF_AND_RISKS.md](INTEGRATION_DIFF_AND_RISKS.md) entrou depois desta matriz e desta confirmação. Rodei de novo as 40 vidas da V0.4 com ela, no commit `d786de2`, com as mesmas sementes. As vidas individuais mudam, e as conclusões ficam iguais.
+
+| Medida | V0.4 corrigida | Menos V0.3.1 | Menos a V0.4 de antes |
+|---|---|---|---|
+| Pares de casas diferentes que conversaram, por vida | 231,93 | 50,90 (48,62 a 53,30) | -0,38 (-1,18 a 0,28) |
+| Pares que chegaram ao beijo e não existiam no começo, por vida | 1,65 | 0,15 (-0,15 a 0,45) | 0,03 (0,00 a 0,07) |
+| Vezes em que alguém parou de procurar, por vida | 2,65 | 2,65 (2,27 a 3,02) | -0,10 (-0,25 a 0,00) |
+| Vezes em que quem era procurado veio por vontade própria | 0,68 | 0,68 (0,47 a 0,90) | -0,07 (-0,17 a 0,03) |
+| Vezes em que alguém percebeu interesse por dinheiro ou nome | 6,30 | -34,88 (-37,25 a -32,52) | -0,25 (-0,55 a 0,07) |
+| Dívidas de favor acima de 0,10 no último dia | 16,00 | -19,38 (-20,75 a -18,05) | 0,25 (-0,12 a 0,70) |
+| Direções que passaram de 0,30 sem ter começado lá | 4,90 | 3,25 (2,70 a 3,83) | 0,05 (-0,10 a 0,23) |
+| Quedas bruscas de atração por mágoa grave | 11,95 | 1,40 (0,03 a 2,77) | -0,23 (-0,65 a 0,07) |
+| Casamentos que passaram por separação, por vida | 0,00 | 0,00 (0,00 a 0,00) | 0,00 (0,00 a 0,00) |
+
+Íris e Ada se beijam em 37 de 40 vidas, como antes, e Íris e Raul em nenhuma. Das medidas comparadas, fora o tempo de execução, só uma tem intervalo fora do zero: os dez pares que mais conversam ocupam 0,4 ponto percentual a mais. Uma em cerca de vinte é o que o acaso produz. Os números estão em `EXPERIMENT_RESULTS_CORRIGIDA.json`.
+
+A matriz de 29 condições não foi rodada de novo. Ela compara versões entre si no mesmo motor, então continua valendo no commit `68a24f0`.
+
 ## Confirmação: medidas por vida
 
 | Medida | V0.3 | V0.3.1 | V0.4 | V0.4 menos V0.3.1 |

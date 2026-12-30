@@ -37,6 +37,9 @@ Nada desta lista virou cânone. Cada item diz o que existe no código e o que fa
 7. **Situações com 16 e 17 anos.** O kit só as admite como narrativa crítica, não sexual. Você quer escrever alguma? Nenhum personagem atual tem essa idade.
 8. **Treze vínculos de mão única.** São intencionais? A lista está no fim deste arquivo.
 9. **Decisões no navegador.** O que você marcou na página de revisão fica salvo só no seu navegador. Exporte o arquivo para entrar no projeto.
+10. **Cauê e Rosa.** Sem o teto de idade entre adultos, Cauê passa a se sentir atraído por Rosa (média 0,53 em 40 vidas de 60 dias). Ela não corresponde, e nenhum beijo aconteceu. Você quer isso na história?
+11. **Íris e Ada.** Continuam se beijando em 37 de 40 vidas, e Íris e Raul em nenhuma. A atração já escrita entre as duas pesa desde o primeiro dia. Ela deve começar mais baixa?
+12. **Salvar e reabrir na V0.3 e na V0.3.1.** Uma vida longa muda depois de reaberta. A correção existe e vale só na V0.4. Aplicar também na `main` muda o futuro de vidas longas já publicadas. Aplico?
 
 ## Do dossiê e do addendum de Eva
 
@@ -52,6 +55,7 @@ Nada desta lista virou cânone. Cada item diz o que existe no código e o que fa
 10. **Prestígio pesando na atração.** Deve ir a zero para todos?
 11. **Noa fora de cena.** Entendi que ela não aparece na história de Eva, e continua morando na casa. É isso?
 12. **O dilema do lote (`P4-LOTE`).** A gráfica de Célia serve como terceiro prejudicado, ou você prefere outro?
+13. **Desejo entre Eva e Otávio ou Beatriz.** Não apareceu em 112 vidas de 90 dias. Deve ser possível nesse prazo? O caminho seria criar mais encontros pessoais, sem aumentar a atração.
 
 ## Os treze vínculos de mão única
 
