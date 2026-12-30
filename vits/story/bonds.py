@@ -20,12 +20,18 @@ import math
 
 from .. import vocab as V
 from ..simulation.clock import DAY
-from . import terms as T
+from . import phases, terms as T
 from .state import PEAK, ensure, feel, mate, other, row, shared_years, tie, ties_of, years
 
 AFF, TRU, ATT, ADM, RES, RST, FAM = range(7)
 FLOW_DAYS = 30.0
 KIN_CHILDREN = 0.12
+
+
+def courtable(w, a: str, b: str) -> bool:
+    """Only two adults who are not blood relatives can hold a romantic dimension at all."""
+    from .hooks import blood
+    return min(w.vits[a].age, w.vits[b].age) >= 18 and not blood(w, a, b)
 
 
 def together(w, a: str, b: str) -> bool:
@@ -44,6 +50,8 @@ def daily(w) -> None:
     p = w.p
     keep_desire, keep_hope = math.exp(-1 / p.desire_days), math.exp(-1 / p.hope_days)
     keep_jealousy, keep_scar, keep_attachment = math.exp(-1 / p.jealousy_days), math.exp(-1 / p.scar_days), math.exp(-1 / p.attachment_days)
+    from . import plastic
+    learns = plastic.on(w)
     for key in sorted(w.story["bond"]):
         a, b = key.split(">")
         va, r, x = w.vits[a], w.vits[a].rel_to(b), w.story["bond"][key]
@@ -66,14 +74,18 @@ def daily(w) -> None:
         elif gap > 2 and x[T.NOVELTY] < roof:
             x[T.NOVELTY] += p.novelty_return * (roof - x[T.NOVELTY])
         # desire: builds up while something pulls, leaks away by itself
-        pull = r[ATT] * (0.40 + 0.60 * x[T.NOVELTY]) * (0.55 + 0.45 * va.drives[7]) * max(0.0, 1 - 0.7 * r[RST])
+        pull = r[ATT] * (0.40 + 0.60 * x[T.NOVELTY]) * (0.55 + 0.45 * phases.mind(w, va)[1][7]) * max(0.0, 1 - 0.7 * r[RST])
         x[T.DESIRE] = x[T.DESIRE] * keep_desire + p.desire_rate * pull * (1 - x[T.DESIRE])
         base = grounds(w, a, b, t)
         x[T.HOPE] = base + (x[T.HOPE] - base) * keep_hope
-        x[T.COMMITMENT] += p.commitment_rate * (stay(w, a, b, t) - x[T.COMMITMENT])
+        if courtable(w, a, b):
+            x[T.COMMITMENT] += p.commitment_rate * (stay(w, a, b, t) - x[T.COMMITMENT])
+        else:
+            x[T.COMMITMENT] = x[T.DESIRE] = x[T.JEALOUSY] = 0.0
         for i in range(8):
             x[i] = min(1.0, max(0.0, x[i]))
-        settle(w, key, r, x)
+        if b in va.rel:  # strangers share one read-only default: nothing of theirs to settle
+            settle(w, key, r, x, plastic.of(w, a, b) is not None if learns else False)
     often, less = w.story["often"], math.exp(-1 / 5.0)
     for k in sorted(often):
         often[k] *= less
@@ -87,7 +99,7 @@ def daily(w) -> None:
             del flow[k]
 
 
-def settle(w, key: str, r: list, x: list) -> None:
+def settle(w, key: str, r: list, x: list, learned: bool = False) -> None:
     """Adaptation: people get used to each other, for better and for worse.
 
     Affection, trust, attraction, admiration and respect are pulled back to a usual level, and the
@@ -98,6 +110,8 @@ def settle(w, key: str, r: list, x: list) -> None:
     if level is None:
         level = w.story["level"][key] = [round(z, 6) for z in r[:5]]
     for i in range(5):
+        if learned and i == ATT:  # attraction with its own record: see plastic.py
+            continue
         gap = r[i] - level[i]
         if gap < 0:
             level[i] += gap / p.level_days * (1.0 + 6.0 * x[T.SCAR])
@@ -228,11 +242,11 @@ def full(w, a: str, b: str) -> dict[str, float]:
 
 
 # -- events that touch the extra dimensions -------------------------------------------------------------------
-def surprise(w, a: str, b: str, signal: float) -> float:
-    """A sign about the future of the tie, 0 (terrible) to 1 (excellent). What moves hope is the difference."""
+def surprise(w, a: str, b: str, signal: float, weight: float = 1.0) -> float:
+    """A sign about the future of the tie, 0 (terrible) to 1 (excellent). What moves hope is the difference. Small gestures weigh less."""
     x = ensure(w, a, b)
     error = signal - x[T.HOPE]
-    x[T.HOPE] = min(1.0, max(0.0, x[T.HOPE] + w.p.hope_rate * error))
+    x[T.HOPE] = min(1.0, max(0.0, x[T.HOPE] + weight * w.p.hope_rate * error))
     return error
 
 
@@ -244,6 +258,8 @@ def wound(w, a: str, b: str, depth: float) -> float:
     x[PEAK] = max(x[PEAK], x[T.SCAR])
     r = w.vits[a].bond(b)
     r[TRU] = min(r[TRU], ceiling(w, a, b))
+    from . import plastic
+    plastic.shock(w, a, b, depth)
     return depth
 
 
@@ -264,7 +280,7 @@ def meet(w, a: str, b: str, q: float, done: float, romantic: float) -> None:
     """What one encounter leaves in a. ``romantic``: 0 for friendly contact, 1 for a date."""
     x, p = ensure(w, a, b), w.p
     from .hooks import fresh
-    step = p.tie_step * done * fresh(w, a, b)
+    step = p.tie_step * done * fresh(w, a, b) * phases.closeness(w, a)
     if q > 0:
         x[T.ATTACHMENT] += step * (0.25 + 0.75 * romantic) * q * (1 - x[T.ATTACHMENT])
         x[T.DISCLOSURE] += step * 0.6 * q * (1 - x[T.DISCLOSURE])

@@ -98,9 +98,10 @@ tags = ["exposicao", "fracasso"]
 weight = 0.80
 [[person]]
 who = "vit.iris"
-drives = { recognition = 0.26 }
-why = "Identidade pública de responsabilidade. O reconhecimento começa baixo; só o ramo IR-B o aumenta."
-basis = "Diretriz V0.3, seção 07"
+drives = { autonomy = 0.68, recognition = 0.36, romance = 0.48, adventure = 0.32, affection = 0.50, security = 0.84 }
+traits = { assertiveness = 0.64, risk_tolerance = 0.26, impulsivity = 0.18 }
+why = "Correção da autora: Íris nunca foi só prudente. A disciplina e a competência ficam iguais; autonomia, desejo, vontade de ser admirada e ousadia calculada sobem e convivem com elas. O que varia de semana em semana está nos estados, não aqui."
+basis = "Atualização autoral de Íris, seções 01 e 04. Os valores são calibração da equipe."
 [[person.fear]]
 text = "perder o controle diante de alguém"
 tags = ["exposicao", "dependencia"]

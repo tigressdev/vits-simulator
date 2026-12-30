@@ -637,6 +637,9 @@ on = "bolo"
 to = "vit.teo"
 text = ["Téo esperou no banco. Anunciou para si mesmo um atraso de cinquenta minutos, sem previsão."]
 [[line]]
+on = "desmarcou"
+text = ["{a} desmarcou com {b}. O limite chegou antes do dia marcado.", "O que {a} e {b} tinham combinado deixou de estar combinado. A mesa voltou a ser só uma mesa."]
+[[line]]
 on = "desistiram"
 text = ["Às vezes {p:dois/duas} covardes combinam. {a} e {b} não foram, {p:cada um convencido/cada uma convencida} de que tinha deixado {p:o outro/a outra} esperando.", "A mesa ficou reservada para {a} e {b}. Sentaram-se nela dois guarda-chuvas de outra pessoa."]
 [[line]]
@@ -668,6 +671,15 @@ text = [
   "{a} escreveu a {b}. A resposta não veio. O telefone, consultado, não quis comentar.",
   "{a} mandou uma mensagem curta e passou a tarde comprido.",
   "{a} escreveu “tudo bem?”. {b} não respondeu, o que era uma resposta, ou não.",
+]
+[[line]]
+on = "recusa.mensagem"
+unless = ["vista"]
+text = [
+  "{a} escreveu a {b}. {b} respondeu que agora não. {a} leu “agora” várias vezes, por ser a parte boa.",
+  "{b} respondeu a {a} com uma frase inteira, com ponto final. O ponto final ficou.",
+  "{a} mandou mensagem. {b} disse que hoje não ia conversar. Foi a conversa.",
+  "{b} pediu que {a} não escrevesse naquela hora. {a} apagou o que já tinha começado a escrever.",
 ]
 [[line]]
 on = "recusa.mensagem"

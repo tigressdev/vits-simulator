@@ -1,0 +1,5685 @@
+{
+ "nota": "Observado: contagens por vida. Calculado: intervalos de 95% sobre vidas pareadas.",
+ "versoes": {
+  "E0": {
+   "nome": "Regra atual",
+   "vidas": 30,
+   "dias": 90,
+   "com_problema_de_integridade": 0,
+   "medidas": {
+    "nascem": {
+     "value": 1.533333,
+     "lo": 1.3,
+     "hi": 1.8,
+     "sd": 0.681445,
+     "n": 30
+    },
+    "acabam": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "direcoes_acima_de_030": {
+     "value": 21.466667,
+     "lo": 21.2,
+     "hi": 21.733333,
+     "sd": 0.730297,
+     "n": 30
+    },
+    "reciprocidade_%": {
+     "value": 83.292176,
+     "lo": 82.203237,
+     "hi": 84.308551,
+     "sd": 2.939824,
+     "n": 30
+    },
+    "pares_novos": {
+     "value": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "maior_variacao_em_um_dia": {
+     "value": 0.148667,
+     "lo": 0.132432,
+     "hi": 0.164901,
+     "sd": 0.046078,
+     "n": 30
+    },
+    "variacao_7d": {
+     "value": 0.035183,
+     "lo": 0.033468,
+     "hi": 0.036788,
+     "sd": 0.004927,
+     "n": 30
+    },
+    "variacao_30d": {
+     "value": 0.079767,
+     "lo": 0.076922,
+     "hi": 0.082929,
+     "sd": 0.008592,
+     "n": 30
+    },
+    "variacao_60d": {
+     "value": 0.104619,
+     "lo": 0.101746,
+     "hi": 0.107807,
+     "sd": 0.008345,
+     "n": 30
+    },
+    "amizades": {
+     "value": 29.766667,
+     "lo": 29.1,
+     "hi": 30.433333,
+     "sd": 1.851064,
+     "n": 30
+    },
+    "amizades_sem_romance": {
+     "value": 23.566667,
+     "lo": 22.933333,
+     "hi": 24.2,
+     "sd": 1.794308,
+     "n": 30
+    },
+    "pedidos_romanticos": {
+     "value": 434.3,
+     "lo": 407.765833,
+     "hi": 460.879167,
+     "sd": 74.823079,
+     "n": 30
+    },
+    "aceitos_%": {
+     "value": 92.630634,
+     "lo": 91.898727,
+     "hi": 93.335684,
+     "sd": 1.959766,
+     "n": 30
+    },
+    "transferido_entre_pessoas": {
+     "value": 1359.666667,
+     "lo": 740.958333,
+     "hi": 2075.2175,
+     "sd": 1902.681616,
+     "n": 30
+    },
+    "obrigacoes_abertas": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "interesse_percebido": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "decisoes": {
+     "value": 66980.733333,
+     "lo": 66720.5825,
+     "hi": 67237.680833,
+     "sd": 744.951419,
+     "n": 30
+    },
+    "segundos": {
+     "value": 49.564667,
+     "lo": 49.336267,
+     "hi": 49.781683,
+     "sd": 0.635153,
+     "n": 30
+    },
+    "fluxos_de_sorteio": {
+     "value": 1482.933333,
+     "lo": 1474.2325,
+     "hi": 1491.0675,
+     "sd": 23.390144,
+     "n": 30
+    },
+    "atos_friendly_contact": {
+     "value": 1166.633333,
+     "lo": 1133.994167,
+     "hi": 1196.768333,
+     "sd": 91.171866,
+     "n": 30
+    },
+    "atos_romantic_initiative": {
+     "value": 434.3,
+     "lo": 407.765833,
+     "hi": 460.879167,
+     "sd": 74.823079,
+     "n": 30
+    },
+    "atos_romantic_acceptance": {
+     "value": 403.2,
+     "lo": 377.028333,
+     "hi": 430.100833,
+     "sd": 74.882621,
+     "n": 30
+    },
+    "atos_romantic_rejection": {
+     "value": 10.6,
+     "lo": 9.333333,
+     "hi": 11.800833,
+     "sd": 3.529189,
+     "n": 30
+    },
+    "atos_boundary": {
+     "value": 2.4,
+     "lo": 1.933333,
+     "hi": 2.866667,
+     "sd": 1.328728,
+     "n": 30
+    },
+    "atos_repair": {
+     "value": 29.866667,
+     "lo": 26.999167,
+     "hi": 32.666667,
+     "sd": 7.99885,
+     "n": 30
+    },
+    "atos_withdrawal": {
+     "value": 54.066667,
+     "lo": 50.499167,
+     "hi": 58.066667,
+     "sd": 10.657467,
+     "n": 30
+    },
+    "atos_ending": {
+     "value": 0.3,
+     "lo": 0.1,
+     "hi": 0.533333,
+     "sd": 0.595963,
+     "n": 30
+    },
+    "atos_financial_exchange": {
+     "value": 0.766667,
+     "lo": 0.5,
+     "hi": 1.066667,
+     "sd": 0.773854,
+     "n": 30
+    },
+    "atos_patronage": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "atos_mentorship": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "atos_conflict": {
+     "value": 2.833333,
+     "lo": 2.266667,
+     "hi": 3.433333,
+     "sd": 1.703613,
+     "n": 30
+    },
+    "atos_disclosure": {
+     "value": 205.1,
+     "lo": 194.265,
+     "hi": 215.766667,
+     "sd": 30.397765,
+     "n": 30
+    }
+   },
+   "pares": {
+    "vit.iris>vit.ada": {
+     "inicio": 0.48,
+     "fim": {
+      "value": 0.6194,
+      "lo": 0.602462,
+      "hi": 0.635036,
+      "sd": 0.047114,
+      "n": 30
+     },
+     "faixa": [
+      0.485,
+      0.731
+     ]
+    },
+    "vit.ada>vit.iris": {
+     "inicio": 0.42,
+     "fim": {
+      "value": 0.572067,
+      "lo": 0.555797,
+      "hi": 0.587604,
+      "sd": 0.045426,
+      "n": 30
+     },
+     "faixa": [
+      0.461,
+      0.666
+     ]
+    },
+    "vit.iris>vit.raul": {
+     "inicio": 0.2,
+     "fim": {
+      "value": 0.224467,
+      "lo": 0.215498,
+      "hi": 0.234172,
+      "sd": 0.02624,
+      "n": 30
+     },
+     "faixa": [
+      0.194,
+      0.282
+     ]
+    },
+    "vit.raul>vit.iris": {
+     "inicio": 0.88,
+     "fim": {
+      "value": 0.849833,
+      "lo": 0.841932,
+      "hi": 0.856401,
+      "sd": 0.020687,
+      "n": 30
+     },
+     "faixa": [
+      0.805,
+      0.883
+     ]
+    },
+    "vit.tomas>vit.noa": {
+     "inicio": 0.72,
+     "fim": {
+      "value": 0.6698,
+      "lo": 0.648196,
+      "hi": 0.692602,
+      "sd": 0.064365,
+      "n": 30
+     },
+     "faixa": [
+      0.547,
+      0.815
+     ]
+    },
+    "vit.noa>vit.tomas": {
+     "inicio": 0.7,
+     "fim": {
+      "value": 0.470767,
+      "lo": 0.43466,
+      "hi": 0.507668,
+      "sd": 0.105643,
+      "n": 30
+     },
+     "faixa": [
+      0.301,
+      0.731
+     ]
+    },
+    "vit.tomas>vit.eva": {
+     "inicio": 0.62,
+     "fim": {
+      "value": 0.537433,
+      "lo": 0.521599,
+      "hi": 0.5527,
+      "sd": 0.044879,
+      "n": 30
+     },
+     "faixa": [
+      0.456,
+      0.632
+     ]
+    },
+    "vit.eva>vit.tomas": {
+     "inicio": 0.14,
+     "fim": {
+      "value": 0.1373,
+      "lo": 0.123933,
+      "hi": 0.151468,
+      "sd": 0.039461,
+      "n": 30
+     },
+     "faixa": [
+      0.081,
+      0.224
+     ]
+    },
+    "vit.eva>vit.nilo": {
+     "inicio": 0.3,
+     "fim": {
+      "value": 0.551533,
+      "lo": 0.512954,
+      "hi": 0.584938,
+      "sd": 0.100805,
+      "n": 30
+     },
+     "faixa": [
+      0.199,
+      0.687
+     ]
+    },
+    "vit.nilo>vit.eva": {
+     "inicio": 0.46,
+     "fim": {
+      "value": 0.661767,
+      "lo": 0.630989,
+      "hi": 0.687136,
+      "sd": 0.078718,
+      "n": 30
+     },
+     "faixa": [
+      0.386,
+      0.746
+     ]
+    },
+    "vit.nina>vit.luca": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.592567,
+      "lo": 0.568532,
+      "hi": 0.616501,
+      "sd": 0.067528,
+      "n": 30
+     },
+     "faixa": [
+      0.468,
+      0.694
+     ]
+    },
+    "vit.luca>vit.nina": {
+     "inicio": 0.82,
+     "fim": {
+      "value": 0.801333,
+      "lo": 0.780231,
+      "hi": 0.820468,
+      "sd": 0.056278,
+      "n": 30
+     },
+     "faixa": [
+      0.66,
+      0.878
+     ]
+    },
+    "vit.nina>vit.caue": {
+     "inicio": 0.28,
+     "fim": {
+      "value": 0.498933,
+      "lo": 0.482097,
+      "hi": 0.515835,
+      "sd": 0.048019,
+      "n": 30
+     },
+     "faixa": [
+      0.42,
+      0.595
+     ]
+    },
+    "vit.caue>vit.nina": {
+     "inicio": 0.38,
+     "fim": {
+      "value": 0.570767,
+      "lo": 0.555632,
+      "hi": 0.586401,
+      "sd": 0.044757,
+      "n": 30
+     },
+     "faixa": [
+      0.488,
+      0.668
+     ]
+    },
+    "vit.nina>vit.gael": {
+     "inicio": 0.2,
+     "fim": {
+      "value": 0.177533,
+      "lo": 0.173033,
+      "hi": 0.181401,
+      "sd": 0.011494,
+      "n": 30
+     },
+     "faixa": [
+      0.146,
+      0.197
+     ]
+    },
+    "vit.gael>vit.nina": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.394767,
+      "lo": 0.387632,
+      "hi": 0.400901,
+      "sd": 0.018268,
+      "n": 30
+     },
+     "faixa": [
+      0.347,
+      0.43
+     ]
+    },
+    "vit.amalia>vit.teo": {
+     "inicio": 0.32,
+     "fim": {
+      "value": 0.372667,
+      "lo": 0.362599,
+      "hi": 0.383901,
+      "sd": 0.030833,
+      "n": 30
+     },
+     "faixa": [
+      0.325,
+      0.435
+     ]
+    },
+    "vit.teo>vit.amalia": {
+     "inicio": 0.36,
+     "fim": {
+      "value": 0.4104,
+      "lo": 0.400232,
+      "hi": 0.422837,
+      "sd": 0.032998,
+      "n": 30
+     },
+     "faixa": [
+      0.353,
+      0.525
+     ]
+    },
+    "vit.raul>vit.yara": {
+     "inicio": 0.48,
+     "fim": {
+      "value": 0.453367,
+      "lo": 0.435599,
+      "hi": 0.471501,
+      "sd": 0.051162,
+      "n": 30
+     },
+     "faixa": [
+      0.336,
+      0.543
+     ]
+    },
+    "vit.yara>vit.raul": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.437667,
+      "lo": 0.413764,
+      "hi": 0.461034,
+      "sd": 0.066002,
+      "n": 30
+     },
+     "faixa": [
+      0.26,
+      0.576
+     ]
+    }
+   },
+   "causas": {
+    "sobe": {},
+    "desce": {}
+   },
+   "matriz": {
+    "inicio": {
+     "vit.amalia>vit.raul": 0.0,
+     "vit.amalia>vit.teo": 0.32,
+     "vit.otavio>vit.yara": 0.0,
+     "vit.otavio>vit.rosa": 0.0,
+     "vit.otavio>vit.vera": 0.0,
+     "vit.otavio>vit.celia": 0.0,
+     "vit.otavio>vit.marta": 0.0,
+     "vit.otavio>vit.ada": 0.0,
+     "vit.otavio>vit.bia": 0.0,
+     "vit.beatriz>vit.raul": 0.0,
+     "vit.beatriz>vit.ivo": 0.0,
+     "vit.beatriz>vit.gael": 0.0,
+     "vit.ines>vit.caue": 0.0,
+     "vit.ines>vit.davi": 0.66,
+     "vit.ines>vit.nilo": 0.0,
+     "vit.ines>vit.gael": 0.0,
+     "vit.ines>vit.luca": 0.0,
+     "vit.tomas>vit.noa": 0.72,
+     "vit.tomas>vit.eva": 0.62,
+     "vit.tomas>vit.nina": 0.0,
+     "vit.tomas>vit.ada": 0.0,
+     "vit.tomas>vit.iris": 0.0,
+     "vit.raul>vit.amalia": 0.0,
+     "vit.raul>vit.beatriz": 0.0,
+     "vit.raul>vit.yara": 0.48,
+     "vit.raul>vit.lidia": 0.0,
+     "vit.raul>vit.rosa": 0.0,
+     "vit.raul>vit.vera": 0.0,
+     "vit.raul>vit.celia": 0.0,
+     "vit.raul>vit.marta": 0.0,
+     "vit.raul>vit.bia": 0.0,
+     "vit.raul>vit.iris": 0.88,
+     "vit.yara>vit.otavio": 0.0,
+     "vit.yara>vit.raul": 0.44,
+     "vit.yara>vit.ivo": 0.2,
+     "vit.yara>vit.teo": 0.0,
+     "vit.noa>vit.tomas": 0.7,
+     "vit.noa>vit.davi": 0.0,
+     "vit.noa>vit.ivo": 0.0,
+     "vit.noa>vit.nilo": 0.0,
+     "vit.noa>vit.gael": 0.14,
+     "vit.noa>vit.luca": 0.0,
+     "vit.caue>vit.ines": 0.0,
+     "vit.caue>vit.nina": 0.38,
+     "vit.caue>vit.marta": 0.0,
+     "vit.caue>vit.ada": 0.0,
+     "vit.caue>vit.iris": 0.0,
+     "vit.eva>vit.tomas": 0.14,
+     "vit.eva>vit.nilo": 0.3,
+     "vit.davi>vit.ines": 0.72,
+     "vit.davi>vit.noa": 0.0,
+     "vit.davi>vit.ada": 0.0,
+     "vit.davi>vit.iris": 0.0,
+     "vit.nina>vit.tomas": 0.0,
+     "vit.nina>vit.caue": 0.28,
+     "vit.nina>vit.nilo": 0.0,
+     "vit.nina>vit.gael": 0.2,
+     "vit.nina>vit.luca": 0.44,
+     "vit.vera>vit.otavio": 0.0,
+     "vit.vera>vit.raul": 0.0,
+     "vit.vera>vit.ivo": 0.0,
+     "vit.vera>vit.gael": 0.0,
+     "vit.ivo>vit.beatriz": 0.0,
+     "vit.ivo>vit.yara": 0.24,
+     "vit.ivo>vit.noa": 0.0,
+     "vit.ivo>vit.rosa": 0.0,
+     "vit.ivo>vit.vera": 0.0,
+     "vit.ivo>vit.marta": 0.4,
+     "vit.ivo>vit.bia": 0.0,
+     "vit.ivo>vit.iris": 0.0,
+     "vit.marta>vit.otavio": 0.0,
+     "vit.marta>vit.raul": 0.0,
+     "vit.marta>vit.caue": 0.0,
+     "vit.marta>vit.ivo": 0.42,
+     "vit.marta>vit.gael": 0.0,
+     "vit.nilo>vit.ines": 0.0,
+     "vit.nilo>vit.noa": 0.0,
+     "vit.nilo>vit.eva": 0.46,
+     "vit.nilo>vit.nina": 0.0,
+     "vit.nilo>vit.iris": 0.0,
+     "vit.ada>vit.beatriz": 0.0,
+     "vit.ada>vit.ines": 0.0,
+     "vit.ada>vit.noa": 0.0,
+     "vit.ada>vit.rosa": 0.0,
+     "vit.ada>vit.nina": 0.0,
+     "vit.ada>vit.vera": 0.0,
+     "vit.ada>vit.iris": 0.42,
+     "vit.teo>vit.amalia": 0.36,
+     "vit.teo>vit.yara": 0.0,
+     "vit.teo>vit.lidia": 0.0,
+     "vit.teo>vit.celia": 0.0,
+     "vit.gael>vit.beatriz": 0.0,
+     "vit.gael>vit.ines": 0.0,
+     "vit.gael>vit.noa": 0.28,
+     "vit.gael>vit.rosa": 0.0,
+     "vit.gael>vit.nina": 0.44,
+     "vit.gael>vit.vera": 0.0,
+     "vit.gael>vit.marta": 0.0,
+     "vit.gael>vit.ada": 0.0,
+     "vit.iris>vit.ines": 0.0,
+     "vit.iris>vit.tomas": 0.0,
+     "vit.iris>vit.raul": 0.2,
+     "vit.iris>vit.noa": 0.0,
+     "vit.iris>vit.caue": 0.0,
+     "vit.iris>vit.davi": 0.0,
+     "vit.iris>vit.nina": 0.0,
+     "vit.iris>vit.vera": 0.0,
+     "vit.iris>vit.ivo": 0.0,
+     "vit.iris>vit.marta": 0.0,
+     "vit.iris>vit.nilo": 0.0,
+     "vit.iris>vit.ada": 0.48,
+     "vit.luca>vit.ines": 0.0,
+     "vit.luca>vit.noa": 0.0,
+     "vit.luca>vit.nina": 0.82,
+     "vit.luca>vit.ada": 0.0
+    },
+    "fim": {
+     "vit.amalia>vit.raul": 0.014,
+     "vit.amalia>vit.teo": 0.373,
+     "vit.otavio>vit.yara": 0.0,
+     "vit.otavio>vit.rosa": 0.0,
+     "vit.otavio>vit.vera": 0.0,
+     "vit.otavio>vit.celia": 0.105,
+     "vit.otavio>vit.marta": 0.0,
+     "vit.otavio>vit.ada": 0.0,
+     "vit.otavio>vit.bia": 0.095,
+     "vit.beatriz>vit.raul": 0.091,
+     "vit.beatriz>vit.ivo": 0.0,
+     "vit.beatriz>vit.gael": 0.002,
+     "vit.ines>vit.caue": 0.0,
+     "vit.ines>vit.davi": 0.776,
+     "vit.ines>vit.nilo": 0.094,
+     "vit.ines>vit.gael": 0.0,
+     "vit.ines>vit.luca": 0.0,
+     "vit.tomas>vit.noa": 0.67,
+     "vit.tomas>vit.eva": 0.537,
+     "vit.tomas>vit.nina": 0.0,
+     "vit.tomas>vit.ada": 0.0,
+     "vit.tomas>vit.iris": 0.0,
+     "vit.raul>vit.amalia": 0.033,
+     "vit.raul>vit.beatriz": 0.092,
+     "vit.raul>vit.yara": 0.453,
+     "vit.raul>vit.lidia": 0.0,
+     "vit.raul>vit.rosa": 0.001,
+     "vit.raul>vit.vera": 0.0,
+     "vit.raul>vit.celia": 0.0,
+     "vit.raul>vit.marta": 0.079,
+     "vit.raul>vit.bia": 0.0,
+     "vit.raul>vit.iris": 0.85,
+     "vit.yara>vit.otavio": 0.0,
+     "vit.yara>vit.raul": 0.438,
+     "vit.yara>vit.ivo": 0.191,
+     "vit.yara>vit.teo": 0.0,
+     "vit.noa>vit.tomas": 0.471,
+     "vit.noa>vit.davi": 0.0,
+     "vit.noa>vit.ivo": 0.0,
+     "vit.noa>vit.nilo": 0.0,
+     "vit.noa>vit.gael": 0.092,
+     "vit.noa>vit.luca": 0.0,
+     "vit.caue>vit.ines": 0.0,
+     "vit.caue>vit.nina": 0.571,
+     "vit.caue>vit.marta": 0.011,
+     "vit.caue>vit.ada": 0.018,
+     "vit.caue>vit.iris": 0.0,
+     "vit.eva>vit.tomas": 0.137,
+     "vit.eva>vit.nilo": 0.552,
+     "vit.davi>vit.ines": 0.798,
+     "vit.davi>vit.noa": 0.0,
+     "vit.davi>vit.ada": 0.14,
+     "vit.davi>vit.iris": 0.0,
+     "vit.nina>vit.tomas": 0.0,
+     "vit.nina>vit.caue": 0.499,
+     "vit.nina>vit.nilo": 0.0,
+     "vit.nina>vit.gael": 0.178,
+     "vit.nina>vit.luca": 0.593,
+     "vit.vera>vit.otavio": 0.0,
+     "vit.vera>vit.raul": 0.0,
+     "vit.vera>vit.ivo": 0.0,
+     "vit.vera>vit.gael": 0.0,
+     "vit.ivo>vit.beatriz": 0.0,
+     "vit.ivo>vit.yara": 0.224,
+     "vit.ivo>vit.noa": 0.0,
+     "vit.ivo>vit.rosa": 0.0,
+     "vit.ivo>vit.vera": 0.0,
+     "vit.ivo>vit.marta": 0.568,
+     "vit.ivo>vit.bia": 0.16,
+     "vit.ivo>vit.iris": 0.043,
+     "vit.marta>vit.otavio": 0.0,
+     "vit.marta>vit.raul": 0.084,
+     "vit.marta>vit.caue": 0.022,
+     "vit.marta>vit.ivo": 0.573,
+     "vit.marta>vit.gael": 0.118,
+     "vit.nilo>vit.ines": 0.092,
+     "vit.nilo>vit.noa": 0.0,
+     "vit.nilo>vit.eva": 0.662,
+     "vit.nilo>vit.nina": 0.0,
+     "vit.nilo>vit.iris": 0.0,
+     "vit.ada>vit.beatriz": 0.0,
+     "vit.ada>vit.ines": 0.0,
+     "vit.ada>vit.noa": 0.0,
+     "vit.ada>vit.rosa": 0.013,
+     "vit.ada>vit.nina": 0.0,
+     "vit.ada>vit.vera": 0.0,
+     "vit.ada>vit.iris": 0.572,
+     "vit.teo>vit.amalia": 0.41,
+     "vit.teo>vit.yara": 0.001,
+     "vit.teo>vit.lidia": 0.185,
+     "vit.teo>vit.celia": 0.0,
+     "vit.gael>vit.beatriz": 0.006,
+     "vit.gael>vit.ines": 0.0,
+     "vit.gael>vit.noa": 0.245,
+     "vit.gael>vit.rosa": 0.013,
+     "vit.gael>vit.nina": 0.395,
+     "vit.gael>vit.vera": 0.0,
+     "vit.gael>vit.marta": 0.114,
+     "vit.gael>vit.ada": 0.0,
+     "vit.iris>vit.ines": 0.0,
+     "vit.iris>vit.tomas": 0.0,
+     "vit.iris>vit.raul": 0.224,
+     "vit.iris>vit.noa": 0.0,
+     "vit.iris>vit.caue": 0.0,
+     "vit.iris>vit.davi": 0.0,
+     "vit.iris>vit.nina": 0.0,
+     "vit.iris>vit.vera": 0.123,
+     "vit.iris>vit.ivo": 0.039,
+     "vit.iris>vit.marta": 0.0,
+     "vit.iris>vit.nilo": 0.0,
+     "vit.iris>vit.ada": 0.619,
+     "vit.luca>vit.ines": 0.0,
+     "vit.luca>vit.noa": 0.0,
+     "vit.luca>vit.nina": 0.801,
+     "vit.luca>vit.ada": 0.01
+    }
+   },
+   "interesses_que_acabaram": {},
+   "interesses_que_nasceram": {
+    "vit.nina>vit.caue": {
+     "vidas": 30,
+     "de": 30,
+     "ic95": [
+      0.886487,
+      1.0
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 30,
+     "com_laco": 30,
+     "casos": [
+      {
+       "semente": 0,
+       "dia": 3,
+       "fim": 0.496,
+       "volta": 0.603,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 1,
+       "dia": 5,
+       "fim": 0.452,
+       "volta": 0.546,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 2,
+       "dia": 4,
+       "fim": 0.503,
+       "volta": 0.576,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 3,
+       "dia": 3,
+       "fim": 0.421,
+       "volta": 0.513,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 4,
+       "dia": 5,
+       "fim": 0.446,
+       "volta": 0.535,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 5,
+       "dia": 5,
+       "fim": 0.506,
+       "volta": 0.566,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 6,
+       "dia": 3,
+       "fim": 0.502,
+       "volta": 0.581,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 7,
+       "dia": 7,
+       "fim": 0.431,
+       "volta": 0.507,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 8,
+       "dia": 1,
+       "fim": 0.536,
+       "volta": 0.582,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 9,
+       "dia": 1,
+       "fim": 0.548,
+       "volta": 0.615,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 10,
+       "dia": 1,
+       "fim": 0.503,
+       "volta": 0.567,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "suspeita",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 11,
+       "dia": 3,
+       "fim": 0.429,
+       "volta": 0.488,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "equilibrio_inquieto",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 12,
+       "dia": 5,
+       "fim": 0.594,
+       "volta": 0.664,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 13,
+       "dia": 5,
+       "fim": 0.514,
+       "volta": 0.565,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "equilibrio_inquieto",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 14,
+       "dia": 1,
+       "fim": 0.505,
+       "volta": 0.585,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 15,
+       "dia": 1,
+       "fim": 0.58,
+       "volta": 0.626,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 16,
+       "dia": 3,
+       "fim": 0.497,
+       "volta": 0.573,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "suspeita",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 17,
+       "dia": 1,
+       "fim": 0.486,
+       "volta": 0.566,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 18,
+       "dia": 11,
+       "fim": 0.485,
+       "volta": 0.563,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 19,
+       "dia": 1,
+       "fim": 0.535,
+       "volta": 0.59,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 20,
+       "dia": 1,
+       "fim": 0.563,
+       "volta": 0.648,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 21,
+       "dia": 2,
+       "fim": 0.477,
+       "volta": 0.548,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 22,
+       "dia": 1,
+       "fim": 0.518,
+       "volta": 0.596,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 23,
+       "dia": 6,
+       "fim": 0.49,
+       "volta": 0.543,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 24,
+       "dia": 9,
+       "fim": 0.493,
+       "volta": 0.56,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 25,
+       "dia": 1,
+       "fim": 0.595,
+       "volta": 0.668,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 26,
+       "dia": 3,
+       "fim": 0.435,
+       "volta": 0.515,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 27,
+       "dia": 3,
+       "fim": 0.514,
+       "volta": 0.581,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 28,
+       "dia": 9,
+       "fim": 0.42,
+       "volta": 0.498,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 29,
+       "dia": 2,
+       "fim": 0.494,
+       "volta": 0.555,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": []
+      }
+     ]
+    },
+    "vit.ivo>vit.bia": {
+     "vidas": 5,
+     "de": 30,
+     "ic95": [
+      0.073365,
+      0.335644
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 5,
+       "dia": 72,
+       "fim": 0.344,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      },
+      {
+       "semente": 11,
+       "dia": 60,
+       "fim": 0.367,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      },
+      {
+       "semente": 13,
+       "dia": 50,
+       "fim": 0.408,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      },
+      {
+       "semente": 15,
+       "dia": 89,
+       "fim": 0.301,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      },
+      {
+       "semente": 24,
+       "dia": 51,
+       "fim": 0.41,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.teo>vit.lidia": {
+     "vidas": 3,
+     "de": 30,
+     "ic95": [
+      0.0346,
+      0.256211
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 2,
+       "dia": 24,
+       "fim": 0.498,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      },
+      {
+       "semente": 7,
+       "dia": 54,
+       "fim": 0.382,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      },
+      {
+       "semente": 13,
+       "dia": 65,
+       "fim": 0.4,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.davi>vit.ada": {
+     "vidas": 2,
+     "de": 30,
+     "ic95": [
+      0.018477,
+      0.213235
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 4,
+       "dia": 39,
+       "fim": 0.383,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      },
+      {
+       "semente": 18,
+       "dia": 51,
+       "fim": 0.322,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.iris>vit.vera": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 9,
+       "dia": 86,
+       "fim": 0.313,
+       "volta": 0,
+       "escrito": false,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.otavio>vit.celia": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 10,
+       "dia": 31,
+       "fim": 0.312,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.otavio>vit.bia": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 10,
+       "dia": 74,
+       "fim": 0.391,
+       "volta": 0,
+       "escrito": false,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.raul>vit.marta": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 15,
+       "dia": 79,
+       "fim": 0.317,
+       "volta": 0.001,
+       "escrito": false,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.marta>vit.gael": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 19,
+       "dia": 59,
+       "fim": 0.327,
+       "volta": 0.212,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    },
+    "vit.gael>vit.marta": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 25,
+       "dia": 56,
+       "fim": 0.322,
+       "volta": 0.142,
+       "escrito": true,
+       "laco": null,
+       "causas": []
+      }
+     ]
+    }
+   }
+  },
+  "E1": {
+   "nome": "Só atração aprendida",
+   "vidas": 30,
+   "dias": 90,
+   "com_problema_de_integridade": 0,
+   "medidas": {
+    "nascem": {
+     "value": 2.2,
+     "lo": 1.865833,
+     "hi": 2.566667,
+     "sd": 0.996546,
+     "n": 30
+    },
+    "acabam": {
+     "value": 1.366667,
+     "lo": 1.033333,
+     "hi": 1.733333,
+     "sd": 0.964305,
+     "n": 30
+    },
+    "direcoes_acima_de_030": {
+     "value": 19.4,
+     "lo": 18.866667,
+     "hi": 19.9,
+     "sd": 1.452703,
+     "n": 30
+    },
+    "reciprocidade_%": {
+     "value": 82.943185,
+     "lo": 80.963055,
+     "hi": 84.912859,
+     "sd": 5.74461,
+     "n": 30
+    },
+    "pares_novos": {
+     "value": 0.933333,
+     "lo": 0.833333,
+     "hi": 1.0,
+     "sd": 0.253708,
+     "n": 30
+    },
+    "maior_variacao_em_um_dia": {
+     "value": 0.178667,
+     "lo": 0.170266,
+     "hi": 0.187067,
+     "sd": 0.024575,
+     "n": 30
+    },
+    "variacao_7d": {
+     "value": 0.034073,
+     "lo": 0.03116,
+     "hi": 0.037019,
+     "sd": 0.00833,
+     "n": 30
+    },
+    "variacao_30d": {
+     "value": 0.078621,
+     "lo": 0.073913,
+     "hi": 0.083705,
+     "sd": 0.014274,
+     "n": 30
+    },
+    "variacao_60d": {
+     "value": 0.12021,
+     "lo": 0.112979,
+     "hi": 0.127406,
+     "sd": 0.020991,
+     "n": 30
+    },
+    "amizades": {
+     "value": 29.733333,
+     "lo": 29.2,
+     "hi": 30.3,
+     "sd": 1.529781,
+     "n": 30
+    },
+    "amizades_sem_romance": {
+     "value": 23.4,
+     "lo": 22.866667,
+     "hi": 23.966667,
+     "sd": 1.499425,
+     "n": 30
+    },
+    "pedidos_romanticos": {
+     "value": 391.366667,
+     "lo": 364.5,
+     "hi": 417.4025,
+     "sd": 74.584589,
+     "n": 30
+    },
+    "aceitos_%": {
+     "value": 92.212766,
+     "lo": 91.562979,
+     "hi": 92.814478,
+     "sd": 1.779235,
+     "n": 30
+    },
+    "transferido_entre_pessoas": {
+     "value": 1504.366667,
+     "lo": 1023.203333,
+     "hi": 2020.2725,
+     "sd": 1466.906773,
+     "n": 30
+    },
+    "obrigacoes_abertas": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "interesse_percebido": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "decisoes": {
+     "value": 67153.533333,
+     "lo": 66943.56,
+     "hi": 67337.841667,
+     "sd": 566.229802,
+     "n": 30
+    },
+    "segundos": {
+     "value": 46.140333,
+     "lo": 43.45895,
+     "hi": 48.582733,
+     "sd": 7.437514,
+     "n": 30
+    },
+    "fluxos_de_sorteio": {
+     "value": 1484.633333,
+     "lo": 1475.466667,
+     "hi": 1493.200833,
+     "sd": 24.930916,
+     "n": 30
+    },
+    "atos_friendly_contact": {
+     "value": 1136.8,
+     "lo": 1100.665833,
+     "hi": 1171.034167,
+     "sd": 99.94771,
+     "n": 30
+    },
+    "atos_romantic_initiative": {
+     "value": 391.366667,
+     "lo": 364.5,
+     "hi": 417.4025,
+     "sd": 74.584589,
+     "n": 30
+    },
+    "atos_romantic_acceptance": {
+     "value": 361.833333,
+     "lo": 335.158333,
+     "hi": 387.736667,
+     "sd": 74.008426,
+     "n": 30
+    },
+    "atos_romantic_rejection": {
+     "value": 10.2,
+     "lo": 9.2,
+     "hi": 11.366667,
+     "sd": 2.975764,
+     "n": 30
+    },
+    "atos_boundary": {
+     "value": 2.3,
+     "lo": 1.766667,
+     "hi": 2.934167,
+     "sd": 1.622046,
+     "n": 30
+    },
+    "atos_repair": {
+     "value": 30.733333,
+     "lo": 28.666667,
+     "hi": 32.766667,
+     "sd": 5.941864,
+     "n": 30
+    },
+    "atos_withdrawal": {
+     "value": 54.833333,
+     "lo": 50.565833,
+     "hi": 59.4025,
+     "sd": 12.504022,
+     "n": 30
+    },
+    "atos_ending": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "atos_financial_exchange": {
+     "value": 1.133333,
+     "lo": 0.766667,
+     "hi": 1.566667,
+     "sd": 1.136642,
+     "n": 30
+    },
+    "atos_patronage": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "atos_mentorship": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "atos_conflict": {
+     "value": 1.8,
+     "lo": 1.366667,
+     "hi": 2.233333,
+     "sd": 1.270352,
+     "n": 30
+    },
+    "atos_disclosure": {
+     "value": 202.733333,
+     "lo": 191.698333,
+     "hi": 213.400833,
+     "sd": 31.016051,
+     "n": 30
+    }
+   },
+   "comparado_com": "E0",
+   "diferenca": {
+    "nascem": {
+     "value": 0.666667,
+     "lo": 0.2,
+     "hi": 1.133333,
+     "sd": 1.347625,
+     "n": 30,
+     "dz": 0.494698,
+     "up": 0.466667
+    },
+    "acabam": {
+     "value": 1.366667,
+     "lo": 1.033333,
+     "hi": 1.733333,
+     "sd": 0.964305,
+     "n": 30,
+     "dz": 1.417255,
+     "up": 0.833333
+    },
+    "direcoes_acima_de_030": {
+     "value": -2.066667,
+     "lo": -2.666667,
+     "hi": -1.5,
+     "sd": 1.638614,
+     "n": 30,
+     "dz": -1.261228,
+     "up": 0.033333
+    },
+    "reciprocidade_%": {
+     "value": -0.348991,
+     "lo": -2.66675,
+     "hi": 1.953243,
+     "sd": 6.605998,
+     "n": 30,
+     "dz": -0.052829,
+     "up": 0.466667
+    },
+    "pares_novos": {
+     "value": -0.066667,
+     "lo": -0.166667,
+     "hi": 0.0,
+     "sd": 0.253708,
+     "n": 30,
+     "dz": -0.262769,
+     "up": 0.0
+    },
+    "maior_variacao_em_um_dia": {
+     "value": 0.03,
+     "lo": 0.011798,
+     "hi": 0.048835,
+     "sd": 0.054165,
+     "n": 30,
+     "dz": 0.553868,
+     "up": 0.633333
+    },
+    "variacao_7d": {
+     "value": -0.001109,
+     "lo": -0.00386,
+     "hi": 0.001814,
+     "sd": 0.008102,
+     "n": 30,
+     "dz": -0.136925,
+     "up": 0.4
+    },
+    "variacao_30d": {
+     "value": -0.001145,
+     "lo": -0.005918,
+     "hi": 0.004016,
+     "sd": 0.014283,
+     "n": 30,
+     "dz": -0.080195,
+     "up": 0.4
+    },
+    "variacao_60d": {
+     "value": 0.01559,
+     "lo": 0.008515,
+     "hi": 0.022249,
+     "sd": 0.019745,
+     "n": 30,
+     "dz": 0.789582,
+     "up": 0.766667
+    },
+    "amizades": {
+     "value": -0.033333,
+     "lo": -0.800833,
+     "hi": 0.734167,
+     "sd": 2.235811,
+     "n": 30,
+     "dz": -0.014909,
+     "up": 0.3
+    },
+    "amizades_sem_romance": {
+     "value": -0.166667,
+     "lo": -0.966667,
+     "hi": 0.6,
+     "sd": 2.198484,
+     "n": 30,
+     "dz": -0.07581,
+     "up": 0.366667
+    },
+    "pedidos_romanticos": {
+     "value": -42.933333,
+     "lo": -69.6075,
+     "hi": -17.466667,
+     "sd": 75.052595,
+     "n": 30,
+     "dz": -0.572043,
+     "up": 0.333333
+    },
+    "aceitos_%": {
+     "value": -0.417868,
+     "lo": -1.008926,
+     "hi": 0.207932,
+     "sd": 1.778313,
+     "n": 30,
+     "dz": -0.23498,
+     "up": 0.366667
+    },
+    "transferido_entre_pessoas": {
+     "value": 144.7,
+     "lo": -664.298333,
+     "hi": 916.44,
+     "sd": 2277.232503,
+     "n": 30,
+     "dz": 0.063542,
+     "up": 0.533333
+    },
+    "obrigacoes_abertas": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "dz": 0.0,
+     "up": 0.0
+    },
+    "interesse_percebido": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "dz": 0.0,
+     "up": 0.0
+    },
+    "decisoes": {
+     "value": 172.8,
+     "lo": -140.903333,
+     "hi": 511.885,
+     "sd": 933.744054,
+     "n": 30,
+     "dz": 0.185061,
+     "up": 0.633333
+    },
+    "fluxos_de_sorteio": {
+     "value": 1.7,
+     "lo": -5.1025,
+     "hi": 8.434167,
+     "sd": 19.059164,
+     "n": 30,
+     "dz": 0.089196,
+     "up": 0.433333
+    },
+    "atos_friendly_contact": {
+     "value": -29.833333,
+     "lo": -68.110833,
+     "hi": 7.5675,
+     "sd": 108.669091,
+     "n": 30,
+     "dz": -0.274534,
+     "up": 0.366667
+    },
+    "atos_romantic_initiative": {
+     "value": -42.933333,
+     "lo": -69.6075,
+     "hi": -17.466667,
+     "sd": 75.052595,
+     "n": 30,
+     "dz": -0.572043,
+     "up": 0.333333
+    },
+    "atos_romantic_acceptance": {
+     "value": -41.366667,
+     "lo": -67.6675,
+     "hi": -16.398333,
+     "sd": 74.325697,
+     "n": 30,
+     "dz": -0.556559,
+     "up": 0.333333
+    },
+    "atos_romantic_rejection": {
+     "value": -0.4,
+     "lo": -1.933333,
+     "hi": 1.200833,
+     "sd": 4.319962,
+     "n": 30,
+     "dz": -0.092593,
+     "up": 0.366667
+    },
+    "atos_boundary": {
+     "value": -0.1,
+     "lo": -0.7,
+     "hi": 0.6,
+     "sd": 1.826057,
+     "n": 30,
+     "dz": -0.054763,
+     "up": 0.266667
+    },
+    "atos_repair": {
+     "value": 0.866667,
+     "lo": -1.9675,
+     "hi": 3.833333,
+     "sd": 8.320035,
+     "n": 30,
+     "dz": 0.104166,
+     "up": 0.533333
+    },
+    "atos_withdrawal": {
+     "value": 0.766667,
+     "lo": -3.333333,
+     "hi": 5.134167,
+     "sd": 11.990466,
+     "n": 30,
+     "dz": 0.06394,
+     "up": 0.466667
+    },
+    "atos_ending": {
+     "value": -0.3,
+     "lo": -0.533333,
+     "hi": -0.1,
+     "sd": 0.595963,
+     "n": 30,
+     "dz": -0.503387,
+     "up": 0.0
+    },
+    "atos_financial_exchange": {
+     "value": 0.366667,
+     "lo": -0.066667,
+     "hi": 0.866667,
+     "sd": 1.325697,
+     "n": 30,
+     "dz": 0.276584,
+     "up": 0.366667
+    },
+    "atos_patronage": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "dz": 0.0,
+     "up": 0.0
+    },
+    "atos_mentorship": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "dz": 0.0,
+     "up": 0.0
+    },
+    "atos_conflict": {
+     "value": -1.033333,
+     "lo": -1.7,
+     "hi": -0.333333,
+     "sd": 1.865907,
+     "n": 30,
+     "dz": -0.553797,
+     "up": 0.2
+    },
+    "atos_disclosure": {
+     "value": -2.366667,
+     "lo": -14.134167,
+     "hi": 8.866667,
+     "sd": 32.469066,
+     "n": 30,
+     "dz": -0.07289,
+     "up": 0.366667
+    }
+   },
+   "pares": {
+    "vit.iris>vit.ada": {
+     "inicio": 0.48,
+     "fim": {
+      "value": 0.5207,
+      "lo": 0.496299,
+      "hi": 0.550205,
+      "sd": 0.076874,
+      "n": 30
+     },
+     "faixa": [
+      0.427,
+      0.757
+     ]
+    },
+    "vit.ada>vit.iris": {
+     "inicio": 0.42,
+     "fim": {
+      "value": 0.514467,
+      "lo": 0.47749,
+      "hi": 0.556767,
+      "sd": 0.112263,
+      "n": 30
+     },
+     "faixa": [
+      0.433,
+      0.791
+     ]
+    },
+    "vit.iris>vit.raul": {
+     "inicio": 0.2,
+     "fim": {
+      "value": 0.193333,
+      "lo": 0.1842,
+      "hi": 0.203101,
+      "sd": 0.025935,
+      "n": 30
+     },
+     "faixa": [
+      0.127,
+      0.271
+     ]
+    },
+    "vit.raul>vit.iris": {
+     "inicio": 0.88,
+     "fim": {
+      "value": 0.695567,
+      "lo": 0.650198,
+      "hi": 0.73661,
+      "sd": 0.12536,
+      "n": 30
+     },
+     "faixa": [
+      0.423,
+      0.858
+     ]
+    },
+    "vit.tomas>vit.noa": {
+     "inicio": 0.72,
+     "fim": {
+      "value": 0.4596,
+      "lo": 0.411099,
+      "hi": 0.508206,
+      "sd": 0.138029,
+      "n": 30
+     },
+     "faixa": [
+      0.126,
+      0.752
+     ]
+    },
+    "vit.noa>vit.tomas": {
+     "inicio": 0.7,
+     "fim": {
+      "value": 0.2718,
+      "lo": 0.2062,
+      "hi": 0.344637,
+      "sd": 0.196565,
+      "n": 30
+     },
+     "faixa": [
+      0.047,
+      0.73
+     ]
+    },
+    "vit.tomas>vit.eva": {
+     "inicio": 0.62,
+     "fim": {
+      "value": 0.207933,
+      "lo": 0.156933,
+      "hi": 0.260736,
+      "sd": 0.157292,
+      "n": 30
+     },
+     "faixa": [
+      0.022,
+      0.528
+     ]
+    },
+    "vit.eva>vit.tomas": {
+     "inicio": 0.14,
+     "fim": {
+      "value": 0.064967,
+      "lo": 0.054065,
+      "hi": 0.076669,
+      "sd": 0.032598,
+      "n": 30
+     },
+     "faixa": [
+      0.011,
+      0.152
+     ]
+    },
+    "vit.eva>vit.nilo": {
+     "inicio": 0.3,
+     "fim": {
+      "value": 0.512133,
+      "lo": 0.463164,
+      "hi": 0.567934,
+      "sd": 0.144026,
+      "n": 30
+     },
+     "faixa": [
+      0.237,
+      0.893
+     ]
+    },
+    "vit.nilo>vit.eva": {
+     "inicio": 0.46,
+     "fim": {
+      "value": 0.646367,
+      "lo": 0.601197,
+      "hi": 0.695282,
+      "sd": 0.126781,
+      "n": 30
+     },
+     "faixa": [
+      0.416,
+      0.916
+     ]
+    },
+    "vit.nina>vit.luca": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.5381,
+      "lo": 0.503599,
+      "hi": 0.579468,
+      "sd": 0.103725,
+      "n": 30
+     },
+     "faixa": [
+      0.449,
+      0.805
+     ]
+    },
+    "vit.luca>vit.nina": {
+     "inicio": 0.82,
+     "fim": {
+      "value": 0.798167,
+      "lo": 0.775099,
+      "hi": 0.819267,
+      "sd": 0.064682,
+      "n": 30
+     },
+     "faixa": [
+      0.59,
+      0.852
+     ]
+    },
+    "vit.nina>vit.caue": {
+     "inicio": 0.28,
+     "fim": {
+      "value": 0.478933,
+      "lo": 0.421763,
+      "hi": 0.541505,
+      "sd": 0.172071,
+      "n": 30
+     },
+     "faixa": [
+      0.268,
+      0.796
+     ]
+    },
+    "vit.caue>vit.nina": {
+     "inicio": 0.38,
+     "fim": {
+      "value": 0.528333,
+      "lo": 0.489232,
+      "hi": 0.573468,
+      "sd": 0.121986,
+      "n": 30
+     },
+     "faixa": [
+      0.374,
+      0.858
+     ]
+    },
+    "vit.nina>vit.gael": {
+     "inicio": 0.2,
+     "fim": {
+      "value": 0.144367,
+      "lo": 0.125332,
+      "hi": 0.163535,
+      "sd": 0.053461,
+      "n": 30
+     },
+     "faixa": [
+      0.042,
+      0.195
+     ]
+    },
+    "vit.gael>vit.nina": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.190033,
+      "lo": 0.155466,
+      "hi": 0.225439,
+      "sd": 0.099009,
+      "n": 30
+     },
+     "faixa": [
+      0.034,
+      0.323
+     ]
+    },
+    "vit.amalia>vit.teo": {
+     "inicio": 0.32,
+     "fim": {
+      "value": 0.428967,
+      "lo": 0.391064,
+      "hi": 0.472135,
+      "sd": 0.111493,
+      "n": 30
+     },
+     "faixa": [
+      0.318,
+      0.694
+     ]
+    },
+    "vit.teo>vit.amalia": {
+     "inicio": 0.36,
+     "fim": {
+      "value": 0.454,
+      "lo": 0.412257,
+      "hi": 0.506371,
+      "sd": 0.130083,
+      "n": 30
+     },
+     "faixa": [
+      0.351,
+      0.883
+     ]
+    },
+    "vit.raul>vit.yara": {
+     "inicio": 0.48,
+     "fim": {
+      "value": 0.361467,
+      "lo": 0.315097,
+      "hi": 0.402802,
+      "sd": 0.128257,
+      "n": 30
+     },
+     "faixa": [
+      0.038,
+      0.481
+     ]
+    },
+    "vit.yara>vit.raul": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.392867,
+      "lo": 0.3573,
+      "hi": 0.422234,
+      "sd": 0.092678,
+      "n": 30
+     },
+     "faixa": [
+      0.03,
+      0.492
+     ]
+    }
+   },
+   "causas": {
+    "sobe": {
+     "convivio": 399
+    },
+    "desce": {
+     "recusa": 272,
+     "abalo": 102,
+     "magoa": 75,
+     "convivio": 16
+    }
+   },
+   "matriz": {
+    "inicio": {
+     "vit.amalia>vit.raul": 0.0,
+     "vit.amalia>vit.teo": 0.32,
+     "vit.otavio>vit.yara": 0.0,
+     "vit.otavio>vit.rosa": 0.0,
+     "vit.otavio>vit.vera": 0.0,
+     "vit.otavio>vit.celia": 0.0,
+     "vit.otavio>vit.marta": 0.0,
+     "vit.otavio>vit.ada": 0.0,
+     "vit.otavio>vit.bia": 0.0,
+     "vit.beatriz>vit.raul": 0.0,
+     "vit.beatriz>vit.ivo": 0.0,
+     "vit.beatriz>vit.gael": 0.0,
+     "vit.ines>vit.caue": 0.0,
+     "vit.ines>vit.davi": 0.66,
+     "vit.ines>vit.nilo": 0.0,
+     "vit.ines>vit.gael": 0.0,
+     "vit.ines>vit.luca": 0.0,
+     "vit.tomas>vit.noa": 0.72,
+     "vit.tomas>vit.eva": 0.62,
+     "vit.tomas>vit.nina": 0.0,
+     "vit.tomas>vit.ada": 0.0,
+     "vit.tomas>vit.iris": 0.0,
+     "vit.raul>vit.amalia": 0.0,
+     "vit.raul>vit.beatriz": 0.0,
+     "vit.raul>vit.yara": 0.48,
+     "vit.raul>vit.lidia": 0.0,
+     "vit.raul>vit.rosa": 0.0,
+     "vit.raul>vit.vera": 0.0,
+     "vit.raul>vit.celia": 0.0,
+     "vit.raul>vit.marta": 0.0,
+     "vit.raul>vit.bia": 0.0,
+     "vit.raul>vit.iris": 0.88,
+     "vit.yara>vit.otavio": 0.0,
+     "vit.yara>vit.raul": 0.44,
+     "vit.yara>vit.ivo": 0.2,
+     "vit.yara>vit.teo": 0.0,
+     "vit.noa>vit.tomas": 0.7,
+     "vit.noa>vit.davi": 0.0,
+     "vit.noa>vit.ivo": 0.0,
+     "vit.noa>vit.nilo": 0.0,
+     "vit.noa>vit.gael": 0.14,
+     "vit.noa>vit.luca": 0.0,
+     "vit.caue>vit.ines": 0.0,
+     "vit.caue>vit.nina": 0.38,
+     "vit.caue>vit.marta": 0.0,
+     "vit.caue>vit.ada": 0.0,
+     "vit.caue>vit.iris": 0.0,
+     "vit.eva>vit.tomas": 0.14,
+     "vit.eva>vit.nilo": 0.3,
+     "vit.davi>vit.ines": 0.72,
+     "vit.davi>vit.noa": 0.0,
+     "vit.davi>vit.ada": 0.0,
+     "vit.davi>vit.iris": 0.0,
+     "vit.nina>vit.tomas": 0.0,
+     "vit.nina>vit.caue": 0.28,
+     "vit.nina>vit.nilo": 0.0,
+     "vit.nina>vit.gael": 0.2,
+     "vit.nina>vit.luca": 0.44,
+     "vit.vera>vit.otavio": 0.0,
+     "vit.vera>vit.raul": 0.0,
+     "vit.vera>vit.ivo": 0.0,
+     "vit.vera>vit.gael": 0.0,
+     "vit.ivo>vit.beatriz": 0.0,
+     "vit.ivo>vit.yara": 0.24,
+     "vit.ivo>vit.noa": 0.0,
+     "vit.ivo>vit.rosa": 0.0,
+     "vit.ivo>vit.vera": 0.0,
+     "vit.ivo>vit.marta": 0.4,
+     "vit.ivo>vit.bia": 0.0,
+     "vit.ivo>vit.iris": 0.0,
+     "vit.marta>vit.otavio": 0.0,
+     "vit.marta>vit.raul": 0.0,
+     "vit.marta>vit.caue": 0.0,
+     "vit.marta>vit.ivo": 0.42,
+     "vit.marta>vit.gael": 0.0,
+     "vit.nilo>vit.ines": 0.0,
+     "vit.nilo>vit.noa": 0.0,
+     "vit.nilo>vit.eva": 0.46,
+     "vit.nilo>vit.nina": 0.0,
+     "vit.nilo>vit.iris": 0.0,
+     "vit.ada>vit.beatriz": 0.0,
+     "vit.ada>vit.ines": 0.0,
+     "vit.ada>vit.noa": 0.0,
+     "vit.ada>vit.rosa": 0.0,
+     "vit.ada>vit.nina": 0.0,
+     "vit.ada>vit.vera": 0.0,
+     "vit.ada>vit.iris": 0.42,
+     "vit.teo>vit.amalia": 0.36,
+     "vit.teo>vit.yara": 0.0,
+     "vit.teo>vit.lidia": 0.0,
+     "vit.teo>vit.celia": 0.0,
+     "vit.gael>vit.beatriz": 0.0,
+     "vit.gael>vit.ines": 0.0,
+     "vit.gael>vit.noa": 0.28,
+     "vit.gael>vit.rosa": 0.0,
+     "vit.gael>vit.nina": 0.44,
+     "vit.gael>vit.vera": 0.0,
+     "vit.gael>vit.marta": 0.0,
+     "vit.gael>vit.ada": 0.0,
+     "vit.iris>vit.ines": 0.0,
+     "vit.iris>vit.tomas": 0.0,
+     "vit.iris>vit.raul": 0.2,
+     "vit.iris>vit.noa": 0.0,
+     "vit.iris>vit.caue": 0.0,
+     "vit.iris>vit.davi": 0.0,
+     "vit.iris>vit.nina": 0.0,
+     "vit.iris>vit.vera": 0.0,
+     "vit.iris>vit.ivo": 0.0,
+     "vit.iris>vit.marta": 0.0,
+     "vit.iris>vit.nilo": 0.0,
+     "vit.iris>vit.ada": 0.48,
+     "vit.luca>vit.ines": 0.0,
+     "vit.luca>vit.noa": 0.0,
+     "vit.luca>vit.nina": 0.82,
+     "vit.luca>vit.ada": 0.0
+    },
+    "fim": {
+     "vit.amalia>vit.raul": 0.004,
+     "vit.amalia>vit.teo": 0.429,
+     "vit.otavio>vit.yara": 0.001,
+     "vit.otavio>vit.rosa": 0.004,
+     "vit.otavio>vit.vera": 0.0,
+     "vit.otavio>vit.celia": 0.029,
+     "vit.otavio>vit.marta": 0.005,
+     "vit.otavio>vit.ada": 0.003,
+     "vit.otavio>vit.bia": 0.036,
+     "vit.beatriz>vit.raul": 0.023,
+     "vit.beatriz>vit.ivo": 0.001,
+     "vit.beatriz>vit.gael": 0.006,
+     "vit.ines>vit.caue": 0.001,
+     "vit.ines>vit.davi": 0.718,
+     "vit.ines>vit.nilo": 0.05,
+     "vit.ines>vit.gael": 0.001,
+     "vit.ines>vit.luca": 0.002,
+     "vit.tomas>vit.noa": 0.46,
+     "vit.tomas>vit.eva": 0.208,
+     "vit.tomas>vit.nina": 0.01,
+     "vit.tomas>vit.ada": 0.009,
+     "vit.tomas>vit.iris": 0.006,
+     "vit.raul>vit.amalia": 0.014,
+     "vit.raul>vit.beatriz": 0.03,
+     "vit.raul>vit.yara": 0.361,
+     "vit.raul>vit.lidia": 0.003,
+     "vit.raul>vit.rosa": 0.006,
+     "vit.raul>vit.vera": 0.002,
+     "vit.raul>vit.celia": 0.004,
+     "vit.raul>vit.marta": 0.023,
+     "vit.raul>vit.bia": 0.005,
+     "vit.raul>vit.iris": 0.696,
+     "vit.yara>vit.otavio": 0.003,
+     "vit.yara>vit.raul": 0.393,
+     "vit.yara>vit.ivo": 0.189,
+     "vit.yara>vit.teo": 0.001,
+     "vit.noa>vit.tomas": 0.272,
+     "vit.noa>vit.davi": 0.004,
+     "vit.noa>vit.ivo": 0.001,
+     "vit.noa>vit.nilo": 0.002,
+     "vit.noa>vit.gael": 0.105,
+     "vit.noa>vit.luca": 0.004,
+     "vit.caue>vit.ines": 0.001,
+     "vit.caue>vit.nina": 0.528,
+     "vit.caue>vit.marta": 0.024,
+     "vit.caue>vit.ada": 0.01,
+     "vit.caue>vit.iris": 0.003,
+     "vit.eva>vit.tomas": 0.065,
+     "vit.eva>vit.nilo": 0.512,
+     "vit.davi>vit.ines": 0.725,
+     "vit.davi>vit.noa": 0.004,
+     "vit.davi>vit.ada": 0.315,
+     "vit.davi>vit.iris": 0.002,
+     "vit.nina>vit.tomas": 0.01,
+     "vit.nina>vit.caue": 0.479,
+     "vit.nina>vit.nilo": 0.003,
+     "vit.nina>vit.gael": 0.144,
+     "vit.nina>vit.luca": 0.538,
+     "vit.vera>vit.otavio": 0.0,
+     "vit.vera>vit.raul": 0.002,
+     "vit.vera>vit.ivo": 0.0,
+     "vit.vera>vit.gael": 0.004,
+     "vit.ivo>vit.beatriz": 0.001,
+     "vit.ivo>vit.yara": 0.224,
+     "vit.ivo>vit.noa": 0.002,
+     "vit.ivo>vit.rosa": 0.004,
+     "vit.ivo>vit.vera": 0.001,
+     "vit.ivo>vit.marta": 0.455,
+     "vit.ivo>vit.bia": 0.073,
+     "vit.ivo>vit.iris": 0.013,
+     "vit.marta>vit.otavio": 0.005,
+     "vit.marta>vit.raul": 0.038,
+     "vit.marta>vit.caue": 0.021,
+     "vit.marta>vit.ivo": 0.466,
+     "vit.marta>vit.gael": 0.03,
+     "vit.nilo>vit.ines": 0.068,
+     "vit.nilo>vit.noa": 0.002,
+     "vit.nilo>vit.eva": 0.646,
+     "vit.nilo>vit.nina": 0.001,
+     "vit.nilo>vit.iris": 0.007,
+     "vit.ada>vit.beatriz": 0.004,
+     "vit.ada>vit.ines": 0.001,
+     "vit.ada>vit.noa": 0.004,
+     "vit.ada>vit.rosa": 0.02,
+     "vit.ada>vit.nina": 0.006,
+     "vit.ada>vit.vera": 0.003,
+     "vit.ada>vit.iris": 0.514,
+     "vit.teo>vit.amalia": 0.454,
+     "vit.teo>vit.yara": 0.001,
+     "vit.teo>vit.lidia": 0.405,
+     "vit.teo>vit.celia": 0.008,
+     "vit.gael>vit.beatriz": 0.006,
+     "vit.gael>vit.ines": 0.002,
+     "vit.gael>vit.noa": 0.2,
+     "vit.gael>vit.rosa": 0.014,
+     "vit.gael>vit.nina": 0.19,
+     "vit.gael>vit.vera": 0.005,
+     "vit.gael>vit.marta": 0.062,
+     "vit.gael>vit.ada": 0.007,
+     "vit.iris>vit.ines": 0.0,
+     "vit.iris>vit.tomas": 0.004,
+     "vit.iris>vit.raul": 0.193,
+     "vit.iris>vit.noa": 0.002,
+     "vit.iris>vit.caue": 0.003,
+     "vit.iris>vit.davi": 0.002,
+     "vit.iris>vit.nina": 0.005,
+     "vit.iris>vit.vera": 0.082,
+     "vit.iris>vit.ivo": 0.015,
+     "vit.iris>vit.marta": 0.008,
+     "vit.iris>vit.nilo": 0.005,
+     "vit.iris>vit.ada": 0.521,
+     "vit.luca>vit.ines": 0.003,
+     "vit.luca>vit.noa": 0.007,
+     "vit.luca>vit.nina": 0.798,
+     "vit.luca>vit.ada": 0.014
+    }
+   },
+   "interesses_que_acabaram": {
+    "vit.tomas>vit.eva": 15,
+    "vit.gael>vit.nina": 11,
+    "vit.noa>vit.tomas": 10,
+    "vit.raul>vit.yara": 3,
+    "vit.yara>vit.raul": 1,
+    "vit.tomas>vit.noa": 1
+   },
+   "interesses_que_nasceram": {
+    "vit.nina>vit.caue": {
+     "vidas": 28,
+     "de": 30,
+     "ic95": [
+      0.786765,
+      0.981523
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 28,
+     "com_laco": 28,
+     "casos": [
+      {
+       "semente": 0,
+       "dia": 3,
+       "fim": 0.348,
+       "volta": 0.435,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 1,
+       "dia": 5,
+       "fim": 0.334,
+       "volta": 0.459,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 2,
+       "dia": 4,
+       "fim": 0.41,
+       "volta": 0.506,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 3,
+       "dia": 3,
+       "fim": 0.493,
+       "volta": 0.614,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 5,
+       "dia": 3,
+       "fim": 0.786,
+       "volta": 0.385,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 6,
+       "dia": 3,
+       "fim": 0.35,
+       "volta": 0.474,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 7,
+       "dia": 6,
+       "fim": 0.628,
+       "volta": 0.702,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 8,
+       "dia": 1,
+       "fim": 0.517,
+       "volta": 0.461,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 9,
+       "dia": 1,
+       "fim": 0.429,
+       "volta": 0.449,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 10,
+       "dia": 1,
+       "fim": 0.634,
+       "volta": 0.558,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 11,
+       "dia": 3,
+       "fim": 0.786,
+       "volta": 0.629,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 12,
+       "dia": 1,
+       "fim": 0.746,
+       "volta": 0.643,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 13,
+       "dia": 3,
+       "fim": 0.324,
+       "volta": 0.702,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "suspeita",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 14,
+       "dia": 1,
+       "fim": 0.757,
+       "volta": 0.5,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 15,
+       "dia": 1,
+       "fim": 0.471,
+       "volta": 0.465,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "suspeita",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 16,
+       "dia": 5,
+       "fim": 0.321,
+       "volta": 0.374,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "suspeita",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 17,
+       "dia": 1,
+       "fim": 0.322,
+       "volta": 0.438,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 19,
+       "dia": 1,
+       "fim": 0.773,
+       "volta": 0.478,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 20,
+       "dia": 1,
+       "fim": 0.367,
+       "volta": 0.46,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 21,
+       "dia": 2,
+       "fim": 0.368,
+       "volta": 0.375,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 22,
+       "dia": 1,
+       "fim": 0.415,
+       "volta": 0.426,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 23,
+       "dia": 6,
+       "fim": 0.46,
+       "volta": 0.66,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 24,
+       "dia": 12,
+       "fim": 0.424,
+       "volta": 0.549,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 25,
+       "dia": 1,
+       "fim": 0.796,
+       "volta": 0.521,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 26,
+       "dia": 3,
+       "fim": 0.354,
+       "volta": 0.451,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 27,
+       "dia": 3,
+       "fim": 0.451,
+       "volta": 0.858,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 28,
+       "dia": 9,
+       "fim": 0.387,
+       "volta": 0.482,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 29,
+       "dia": 2,
+       "fim": 0.352,
+       "volta": 0.533,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": []
+      }
+     ]
+    },
+    "vit.teo>vit.lidia": {
+     "vidas": 18,
+     "de": 30,
+     "ic95": [
+      0.423204,
+      0.754094
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 0,
+       "dia": 67,
+       "fim": 0.453,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 2,
+       "dia": 33,
+       "fim": 0.886,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 3,
+       "dia": 40,
+       "fim": 0.505,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 6,
+       "dia": 60,
+       "fim": 0.621,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 7,
+       "dia": 16,
+       "fim": 0.686,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 8,
+       "dia": 27,
+       "fim": 0.578,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 11,
+       "dia": 52,
+       "fim": 0.538,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 12,
+       "dia": 46,
+       "fim": 0.512,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 13,
+       "dia": 58,
+       "fim": 0.647,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 16,
+       "dia": 44,
+       "fim": 0.739,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 18,
+       "dia": 28,
+       "fim": 0.652,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 19,
+       "dia": 47,
+       "fim": 0.555,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 20,
+       "dia": 90,
+       "fim": 0.303,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 22,
+       "dia": 61,
+       "fim": 0.55,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 23,
+       "dia": 68,
+       "fim": 0.496,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 24,
+       "dia": 78,
+       "fim": 0.4,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 26,
+       "dia": 43,
+       "fim": 0.572,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 27,
+       "dia": 77,
+       "fim": 0.412,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.davi>vit.ada": {
+     "vidas": 15,
+     "de": 30,
+     "ic95": [
+      0.331541,
+      0.668459
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 0,
+       "dia": 38,
+       "fim": 0.443,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 2,
+       "dia": 50,
+       "fim": 0.545,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 3,
+       "dia": 32,
+       "fim": 0.583,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 4,
+       "dia": 63,
+       "fim": 0.448,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 6,
+       "dia": 50,
+       "fim": 0.403,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 8,
+       "dia": 64,
+       "fim": 0.488,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 9,
+       "dia": 32,
+       "fim": 0.357,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 12,
+       "dia": 41,
+       "fim": 0.514,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 16,
+       "dia": 46,
+       "fim": 0.423,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 18,
+       "dia": 33,
+       "fim": 0.427,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 20,
+       "dia": 46,
+       "fim": 0.451,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 23,
+       "dia": 59,
+       "fim": 0.586,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 25,
+       "dia": 16,
+       "fim": 0.591,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 26,
+       "dia": 67,
+       "fim": 0.39,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 28,
+       "dia": 80,
+       "fim": 0.346,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.marta>vit.raul": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 6,
+       "dia": 74,
+       "fim": 0.464,
+       "volta": 0.042,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.ada>vit.rosa": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 12,
+       "dia": 87,
+       "fim": 0.334,
+       "volta": 0,
+       "escrito": false,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.ivo>vit.bia": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 13,
+       "dia": 87,
+       "fim": 0.306,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.iris>vit.vera": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 20,
+       "dia": 88,
+       "fim": 0.345,
+       "volta": 0,
+       "escrito": false,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.gael>vit.marta": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 25,
+       "dia": 68,
+       "fim": 0.362,
+       "volta": 0.08,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "E6": {
+   "nome": "Modelo completo",
+   "vidas": 30,
+   "dias": 90,
+   "com_problema_de_integridade": 0,
+   "medidas": {
+    "nascem": {
+     "value": 2.066667,
+     "lo": 1.833333,
+     "hi": 2.3,
+     "sd": 0.691492,
+     "n": 30
+    },
+    "acabam": {
+     "value": 1.333333,
+     "lo": 1.066667,
+     "hi": 1.6,
+     "sd": 0.758098,
+     "n": 30
+    },
+    "direcoes_acima_de_030": {
+     "value": 19.166667,
+     "lo": 18.8,
+     "hi": 19.533333,
+     "sd": 1.019917,
+     "n": 30
+    },
+    "reciprocidade_%": {
+     "value": 80.734762,
+     "lo": 78.097203,
+     "hi": 83.386077,
+     "sd": 7.462986,
+     "n": 30
+    },
+    "pares_novos": {
+     "value": 0.9,
+     "lo": 0.766667,
+     "hi": 1.0,
+     "sd": 0.305129,
+     "n": 30
+    },
+    "maior_variacao_em_um_dia": {
+     "value": 0.169133,
+     "lo": 0.1586,
+     "hi": 0.179467,
+     "sd": 0.031637,
+     "n": 30
+    },
+    "variacao_7d": {
+     "value": 0.034738,
+     "lo": 0.03277,
+     "hi": 0.03685,
+     "sd": 0.005793,
+     "n": 30
+    },
+    "variacao_30d": {
+     "value": 0.08284,
+     "lo": 0.078117,
+     "hi": 0.087915,
+     "sd": 0.014111,
+     "n": 30
+    },
+    "variacao_60d": {
+     "value": 0.122351,
+     "lo": 0.115296,
+     "hi": 0.129129,
+     "sd": 0.020107,
+     "n": 30
+    },
+    "amizades": {
+     "value": 31.033333,
+     "lo": 30.333333,
+     "hi": 31.7,
+     "sd": 1.973677,
+     "n": 30
+    },
+    "amizades_sem_romance": {
+     "value": 25.0,
+     "lo": 24.3,
+     "hi": 25.666667,
+     "sd": 1.947589,
+     "n": 30
+    },
+    "pedidos_romanticos": {
+     "value": 439.433333,
+     "lo": 416.998333,
+     "hi": 461.735833,
+     "sd": 62.979845,
+     "n": 30
+    },
+    "aceitos_%": {
+     "value": 92.968538,
+     "lo": 92.322644,
+     "hi": 93.563594,
+     "sd": 1.773081,
+     "n": 30
+    },
+    "transferido_entre_pessoas": {
+     "value": 2429.366667,
+     "lo": 1769.461667,
+     "hi": 3133.3025,
+     "sd": 1923.082251,
+     "n": 30
+    },
+    "obrigacoes_abertas": {
+     "value": 42.833333,
+     "lo": 41.466667,
+     "hi": 44.166667,
+     "sd": 3.895916,
+     "n": 30
+    },
+    "interesse_percebido": {
+     "value": 56.733333,
+     "lo": 54.0,
+     "hi": 59.4675,
+     "sd": 7.834201,
+     "n": 30
+    },
+    "decisoes": {
+     "value": 67353.8,
+     "lo": 67153.494167,
+     "hi": 67550.478333,
+     "sd": 575.49747,
+     "n": 30
+    },
+    "segundos": {
+     "value": 58.585333,
+     "lo": 58.363325,
+     "hi": 58.821025,
+     "sd": 0.650855,
+     "n": 30
+    },
+    "fluxos_de_sorteio": {
+     "value": 1488.766667,
+     "lo": 1479.665833,
+     "hi": 1496.833333,
+     "sd": 24.278106,
+     "n": 30
+    },
+    "atos_friendly_contact": {
+     "value": 1170.566667,
+     "lo": 1141.1325,
+     "hi": 1200.506667,
+     "sd": 83.454585,
+     "n": 30
+    },
+    "atos_romantic_initiative": {
+     "value": 439.433333,
+     "lo": 416.998333,
+     "hi": 461.735833,
+     "sd": 62.979845,
+     "n": 30
+    },
+    "atos_romantic_acceptance": {
+     "value": 409.233333,
+     "lo": 387.0325,
+     "hi": 431.601667,
+     "sd": 63.116031,
+     "n": 30
+    },
+    "atos_romantic_rejection": {
+     "value": 10.033333,
+     "lo": 8.999167,
+     "hi": 11.066667,
+     "sd": 2.882568,
+     "n": 30
+    },
+    "atos_boundary": {
+     "value": 3.533333,
+     "lo": 2.733333,
+     "hi": 4.534167,
+     "sd": 2.582879,
+     "n": 30
+    },
+    "atos_repair": {
+     "value": 31.866667,
+     "lo": 29.2325,
+     "hi": 34.1675,
+     "sd": 7.243229,
+     "n": 30
+    },
+    "atos_withdrawal": {
+     "value": 57.4,
+     "lo": 53.6,
+     "hi": 61.400833,
+     "sd": 10.950043,
+     "n": 30
+    },
+    "atos_ending": {
+     "value": 0.533333,
+     "lo": 0.3,
+     "hi": 0.766667,
+     "sd": 0.681445,
+     "n": 30
+    },
+    "atos_financial_exchange": {
+     "value": 0.866667,
+     "lo": 0.5,
+     "hi": 1.266667,
+     "sd": 1.105888,
+     "n": 30
+    },
+    "atos_patronage": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "atos_mentorship": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30
+    },
+    "atos_conflict": {
+     "value": 2.2,
+     "lo": 1.633333,
+     "hi": 2.766667,
+     "sd": 1.627352,
+     "n": 30
+    },
+    "atos_disclosure": {
+     "value": 206.366667,
+     "lo": 198.133333,
+     "hi": 215.070833,
+     "sd": 24.306212,
+     "n": 30
+    }
+   },
+   "comparado_com": "E0",
+   "diferenca": {
+    "nascem": {
+     "value": 0.533333,
+     "lo": 0.166667,
+     "hi": 0.9,
+     "sd": 1.041661,
+     "n": 30,
+     "dz": 0.512003,
+     "up": 0.5
+    },
+    "acabam": {
+     "value": 1.333333,
+     "lo": 1.066667,
+     "hi": 1.6,
+     "sd": 0.758098,
+     "n": 30,
+     "dz": 1.758787,
+     "up": 0.866667
+    },
+    "direcoes_acima_de_030": {
+     "value": -2.3,
+     "lo": -2.766667,
+     "hi": -1.8,
+     "sd": 1.342925,
+     "n": 30,
+     "dz": -1.712679,
+     "up": 0.0
+    },
+    "reciprocidade_%": {
+     "value": -2.557415,
+     "lo": -5.387177,
+     "hi": 0.39301,
+     "sd": 8.156313,
+     "n": 30,
+     "dz": -0.31355,
+     "up": 0.366667
+    },
+    "pares_novos": {
+     "value": -0.1,
+     "lo": -0.233333,
+     "hi": 0.0,
+     "sd": 0.305129,
+     "n": 30,
+     "dz": -0.327731,
+     "up": 0.0
+    },
+    "maior_variacao_em_um_dia": {
+     "value": 0.020467,
+     "lo": 0.000233,
+     "hi": 0.041001,
+     "sd": 0.058504,
+     "n": 30,
+     "dz": 0.349836,
+     "up": 0.566667
+    },
+    "variacao_7d": {
+     "value": -0.000444,
+     "lo": -0.002871,
+     "hi": 0.002281,
+     "sd": 0.0073,
+     "n": 30,
+     "dz": -0.060867,
+     "up": 0.466667
+    },
+    "variacao_30d": {
+     "value": 0.003073,
+     "lo": -0.002408,
+     "hi": 0.008186,
+     "sd": 0.015103,
+     "n": 30,
+     "dz": 0.20348,
+     "up": 0.633333
+    },
+    "variacao_60d": {
+     "value": 0.017732,
+     "lo": 0.010833,
+     "hi": 0.024138,
+     "sd": 0.01936,
+     "n": 30,
+     "dz": 0.915905,
+     "up": 0.833333
+    },
+    "amizades": {
+     "value": 1.266667,
+     "lo": 0.3,
+     "hi": 2.266667,
+     "sd": 2.753472,
+     "n": 30,
+     "dz": 0.460025,
+     "up": 0.666667
+    },
+    "amizades_sem_romance": {
+     "value": 1.433333,
+     "lo": 0.5,
+     "hi": 2.366667,
+     "sd": 2.635086,
+     "n": 30,
+     "dz": 0.543942,
+     "up": 0.733333
+    },
+    "pedidos_romanticos": {
+     "value": 5.133333,
+     "lo": -24.269167,
+     "hi": 32.035,
+     "sd": 79.684608,
+     "n": 30,
+     "dz": 0.064421,
+     "up": 0.566667
+    },
+    "aceitos_%": {
+     "value": 0.337904,
+     "lo": -0.45664,
+     "hi": 1.160061,
+     "sd": 2.291248,
+     "n": 30,
+     "dz": 0.147476,
+     "up": 0.533333
+    },
+    "transferido_entre_pessoas": {
+     "value": 1069.7,
+     "lo": 410.92,
+     "hi": 1753.631667,
+     "sd": 1870.680204,
+     "n": 30,
+     "dz": 0.571824,
+     "up": 0.6
+    },
+    "obrigacoes_abertas": {
+     "value": 42.833333,
+     "lo": 41.466667,
+     "hi": 44.166667,
+     "sd": 3.895916,
+     "n": 30,
+     "dz": 10.994419,
+     "up": 1.0
+    },
+    "interesse_percebido": {
+     "value": 56.733333,
+     "lo": 54.0,
+     "hi": 59.4675,
+     "sd": 7.834201,
+     "n": 30,
+     "dz": 7.241751,
+     "up": 1.0
+    },
+    "decisoes": {
+     "value": 373.066667,
+     "lo": 4.011667,
+     "hi": 745.885833,
+     "sd": 1045.345808,
+     "n": 30,
+     "dz": 0.356883,
+     "up": 0.6
+    },
+    "fluxos_de_sorteio": {
+     "value": 5.833333,
+     "lo": -4.000833,
+     "hi": 15.401667,
+     "sd": 28.39024,
+     "n": 30,
+     "dz": 0.20547,
+     "up": 0.6
+    },
+    "atos_friendly_contact": {
+     "value": 3.933333,
+     "lo": -37.61,
+     "hi": 41.934167,
+     "sd": 110.014712,
+     "n": 30,
+     "dz": 0.035753,
+     "up": 0.566667
+    },
+    "atos_romantic_initiative": {
+     "value": 5.133333,
+     "lo": -24.269167,
+     "hi": 32.035,
+     "sd": 79.684608,
+     "n": 30,
+     "dz": 0.064421,
+     "up": 0.566667
+    },
+    "atos_romantic_acceptance": {
+     "value": 6.033333,
+     "lo": -23.436667,
+     "hi": 33.338333,
+     "sd": 80.712552,
+     "n": 30,
+     "dz": 0.074751,
+     "up": 0.566667
+    },
+    "atos_romantic_rejection": {
+     "value": -0.566667,
+     "lo": -1.933333,
+     "hi": 0.966667,
+     "sd": 4.124639,
+     "n": 30,
+     "dz": -0.137386,
+     "up": 0.3
+    },
+    "atos_boundary": {
+     "value": 1.133333,
+     "lo": 0.3,
+     "hi": 2.166667,
+     "sd": 2.687562,
+     "n": 30,
+     "dz": 0.421696,
+     "up": 0.566667
+    },
+    "atos_repair": {
+     "value": 2.0,
+     "lo": -0.466667,
+     "hi": 4.566667,
+     "sd": 6.918242,
+     "n": 30,
+     "dz": 0.289091,
+     "up": 0.566667
+    },
+    "atos_withdrawal": {
+     "value": 3.333333,
+     "lo": -0.066667,
+     "hi": 6.566667,
+     "sd": 9.582071,
+     "n": 30,
+     "dz": 0.347872,
+     "up": 0.666667
+    },
+    "atos_ending": {
+     "value": 0.233333,
+     "lo": 0.0,
+     "hi": 0.466667,
+     "sd": 0.678911,
+     "n": 30,
+     "dz": 0.343688,
+     "up": 0.3
+    },
+    "atos_financial_exchange": {
+     "value": 0.1,
+     "lo": -0.4,
+     "hi": 0.6,
+     "sd": 1.398275,
+     "n": 30,
+     "dz": 0.071517,
+     "up": 0.333333
+    },
+    "atos_patronage": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "dz": 0.0,
+     "up": 0.0
+    },
+    "atos_mentorship": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "dz": 0.0,
+     "up": 0.0
+    },
+    "atos_conflict": {
+     "value": -0.633333,
+     "lo": -1.433333,
+     "hi": 0.066667,
+     "sd": 2.173244,
+     "n": 30,
+     "dz": -0.291423,
+     "up": 0.3
+    },
+    "atos_disclosure": {
+     "value": 1.266667,
+     "lo": -10.7675,
+     "hi": 14.233333,
+     "sd": 36.206242,
+     "n": 30,
+     "dz": 0.034985,
+     "up": 0.466667
+    }
+   },
+   "pares": {
+    "vit.iris>vit.ada": {
+     "inicio": 0.48,
+     "fim": {
+      "value": 0.540367,
+      "lo": 0.507733,
+      "hi": 0.575451,
+      "sd": 0.096504,
+      "n": 30
+     },
+     "faixa": [
+      0.377,
+      0.816
+     ]
+    },
+    "vit.ada>vit.iris": {
+     "inicio": 0.42,
+     "fim": {
+      "value": 0.522433,
+      "lo": 0.484763,
+      "hi": 0.563935,
+      "sd": 0.112209,
+      "n": 30
+     },
+     "faixa": [
+      0.39,
+      0.791
+     ]
+    },
+    "vit.iris>vit.raul": {
+     "inicio": 0.2,
+     "fim": {
+      "value": 0.177333,
+      "lo": 0.160563,
+      "hi": 0.192201,
+      "sd": 0.046011,
+      "n": 30
+     },
+     "faixa": [
+      0.057,
+      0.244
+     ]
+    },
+    "vit.raul>vit.iris": {
+     "inicio": 0.88,
+     "fim": {
+      "value": 0.764833,
+      "lo": 0.735662,
+      "hi": 0.793035,
+      "sd": 0.084048,
+      "n": 30
+     },
+     "faixa": [
+      0.555,
+      0.864
+     ]
+    },
+    "vit.tomas>vit.noa": {
+     "inicio": 0.72,
+     "fim": {
+      "value": 0.439667,
+      "lo": 0.392832,
+      "hi": 0.486536,
+      "sd": 0.14082,
+      "n": 30
+     },
+     "faixa": [
+      0.035,
+      0.742
+     ]
+    },
+    "vit.noa>vit.tomas": {
+     "inicio": 0.7,
+     "fim": {
+      "value": 0.1886,
+      "lo": 0.123699,
+      "hi": 0.262675,
+      "sd": 0.195857,
+      "n": 30
+     },
+     "faixa": [
+      0.04,
+      0.709
+     ]
+    },
+    "vit.tomas>vit.eva": {
+     "inicio": 0.62,
+     "fim": {
+      "value": 0.1849,
+      "lo": 0.143698,
+      "hi": 0.227742,
+      "sd": 0.121961,
+      "n": 30
+     },
+     "faixa": [
+      0.021,
+      0.392
+     ]
+    },
+    "vit.eva>vit.tomas": {
+     "inicio": 0.14,
+     "fim": {
+      "value": 0.0542,
+      "lo": 0.047233,
+      "hi": 0.062335,
+      "sd": 0.021983,
+      "n": 30
+     },
+     "faixa": [
+      0.033,
+      0.14
+     ]
+    },
+    "vit.eva>vit.nilo": {
+     "inicio": 0.3,
+     "fim": {
+      "value": 0.550333,
+      "lo": 0.503332,
+      "hi": 0.601768,
+      "sd": 0.141789,
+      "n": 30
+     },
+     "faixa": [
+      0.245,
+      0.859
+     ]
+    },
+    "vit.nilo>vit.eva": {
+     "inicio": 0.46,
+     "fim": {
+      "value": 0.663667,
+      "lo": 0.617931,
+      "hi": 0.713603,
+      "sd": 0.126653,
+      "n": 30
+     },
+     "faixa": [
+      0.404,
+      0.919
+     ]
+    },
+    "vit.nina>vit.luca": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.520267,
+      "lo": 0.490499,
+      "hi": 0.555168,
+      "sd": 0.089335,
+      "n": 30
+     },
+     "faixa": [
+      0.435,
+      0.789
+     ]
+    },
+    "vit.luca>vit.nina": {
+     "inicio": 0.82,
+     "fim": {
+      "value": 0.7858,
+      "lo": 0.760199,
+      "hi": 0.807102,
+      "sd": 0.065177,
+      "n": 30
+     },
+     "faixa": [
+      0.615,
+      0.848
+     ]
+    },
+    "vit.nina>vit.caue": {
+     "inicio": 0.28,
+     "fim": {
+      "value": 0.4728,
+      "lo": 0.41706,
+      "hi": 0.533071,
+      "sd": 0.163792,
+      "n": 30
+     },
+     "faixa": [
+      0.278,
+      0.789
+     ]
+    },
+    "vit.caue>vit.nina": {
+     "inicio": 0.38,
+     "fim": {
+      "value": 0.5109,
+      "lo": 0.467696,
+      "hi": 0.556336,
+      "sd": 0.126157,
+      "n": 30
+     },
+     "faixa": [
+      0.344,
+      0.832
+     ]
+    },
+    "vit.nina>vit.gael": {
+     "inicio": 0.2,
+     "fim": {
+      "value": 0.140767,
+      "lo": 0.118963,
+      "hi": 0.160102,
+      "sd": 0.05516,
+      "n": 30
+     },
+     "faixa": [
+      0.038,
+      0.193
+     ]
+    },
+    "vit.gael>vit.nina": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.235133,
+      "lo": 0.204628,
+      "hi": 0.26547,
+      "sd": 0.089064,
+      "n": 30
+     },
+     "faixa": [
+      0.044,
+      0.386
+     ]
+    },
+    "vit.amalia>vit.teo": {
+     "inicio": 0.32,
+     "fim": {
+      "value": 0.412967,
+      "lo": 0.374897,
+      "hi": 0.459482,
+      "sd": 0.116433,
+      "n": 30
+     },
+     "faixa": [
+      0.322,
+      0.696
+     ]
+    },
+    "vit.teo>vit.amalia": {
+     "inicio": 0.36,
+     "fim": {
+      "value": 0.459533,
+      "lo": 0.413367,
+      "hi": 0.516535,
+      "sd": 0.146212,
+      "n": 30
+     },
+     "faixa": [
+      0.353,
+      0.852
+     ]
+    },
+    "vit.raul>vit.yara": {
+     "inicio": 0.48,
+     "fim": {
+      "value": 0.4226,
+      "lo": 0.407798,
+      "hi": 0.43567,
+      "sd": 0.039391,
+      "n": 30
+     },
+     "faixa": [
+      0.289,
+      0.472
+     ]
+    },
+    "vit.yara>vit.raul": {
+     "inicio": 0.44,
+     "fim": {
+      "value": 0.3575,
+      "lo": 0.312891,
+      "hi": 0.398333,
+      "sd": 0.12417,
+      "n": 30
+     },
+     "faixa": [
+      0.036,
+      0.484
+     ]
+    }
+   },
+   "causas": {
+    "sobe": {
+     "convivio": 394,
+     "prestigio": 4
+    },
+    "desce": {
+     "recusa": 263,
+     "abalo": 104,
+     "magoa": 82,
+     "convivio": 16
+    }
+   },
+   "matriz": {
+    "inicio": {
+     "vit.amalia>vit.raul": 0.0,
+     "vit.amalia>vit.teo": 0.32,
+     "vit.otavio>vit.yara": 0.0,
+     "vit.otavio>vit.rosa": 0.0,
+     "vit.otavio>vit.vera": 0.0,
+     "vit.otavio>vit.celia": 0.0,
+     "vit.otavio>vit.marta": 0.0,
+     "vit.otavio>vit.ada": 0.0,
+     "vit.otavio>vit.bia": 0.0,
+     "vit.beatriz>vit.raul": 0.0,
+     "vit.beatriz>vit.ivo": 0.0,
+     "vit.beatriz>vit.gael": 0.0,
+     "vit.ines>vit.caue": 0.0,
+     "vit.ines>vit.davi": 0.66,
+     "vit.ines>vit.nilo": 0.0,
+     "vit.ines>vit.gael": 0.0,
+     "vit.ines>vit.luca": 0.0,
+     "vit.tomas>vit.noa": 0.72,
+     "vit.tomas>vit.eva": 0.62,
+     "vit.tomas>vit.nina": 0.0,
+     "vit.tomas>vit.ada": 0.0,
+     "vit.tomas>vit.iris": 0.0,
+     "vit.raul>vit.amalia": 0.0,
+     "vit.raul>vit.beatriz": 0.0,
+     "vit.raul>vit.yara": 0.48,
+     "vit.raul>vit.lidia": 0.0,
+     "vit.raul>vit.rosa": 0.0,
+     "vit.raul>vit.vera": 0.0,
+     "vit.raul>vit.celia": 0.0,
+     "vit.raul>vit.marta": 0.0,
+     "vit.raul>vit.bia": 0.0,
+     "vit.raul>vit.iris": 0.88,
+     "vit.yara>vit.otavio": 0.0,
+     "vit.yara>vit.raul": 0.44,
+     "vit.yara>vit.ivo": 0.2,
+     "vit.yara>vit.teo": 0.0,
+     "vit.noa>vit.tomas": 0.7,
+     "vit.noa>vit.davi": 0.0,
+     "vit.noa>vit.ivo": 0.0,
+     "vit.noa>vit.nilo": 0.0,
+     "vit.noa>vit.gael": 0.14,
+     "vit.noa>vit.luca": 0.0,
+     "vit.caue>vit.ines": 0.0,
+     "vit.caue>vit.nina": 0.38,
+     "vit.caue>vit.marta": 0.0,
+     "vit.caue>vit.ada": 0.0,
+     "vit.caue>vit.iris": 0.0,
+     "vit.eva>vit.tomas": 0.14,
+     "vit.eva>vit.nilo": 0.3,
+     "vit.davi>vit.ines": 0.72,
+     "vit.davi>vit.noa": 0.0,
+     "vit.davi>vit.ada": 0.0,
+     "vit.davi>vit.iris": 0.0,
+     "vit.nina>vit.tomas": 0.0,
+     "vit.nina>vit.caue": 0.28,
+     "vit.nina>vit.nilo": 0.0,
+     "vit.nina>vit.gael": 0.2,
+     "vit.nina>vit.luca": 0.44,
+     "vit.vera>vit.otavio": 0.0,
+     "vit.vera>vit.raul": 0.0,
+     "vit.vera>vit.ivo": 0.0,
+     "vit.vera>vit.gael": 0.0,
+     "vit.ivo>vit.beatriz": 0.0,
+     "vit.ivo>vit.yara": 0.24,
+     "vit.ivo>vit.noa": 0.0,
+     "vit.ivo>vit.rosa": 0.0,
+     "vit.ivo>vit.vera": 0.0,
+     "vit.ivo>vit.marta": 0.4,
+     "vit.ivo>vit.bia": 0.0,
+     "vit.ivo>vit.iris": 0.0,
+     "vit.marta>vit.otavio": 0.0,
+     "vit.marta>vit.raul": 0.0,
+     "vit.marta>vit.caue": 0.0,
+     "vit.marta>vit.ivo": 0.42,
+     "vit.marta>vit.gael": 0.0,
+     "vit.nilo>vit.ines": 0.0,
+     "vit.nilo>vit.noa": 0.0,
+     "vit.nilo>vit.eva": 0.46,
+     "vit.nilo>vit.nina": 0.0,
+     "vit.nilo>vit.iris": 0.0,
+     "vit.ada>vit.beatriz": 0.0,
+     "vit.ada>vit.ines": 0.0,
+     "vit.ada>vit.noa": 0.0,
+     "vit.ada>vit.rosa": 0.0,
+     "vit.ada>vit.nina": 0.0,
+     "vit.ada>vit.vera": 0.0,
+     "vit.ada>vit.iris": 0.42,
+     "vit.teo>vit.amalia": 0.36,
+     "vit.teo>vit.yara": 0.0,
+     "vit.teo>vit.lidia": 0.0,
+     "vit.teo>vit.celia": 0.0,
+     "vit.gael>vit.beatriz": 0.0,
+     "vit.gael>vit.ines": 0.0,
+     "vit.gael>vit.noa": 0.28,
+     "vit.gael>vit.rosa": 0.0,
+     "vit.gael>vit.nina": 0.44,
+     "vit.gael>vit.vera": 0.0,
+     "vit.gael>vit.marta": 0.0,
+     "vit.gael>vit.ada": 0.0,
+     "vit.iris>vit.ines": 0.0,
+     "vit.iris>vit.tomas": 0.0,
+     "vit.iris>vit.raul": 0.2,
+     "vit.iris>vit.noa": 0.0,
+     "vit.iris>vit.caue": 0.0,
+     "vit.iris>vit.davi": 0.0,
+     "vit.iris>vit.nina": 0.0,
+     "vit.iris>vit.vera": 0.0,
+     "vit.iris>vit.ivo": 0.0,
+     "vit.iris>vit.marta": 0.0,
+     "vit.iris>vit.nilo": 0.0,
+     "vit.iris>vit.ada": 0.48,
+     "vit.luca>vit.ines": 0.0,
+     "vit.luca>vit.noa": 0.0,
+     "vit.luca>vit.nina": 0.82,
+     "vit.luca>vit.ada": 0.0
+    },
+    "fim": {
+     "vit.amalia>vit.raul": 0.009,
+     "vit.amalia>vit.teo": 0.413,
+     "vit.otavio>vit.yara": 0.01,
+     "vit.otavio>vit.rosa": 0.008,
+     "vit.otavio>vit.vera": 0.002,
+     "vit.otavio>vit.celia": 0.028,
+     "vit.otavio>vit.marta": 0.007,
+     "vit.otavio>vit.ada": 0.01,
+     "vit.otavio>vit.bia": 0.039,
+     "vit.beatriz>vit.raul": 0.024,
+     "vit.beatriz>vit.ivo": 0.004,
+     "vit.beatriz>vit.gael": 0.009,
+     "vit.ines>vit.caue": 0.001,
+     "vit.ines>vit.davi": 0.726,
+     "vit.ines>vit.nilo": 0.045,
+     "vit.ines>vit.gael": 0.002,
+     "vit.ines>vit.luca": 0.004,
+     "vit.tomas>vit.noa": 0.44,
+     "vit.tomas>vit.eva": 0.185,
+     "vit.tomas>vit.nina": 0.014,
+     "vit.tomas>vit.ada": 0.012,
+     "vit.tomas>vit.iris": 0.011,
+     "vit.raul>vit.amalia": 0.016,
+     "vit.raul>vit.beatriz": 0.047,
+     "vit.raul>vit.yara": 0.423,
+     "vit.raul>vit.lidia": 0.001,
+     "vit.raul>vit.rosa": 0.008,
+     "vit.raul>vit.vera": 0.003,
+     "vit.raul>vit.celia": 0.007,
+     "vit.raul>vit.marta": 0.025,
+     "vit.raul>vit.bia": 0.007,
+     "vit.raul>vit.iris": 0.765,
+     "vit.yara>vit.otavio": 0.004,
+     "vit.yara>vit.raul": 0.357,
+     "vit.yara>vit.ivo": 0.192,
+     "vit.yara>vit.teo": 0.003,
+     "vit.noa>vit.tomas": 0.189,
+     "vit.noa>vit.davi": 0.007,
+     "vit.noa>vit.ivo": 0.004,
+     "vit.noa>vit.nilo": 0.004,
+     "vit.noa>vit.gael": 0.1,
+     "vit.noa>vit.luca": 0.005,
+     "vit.caue>vit.ines": 0.0,
+     "vit.caue>vit.nina": 0.511,
+     "vit.caue>vit.marta": 0.032,
+     "vit.caue>vit.ada": 0.007,
+     "vit.caue>vit.iris": 0.002,
+     "vit.eva>vit.tomas": 0.054,
+     "vit.eva>vit.nilo": 0.55,
+     "vit.davi>vit.ines": 0.739,
+     "vit.davi>vit.noa": 0.006,
+     "vit.davi>vit.ada": 0.286,
+     "vit.davi>vit.iris": 0.003,
+     "vit.nina>vit.tomas": 0.012,
+     "vit.nina>vit.caue": 0.473,
+     "vit.nina>vit.nilo": 0.003,
+     "vit.nina>vit.gael": 0.141,
+     "vit.nina>vit.luca": 0.52,
+     "vit.vera>vit.otavio": 0.002,
+     "vit.vera>vit.raul": 0.001,
+     "vit.vera>vit.ivo": 0.0,
+     "vit.vera>vit.gael": 0.003,
+     "vit.ivo>vit.beatriz": 0.003,
+     "vit.ivo>vit.yara": 0.224,
+     "vit.ivo>vit.noa": 0.003,
+     "vit.ivo>vit.rosa": 0.005,
+     "vit.ivo>vit.vera": 0.0,
+     "vit.ivo>vit.marta": 0.457,
+     "vit.ivo>vit.bia": 0.079,
+     "vit.ivo>vit.iris": 0.019,
+     "vit.marta>vit.otavio": 0.006,
+     "vit.marta>vit.raul": 0.023,
+     "vit.marta>vit.caue": 0.029,
+     "vit.marta>vit.ivo": 0.466,
+     "vit.marta>vit.gael": 0.029,
+     "vit.nilo>vit.ines": 0.05,
+     "vit.nilo>vit.noa": 0.002,
+     "vit.nilo>vit.eva": 0.664,
+     "vit.nilo>vit.nina": 0.003,
+     "vit.nilo>vit.iris": 0.005,
+     "vit.ada>vit.beatriz": 0.006,
+     "vit.ada>vit.ines": 0.002,
+     "vit.ada>vit.noa": 0.007,
+     "vit.ada>vit.rosa": 0.013,
+     "vit.ada>vit.nina": 0.006,
+     "vit.ada>vit.vera": 0.003,
+     "vit.ada>vit.iris": 0.522,
+     "vit.teo>vit.amalia": 0.46,
+     "vit.teo>vit.yara": 0.004,
+     "vit.teo>vit.lidia": 0.38,
+     "vit.teo>vit.celia": 0.007,
+     "vit.gael>vit.beatriz": 0.012,
+     "vit.gael>vit.ines": 0.005,
+     "vit.gael>vit.noa": 0.215,
+     "vit.gael>vit.rosa": 0.016,
+     "vit.gael>vit.nina": 0.235,
+     "vit.gael>vit.vera": 0.005,
+     "vit.gael>vit.marta": 0.052,
+     "vit.gael>vit.ada": 0.005,
+     "vit.iris>vit.ines": 0.0,
+     "vit.iris>vit.tomas": 0.01,
+     "vit.iris>vit.raul": 0.177,
+     "vit.iris>vit.noa": 0.003,
+     "vit.iris>vit.caue": 0.002,
+     "vit.iris>vit.davi": 0.002,
+     "vit.iris>vit.nina": 0.004,
+     "vit.iris>vit.vera": 0.126,
+     "vit.iris>vit.ivo": 0.014,
+     "vit.iris>vit.marta": 0.007,
+     "vit.iris>vit.nilo": 0.004,
+     "vit.iris>vit.ada": 0.54,
+     "vit.luca>vit.ines": 0.01,
+     "vit.luca>vit.noa": 0.007,
+     "vit.luca>vit.nina": 0.786,
+     "vit.luca>vit.ada": 0.02
+    }
+   },
+   "interesses_que_acabaram": {
+    "vit.noa>vit.tomas": 18,
+    "vit.tomas>vit.eva": 12,
+    "vit.gael>vit.nina": 7,
+    "vit.yara>vit.raul": 2,
+    "vit.tomas>vit.noa": 1
+   },
+   "interesses_que_nasceram": {
+    "vit.nina>vit.caue": {
+     "vidas": 26,
+     "de": 30,
+     "ic95": [
+      0.703187,
+      0.946903
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 26,
+     "com_laco": 26,
+     "casos": [
+      {
+       "semente": 1,
+       "dia": 3,
+       "fim": 0.309,
+       "volta": 0.422,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 2,
+       "dia": 2,
+       "fim": 0.43,
+       "volta": 0.483,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 3,
+       "dia": 2,
+       "fim": 0.48,
+       "volta": 0.598,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 4,
+       "dia": 8,
+       "fim": 0.301,
+       "volta": 0.777,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 5,
+       "dia": 4,
+       "fim": 0.725,
+       "volta": 0.493,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 6,
+       "dia": 8,
+       "fim": 0.481,
+       "volta": 0.51,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 7,
+       "dia": 1,
+       "fim": 0.609,
+       "volta": 0.716,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 8,
+       "dia": 12,
+       "fim": 0.437,
+       "volta": 0.431,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 9,
+       "dia": 1,
+       "fim": 0.515,
+       "volta": 0.503,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 10,
+       "dia": 1,
+       "fim": 0.668,
+       "volta": 0.539,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 11,
+       "dia": 5,
+       "fim": 0.789,
+       "volta": 0.675,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 12,
+       "dia": 8,
+       "fim": 0.689,
+       "volta": 0.389,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "suspeita",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 14,
+       "dia": 1,
+       "fim": 0.78,
+       "volta": 0.421,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 15,
+       "dia": 1,
+       "fim": 0.416,
+       "volta": 0.452,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 16,
+       "dia": 3,
+       "fim": 0.345,
+       "volta": 0.449,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 17,
+       "dia": 1,
+       "fim": 0.352,
+       "volta": 0.344,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "equilibrio_inquieto",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 18,
+       "dia": 8,
+       "fim": 0.447,
+       "volta": 0.577,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 19,
+       "dia": 4,
+       "fim": 0.689,
+       "volta": 0.458,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 21,
+       "dia": 2,
+       "fim": 0.518,
+       "volta": 0.524,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 22,
+       "dia": 1,
+       "fim": 0.404,
+       "volta": 0.422,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        4,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 23,
+       "dia": 1,
+       "fim": 0.409,
+       "volta": 0.644,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 24,
+       "dia": 3,
+       "fim": 0.439,
+       "volta": 0.397,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "equilibrio_inquieto",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 25,
+       "dia": 1,
+       "fim": 0.745,
+       "volta": 0.404,
+       "escrito": true,
+       "laco": [
+        "namoro",
+        7,
+        "equilibrio_inquieto",
+        true
+       ],
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 27,
+       "dia": 3,
+       "fim": 0.413,
+       "volta": 0.832,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": [
+        "convivio"
+       ]
+      },
+      {
+       "semente": 28,
+       "dia": 13,
+       "fim": 0.337,
+       "volta": 0.425,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      },
+      {
+       "semente": 29,
+       "dia": 5,
+       "fim": 0.319,
+       "volta": 0.57,
+       "escrito": true,
+       "laco": [
+        "aproximacao",
+        5,
+        "parceria",
+        true
+       ],
+       "causas": []
+      }
+     ]
+    },
+    "vit.teo>vit.lidia": {
+     "vidas": 16,
+     "de": 30,
+     "ic95": [
+      0.361423,
+      0.697676
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 2,
+       "dia": 22,
+       "fim": 0.863,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 3,
+       "dia": 86,
+       "fim": 0.397,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 6,
+       "dia": 41,
+       "fim": 0.668,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 7,
+       "dia": 40,
+       "fim": 0.661,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 8,
+       "dia": 21,
+       "fim": 0.622,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 11,
+       "dia": 57,
+       "fim": 0.463,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 12,
+       "dia": 59,
+       "fim": 0.463,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 13,
+       "dia": 78,
+       "fim": 0.415,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 16,
+       "dia": 50,
+       "fim": 0.727,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 18,
+       "dia": 50,
+       "fim": 0.638,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 19,
+       "dia": 77,
+       "fim": 0.476,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 22,
+       "dia": 56,
+       "fim": 0.566,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 23,
+       "dia": 53,
+       "fim": 0.48,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 24,
+       "dia": 67,
+       "fim": 0.526,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 26,
+       "dia": 54,
+       "fim": 0.552,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 27,
+       "dia": 70,
+       "fim": 0.435,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.davi>vit.ada": {
+     "vidas": 13,
+     "de": 30,
+     "ic95": [
+      0.273775,
+      0.608027
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 0,
+       "dia": 37,
+       "fim": 0.552,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 1,
+       "dia": 50,
+       "fim": 0.328,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 3,
+       "dia": 50,
+       "fim": 0.424,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 4,
+       "dia": 22,
+       "fim": 0.578,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 8,
+       "dia": 41,
+       "fim": 0.594,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 9,
+       "dia": 65,
+       "fim": 0.366,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 12,
+       "dia": 44,
+       "fim": 0.383,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 18,
+       "dia": 53,
+       "fim": 0.659,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 19,
+       "dia": 25,
+       "fim": 0.352,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 23,
+       "dia": 63,
+       "fim": 0.572,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 27,
+       "dia": 69,
+       "fim": 0.35,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 28,
+       "dia": 36,
+       "fim": 0.385,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 29,
+       "dia": 67,
+       "fim": 0.318,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.iris>vit.vera": {
+     "vidas": 3,
+     "de": 30,
+     "ic95": [
+      0.0346,
+      0.256211
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 0,
+       "dia": 89,
+       "fim": 0.309,
+       "volta": 0,
+       "escrito": false,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 5,
+       "dia": 85,
+       "fim": 0.45,
+       "volta": 0,
+       "escrito": false,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      },
+      {
+       "semente": 20,
+       "dia": 46,
+       "fim": 0.687,
+       "volta": 0,
+       "escrito": false,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.gael>vit.marta": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 10,
+       "dia": 82,
+       "fim": 0.302,
+       "volta": 0.042,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.ivo>vit.bia": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": true,
+     "reciproco": 0,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 13,
+       "dia": 84,
+       "fim": 0.341,
+       "volta": 0,
+       "escrito": true,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.caue>vit.marta": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 1,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 20,
+       "dia": 89,
+       "fim": 0.332,
+       "volta": 0.346,
+       "escrito": false,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    },
+    "vit.marta>vit.caue": {
+     "vidas": 1,
+     "de": 30,
+     "ic95": [
+      0.005909,
+      0.166704
+     ],
+     "vinculo_escrito": false,
+     "reciproco": 1,
+     "com_laco": 0,
+     "casos": [
+      {
+       "semente": 20,
+       "dia": 88,
+       "fim": 0.346,
+       "volta": 0.332,
+       "escrito": false,
+       "laco": null,
+       "causas": [
+        "convivio",
+        "convivio"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

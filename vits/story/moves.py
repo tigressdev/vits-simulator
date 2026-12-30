@@ -14,7 +14,8 @@ from ..behavior.options import BREAK, BUSY, Option, approachable
 from ..psychology import emotions
 from ..society import relations, schedule
 from ..simulation.clock import DAY
-from . import bonds, clocks, couples, echo, secrets, terms as T
+from ..simulation.scheduler import P_IMPULSE
+from . import bonds, clocks, couples, echo, phases, plastic, secrets, standing, terms as T
 from .state import climate, climb, count, ensure, feel, log, mate, other, over, shift, tie, ties_of, years
 
 PRIVATE = frozenset(("beijar", "noite_juntos"))
@@ -67,6 +68,11 @@ def _interested(w, v, x, urges) -> bool:
     return bool({T.COURT, T.LONGING, T.DECIDE} & urges) or feel(w, v.id, x.id, T.DESIRE) >= 0.32
 
 
+def _fond(w, v, x, t) -> bool:
+    """Slow love also asks somebody out: attachment and hope inside a courtship, without any fever."""
+    return t is not None and t["kind"] == T.COURTSHIP and v.rel_to(x.id)[V.ATTRACTION] >= 0.3 and feel(w, v.id, x.id, T.HOPE) >= 0.36 and feel(w, v.id, x.id, T.ATTACHMENT) >= 0.2
+
+
 # Conditions written as functions of what the person who starts knows and feels. m: Moment, t: tie, near: same place.
 WHEN = {
     "puxar_assunto": lambda w, v, x, m, t, near, u: v.rel_to(x.id)[V.ATTRACTION] >= 0.25 and _interested(w, v, x, u),
@@ -74,7 +80,7 @@ WHEN = {
     "elogiar": lambda w, v, x, m, t, near, u: v.rel_to(x.id)[V.ADMIRATION] >= 0.3 or v.rel_to(x.id)[V.ATTRACTION] >= 0.35,
     "flertar": lambda w, v, x, m, t, near, u: v.rel_to(x.id)[V.ATTRACTION] >= 0.3 and (x.id == mate(w, v.id) or _interested(w, v, x, u)) and _discreet(w, v, x, near),
     "mensagem": lambda w, v, x, m, t, near, u: not near and (_interested(w, v, x, u) or t is not None and t["climate"] == T.APART),
-    "convidar_cafe": lambda w, v, x, m, t, near, u: not _date_open(w, v.id, x.id) and _interested(w, v, x, u),
+    "convidar_cafe": lambda w, v, x, m, t, near, u: not _date_open(w, v.id, x.id) and (_interested(w, v, x, u) or _fond(w, v, x, t)),
     "convidar_jantar": lambda w, v, x, m, t, near, u: not _date_open(w, v.id, x.id) and (_interested(w, v, x, u) or T.CARE in u),
     "sair_juntos": lambda w, v, x, m, t, near, u: near and not hidden(w, v.id, x.id) and v.rel_to(x.id)[V.ATTRACTION] >= 0.2 and 8 <= m.hour <= 21 and (x.id == mate(w, v.id) or _interested(w, v, x, u)),
     "oferecer_presente": lambda w, v, x, m, t, near, u: near and m.purse >= 2100 and (bool(u) or x.id == mate(w, v.id)),
@@ -94,9 +100,14 @@ WHEN = {
     "terminar": lambda w, v, x, m, t, near, u: near and T.DECIDE in u and bonds.satisfaction(w, v.id, x.id) < 0.42,
     "separar_se": lambda w, v, x, m, t, near, u: near and T.DECIDE in u and t["climate"] in (T.CONFLICT, T.DISTANT, T.SUSPICIOUS) and bonds.strain(w, v.id, x.id) > 0.45,
     "encerrar_uniao": lambda w, v, x, m, t, near, u: near and T.DECIDE in u and (w.time - t["entered"]) > 6 * DAY and bonds.satisfaction(w, v.id, x.id) < 0.36,
-    "tentar_reconciliacao": lambda w, v, x, m, t, near, u: near and (bool({T.LONGING, T.CARE, T.DECIDE} & u)) and bonds.wish_to_reconcile(w, v.id, x.id) > 0.22 and _alone(w, v, x),
+    "tentar_reconciliacao": lambda w, v, x, m, t, near, u: near and (bool({T.LONGING, T.CARE, T.DECIDE} & u)) and bonds.wish_to_reconcile(w, v.id, x.id) > 0.22 and _alone(w, v, x) and _near_again(t),
     "perdoar": lambda w, v, x, m, t, near, u: near and feel(w, v.id, x.id, T.SCAR) > 0.18 and v.rel_to(x.id)[V.RESENTMENT] < 0.5 and bool(u) and knows_harm(w, v.id, x.id),
 }
+
+
+def _near_again(t: dict) -> bool:
+    """Nobody asks somebody to try again out of nowhere: people who parted first need some days of being at ease."""
+    return not over(t) or t["thaw"] >= 0.35
 
 
 def _alone(w, v, x) -> bool:
@@ -201,7 +212,7 @@ def _visit(w, v, x, m, t, kinds, rung, urges, romance) -> list[Option]:
         return []
     a, s = w.content.actions[aid], w.content.story.moves[aid]
     last = v.last.get(f"{aid}>{x.id}")
-    if last is not None and m.t - last < a.cooldown or aid == "tentar_reconciliacao" and bonds.wish_to_reconcile(w, v.id, x.id) <= 0.22:
+    if last is not None and m.t - last < a.cooldown or aid == "tentar_reconciliacao" and (bonds.wish_to_reconcile(w, v.id, x.id) <= 0.22 or not _near_again(t)):
         return []
     from ..behavior.options import PUBLIC_WORK
     s_ = schedule.shift_on(x, m.t)
@@ -254,7 +265,7 @@ def guess(w, v, x, a) -> float:
     """How likely v believes a yes to be. A belief, not the true probability."""
     r = v.rel_to(x.id)
     n = w.story["count"].get(f"nao:{v.id}>{x.id}", 0)
-    z = 0.45 + 0.35 * feel(w, v.id, x.id, T.HOPE) + 0.20 * r[V.AFFECTION] + 0.15 * r[V.FAMILIARITY] - 0.30 * r[V.RESENTMENT] - 0.06 * min(5, n) + 0.10 * (v.traits[8] - 0.5)
+    z = 0.45 + 0.35 * feel(w, v.id, x.id, T.HOPE) + 0.20 * r[V.AFFECTION] + 0.15 * r[V.FAMILIARITY] - 0.30 * r[V.RESENTMENT] - 0.06 * min(5, n) + 0.10 * (phases.mind(w, v)[0][8] - 0.5)
     return max(0.12, min(1.0, z))
 
 
@@ -289,12 +300,20 @@ def build(w, v, x, a, s: dict, m, t: dict | None, urges: set[str], place: str, i
         z = said_at_home(w, v, x)
         if z and a.id in NAMING:
             extra.append(("fear", "O que vão dizer em casa", z))
+    elif t is not None and a.adult and a.group == "romance" and over(t) and own_reason(t, v.id):
+        extra.append(("relation", "O motivo do fim", -1.8 * own_reason(t, v.id)))
     if a.adult and s.get("breach", 0) > 0:
         extra += scruples(w, v, x, s["breach"], near=v.place == x.place)
-    if a.adult:
+    if a.adult or a.id == "tentar_reconciliacao" and over(t):
         why, z = haste(w, v, x, a.id, s)
         if z:
             extra.append(("fear", why, z))
+    z = phases.lean(w, v, a) + 0.7 * phases.warmth(w, v, x, a)
+    if z:
+        extra.append(("emotion", f"Como está nestes dias: {phases.label(w, v.id).lower()}", z))
+    z = firmness(w, x.id, v.id, a)
+    if z:
+        extra.append(("fear", f"{name} já respondeu a essa pergunta", 0.8 * z))
     if a.id in ("contar_boato", "confidenciar") and info:
         extra.append(("context", "Uma história que pede para ser contada", 1.1 * (secrets.urge_to_tell(w, v, x, info["fato"]) if a.id == "contar_boato" else 0.6)))
     if a.id == "contar_a_verdade":
@@ -325,9 +344,18 @@ def own_reason(t: dict, who: str) -> float:
     return max((i["load"] for i in t["issues"] if i["who"] == who and (i["topic"] == "liberdade" or over(t))), default=0.0)
 
 
-def caution(v) -> float:
+def firmness(w, who: str, to: str, a) -> float:
+    """What an earlier no still weighs, in utils. Asking the same big question again is not another draw of the same lot."""
+    if a.id not in BIG:
+        return 0.0
+    n = w.story["count"].get(f"firme:{who}>{to}:{a.id}", 0.0)
+    return -1.6 * n * math.exp(-(w.time - w.story["count"][f"firme.t:{who}>{to}:{a.id}"]) / DAY / 60) if n else 0.0
+
+
+def caution(w, v) -> float:
     """How slowly somebody lets things happen, 0..1."""
-    return min(1.0, max(0.0, 0.55 * (1 - v.traits[6]) + 0.30 * (1 - v.traits[7]) + 0.25 * v.traits[4] - 0.05))
+    tr = phases.mind(w, v)[0]
+    return min(1.0, max(0.0, 0.55 * (1 - tr[6]) + 0.30 * (1 - tr[7]) + 0.25 * tr[4] - 0.05))
 
 
 def haste(w, v, x, aid: str, s: dict) -> tuple[str, float]:
@@ -347,10 +375,11 @@ def haste(w, v, x, aid: str, s: dict) -> tuple[str, float]:
         return "", 0.0
     days = (w.time - t["stepped"]) / DAY
     jump = 1.0 + 0.35 * max(0, goal - t["rung"] - 1)
-    return "Ainda é cedo", -w.p.pace_weight * jump * math.exp(-days / (4.0 + 17.0 * caution(v)))
+    return "Ainda é cedo", -w.p.pace_weight * jump * math.exp(-days / (4.0 + 17.0 * caution(w, v)))
 
 
 NAMING = frozenset(("combinar_exclusividade", "assumir_em_publico"))
+BIG = NAMING | {"tentar_reconciliacao", "declarar_se"}
 AIMS = {"convidar_cafe": T.DATE, "convidar_jantar": T.DATE, "combinar_exclusividade": T.OPEN, "assumir_em_publico": T.OPEN, "noite_juntos": T.INTIMATE, "tentar_reconciliacao": T.DATE}
 
 
@@ -383,7 +412,8 @@ def fidelity(w, v, to: str, breach: float) -> float:
     if t is not None and t["climate"] == T.ENDED:
         return 0.0
     r = v.rel_to(m)
-    excuse = (1 - v.traits[5]) * (0.4 + 0.6 * v.drives[2]) + 0.25 * v.traits[6]
+    tr, dr = phases.mind(w, v)
+    excuse = (1 - tr[5]) * (0.4 + 0.6 * dr[2]) + 0.25 * tr[6]
     k = 0.55 + 1.2 * v.traits[5] + 1.5 * feel(w, v.id, m, T.COMMITMENT) + 0.5 * max(0.0, r[V.AFFECTION]) - 1.0 * r[V.RESENTMENT] - 1.1 * clocks.retaliation(w, v, m) - 0.8 * excuse
     return -w.p.fidelity_weight * breach * max(0.15, k) * (0.5 if t is not None and t["climate"] == T.APART else 1.0)
 
@@ -428,7 +458,19 @@ def answer(w, x, v, a, s: dict) -> list[tuple[str, float]]:
             out.append(("o motivo do fim" if over(t) else "quanto de si quer entregar", -3.8 * why))
         if a.id in NAMING:
             out.append(("o que vão dizer em casa", said_at_home(w, x, v)))
+    z = phases.warmth(w, x, v, a)
+    if z:
+        out.append((f"como está nestes dias: {phases.label(w, x.id).lower()}", z))
+    z = firmness(w, x.id, v.id, a)
+    if z:
+        out.append(("já respondi a essa pergunta", z))
+    if t is not None and a.adult and a.id not in NAMING and a.group == "romance" and over(t) and own_reason(t, x.id):
+        out.append(("o motivo do fim", -2.0 * own_reason(t, x.id)))
     if a.id == "tentar_reconciliacao":
+        if over(t):
+            why, z = haste(w, x, v, a.id, s)
+            if z:
+                out.append((why.lower(), 0.8 * z))
         out.append(("vontade de reatar", 3.0 * bonds.wish_to_reconcile(w, x.id, v.id) - 0.6))
         out.append(("medo de perder", 0.6 * p.loss_weight * bonds.fear_of_loss(w, x.id, v.id)))
     return out
@@ -445,9 +487,15 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
         return
     if a.adult:
         n = w.story["count"][f"nao:{key}"] = w.story["count"].get(f"nao:{key}", 0) + 1
+        phases.refused(w, v, x, a, n)
+        plastic.refused(w, v, x, 1.0 - reply["p"])
         clear = 1.0 - reply["p"]
         days = min(45.0, (0.8 + 1.1 * (n - 1)) * (0.6 + 2.2 * clear))
-        w.story["wait"][key] = w.time + round(days * DAY)
+        w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(days * DAY))  # never shortens a limit already set
+    if a.id in BIG:
+        k = f"{x.id}>{v.id}:{a.id}"
+        w.story["count"][f"firme:{k}"] = min(4.0, 1.0 - firmness(w, x.id, v.id, a) / 1.6)
+        w.story["count"][f"firme.t:{k}"] = w.time
     why = min((z for z in reply["terms"]), key=lambda z: z[1])[0]
     log(w, "recusa", [v.id, x.id], why, act=a.id, p=reply["p"], place=v.place or v.home, far=v.place != x.place)
     count(w, f"recusa_{a.id}")
@@ -469,6 +517,10 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     warm = (s or {}).get("heat", 0.0)
     known = tie(w, v.id, x.id) is not None or f"{v.id}>{x.id}" in w.story["bond"] or f"{x.id}>{v.id}" in w.story["bond"]
     if s is None:
+        phases.befriended(w, v, x, a, q, done)
+        for me, o in ((v, x), (x, v)):
+            plastic.lived(w, me, o, q[me.id], done, INNER.get(a.id, 0.0))
+        standing.lived(w, v, x, a, q, done)
         if known:
             for me, o in ((v, x), (x, v)):
                 bonds.meet(w, me.id, o.id, q[me.id], done, 0.0)
@@ -494,21 +546,29 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     for me, o in ((v, x), (x, v)):
         bonds.meet(w, me.id, o.id, q[me.id], done, warm)
     if warm < 0.05:
-        bonds.surprise(w, x.id, v.id, s.get("signal", 0.5))
+        bonds.surprise(w, x.id, v.id, s.get("signal", 0.5), 1.0 if a.major or s.get("reach", 0) >= T.DATE else 0.3)
     both = q[v.id] > 0 and q[x.id] > 0
     if before is not None and over(before):
         before["thaw"] = min(1.0, before["thaw"] + (w.p.thaw_rate * (1 - before["thaw"]) if both else -0.05)) if before["thaw"] or both else 0.0
     if a.adult and both:
-        reach(w, v, x, s.get("reach", 0), f"{v.name} {a.past.format(alvo=x.name)}", warm)
+        reach(w, v, x, min(s.get("reach", 0), T.FLIRT) if a.id == "convidar_jantar" else s.get("reach", 0), f"{v.name} {a.past.format(alvo=x.name)}", warm)
     if a.adult and warm >= 0.3 and "remoto" not in act.info:
         expose(w, v, x, others, warm, e, act.place)
     if a.id in EFFECT:
         EFFECT[a.id](w, v, x, act, q, both, others, e)
+    burden = s.get("breach", 0.0) * (0.15 + 0.55 * v.traits[5]) if a.adult and s.get("breach", 0) >= 0.4 and relations.breaches(w, v, x.id) else 0.0
+    phases.lived(w, v, x, a, s, q, done, burden)
+    phases.awaken(w, v, x, a, s, q, done)
+    if a.id not in ENDING:
+        for me, o in ((v, x), (x, v)):
+            plastic.lived(w, me, o, q[me.id], done, max(INNER.get(a.id, 0.0), warm, 0.35 if a.adult else 0.0), 0.8 if me is x and s.get("theme") in phases.ATTENTIVE else 0.0, a.id)
+    standing.lived(w, v, x, a, q, done)
     remember_contact(w, v, x, a, s, q, e, act)
     couples.after_contact(w, v.id, x.id, a.id, q[x.id], act.id)
     return e
 
 
+INNER = {"desabafar": 0.45, "confidenciar": 0.45, "perguntar_passado": 0.40, "conversa_franca": 0.35, "ensinar": 0.25, "ajudar": 0.25, "debater": 0.20, "relembrar": 0.30}   # how private an hour is, without being romantic
 CHATTY = frozenset(("puxar_assunto", "relembrar", "mensagem", "sair_juntos", "encontro", "perguntar_passado"))
 
 
@@ -544,7 +604,9 @@ def reach(w, v, x, rung: int, cause: str, warm: float) -> None:
     t = tie(w, v.id, x.id)
     now = t["rung"] if t else 0
     if t is not None and over(t) and rung >= T.DATE:
-        reopen(w, v, x, cause, rung)
+        t["thaw"] = min(1.0, t["thaw"] + 0.15 * (1 - t["thaw"]))
+        if t["thaw"] >= 0.55:      # one evening is an evening; several may be a beginning
+            reopen(w, v, x, cause, rung)
         return
     if rung <= now or rung >= T.OPEN:
         return
@@ -611,6 +673,7 @@ def _gift(w, v, x, act, q, both, others, e):
     """A thing given. What it means is up to whoever receives it."""
     pos, neg, r = echo.appraise(w, x, v.id, "presente")
     receive(w, v, x, pos, neg, 0.10)
+    standing.benefit(w, v.id, x.id, w.content.actions[act.key].cost, "presente", neg)
     e["sense"], e["pos"], e["neg"] = r["sense"], round(pos, 2), round(neg, 2)
 
 
@@ -630,6 +693,7 @@ def _money(w, v, x, act, q, both, others, e):
     flow[f"{v.id}>{x.id}"] = flow.get(f"{v.id}>{x.id}", 0.0) + amount
     pos, neg, r = echo.appraise(w, x, v.id, "dinheiro")
     receive(w, v, x, pos, neg, 0.12)
+    standing.benefit(w, v.id, x.id, amount, "dinheiro", neg)
     e["amount"], e["sense"], e["pos"], e["neg"] = amount, r["sense"], round(pos, 2), round(neg, 2)
     count(w, "dinheiro_dado", amount)
     if mate(w, v.id) and mate(w, v.id) != x.id:
@@ -815,6 +879,8 @@ def boundary(w, who: str, toward: str, days: float, cause: str) -> None:
     key = f"{who}>{toward}"
     w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(days * DAY))
     log(w, "limite", [toward, who], cause, days=round(days, 1))
+    from . import dates
+    dates.call_off(w, toward, who)
 
 
 def _finish(w, v, x, act, q, both, others, e):
@@ -983,3 +1049,41 @@ def deliver(w, data: dict) -> None:
     if t is not None and t["fact"] and not secrets.is_public(w, t["fact"]) and w.rng.uniform("guardou", x.id) < 0.4:  # paper stays in the house
         secrets.drop_clue(w, t["fact"], "carta", x.home, 0.34 + 0.40 * w.rng.uniform("rastro.forca", x.id), x.id, w.content.story.templates["rastros"]["carta"].format(nome=x.name, alvo=v.name))
         count(w, "rastros")
+
+
+# -- messages that wait ---------------------------------------------------------------------------------------------------------
+WORD_WAITS = 14 * 60     # minutes after which silence is taken as silence
+WORD_STEP = 35
+
+
+def leave_word(w, v, x, a) -> None:
+    """The other person is busy or asleep. A message is not a visit: it stays there until they look."""
+    until, key = w.time + WORD_WAITS, f"{v.id}>{x.id}"
+    if w.story["wait"].get(key, 0) < until:
+        w.story["wait"][key] = until
+    count(w, "recados")
+    w.agenda.at(w.time + WORD_STEP, "story_word", {"v": v.id, "x": x.id, "a": a.id, "until": until}, P_IMPULSE, w.rng.tiebreak(w.time, x.id))
+    w.agenda.at(w.time + 3, "free", {"v": v.id}, 4, w.rng.tiebreak(w.time + 3, v.id))
+
+
+def word_read(w, data: dict) -> None:
+    """Did they look at it by now? Reading is not accepting: the answer is decided as it always is."""
+    from ..society import encounters
+    v, x, a = w.vits[data["v"]], w.vits[data["x"]], w.content.actions[data["a"]]
+    key, s = f"{v.id}>{x.id}", w.content.story.moves[data["a"]]
+    if {v.id, x.id} & set(w.story["away"]) or a.adult and not clocks.may(w, v, x):
+        return
+    if a.adult and w.story["wait"].get(key, 0) > data["until"]:
+        return  # a limit was set after the message was sent
+    if w.time >= data["until"]:
+        declined(w, v, x, a, s, None)
+        return
+    hour = w.time % DAY / 60
+    if hour < 7.5 or hour > 22.5 or not encounters.reachable(w, x) or not encounters.reachable(w, v) or at_work(x, w.time) or w.pending is not None:
+        w.agenda.at(w.time + WORD_STEP, "story_word", data, P_IMPULSE, w.rng.tiebreak(w.time, x.id))
+        return
+    if w.story["wait"].get(key) == data["until"]:
+        del w.story["wait"][key]
+    if x.place == (v.place or v.home) and not x.home == v.home:
+        return  # they met before the answer was typed
+    encounters.approach(w, v, Option(a, v.place or v.home, target=x.id, info={}, story=s))

@@ -1,0 +1,11 @@
+# Proposta da equipe, fora do jogo. Existe porque, em 100 vidas de 90 dias, a atração de Íris por Raul nunca passou de 0,30,
+# embora a autora tenha pedido que pudesse crescer.
+[proposal]
+id = "atracao-que-cresce-mais"
+source = "Equipe do motor, depois de ler as 100 vidas de referência da 0.3"
+evidence = "Mediana de 0,21 e máximo de 0,30 no dia 90. Cada bom momento soma pouco, e o costume puxa de volta ao valor inicial em cerca de duas semanas."
+
+[branch]
+question = "E se cada bom momento com Raul pesasse mais para Íris?"
+changes = "A atração de Íris por Raul cresce cerca de três vezes mais rápido. O teto, os caminhos e os limites não mudam."
+awakening = [ { who = "vit.iris", to = "vit.raul", rate = 0.30 } ]

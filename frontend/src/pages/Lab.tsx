@@ -1,19 +1,19 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Dices, Download, FileUp, Play, RotateCcw, Save as SaveIcon, Trash2 } from "lucide-react";
-import { get, post, type Chart, type Comparison, type Decision, type Dist, type Experiment, type LabView, type Param, type Save, type SeedView, type VitView } from "../api";
+import { get, post, type Chart, type Comparison, type Decision, type Dist, type Experiment, type LabView, type Lives, type LivesForm, type Param, type Save, type SeedView, type VitView } from "../api";
 import { useJob, useStore, useView } from "../store";
 import { Empty, Face, Loading, Meter, More, Name, Section, Segmented, Tabs, cr, num, percent, span, upper, useWhen, vitPath } from "../ui";
 import { DecisionReceipt } from "./Vit";
 import { Brief } from "./Street";
 
-const TABS: [string, string][] = [["", "Mundo"], ["pessoa", "Pessoa"], ["decisoes", "Decisões"], ["comparar", "Lite × Deep"], ["experimentos", "Experimentos"], ["modelo", "Modelo"], ["historias", "Histórias"]];
+const TABS: [string, string][] = [["", "Mundo"], ["pessoa", "Pessoa"], ["decisoes", "Decisões"], ["comparar", "Lite × Deep"], ["experimentos", "Experimentos"], ["modelo", "Modelo"], ["historias", "Histórias"], ["vidas", "Duas vidas"]];
 
 export function Lab({ tab }: { tab: string }) {
   return (
     <div className="page lab">
       <header className="page-title"><h1>Laboratório</h1><p>A bancada por trás da cidade. Tudo aqui mexe na simulação de verdade.</p></header>
       <Tabs items={TABS} current={tab} base="lab" label="Bancadas" />
-      {tab === "" ? <World /> : tab === "pessoa" ? <Person /> : tab === "decisoes" ? <Decisions /> : tab === "comparar" ? <Compare /> : tab === "experimentos" ? <Experiments /> : tab === "modelo" ? <Model /> : <Stories />}
+      {tab === "" ? <World /> : tab === "pessoa" ? <Person /> : tab === "decisoes" ? <Decisions /> : tab === "comparar" ? <Compare /> : tab === "experimentos" ? <Experiments /> : tab === "modelo" ? <Model /> : tab === "vidas" ? <TwoLives /> : <Stories />}
     </div>
   );
 }
@@ -35,7 +35,7 @@ function useBench(): [string, (id: string) => void] {
 }
 
 // -- world ---------------------------------------------------------------------------------------------------------
-const SCENARIOS: [string, string][] = [["porto_da_lua", "Porto da Lua, 30 pessoas"], ["sintetica:60/1", "Cidade sintética, 60 pessoas"], ["sintetica:100/1", "Cidade sintética, 100 pessoas"], ["sintetica:300/1", "Cidade sintética, 300 pessoas"]];
+const SCENARIOS: [string, string][] = [["porto_da_lua", "Porto da Lua, 30 pessoas"], ["v03", "Porto da Lua, com as histórias da 0.3"], ["sintetica:60/1", "Cidade sintética, 60 pessoas"], ["sintetica:100/1", "Cidade sintética, 100 pessoas"], ["sintetica:300/1", "Cidade sintética, 300 pessoas"]];
 function World() {
   const { state, send, command, busy } = useStore(), lab = useView<LabView>("laboratory");
   const [seed, setSeed] = useState(String(state.seed)), [mode, setMode] = useState<"lite" | "deep">(state.mode), [scenario, setScenario] = useState(state.scenario);
@@ -253,6 +253,53 @@ function Stories() {
           <More label="Cenas e escolhas possíveis">{s.stages.map((g) => <div key={g.id} className="stage"><p><b><Name id={g.actor} /></b> {g.prompt}</p><ul className="plain">{g.choices.map((c) => <li key={c.id}>{c.label}{c.cost && <small>{c.cost}</small>}</li>)}</ul></div>)}</More>
         </article>))}
       <Section title="Escritas, ainda sem programação"><ul className="plain">{written.map((s) => <li key={s.id}><b>{s.title}</b>: {s.logline} <small>{s.houses.map((h) => houses.get(h)?.name).filter(Boolean).join(", ")}</small></li>)}</ul></Section>
+    </>
+  );
+}
+
+// -- two lives ------------------------------------------------------------------------------------------------------------------------------------
+const TRAITS: [string, string][] = [["honesty", "Honestidade"], ["impulsivity", "Impulsividade"], ["risk_tolerance", "Gosto pelo risco"], ["emotionality", "Emotividade"], ["assertiveness", "Firmeza"]];
+const DRIVES: [string, string][] = [["romance", "Romance"], ["autonomy", "Autonomia"], ["security", "Segurança"], ["recognition", "Reconhecimento"], ["adventure", "Aventura"], ["family", "Família"]];
+/** Same seed, one difference. The open game is not touched. */
+function TwoLives() {
+  const { fail } = useStore(), { job, running, start, cancel } = useJob<Lives>(), [form, setForm] = useState<LivesForm | null>(null);
+  const [line, setLine] = useState("B"), [seed, setSeed] = useState("7"), [days, setDays] = useState(30), [a, setA] = useState(""), [b, setB] = useState(""), [who, setWho] = useState(""), [what, setWhat] = useState("honesty"), [value, setValue] = useState(0.5), [memory, setMemory] = useState(1);
+  useEffect(() => { get<LivesForm>("lives").then(setForm, fail); }, [fail]);
+  const names = useMemo(() => new Map(form?.people.map((p) => [p.id, p.name])), [form]);
+  if (!form) return <Loading />;
+  const story = form.lines.find((l) => l.id === line) ?? form.lines[0], branches = form.branches, groups = [[line, "Desta história"], ...form.lines.filter((l) => l.id !== line).map((l) => [l.id, l.title])], group = TRAITS.some(([k]) => k === what) ? "traits" : "drives";
+  const adults = form.people.filter((p) => p.age >= 18), own = (id: string, k: string) => { const p = form.people.find((x) => x.id === id); return p ? p.traits[k] ?? p.drives[k] ?? 0.5 : 0.5; };
+  const side = (id: string) => { const x = form.branches.find((y) => y.id === id); return x ? { branches: [x.id, ...x.requires] } : {}; };
+  const B = { ...side(b), ...(who ? { who, [group]: { [what]: value } } : {}), ...(memory !== 1 ? { memory } : {}) };
+  const valid = /^\d{1,9}$/.test(seed), same = JSON.stringify(side(a)) === JSON.stringify(B), r = job?.status === "pronto" ? job.result : null;
+  const pick = (label: string, v: string, set: (x: string) => void) => <label>{label} <select value={v} onChange={(e) => set(e.target.value)}><option value="">Como foi escrita</option>{groups.map(([id, title]) => <optgroup key={id} label={title}>{branches.filter((x) => x.line === id).map((x) => <option key={x.id} value={x.id}>{x.title}</option>)}</optgroup>)}</select>{v && <small>{branches.find((x) => x.id === v)?.changes}</small>}</label>;
+  return (
+    <>
+      <p>A mesma cidade vive duas vezes, com a mesma semente. Você muda uma coisa na segunda vida e vê onde elas se separam. A partida aberta não é tocada.</p>
+      <form className="recipe" onSubmit={(e) => { e.preventDefault(); void start("whatif", { line, seed: Number(seed), days, a: side(a), b: B }); }}>
+        <label>História <select value={line} onChange={(e) => { setLine(e.target.value); setA(""); setB(""); setWho(""); }}>{form.lines.map((l) => <option key={l.id} value={l.id}>{l.title}</option>)}</select><small>{story.people.map((p) => names.get(p)).filter(Boolean).join(", ")}</small></label>
+        <label>Semente <input inputMode="numeric" value={seed} aria-invalid={!valid} onChange={(e) => setSeed(e.target.value.trim())} /></label>
+        <label>Dias <input type="range" min={3} max={form.limit} value={days} onChange={(e) => setDays(Number(e.target.value))} /><output>{days}</output></label>
+        {pick("Primeira vida", a, setA)}
+        {pick("Segunda vida", b, setB)}
+        <label>Na segunda, outra pessoa por dentro <select value={who} onChange={(e) => { setWho(e.target.value); setValue(own(e.target.value, what)); }}><option value="">ninguém</option>{adults.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}</select></label>
+        {who && <><label>O que muda <select value={what} onChange={(e) => { setWhat(e.target.value); setValue(own(who, e.target.value)); }}>{[...TRAITS, ...DRIVES].map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select><small>Na história escrita: {num(own(who, what) * 100)}</small></label><label>Valor <input type="range" min={0} max={100} value={Math.round(value * 100)} onChange={(e) => setValue(Number(e.target.value) / 100)} /><output>{num(value * 100)}</output></label></>}
+        <label title="1 é o normal. 0 apaga o peso, não a lembrança.">Lembranças <input type="range" min={0} max={30} value={Math.round(memory * 10)} onChange={(e) => setMemory(Number(e.target.value) / 10)} /><output>{num(memory, 1)}</output></label>
+        <p className="quiet">Peso das lembranças na segunda vida: 1 é o normal, 0 apaga o peso e deixa a lembrança.</p>
+        <button className="primary" disabled={running || !valid || same}><Play size={18} aria-hidden /> {same ? "Mude alguma coisa na segunda" : "Viver as duas"}</button>
+      </form>
+      {running && <Progress job={job} cancel={cancel} />}
+      {job?.status === "erro" && <p className="problem">{job.error}</p>}
+      {r && <>
+        <Section title={r.first_here ? `As vidas se separam no dia ${Math.floor(r.first_here.day) + 1}` : "Nenhuma diferença entre estas pessoas"} aside={`${r.question.days} dias, semente ${r.question.seed}`}>
+          {r.first_here && <div className="two wide">{(["a", "b"] as const).map((k, i) => <div key={k}><h3>{r.titles[i]}</h3><p>{r.first_here![k]?.text ?? "Nada, nesse momento."}</p></div>)}</div>}
+          <p className="quiet">Uma semente mostra um caminho possível. Para saber o que costuma acontecer, veja o relatório de romance, que repete cada pergunta em dezenas de sementes.</p>
+        </Section>
+        {r.pairs.map((p) => <Section key={p.pair.join()} title={p.pair.map((x) => names.get(x) ?? x).join(" e ")}>
+          <p><b>Primeira vida:</b> {p.ends[0]}.<br /><b>Segunda vida:</b> {p.ends[1]}.</p>
+          <table className="versus"><thead><tr><th>No fim, de 0 a 100</th><th>1ª vida</th><th>2ª vida</th></tr></thead><tbody>{p.rows.map((x) => <tr key={x.who + x.what}><td>{upper(x.what)}<small>de {names.get(x.who) ?? x.who} por {names.get(x.to) ?? x.to}</small></td><td>{num(x.a * 100)}</td><td>{num(x.b * 100)}</td></tr>)}</tbody></table></Section>)}
+        <Section title="O que aconteceu em cada uma"><div className="two wide">{r.worlds.map((w, i) => <div key={i}><h3>{r.titles[i]}</h3>{w.events.length ? <ul className="plain">{w.events.map((e) => <li key={e.id}><b>Dia {Math.floor(e.day) + 1}.</b> {e.text}</li>)}</ul> : <Empty>Nada de peso.</Empty>}{w.problems.length > 0 && <p className="problem">{w.problems[0]}</p>}</div>)}</div></Section>
+      </>}
     </>
   );
 }

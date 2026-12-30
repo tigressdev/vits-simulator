@@ -111,7 +111,7 @@ meaning = "Menor intervalo entre duas cartas da mesma pessoa para a mesma pessoa
 id = "thaw_rate"
 name = "degelo por conversa"
 group = "relações"
-value = 0.05
+value = 0.03
 range = [0.01, 0.20]
 unit = "fração por contato bom"
 meaning = "Quanto cada bom contato diminui a estranheza entre duas pessoas que já tinham terminado."
@@ -315,3 +315,133 @@ value = 0.09
 range = [0.0, 0.3]
 unit = "probabilidade por dia"
 meaning = "Chance diária de quem mora junto reparar num rastro que está à vista."
+[[param]]
+id = "evening_weight"
+name = "peso de uma noite boa"
+group = "relações"
+value = 0.8
+range = [0.0, 2.4]
+unit = "utilidade"
+meaning = "Quanto um encontro que correu bem anima cada pessoa a dar o passo seguinte. Hipótese de desenho."
+
+# ---------------------------------------------------------------- V0.3.1, experimental: as quatro chaves nascem desligadas
+[[param]]
+id = "plastic_attraction"
+name = "atração que se aprende"
+group = "revisão V0.3.1"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "0 mantém a regra da V0.3. 1 liga a atração em três camadas: predisposição, hábito aprendido e impressão do momento. Hipótese de desenho."
+[[param]]
+id = "drive_independence"
+name = "motivações sem supressão mútua"
+group = "revisão V0.3.1"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "0 divide um total fixo entre as motivações. 1 mede cada uma contra a ficha aprovada: um desejo novo soma, em vez de apagar os outros. Hipótese de desenho."
+[[param]]
+id = "memory_roles"
+name = "papéis nas lembranças"
+group = "revisão V0.3.1"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 lê quem fez, quem aconselhou e quem só foi citado em cada lembrança. Hipótese de desenho."
+[[param]]
+id = "status_layer"
+name = "dinheiro, prestígio e obrigação"
+group = "revisão V0.3.1"
+value = 0.0
+range = [0.0, 1.0]
+unit = "chave"
+meaning = "1 liga prestígio, ambição, interesse e obrigação como medidas separadas. Hipótese de desenho."
+[[param]]
+id = "spark_step"
+name = "impressão de um bom momento"
+group = "revisão V0.3.1"
+value = 0.1
+range = [0.03, 0.25]
+unit = "fração por contato"
+meaning = "Quanto uma qualidade descoberta agora aparece na atração do momento. Hipótese de desenho."
+[[param]]
+id = "spark_days"
+name = "duração da impressão"
+group = "revisão V0.3.1"
+value = 6.0
+range = [2.0, 14.0]
+unit = "dias"
+meaning = "Tempo em que a impressão do momento se apaga se nada a repete. Hipótese de desenho."
+[[param]]
+id = "evidence_days"
+name = "memória da evidência"
+group = "revisão V0.3.1"
+value = 21.0
+range = [7.0, 60.0]
+unit = "dias"
+meaning = "Por quanto tempo experiências separadas ainda se somam. Hipótese de desenho."
+[[param]]
+id = "pull_threshold"
+name = "limiar de mudança"
+group = "revisão V0.3.1"
+value = 0.04
+range = [0.02, 0.2]
+unit = "evidência"
+meaning = "Evidência acumulada necessária para a atração habitual sair do lugar. Hipótese de desenho."
+[[param]]
+id = "pull_reversal"
+name = "resistência a voltar atrás"
+group = "revisão V0.3.1"
+value = 0.8
+range = [0.0, 2.0]
+unit = "fração do limiar"
+meaning = "Quanto o limiar sobe quando a evidência contradiz a última mudança. Hipótese de desenho."
+[[param]]
+id = "pull_rate"
+name = "ritmo do aprendizado"
+group = "revisão V0.3.1"
+value = 0.25
+range = [0.05, 0.6]
+unit = "fração por dia"
+meaning = "Parte da evidência acima do limiar que vira hábito em um dia. Hipótese de desenho."
+[[param]]
+id = "pull_line"
+name = "linha da decepção"
+group = "revisão V0.3.1"
+value = 0.08
+range = [-0.1, 0.25]
+unit = "avaliação"
+meaning = "Abaixo desta avaliação, o contato afasta em vez de aproximar. Hipótese de desenho."
+[[param]]
+id = "pull_shock"
+name = "peso de uma quebra"
+group = "revisão V0.3.1"
+value = 0.55
+range = [0.0, 1.0]
+unit = "fração"
+meaning = "Quanto uma quebra de confiança corta de uma vez na atração habitual. Hipótese de desenho."
+[[param]]
+id = "pull_forget_days"
+name = "esquecimento da atração"
+group = "revisão V0.3.1"
+value = 300.0
+range = [90.0, 600.0]
+unit = "dias"
+meaning = "Ritmo em que a atração sem contato se apaga, até metade do que já foi. Hipótese de desenho."
+[[param]]
+id = "status_weight"
+name = "peso do interesse em portas abertas"
+group = "revisão V0.3.1"
+value = 1.4
+range = [0.0, 4.0]
+unit = "utilidade"
+meaning = "Quanto a possibilidade de abrir uma porta anima alguém a puxar conversa. Hipótese de desenho."
+[[param]]
+id = "pull_gain"
+name = "peso de cada experiência"
+group = "revisão V0.3.1"
+value = 0.4
+range = [0.1, 1.0]
+unit = "fração por contato"
+meaning = "Quanto do que falta aprender um único contato acrescenta à evidência. Hipótese de desenho."

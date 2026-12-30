@@ -1,0 +1,76 @@
+# Estados transitórios: como alguém está por uns dias. Não são tipos de pessoa nem termos clínicos.
+# A ficha (traços e motivações) não muda quando o estado muda. O estado só age na vida privada:
+# procurar alguém, responder a alguém, sentir-se perto. Trabalho, contas e deveres usam sempre a ficha.
+#
+#   drives, traits  quanto se soma à ficha, só nas decisões da vida privada (-1 a 1)
+#   warm            quanto pesa em gestos de romance: o número é multiplicado pelo que a pessoa já sente por aquela outra
+#                   (attraction, trust, admiration, novelty). "base" vale para qualquer um.
+#   care            o mesmo, em gestos de cuidado e conversa franca
+#   closeness       quanto um bom momento vira apego e intimidade revelada (1 = como sempre)
+# Nenhum estado cria atração, dá consentimento ou obriga a agir. Os números são escolha de modelagem da equipe.
+
+[[phase]]
+id = "controle"
+name = "No comando"
+about = "Trabalho, rotina e decisões calculadas."
+closeness = 0.9
+[[phase]]
+id = "inquietude"
+name = "Inquietação"
+about = "O corpo quer ir a algum lugar e a agenda não diz qual."
+drives = { adventure = 0.16, autonomy = 0.08, comfort = -0.06 }
+traits = { impulsivity = 0.10, risk_tolerance = 0.10 }
+warm = { novelty = 0.35 }
+closeness = 0.9
+[[phase]]
+id = "busca"
+name = "Vontade de novidade"
+about = "Desejo mais alto, curiosidade por quem já a atrai, menos paciência com a prudência."
+drives = { romance = 0.24, adventure = 0.24, security = -0.14 }
+traits = { impulsivity = 0.18, risk_tolerance = 0.24, assertiveness = 0.08 }
+warm = { attraction = 1.0, novelty = 0.5 }
+closeness = 0.7
+[[phase]]
+id = "vitrine"
+name = "Vontade de ser vista"
+about = "Um elogio pesa mais do que de costume. Quem admira ganha pontos por admirar."
+drives = { recognition = 0.30, romance = 0.10 }
+traits = { extraversion = 0.10, assertiveness = 0.10, risk_tolerance = 0.10 }
+warm = { attraction = 0.5, admiration = 0.7 }
+closeness = 0.7
+[[phase]]
+id = "recolhimento"
+name = "Recolhimento"
+about = "Responde depois. Prefere a própria casa."
+drives = { romance = -0.16, belonging = -0.14, comfort = 0.14 }
+traits = { extraversion = -0.14, risk_tolerance = -0.08 }
+warm = { base = -1.3 }
+care = { base = -0.5, trust = 0.6 }
+closeness = 0.8
+[[phase]]
+id = "abertura"
+name = "Vulnerável e perto"
+about = "Diz mais do que planejava, a quem confia."
+drives = { affection = 0.22, romance = 0.06, autonomy = -0.10 }
+traits = { emotionality = 0.08 }
+warm = { base = -0.4, trust = 1.3 }
+care = { trust = 1.2 }
+closeness = 1.5
+[[phase]]
+id = "limite"
+name = "Limite"
+about = "Diz não sem explicar. Escolhe quem entra."
+drives = { autonomy = 0.20, romance = -0.06 }
+traits = { assertiveness = 0.18, risk_tolerance = -0.10 }
+warm = { base = -1.6, trust = 1.7 }
+care = { base = -0.4, trust = 0.9 }
+closeness = 0.9
+[[phase]]
+id = "amparo"
+name = "Amparo e descanso"
+about = "Aceita ajuda. As coisas voltam ao tamanho delas."
+drives = { affection = 0.10, comfort = 0.10 }
+traits = { impulsivity = -0.06, emotionality = -0.08 }
+warm = { base = -0.2, trust = 0.6 }
+care = { trust = 0.9 }
+closeness = 1.2

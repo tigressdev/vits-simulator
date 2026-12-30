@@ -11,7 +11,7 @@ title = "O copo de água"
 place = "casa.varela"
 hour = 21.25
 minutes = 40
-days = [6, 170]
+days = [10, 170]
 when = [ { tie = { a = "vit.raul", b = "vit.yara", climates = ["desgaste", "distancia", "conflito", "suspeita", "equilibrio_inquieto"] } } ]
 required = ["vit.yara", "vit.raul"]
 opening = "Desde o hospital, Yara deixa um copo de água na cabeceira de Raul. Há quatro anos ela o enche sem pensar. Hoje pensou."
@@ -54,7 +54,7 @@ effects = [
 id = "sentar"
 label = "Levar o copo e sentar na beira da cama"
 cost = "Vai ter de dizer o que está pensando."
-base = -0.3
+base = 0.7
 drives = { affection = 0.5, justice = 0.2, comfort = -0.3 }
 traits = { honesty = 0.5, assertiveness = 0.4 }
 ties = { "vit.raul" = { hope = 0.7, disclosure = 0.4 } }
@@ -382,7 +382,7 @@ effects = [
 id = "como_vai"
 label = "Perguntar como ele está, e esperar a resposta"
 cost = "Esperar a resposta é a parte perigosa."
-base = -0.3
+base = 0.2
 drives = { affection = 0.5, belonging = 0.3 }
 traits = { openness = 0.3, risk_tolerance = 0.3 }
 ties = { "vit.ivo" = { attachment = 0.8, disclosure = 0.4, desire = 0.5 } }
@@ -444,7 +444,7 @@ effects = [
 id = "pagina_dobrada"
 label = "Dizer que ainda guarda a planta da passarela"
 cost = "Guardar é uma coisa. Dizer que guarda é outra."
-base = -0.8
+base = 1.1
 drives = { affection = 0.5, romance = 0.3 }
 traits = { honesty = 0.4, risk_tolerance = 0.3 }
 ties = { "vit.yara" = { attachment = 0.9, desire = 0.6 }, "vit.marta" = { commitment = -0.5 } }
@@ -575,7 +575,7 @@ title = "Pauta do almoço"
 place = "casa.salles"
 hour = 12.5
 minutes = 60
-days = [6, 60]
+days = [16, 60]
 weekdays = [5, 6]
 when = [ { tie = { a = "vit.ivo", b = "vit.marta", kinds = ["casamento"], climates = ["parceria", "equilibrio_inquieto", "desgaste", "reconciliacao"] } } ]
 required = ["vit.marta", "vit.ivo"]
@@ -777,7 +777,7 @@ effects = [
 id = "do_jeito_dele"
 label = "Pegar as chaves e deixar o preço para depois"
 cost = "O depois tem dono."
-base = -0.5
+base = 1.7
 drives = { comfort = 0.4, competence = 0.3, affection = 0.2 }
 traits = { conscientiousness = -0.5, risk_tolerance = 0.4 }
 ties = { "vit.raul" = { attachment = 0.5, hope = 0.5 } }
@@ -794,6 +794,7 @@ effects = [
 id = "outro_lugar"
 label = "Recusar e pedir o salão da escola à Câmara"
 cost = "O chão da escola também é firme. A fila é maior."
+base = 1.5
 drives = { autonomy = 0.5, justice = 0.3, comfort = -0.3 }
 traits = { assertiveness = 0.5, agreeableness = -0.2 }
 bonds = { "vit.raul" = { trust = -0.8 } }
@@ -949,7 +950,7 @@ effects = [
 id = "com_regra"
 label = "Aceitar, com regra e prazo"
 cost = "Vai chamar pelo nome uma coisa que ele preferia sem nome."
-base = -0.6
+base = 1.2
 drives = { comfort = 0.5, wealth = 0.4, autonomy = 0.2, adventure = 0.3 }
 traits = { risk_tolerance = 0.5, honesty = 0.3, impulsivity = 0.3 }
 ties = { "vit.raul" = { desire = 0.4, attachment = 0.3 } }

@@ -1,6 +1,14 @@
 # Mudanças
 
+## Em revisão: 0.3.1 (`experiment/v031-human-relationships`)
+
+- Atração aprendida, ambição sem supressão, papéis nas lembranças, dinheiro e prestígio, todos desligados por padrão.
+- Auditorias, vinte versões experimentais, confirmação com trinta vidas e análise de sensibilidade em `reports/v031/`.
+- `VITS_LABORATORIO_COMPLETO.html`: cinco páginas em abas, sem servidor. Gerado por `python -m vits.experiments.bundle`.
+
 ## Em desenvolvimento: 0.3 (`feature/v03-romance-story-lab`)
+
+- Atualização de Íris, comparação de duas vidas, Crônicas, relatório e revisão da autora.
 
 - Camada de histórias que só existe nos cenários `v03`; com ela desligada, o motor mantém as assinaturas da branch.
 - Relações com apego, compromisso, novidade, desejo, esperança, ciúme, cicatriz e intimidade.

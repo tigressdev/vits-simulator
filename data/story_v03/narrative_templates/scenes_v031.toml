@@ -1,0 +1,280 @@
+# Propostas para financiar os estudos de Eva (V0.3.1, experimental). Uma por fonte. Aceitar dinheiro não é sinal de interesse por ninguém:
+# nenhum efeito daqui toca atração, desejo ou compromisso, e um teste confere isso.
+
+[[scene]]
+id = "estudos_familia"
+line = "H"
+branches = ["EVA-A1"]
+proposes = "Condição experimental: não aconteceu no cânone."
+title = "A mensalidade no guardanapo"
+place = "casa.varela"
+hour = 19.75
+minutes = 40
+days = [4, 90]
+when = []
+required = ["vit.eva", "vit.raul"]
+opening = "Raul escreveu o valor de uma mensalidade num guardanapo e o empurrou até o prato de Eva, que não tinha queijo."
+absence = "O guardanapo ficou na mesa. {ausente} não jantou em casa."
+[[scene.stage]]
+id = "proposta"
+actor = "vit.eva"
+prompt = "O número está certo. Ele pesquisou."
+[[scene.stage.choice]]
+id = "aceitar"
+label = "Aceitar a mensalidade"
+cost = "Ele vai contar no almoço de sábado."
+drives = { knowledge = 0.8, wealth = 0.5, security = 0.3, autonomy = -0.4 }
+bonds = { "vit.raul" = { trust = 0.9, affection = 0.4, resentment = -0.6 } }
+fears = ["dependencia"]
+outcome = "Eva guardou o guardanapo no bolso da mochila. Raul pediu o sal, que estava na frente dele."
+effects = [
+  { support = { from = "vit.raul", to = "vit.eva", amount = 40, worth = 0, memo = "mensalidade de Eva", source = "família", strings = 0.7, conditions = "voltar ao curso neste semestre", expects = "almoço em casa aos sábados", others = ["edital da escola", "crédito do banco", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Aceitei a mensalidade. O número estava num guardanapo, com a letra dele. Ele pesquisou o valor e não comentou.", pos = 0.46, neg = 0.44, importance = 0.7, about = ["vit.raul"], tags = ["familia", "dinheiro"] } },
+  { rel = { from = "vit.eva", to = "vit.raul", affection = 0.03 } },
+]
+[[scene.stage.choice]]
+id = "contrato"
+label = "Aceitar com contrato, sem cláusula de almoço"
+cost = "Vai ter de negociar com quem escreve contratos."
+base = -0.2
+drives = { knowledge = 0.6, autonomy = 0.4, justice = 0.3, wealth = 0.3 }
+traits = { assertiveness = 0.5, honesty = 0.3 }
+bonds = { "vit.raul" = { respect = 0.4 } }
+outcome = "Eva virou o guardanapo e escreveu três cláusulas. Raul riscou uma, ela riscou o risco. Os dois assinaram."
+effects = [
+  { support = { from = "vit.raul", to = "vit.eva", amount = 40, worth = 0, memo = "mensalidade de Eva, com contrato", source = "família", strings = 0.2, conditions = "nenhuma além do contrato", expects = "nada, por escrito", others = ["edital da escola", "crédito do banco", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Meu pai assinou um guardanapo sem chamar o advogado. Vou plastificar.", pos = 0.72, neg = 0.16, importance = 0.76, about = ["vit.raul"], tags = ["familia", "dinheiro", "orgulho"] } },
+  { rel = { from = "vit.eva", to = "vit.raul", respect = 0.06, trust = 0.04, resentment = -0.04 } },
+]
+[[scene.stage.choice]]
+id = "recusar"
+label = "Devolver o guardanapo"
+cost = "O curso continua trancado."
+drives = { autonomy = 0.6, justice = 0.4 }
+traits = { assertiveness = 0.3 }
+bonds = { "vit.raul" = { resentment = 0.6, trust = -0.5 } }
+image = { courage = 0.3 }
+outcome = "Eva dobrou o guardanapo e o devolveu embaixo do copo dele. Disse que ia dar um jeito. Raul perguntou qual, e era uma pergunta de verdade."
+effects = [
+  { keep = { who = "vit.eva", text = "Devolvi o guardanapo. Ele perguntou que jeito eu ia dar e eu não tinha resposta. Fiquei com raiva da pergunta.", pos = 0.24, neg = 0.4, importance = 0.64, about = ["vit.raul"], tags = ["familia", "dinheiro"] } },
+]
+
+[[scene]]
+id = "estudos_edital"
+line = "H"
+branches = ["EVA-A2"]
+proposes = "Condição experimental: não aconteceu no cânone."
+title = "O edital da escola"
+place = "lugar.cozinha"
+hour = 14.25
+minutes = 45
+days = [4, 90]
+when = []
+required = ["vit.eva"]
+opening = "O edital da Escola do Cais tem quatro páginas e está preso no mural da Cozinha com um ímã em forma de cenoura."
+absence = "O edital caiu atrás do fogão. {ausente} não passou por ali."
+[[scene.stage]]
+id = "proposta"
+actor = "vit.eva"
+prompt = "Uma vaga. Relatório por semestre. Nenhum sobrenome no formulário."
+[[scene.stage.choice]]
+id = "aceitar"
+label = "Inscrever-se e ficar com a bolsa"
+cost = "Um relatório por semestre, com nota de rodapé."
+drives = { knowledge = 0.8, wealth = 0.4, autonomy = 0.3, security = 0.2 }
+outcome = "Eva preencheu o formulário na bancada, entre duas panelas. No campo observações escreveu uma nota de rodapé. A bolsa saiu."
+effects = [
+  { support = { from = "ext.edital", to = "vit.eva", amount = 30, worth = 0, memo = "bolsa independente", source = "bolsa independente", strings = 0.0, conditions = "relatório por semestre", expects = "nada", others = ["crédito do banco", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Ganhei a bolsa sem ninguém perguntar de quem eu era filha.", pos = 0.84, neg = 0.04, importance = 0.8, about = [], tags = ["orgulho", "aprendizado", "dinheiro"] } },
+]
+[[scene.stage.choice]]
+id = "recusar"
+label = "Deixar a vaga para quem não tem cobertura com vista"
+cost = "É a única vaga."
+base = -0.3
+drives = { justice = 0.8, knowledge = -0.3 }
+traits = { agreeableness = 0.3, honesty = 0.2 }
+outcome = "Eva leu as quatro páginas até o fim e devolveu o edital ao ímã. A filha do vendedor de peixe tinha perguntado o prazo na véspera."
+effects = [
+  { keep = { who = "vit.eva", text = "Deixei a vaga para outra pessoa. Foi certo e doeu do mesmo jeito.", pos = 0.4, neg = 0.36, importance = 0.66, about = [], tags = ["justica", "aprendizado"] } },
+]
+[[scene.stage.choice]]
+id = "esperar"
+label = "Levar o edital para pensar em casa"
+cost = "O prazo não pensa."
+base = -0.4
+drives = { comfort = 0.3 }
+traits = { conscientiousness = 0.2, impulsivity = -0.4 }
+outcome = "Eva dobrou o edital no bolso de trás. Sentou em cima dele o caminho todo."
+effects = [
+  { keep = { who = "vit.eva", text = "Levei o edital para casa e deixei passar o prazo lendo o edital.", pos = 0.1, neg = 0.4, importance = 0.46, about = [], tags = ["aprendizado"] } },
+]
+
+[[scene]]
+id = "estudos_credito"
+line = "H"
+branches = ["EVA-A3"]
+proposes = "Condição experimental: não aconteceu no cânone."
+title = "Crédito com carência"
+place = "lugar.banco"
+hour = 14.5
+minutes = 45
+days = [4, 90]
+when = []
+required = ["vit.eva", "vit.vera"]
+opening = "Vera pôs três folhas na mesa: o valor, o prazo e a soma do que se paga por não ter lido as outras duas."
+absence = "As três folhas voltaram à gaveta. {ausente} não apareceu."
+[[scene.stage]]
+id = "proposta"
+actor = "vit.eva"
+prompt = "Vera lê em voz baixa a parte que os outros bancos escrevem em letra menor."
+[[scene.stage.choice]]
+id = "aceitar"
+label = "Assinar o crédito"
+cost = "Uma dívida com data."
+drives = { knowledge = 0.8, wealth = 0.5, security = 0.3, autonomy = -0.4 }
+bonds = { "vit.vera" = { trust = 0.5 } }
+fears = ["dependencia"]
+outcome = "Eva assinou nas três folhas. Vera carimbou e desejou boa aula, que no banco é quase um abraço."
+effects = [
+  { debt = { debtor = "vit.eva", creditor = "inst.banco", amount = 30, reason = "crédito estudantil" } },
+  { support = { from = "inst.banco", to = "vit.eva", amount = 30, worth = 0, memo = "crédito estudantil", source = "instituição", strings = 0.5, conditions = "devolver em prestações", expects = "pontualidade", others = ["edital da escola", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Devo ao banco. Pelo menos o banco não quer que eu almoce com ele.", pos = 0.44, neg = 0.36, importance = 0.64, about = ["vit.vera"], tags = ["divida", "aprendizado"] } },
+]
+[[scene.stage.choice]]
+id = "contrato"
+label = "Pedir para riscar a cláusula de fiador"
+cost = "O fiador seria o pai."
+base = -0.2
+drives = { knowledge = 0.6, autonomy = 0.4, justice = 0.3, wealth = 0.3 }
+traits = { assertiveness = 0.5, honesty = 0.3 }
+bonds = { "vit.vera" = { respect = 0.3 } }
+outcome = "Eva pediu para riscar o fiador. Vera pensou em quarta-feira, riscou, e baixou o valor pela metade."
+effects = [
+  { debt = { debtor = "vit.eva", creditor = "inst.banco", amount = 15, reason = "crédito estudantil sem fiador" } },
+  { support = { from = "inst.banco", to = "vit.eva", amount = 15, worth = 0, memo = "crédito estudantil sem fiador", source = "instituição", strings = 0.3, conditions = "metade do valor, sem fiador", expects = "pontualidade", others = ["edital da escola", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Vera riscou o nome do meu pai do contrato com régua.", pos = 0.7, neg = 0.14, importance = 0.7, about = ["vit.vera"], tags = ["divida", "orgulho"] } },
+  { rel = { from = "vit.eva", to = "vit.vera", trust = 0.06, respect = 0.06 } },
+]
+[[scene.stage.choice]]
+id = "recusar"
+label = "Devolver as três folhas"
+cost = "Vai ter de achar outro caminho."
+drives = { autonomy = 0.6, justice = 0.4 }
+traits = { assertiveness = 0.3 }
+image = { courage = 0.3 }
+outcome = "Eva devolveu as folhas alinhadas. Vera disse que o não também tem carência e que a proposta valia até o fim do mês."
+effects = [
+  { keep = { who = "vit.eva", text = "Recusei o crédito e Vera guardou a proposta. Ninguém tinha guardado um não meu antes.", pos = 0.42, neg = 0.16, importance = 0.54, about = ["vit.vera"], tags = ["divida"] } },
+]
+
+[[scene]]
+id = "estudos_mecenas"
+line = "H"
+branches = ["EVA-A4"]
+proposes = "Condição experimental: não aconteceu no cânone."
+title = "Uma vaga na restauração"
+place = "lugar.camara"
+hour = 15.5
+minutes = 45
+days = [4, 90]
+when = []
+required = ["vit.eva", "vit.otavio"]
+opening = "Otávio mostrou a vaga de aprendiz na restauração do teto da Câmara e, na mesma pasta, o lugar em que ela apareceria na fotografia."
+absence = "A pasta ficou aberta na página da fotografia. {ausente} faltou."
+[[scene.stage]]
+id = "proposta"
+actor = "vit.eva"
+prompt = "A vaga é boa. A fotografia tem um brasão."
+[[scene.stage.choice]]
+id = "aceitar"
+label = "Aceitar a vaga e a fotografia"
+cost = "Uma republicana embaixo de um brasão."
+drives = { knowledge = 0.8, wealth = 0.5, security = 0.3, autonomy = -0.4 }
+bonds = { "vit.otavio" = { trust = 0.5, respect = 0.5 } }
+fears = ["dependencia"]
+outcome = "Eva aceitou. Na fotografia ela aparece de lado, com uma espátula na mão, olhando para o brasão como quem procura a rachadura."
+effects = [
+  { support = { from = "vit.otavio", to = "vit.eva", amount = 10, worth = 20, memo = "vaga de aprendiz na restauração", source = "mecenas", strings = 0.6, conditions = "doze tardes de trabalho", expects = "uma fotografia com o brasão", others = ["edital da escola", "crédito do banco", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Colei ouro num brasão que eu não respeito. Aprendi a colar ouro.", pos = 0.46, neg = 0.4, importance = 0.66, about = ["vit.otavio"], tags = ["trabalho", "aprendizado"] } },
+]
+[[scene.stage.choice]]
+id = "contrato"
+label = "Aceitar a vaga e recusar a fotografia"
+cost = "Otávio vai suspirar de um jeito histórico."
+base = -0.2
+drives = { knowledge = 0.6, autonomy = 0.4, justice = 0.3, wealth = 0.3 }
+traits = { assertiveness = 0.5, honesty = 0.3 }
+outcome = "Eva ficou com a vaga e devolveu a fotografia. Otávio disse que a história notaria a ausência. Ela disse que era essa a ideia."
+effects = [
+  { support = { from = "vit.otavio", to = "vit.eva", amount = 10, worth = 20, memo = "vaga de aprendiz, sem fotografia", source = "mecenas", strings = 0.15, conditions = "doze tardes de trabalho", expects = "nada além do trabalho", others = ["edital da escola", "crédito do banco", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Otávio me ensinou a colar ouro e perdeu a discussão sobre a foto. Foi um bom professor nas duas coisas.", pos = 0.68, neg = 0.14, importance = 0.66, about = ["vit.otavio"], tags = ["trabalho", "aprendizado"] } },
+  { rel = { from = "vit.eva", to = "vit.otavio", respect = 0.05, admiration = 0.03 } },
+]
+[[scene.stage.choice]]
+id = "recusar"
+label = "Recusar a pasta inteira"
+cost = "A vaga fica para outra pessoa."
+drives = { autonomy = 0.6, justice = 0.4 }
+traits = { assertiveness = 0.3 }
+image = { courage = 0.3 }
+outcome = "Eva fechou a pasta com cuidado, porque era uma pasta antiga. Disse não obrigada, com vírgula no meio."
+effects = [
+  { keep = { who = "vit.eva", text = "Recusei a vaga de Otávio. Ele perguntou se era pela monarquia. Era pela fotografia.", pos = 0.34, neg = 0.2, importance = 0.52, about = ["vit.otavio"], tags = ["trabalho"] } },
+]
+
+[[scene]]
+id = "estudos_carta"
+line = "H"
+branches = ["EVA-A5"]
+proposes = "Condição experimental: não aconteceu no cânone."
+title = "Papel timbrado"
+place = "lugar.feira"
+hour = 15.25
+minutes = 45
+days = [4, 90]
+when = []
+required = ["vit.eva", "vit.beatriz"]
+opening = "Beatriz trouxe uma folha com o timbre dos Valença. Ainda faltam o nome de quem recomenda e o de quem é recomendada."
+absence = "O papel timbrado voltou para a pasta. {ausente} não veio."
+[[scene.stage]]
+id = "proposta"
+actor = "vit.eva"
+prompt = "Uma carta assim abre portas. Beatriz sabe o que se paga na saída."
+[[scene.stage.choice]]
+id = "aceitar"
+label = "Aceitar a carta"
+cost = "O sobrenome dos outros abre a porta."
+drives = { knowledge = 0.8, wealth = 0.5, security = 0.3, autonomy = -0.4 }
+bonds = { "vit.beatriz" = { trust = 0.7, affection = 0.3 } }
+fears = ["dependencia"]
+outcome = "Beatriz escreveu a carta sem adjetivos. Eva perguntou por quê. Beatriz disse que adjetivo é juro."
+effects = [
+  { support = { from = "vit.beatriz", to = "vit.eva", amount = 0, worth = 30, memo = "carta de recomendação dos Valença", source = "rede aristocrática", strings = 0.4, conditions = "nenhuma por escrito", expects = "visita às terças", others = ["edital da escola", "crédito do banco", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Tenho uma carta com timbre. A porta abriu antes de eu bater, e eu não gostei de ter gostado.", pos = 0.5, neg = 0.36, importance = 0.66, about = ["vit.beatriz"], tags = ["orgulho", "aprendizado"] } },
+]
+[[scene.stage.choice]]
+id = "contrato"
+label = "Pedir a opinião de Beatriz em vez da carta"
+cost = "Sai sem papel nenhum."
+base = 0.0
+drives = { autonomy = 0.5, knowledge = 0.4 }
+traits = { openness = 0.4 }
+bonds = { "vit.beatriz" = { admiration = 0.5, trust = 0.4 } }
+outcome = "Beatriz guardou o papel e respondeu à pergunta. Durou uma hora e custou dois cafés, que Eva pagou."
+effects = [
+  { support = { from = "vit.beatriz", to = "vit.eva", amount = 0, worth = 3, memo = "conselho de Beatriz", source = "rede aristocrática", strings = 0.0, conditions = "nenhuma", expects = "nada", others = ["edital da escola", "crédito do banco", "trabalho na Cozinha"] } },
+  { keep = { who = "vit.eva", text = "Beatriz me disse quanto custa cada porta aberta por outra pessoa. Falou como quem lê a própria conta.", pos = 0.72, neg = 0.08, importance = 0.68, about = ["vit.beatriz"], tags = ["amizade", "aprendizado"] } },
+  { rel = { from = "vit.eva", to = "vit.beatriz", trust = 0.08, admiration = 0.05, affection = 0.05 } },
+]
+[[scene.stage.choice]]
+id = "recusar"
+label = "Recusar o timbre"
+cost = "Vai bater na porta com a própria mão."
+drives = { autonomy = 0.6, justice = 0.4 }
+traits = { assertiveness = 0.3 }
+image = { courage = 0.3 }
+outcome = "Eva disse que preferia bater na porta. Beatriz guardou a folha e disse que a oferta não vencia, o que numa leiloeira é raro."
+effects = [
+  { keep = { who = "vit.eva", text = "Recusei o papel timbrado e Beatriz pareceu aliviada.", pos = 0.48, neg = 0.12, importance = 0.54, about = ["vit.beatriz"], tags = ["orgulho"] } },
+]

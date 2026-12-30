@@ -15,7 +15,7 @@ from ..behavior.moment import Moment
 from ..psychology import drives, emotions
 from ..simulation.clock import DAY, day_of, weekday
 from ..society import relations, schedule
-from . import bonds, clocks, couples, echo, moves, secrets, terms as T
+from . import bonds, clocks, couples, echo, moves, plastic, secrets, terms as T
 from .state import count, ensure, feel, log, mate, tie
 
 HOURS = {"cafe": (16.5, 10.0, 18.0), "jantar": (19.5, 20.0), "passeio": (17.0, 9.0)}
@@ -55,6 +55,20 @@ def book(w, v, x, kind: str, place: str, start: int, end: int, label: str = "") 
     log(w, "marcou", [v.id, x.id], "convite aceito", what=kind, place=place, start=start)
     count(w, "encontros_marcados")
     return did
+
+
+def call_off(w, a: str, b: str) -> None:
+    """A limit undoes what was arranged before it. Going back on it takes a new invitation."""
+    for g in w.gatherings.values():
+        d = w.story["date"].get(g["ref"]) if g["kind"] == "encontro" else None
+        if d is None or {d["v"], d["x"]} != {a, b} or g["state"] != "marcado":
+            continue
+        g["state"] = "cancelado"
+        del w.story["date"][g["ref"]]
+        for vid in (a, b):
+            v = w.vits[vid]
+            v.appointments = [p for p in v.appointments if p["ref"] != g["id"]]
+        log(w, "desmarcou", [a, b], "o limite", what=d["kind"], place=d["place"])
 
 
 def pull(w, me, o) -> float:
@@ -133,6 +147,7 @@ def went(w, v, x, d: dict) -> None:
         relations.change(w, me, o.id, a.good if z >= 0 else a.bad, size)
         relations.touch(w, me, o.id)
         bonds.meet(w, me.id, o.id, z, 1.0, 1.0)
+        plastic.lived(w, me, o, z, 1.0, 0.8, 0.5)
         emotions.feel(w, me, {"satisfaction": 0.4 * z, "loneliness": -0.35, "hope": 0.2 * z, "boredom": -0.3} if z > 0 else {"frustration": -0.35 * z, "loneliness": -0.1, "satisfaction": 0.3 * z})
         drives.satisfy(me, w.time, w.p, a.drives, 0.6 + 0.6 * max(0.0, z))
         if z > 0.25 and mate(w, me.id) != o.id:
@@ -150,7 +165,7 @@ def went(w, v, x, d: dict) -> None:
     if max(q.values()) > -0.3 and serious_talk(w, v, x, place, d.get("talk", "")):
         return
     if q[v.id] > 0.05 and q[x.id] > 0.05:
-        step_closer(w, v, x, "beijar", place, night=kind == "jantar" or place == ROOM)
+        step_closer(w, v, x, "beijar", place, night=kind == "jantar" or place == ROOM, mood=q)
 
 
 def serious_talk(w, v, x, place: str, asked: str = "") -> bool:
@@ -194,8 +209,12 @@ def nerve(w, v, edge: float) -> float:
     return 1 / (1 + math.exp(-max(-30.0, min(30.0, edge / (1.1 * noise)))))
 
 
-def step_closer(w, v, x, aid: str, place: str, night: bool = False, first=None) -> bool:
-    """Whoever wants it more may take the next step instead of saying good night. The other answers."""
+def step_closer(w, v, x, aid: str, place: str, night: bool = False, first=None, mood: dict | None = None) -> bool:
+    """Whoever wants it more may take the next step instead of saying good night. The other answers.
+
+    ``mood``: how the evening went for each one. A good one makes it easier to dare, and if the first
+    does not, the other may, with their own reasons and their own courage.
+    """
     from ..society.encounters import approach
     first, second = (v, x) if first is v else (v, x) if feel(w, v.id, x.id, T.DESIRE) + 0.3 * v.traits[8] >= feel(w, x.id, v.id, T.DESIRE) + 0.3 * x.traits[8] else (x, v)
     if w.autonomy != "autonomous" and w.focus == first.id:
@@ -206,9 +225,11 @@ def step_closer(w, v, x, aid: str, place: str, night: bool = False, first=None) 
     m = Moment(w, first)
     o = moves.build(w, first, second, a, s, m, tie(w, first.id, second.id), set(), place)
     z = utility.score(w, first, m, o)[0]
-    p = nerve(w, first, z - REST)
+    p = nerve(w, first, z - REST + (w.p.evening_weight * max(0.0, mood[first.id]) if mood else 0.0))
     if w.rng.uniform("iniciativa", first.id) >= p:
         log(w, "quase", [first.id, second.id], "não disse", act=aid, p=round(p, 3), place=place)
+        if mood and second.id in mood:
+            return step_closer(w, second, first, aid, place, night, second, {second.id: mood[second.id]})
         return False
     o.info = {"noite": night, "encontro": True}
     approach(w, first, o)

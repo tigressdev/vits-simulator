@@ -1,0 +1,775 @@
+{
+ "normalizacao": {
+  "como está": {
+   "v03": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 0.0361,
+     "recognition": 0.5299,
+     "security": 0.0361,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 0.0,
+     "recognition": 0.0,
+     "security": 0.0,
+     "soma": 0.0
+    }
+   },
+   "meio": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 0.0361,
+     "recognition": 0.5299,
+     "security": 0.0361,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 0.0,
+     "recognition": 0.0,
+     "security": 0.0,
+     "soma": 0.0
+    }
+   },
+   "v031": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 0.0361,
+     "recognition": 0.5299,
+     "security": 0.0361,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 0.0,
+     "recognition": 0.0,
+     "security": 0.0,
+     "soma": 0.0
+    }
+   }
+  },
+  "riqueza 0,50": {
+   "v03": {
+    "empurrao": {
+     "justice": 2.0606,
+     "autonomy": 1.4188,
+     "knowledge": 0.4114,
+     "affection": 0.7313,
+     "wealth": 0.583,
+     "recognition": 0.4935,
+     "security": 0.0336,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": -6.9,
+     "autonomy": -6.9,
+     "knowledge": -6.9,
+     "affection": -6.9,
+     "wealth": 1515.0,
+     "recognition": -6.9,
+     "security": -6.9,
+     "soma": 0.0
+    }
+   },
+   "meio": {
+    "empurrao": {
+     "justice": 2.1339,
+     "autonomy": 1.4693,
+     "knowledge": 0.426,
+     "affection": 0.7574,
+     "wealth": 0.6038,
+     "recognition": 0.511,
+     "security": 0.0348,
+     "soma": 8.2845
+    },
+    "mudanca_%": {
+     "justice": -3.6,
+     "autonomy": -3.6,
+     "knowledge": -3.6,
+     "affection": -3.6,
+     "wealth": 1572.6,
+     "recognition": -3.6,
+     "security": -3.6,
+     "soma": 3.6
+    }
+   },
+   "v031": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 0.626,
+     "recognition": 0.5299,
+     "security": 0.0361,
+     "soma": 8.59
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 1634.1,
+     "recognition": 0.0,
+     "security": 0.0,
+     "soma": 7.4
+    }
+   }
+  },
+  "riqueza 0,65": {
+   "v03": {
+    "empurrao": {
+     "justice": 1.962,
+     "autonomy": 1.3509,
+     "knowledge": 0.3917,
+     "affection": 0.6963,
+     "wealth": 0.9381,
+     "recognition": 0.4698,
+     "security": 0.032,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": -11.3,
+     "autonomy": -11.3,
+     "knowledge": -11.3,
+     "affection": -11.3,
+     "wealth": 2498.6,
+     "recognition": -11.3,
+     "security": -11.4,
+     "soma": 0.0
+    }
+   },
+   "meio": {
+    "empurrao": {
+     "justice": 2.0798,
+     "autonomy": 1.432,
+     "knowledge": 0.4152,
+     "affection": 0.7381,
+     "wealth": 0.9945,
+     "recognition": 0.4981,
+     "security": 0.0339,
+     "soma": 8.4803
+    },
+    "mudanca_%": {
+     "justice": -6.0,
+     "autonomy": -6.0,
+     "knowledge": -6.0,
+     "affection": -6.0,
+     "wealth": 2654.8,
+     "recognition": -6.0,
+     "security": -6.1,
+     "soma": 6.0
+    }
+   },
+   "v031": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 1.058,
+     "recognition": 0.5299,
+     "security": 0.0361,
+     "soma": 9.0219
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 2830.7,
+     "recognition": 0.0,
+     "security": 0.0,
+     "soma": 12.8
+    }
+   }
+  },
+  "riqueza 0,80": {
+   "v03": {
+    "empurrao": {
+     "justice": 1.8503,
+     "autonomy": 1.274,
+     "knowledge": 0.3694,
+     "affection": 0.6567,
+     "wealth": 1.3402,
+     "recognition": 0.4431,
+     "security": 0.0302,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": -16.4,
+     "autonomy": -16.4,
+     "knowledge": -16.4,
+     "affection": -16.4,
+     "wealth": 3612.5,
+     "recognition": -16.4,
+     "security": -16.3,
+     "soma": 0.0
+    }
+   },
+   "meio": {
+    "empurrao": {
+     "justice": 2.0153,
+     "autonomy": 1.3876,
+     "knowledge": 0.4023,
+     "affection": 0.7152,
+     "wealth": 1.4597,
+     "recognition": 0.4826,
+     "security": 0.0328,
+     "soma": 8.7134
+    },
+    "mudanca_%": {
+     "justice": -8.9,
+     "autonomy": -8.9,
+     "knowledge": -8.9,
+     "affection": -8.9,
+     "wealth": 3943.5,
+     "recognition": -8.9,
+     "security": -9.1,
+     "soma": 8.9
+    }
+   },
+   "v031": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 1.6026,
+     "recognition": 0.5299,
+     "security": 0.0361,
+     "soma": 9.5665
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 4339.3,
+     "recognition": 0.0,
+     "security": 0.0,
+     "soma": 19.6
+    }
+   }
+  },
+  "riqueza 0,95": {
+   "v03": {
+    "empurrao": {
+     "justice": 1.7313,
+     "autonomy": 1.1921,
+     "knowledge": 0.3456,
+     "affection": 0.6145,
+     "wealth": 1.7684,
+     "recognition": 0.4146,
+     "security": 0.0282,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": -21.8,
+     "autonomy": -21.8,
+     "knowledge": -21.8,
+     "affection": -21.7,
+     "wealth": 4798.6,
+     "recognition": -21.8,
+     "security": -21.9,
+     "soma": 0.0
+    }
+   },
+   "meio": {
+    "empurrao": {
+     "justice": 1.9426,
+     "autonomy": 1.3376,
+     "knowledge": 0.3878,
+     "affection": 0.6894,
+     "wealth": 1.9841,
+     "recognition": 0.4652,
+     "security": 0.0317,
+     "soma": 8.9762
+    },
+    "mudanca_%": {
+     "justice": -12.2,
+     "autonomy": -12.2,
+     "knowledge": -12.2,
+     "affection": -12.2,
+     "wealth": 5396.1,
+     "recognition": -12.2,
+     "security": -12.2,
+     "soma": 12.2
+    }
+   },
+   "v031": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 2.2599,
+     "recognition": 0.5299,
+     "security": 0.0361,
+     "soma": 10.2239
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 6160.1,
+     "recognition": 0.0,
+     "security": 0.0,
+     "soma": 27.8
+    }
+   }
+  },
+  "EVA-W (riqueza 0,78, reconhecimento 0,70, segurança 0,45)": {
+   "v03": {
+    "empurrao": {
+     "justice": 1.6612,
+     "autonomy": 1.1438,
+     "knowledge": 0.3316,
+     "affection": 0.5896,
+     "wealth": 1.1438,
+     "recognition": 0.9212,
+     "security": 0.3807,
+     "soma": 8.0
+    },
+    "mudanca_%": {
+     "justice": -24.9,
+     "autonomy": -24.9,
+     "knowledge": -24.9,
+     "affection": -24.9,
+     "wealth": 3068.4,
+     "recognition": 73.8,
+     "security": 954.6,
+     "soma": 0.0
+    }
+   },
+   "meio": {
+    "empurrao": {
+     "justice": 1.8976,
+     "autonomy": 1.3066,
+     "knowledge": 0.3788,
+     "affection": 0.6735,
+     "wealth": 1.3066,
+     "recognition": 1.0523,
+     "security": 0.4349,
+     "soma": 9.1388
+    },
+    "mudanca_%": {
+     "justice": -14.2,
+     "autonomy": -14.2,
+     "knowledge": -14.2,
+     "affection": -14.2,
+     "wealth": 3519.4,
+     "recognition": 98.6,
+     "security": 1104.7,
+     "soma": 14.2
+    }
+   },
+   "v031": {
+    "empurrao": {
+     "justice": 2.2126,
+     "autonomy": 1.5235,
+     "knowledge": 0.4417,
+     "affection": 0.7853,
+     "wealth": 1.5235,
+     "recognition": 1.227,
+     "security": 0.5071,
+     "soma": 10.6556
+    },
+    "mudanca_%": {
+     "justice": 0.0,
+     "autonomy": 0.0,
+     "knowledge": 0.0,
+     "affection": 0.0,
+     "wealth": 4120.2,
+     "recognition": 131.6,
+     "security": 1304.7,
+     "soma": 33.2
+    }
+   }
+  }
+ },
+ "lembrancas_com_mais_de_uma_pessoa": 14,
+ "papeis": [
+  {
+   "de": "vit.bia",
+   "texto": "Íris tinha onze anos e perguntava todo dia. Um nome na lista acaba com as perguntas. Acabou com as dela. As minhas começaram.",
+   "sobre": "vit.iris",
+   "papel": "recipient",
+   "antes": -0.62,
+   "depois": -0.31
+  },
+  {
+   "de": "vit.bia",
+   "texto": "Íris tinha onze anos e perguntava todo dia. Um nome na lista acaba com as perguntas. Acabou com as dela. As minhas começaram.",
+   "sobre": "vit.luca",
+   "papel": "mentioned",
+   "antes": -0.62,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Rosa levou sopa ao hospital quando meu pai esqueceu meu aniversário.",
+   "sobre": "vit.rosa",
+   "papel": "actor",
+   "antes": 0.6,
+   "depois": 0.8
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Rosa levou sopa ao hospital quando meu pai esqueceu meu aniversário.",
+   "sobre": "vit.raul",
+   "papel": "responsible",
+   "antes": 0.6,
+   "depois": -0.6
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Ouvi a mala de mamãe no corredor e fiz panqueca às onze da noite. Ninguém comentou a hora. Os três comeram.",
+   "sobre": "vit.yara",
+   "papel": "target_of_emotion",
+   "antes": -0.05,
+   "depois": -0.05
+  },
+  {
+   "de": "vit.caue",
+   "texto": "Ouvi a mala de mamãe no corredor e fiz panqueca às onze da noite. Ninguém comentou a hora. Os três comeram.",
+   "sobre": "vit.raul",
+   "papel": "mentioned",
+   "antes": -0.05,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.davi",
+   "texto": "Inês segurou minha mão na primeira greve e soltou quando o pai chegou.",
+   "sobre": "vit.ines",
+   "papel": "actor",
+   "antes": -0.2,
+   "depois": -0.2
+  },
+  {
+   "de": "vit.davi",
+   "texto": "Inês segurou minha mão na primeira greve e soltou quando o pai chegou.",
+   "sobre": "vit.otavio",
+   "papel": "mentioned",
+   "antes": -0.2,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.eva",
+   "texto": "Nilo me filmou protestando contra a empresa da família.",
+   "sobre": "vit.nilo",
+   "papel": "actor",
+   "antes": 0.2,
+   "depois": 0.2
+  },
+  {
+   "de": "vit.eva",
+   "texto": "Nilo me filmou protestando contra a empresa da família.",
+   "sobre": "vit.raul",
+   "papel": "mentioned",
+   "antes": 0.2,
+   "depois": 0.0
+  },
+  {
+   "de": "vit.ines",
+   "texto": "Segurei a mão de Davi na primeira greve. Meu pai chegou e eu soltei.",
+   "sobre": "vit.davi",
+   "papel": "recipient",
+   "antes": -0.45,
+   "depois": 0.05
+  },
+  {
+   "de": "vit.ines",
+   "texto": "Segurei a mão de Davi na primeira greve. Meu pai chegou e eu soltei.",
+   "sobre": "vit.otavio",
+   "papel": "responsible",
+   "antes": -0.45,
+   "depois": -0.45
+  },
+  {
+   "de": "vit.ivo",
+   "texto": "Voltei para casa no dia em que terminou. Marta tinha feito café para dois e lido o meu artigo. Marcou uma vírgula. Eu quase contei.",
+   "sobre": "vit.marta",
+   "papel": "actor",
+   "antes": -0.32,
+   "depois": 0.3
+  },
+  {
+   "de": "vit.ivo",
+   "texto": "Voltei para casa no dia em que terminou. Marta tinha feito café para dois e lido o meu artigo. Marcou uma vírgula. Eu quase contei.",
+   "sobre": "vit.yara",
+   "papel": "mentioned",
+   "antes": -0.32,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.lia",
+   "texto": "Mamãe esqueceu a apresentação da escola. Vovó foi, com o vestido grande demais.",
+   "sobre": "vit.beatriz",
+   "papel": "responsible",
+   "antes": -0.45,
+   "depois": -0.45
+  },
+  {
+   "de": "vit.lia",
+   "texto": "Mamãe esqueceu a apresentação da escola. Vovó foi, com o vestido grande demais.",
+   "sobre": "vit.amalia",
+   "papel": "actor",
+   "antes": -0.45,
+   "depois": 0.6
+  },
+  {
+   "de": "vit.noa",
+   "texto": "Tomás me apresentou à avó como sua contadora.",
+   "sobre": "vit.tomas",
+   "papel": "responsible",
+   "antes": -0.75,
+   "depois": -0.75
+  },
+  {
+   "de": "vit.noa",
+   "texto": "Tomás me apresentou à avó como sua contadora.",
+   "sobre": "vit.amalia",
+   "papel": "witness",
+   "antes": -0.75,
+   "depois": -0.112
+  },
+  {
+   "de": "vit.noa",
+   "texto": "No cartório perguntaram o nome do pai. Meu pai respondeu por mim: deixa em branco. A caneta falhou bem nessa linha.",
+   "sobre": "vit.raul",
+   "papel": "responsible",
+   "antes": -0.55,
+   "depois": -0.55
+  },
+  {
+   "de": "vit.noa",
+   "texto": "No cartório perguntaram o nome do pai. Meu pai respondeu por mim: deixa em branco. A caneta falhou bem nessa linha.",
+   "sobre": "vit.sol",
+   "papel": "mentioned",
+   "antes": -0.55,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.otavio",
+   "texto": "A mãe dos meninos saiu sem bater a porta. Contei na praça que tinha batido.",
+   "sobre": "vit.ines",
+   "papel": "mentioned",
+   "antes": -0.65,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.otavio",
+   "texto": "A mãe dos meninos saiu sem bater a porta. Contei na praça que tinha batido.",
+   "sobre": "vit.tomas",
+   "papel": "mentioned",
+   "antes": -0.65,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.raul",
+   "texto": "Mandei deixar a linha em branco. Noa nunca me agradeceu nem reclamou. Eu preferia que reclamasse.",
+   "sobre": "vit.noa",
+   "papel": "recipient",
+   "antes": -0.4,
+   "depois": -0.2
+  },
+  {
+   "de": "vit.raul",
+   "texto": "Mandei deixar a linha em branco. Noa nunca me agradeceu nem reclamou. Eu preferia que reclamasse.",
+   "sobre": "vit.sol",
+   "papel": "mentioned",
+   "antes": -0.4,
+   "depois": -0.0
+  },
+  {
+   "de": "vit.tomas",
+   "texto": "Apresentei Noa à minha avó como minha contadora. Noa serviu o chá sem olhar para mim.",
+   "sobre": "vit.noa",
+   "papel": "recipient",
+   "antes": -0.4,
+   "depois": -0.15
+  },
+  {
+   "de": "vit.tomas",
+   "texto": "Apresentei Noa à minha avó como minha contadora. Noa serviu o chá sem olhar para mim.",
+   "sobre": "vit.amalia",
+   "papel": "witness",
+   "antes": -0.4,
+   "depois": -0.06
+  },
+  {
+   "de": "vit.yara",
+   "texto": "Terminamos no dia do teste de carga. A passarela aguentou vinte toneladas. Fui para casa e fiz o jantar.",
+   "sobre": "vit.ivo",
+   "papel": "target_of_emotion",
+   "antes": -0.45,
+   "depois": -0.45
+  },
+  {
+   "de": "vit.yara",
+   "texto": "Terminamos no dia do teste de carga. A passarela aguentou vinte toneladas. Fui para casa e fiz o jantar.",
+   "sobre": "vit.raul",
+   "papel": "mentioned",
+   "antes": -0.45,
+   "depois": -0.0
+  }
+ ],
+ "sem_papel": 0,
+ "opinioes_que_mudam": [
+  {
+   "de": "vit.caue",
+   "sobre": "vit.raul",
+   "antes": 0.097,
+   "depois": -0.193,
+   "vira": true
+  },
+  {
+   "de": "vit.eva",
+   "sobre": "vit.raul",
+   "antes": 0.06,
+   "depois": -0.177,
+   "vira": true
+  },
+  {
+   "de": "vit.lia",
+   "sobre": "vit.amalia",
+   "antes": -0.094,
+   "depois": 0.121,
+   "vira": true
+  },
+  {
+   "de": "vit.noa",
+   "sobre": "vit.amalia",
+   "antes": -0.242,
+   "depois": -0.047,
+   "vira": false
+  },
+  {
+   "de": "vit.bia",
+   "sobre": "vit.luca",
+   "antes": -0.103,
+   "depois": 0.053,
+   "vira": true
+  },
+  {
+   "de": "vit.noa",
+   "sobre": "vit.sol",
+   "antes": 0.166,
+   "depois": 0.308,
+   "vira": false
+  },
+  {
+   "de": "vit.otavio",
+   "sobre": "vit.tomas",
+   "antes": -0.177,
+   "depois": -0.043,
+   "vira": false
+  },
+  {
+   "de": "vit.otavio",
+   "sobre": "vit.ines",
+   "antes": -0.201,
+   "depois": -0.083,
+   "vira": false
+  },
+  {
+   "de": "vit.ivo",
+   "sobre": "vit.marta",
+   "antes": 0.007,
+   "depois": 0.116,
+   "vira": false
+  },
+  {
+   "de": "vit.ines",
+   "sobre": "vit.davi",
+   "antes": 0.126,
+   "depois": 0.226,
+   "vira": false
+  },
+  {
+   "de": "vit.tomas",
+   "sobre": "vit.amalia",
+   "antes": -0.09,
+   "depois": -0.015,
+   "vira": false
+  },
+  {
+   "de": "vit.davi",
+   "sobre": "vit.otavio",
+   "antes": -0.066,
+   "depois": 0.0,
+   "vira": false
+  },
+  {
+   "de": "vit.bia",
+   "sobre": "vit.iris",
+   "antes": -0.199,
+   "depois": -0.143,
+   "vira": false
+  },
+  {
+   "de": "vit.raul",
+   "sobre": "vit.sol",
+   "antes": -0.054,
+   "depois": 0.0,
+   "vira": false
+  },
+  {
+   "de": "vit.tomas",
+   "sobre": "vit.noa",
+   "antes": 0.093,
+   "depois": 0.145,
+   "vira": false
+  },
+  {
+   "de": "vit.yara",
+   "sobre": "vit.raul",
+   "antes": -0.033,
+   "depois": 0.013,
+   "vira": true
+  },
+  {
+   "de": "vit.caue",
+   "sobre": "vit.rosa",
+   "antes": 0.225,
+   "depois": 0.259,
+   "vira": false
+  },
+  {
+   "de": "vit.raul",
+   "sobre": "vit.noa",
+   "antes": -0.054,
+   "depois": -0.028,
+   "vira": false
+  },
+  {
+   "de": "vit.ivo",
+   "sobre": "vit.yara",
+   "antes": -0.12,
+   "depois": -0.097,
+   "vira": false
+  }
+ ]
+}

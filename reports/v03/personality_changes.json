@@ -1,0 +1,1094 @@
+{
+ "o_que_e": "O que mudou nas fichas em relação à 0.2, e o humor médio ao longo das vidas do cenário neutro.",
+ "fichas": [
+  {
+   "who": "vit.raul",
+   "why": "Na 0.2 Raul não tinha motivação romântica escrita. A história C pede alguém capaz de procurar, e a A pede alguém que ainda ama a mulher.",
+   "basis": "Diretriz V0.3, seções 04 e 06",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.44
+    },
+    {
+     "what": "affection",
+     "from": 0.26,
+     "to": 0.36
+    }
+   ],
+   "fears": []
+  },
+  {
+   "who": "vit.yara",
+   "why": "Yara sofreu com um marido ocupado em ser visto. Querer ser vista por alguém é a parte que faltava na ficha.",
+   "basis": "Diretriz V0.3, seções 04 e 05",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.3
+    },
+    {
+     "what": "affection",
+     "from": 0.34,
+     "to": 0.46
+    },
+    {
+     "what": "recognition",
+     "from": 0.14,
+     "to": 0.26
+    }
+   ],
+   "fears": []
+  },
+  {
+   "who": "vit.ivo",
+   "why": "O passado com Yara exige uma motivação afetiva acima do valor mínimo da 0.2.",
+   "basis": "Diretriz V0.3, seção 05",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.2
+    },
+    {
+     "what": "affection",
+     "from": 0.12,
+     "to": 0.34
+    }
+   ],
+   "fears": []
+  },
+  {
+   "who": "vit.marta",
+   "why": "Um casamento de vinte e três anos que ainda funciona precisa de alguém que o queira.",
+   "basis": "Diretriz V0.3, seção 18",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.24
+    }
+   ],
+   "fears": []
+  },
+  {
+   "who": "vit.ada",
+   "why": "A atração por Íris já existia. A motivação para agir sobre ela estava abaixo do que a história E descreve.",
+   "basis": "Diretriz V0.3, seção 08",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.24,
+     "to": 0.36
+    }
+   ],
+   "fears": []
+  },
+  {
+   "who": "vit.amalia",
+   "why": "Pessoas mais velhas continuam capazes de amar. A 0.2 punha todas no valor mínimo.",
+   "basis": "Diretriz V0.3, seção 14",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.3
+    }
+   ],
+   "fears": []
+  },
+  {
+   "who": "vit.teo",
+   "why": "Pessoas mais velhas continuam capazes de amar. Téo guarda metade de um bilhete há cinquenta e seis anos.",
+   "basis": "Diretriz V0.3, seção 14",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.34
+    }
+   ],
+   "fears": []
+  },
+  {
+   "who": "vit.tomas",
+   "why": "Primeiro grande arquétipo do conquistador compulsivo: muita busca de novidade e de validação, pouca paciência com frustração, tradicionalismo que vale para os outros.",
+   "basis": "Diretriz V0.3, seção 11",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.66,
+     "to": 0.84
+    },
+    {
+     "what": "recognition",
+     "from": 0.62,
+     "to": 0.8
+    },
+    {
+     "what": "adventure",
+     "from": 0.72,
+     "to": 0.8
+    },
+    {
+     "what": "tradition",
+     "from": 0.12,
+     "to": 0.3
+    },
+    {
+     "what": "conscientiousness",
+     "from": 0.2,
+     "to": 0.18
+    }
+   ],
+   "fears": [
+    "ser deixado antes de deixar"
+   ]
+  },
+  {
+   "who": "vit.noa",
+   "why": "A história G pede que ela queira uma relação e desconfie dela ao mesmo tempo.",
+   "basis": "Diretriz V0.3, seção 10",
+   "changes": [
+    {
+     "what": "affection",
+     "from": 0.56,
+     "to": 0.62
+    },
+    {
+     "what": "romance",
+     "from": 0.52,
+     "to": 0.56
+    }
+   ],
+   "fears": [
+    "ser usada e chamada de prática"
+   ]
+  },
+  {
+   "who": "vit.gael",
+   "why": "Na história I, Gael se aproxima de Nina com interesse misturado. A motivação precisava existir para poder ser recusada.",
+   "basis": "Diretriz V0.3, seções 09 e 13",
+   "changes": [
+    {
+     "what": "romance",
+     "from": 0.34,
+     "to": 0.44
+    }
+   ],
+   "fears": [
+    "que a filha mais nova bata à porta com uma pergunta"
+   ]
+  },
+  {
+   "who": "vit.beatriz",
+   "why": "Autonomia, responsabilidade e planejamento altos; desejo de intimidade que ela administra como despesa.",
+   "basis": "Diretriz V0.3, seção 15",
+   "changes": [
+    {
+     "what": "autonomy",
+     "from": 0.56,
+     "to": 0.82
+    },
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.26
+    },
+    {
+     "what": "affection",
+     "from": 0.3,
+     "to": 0.42
+    },
+    {
+     "what": "conscientiousness",
+     "from": 0.7,
+     "to": 0.84
+    }
+   ],
+   "fears": [
+    "precisar pedir de novo"
+   ]
+  },
+  {
+   "who": "vit.vera",
+   "why": "Preferência por independência financeira, privacidade e cautela. Está solteira.",
+   "basis": "Diretriz V0.3, seção 16",
+   "changes": [
+    {
+     "what": "autonomy",
+     "from": 0.38,
+     "to": 0.64
+    },
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.2
+    },
+    {
+     "what": "affection",
+     "from": 0.28,
+     "to": 0.4
+    }
+   ],
+   "fears": [
+    "acreditar de novo numa voz bonita"
+   ]
+  },
+  {
+   "who": "vit.otavio",
+   "why": "Necessidade de admiração, sensibilidade a status e controle da narrativa, em graus. Tradicionalismo e monarquismo ficaram exatamente como estavam: não são causa de nada disto.",
+   "basis": "Diretriz V0.3, seção 17",
+   "changes": [
+    {
+     "what": "recognition",
+     "from": 0.74,
+     "to": 0.9
+    },
+    {
+     "what": "romance",
+     "from": 0.12,
+     "to": 0.3
+    },
+    {
+     "what": "agreeableness",
+     "from": 0.48,
+     "to": 0.36
+    },
+    {
+     "what": "honesty",
+     "from": 0.46,
+     "to": 0.34
+    }
+   ],
+   "fears": [
+    "ser corrigido diante dos filhos"
+   ]
+  },
+  {
+   "who": "vit.iris",
+   "why": "Correção da autora: Íris nunca foi só prudente. A disciplina e a competência ficam iguais; autonomia, desejo, vontade de ser admirada e ousadia calculada sobem e convivem com elas. O que varia de semana em semana está nos estados, não aqui.",
+   "basis": "Atualização autoral de Íris, seções 01 e 04. Os valores são calibração da equipe.",
+   "changes": [
+    {
+     "what": "autonomy",
+     "from": 0.46,
+     "to": 0.68
+    },
+    {
+     "what": "recognition",
+     "from": 0.12,
+     "to": 0.36
+    },
+    {
+     "what": "romance",
+     "from": 0.32,
+     "to": 0.48
+    },
+    {
+     "what": "adventure",
+     "from": 0.12,
+     "to": 0.32
+    },
+    {
+     "what": "affection",
+     "from": 0.44,
+     "to": 0.5
+    },
+    {
+     "what": "security",
+     "from": 0.92,
+     "to": 0.84
+    },
+    {
+     "what": "assertiveness",
+     "from": 0.54,
+     "to": 0.64
+    },
+    {
+     "what": "risk_tolerance",
+     "from": 0.1,
+     "to": 0.26
+    },
+    {
+     "what": "impulsivity",
+     "from": 0.1,
+     "to": 0.18
+    }
+   ],
+   "fears": [
+    "perder o controle diante de alguém"
+   ]
+  }
+ ],
+ "humor": {
+  "vit.raul": {
+   "satisfaction": [
+    0.615,
+    0.59,
+    0.569,
+    0.576
+   ],
+   "frustration": [
+    0.242,
+    0.205,
+    0.223,
+    0.223
+   ],
+   "loneliness": [
+    0.082,
+    0.071,
+    0.073,
+    0.078
+   ],
+   "stress": [
+    0.189,
+    0.215,
+    0.223,
+    0.186
+   ],
+   "confidence": [
+    0.574,
+    0.606,
+    0.619,
+    0.598
+   ],
+   "jealousy": [
+    0.023,
+    0.023,
+    0.021,
+    0.02
+   ]
+  },
+  "vit.yara": {
+   "satisfaction": [
+    0.545,
+    0.538,
+    0.548,
+    0.562
+   ],
+   "frustration": [
+    0.26,
+    0.217,
+    0.219,
+    0.221
+   ],
+   "loneliness": [
+    0.055,
+    0.062,
+    0.059,
+    0.051
+   ],
+   "stress": [
+    0.233,
+    0.258,
+    0.256,
+    0.205
+   ],
+   "confidence": [
+    0.465,
+    0.464,
+    0.474,
+    0.475
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.021,
+    0.027
+   ]
+  },
+  "vit.iris": {
+   "satisfaction": [
+    0.562,
+    0.549,
+    0.546,
+    0.55
+   ],
+   "frustration": [
+    0.229,
+    0.195,
+    0.192,
+    0.194
+   ],
+   "loneliness": [
+    0.077,
+    0.092,
+    0.087,
+    0.072
+   ],
+   "stress": [
+    0.248,
+    0.283,
+    0.274,
+    0.219
+   ],
+   "confidence": [
+    0.611,
+    0.598,
+    0.578,
+    0.575
+   ],
+   "jealousy": [
+    0.02,
+    0.021,
+    0.022,
+    0.02
+   ]
+  },
+  "vit.ada": {
+   "satisfaction": [
+    0.564,
+    0.549,
+    0.555,
+    0.549
+   ],
+   "frustration": [
+    0.21,
+    0.192,
+    0.195,
+    0.197
+   ],
+   "loneliness": [
+    0.08,
+    0.086,
+    0.085,
+    0.08
+   ],
+   "stress": [
+    0.191,
+    0.177,
+    0.174,
+    0.185
+   ],
+   "confidence": [
+    0.448,
+    0.463,
+    0.455,
+    0.465
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.021,
+    0.022
+   ]
+  },
+  "vit.noa": {
+   "satisfaction": [
+    0.569,
+    0.584,
+    0.594,
+    0.569
+   ],
+   "frustration": [
+    0.235,
+    0.189,
+    0.189,
+    0.211
+   ],
+   "loneliness": [
+    0.08,
+    0.076,
+    0.072,
+    0.075
+   ],
+   "stress": [
+    0.225,
+    0.252,
+    0.249,
+    0.202
+   ],
+   "confidence": [
+    0.645,
+    0.631,
+    0.641,
+    0.63
+   ],
+   "jealousy": [
+    0.057,
+    0.03,
+    0.023,
+    0.024
+   ]
+  },
+  "vit.tomas": {
+   "satisfaction": [
+    0.571,
+    0.551,
+    0.554,
+    0.55
+   ],
+   "frustration": [
+    0.201,
+    0.197,
+    0.204,
+    0.205
+   ],
+   "loneliness": [
+    0.103,
+    0.108,
+    0.104,
+    0.107
+   ],
+   "stress": [
+    0.29,
+    0.358,
+    0.358,
+    0.353
+   ],
+   "confidence": [
+    0.533,
+    0.521,
+    0.526,
+    0.527
+   ],
+   "jealousy": [
+    0.02,
+    0.025,
+    0.027,
+    0.021
+   ]
+  },
+  "vit.eva": {
+   "satisfaction": [
+    0.522,
+    0.519,
+    0.491,
+    0.54
+   ],
+   "frustration": [
+    0.295,
+    0.266,
+    0.284,
+    0.279
+   ],
+   "loneliness": [
+    0.101,
+    0.093,
+    0.091,
+    0.087
+   ],
+   "stress": [
+    0.29,
+    0.278,
+    0.28,
+    0.297
+   ],
+   "confidence": [
+    0.644,
+    0.669,
+    0.664,
+    0.66
+   ],
+   "jealousy": [
+    0.059,
+    0.027,
+    0.026,
+    0.02
+   ]
+  },
+  "vit.nina": {
+   "satisfaction": [
+    0.563,
+    0.545,
+    0.544,
+    0.573
+   ],
+   "frustration": [
+    0.198,
+    0.165,
+    0.176,
+    0.172
+   ],
+   "loneliness": [
+    0.089,
+    0.084,
+    0.083,
+    0.083
+   ],
+   "stress": [
+    0.195,
+    0.18,
+    0.189,
+    0.207
+   ],
+   "confidence": [
+    0.675,
+    0.688,
+    0.688,
+    0.691
+   ],
+   "jealousy": [
+    0.02,
+    0.021,
+    0.021,
+    0.02
+   ]
+  },
+  "vit.luca": {
+   "satisfaction": [
+    0.574,
+    0.535,
+    0.543,
+    0.517
+   ],
+   "frustration": [
+    0.246,
+    0.225,
+    0.224,
+    0.22
+   ],
+   "loneliness": [
+    0.102,
+    0.098,
+    0.094,
+    0.102
+   ],
+   "stress": [
+    0.276,
+    0.24,
+    0.249,
+    0.296
+   ],
+   "confidence": [
+    0.56,
+    0.548,
+    0.535,
+    0.54
+   ],
+   "jealousy": [
+    0.02,
+    0.022,
+    0.023,
+    0.022
+   ]
+  },
+  "vit.caue": {
+   "satisfaction": [
+    0.568,
+    0.568,
+    0.572,
+    0.571
+   ],
+   "frustration": [
+    0.206,
+    0.182,
+    0.183,
+    0.179
+   ],
+   "loneliness": [
+    0.077,
+    0.071,
+    0.066,
+    0.066
+   ],
+   "stress": [
+    0.19,
+    0.195,
+    0.201,
+    0.204
+   ],
+   "confidence": [
+    0.403,
+    0.431,
+    0.429,
+    0.427
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.021,
+    0.028
+   ]
+  },
+  "vit.gael": {
+   "satisfaction": [
+    0.595,
+    0.562,
+    0.556,
+    0.55
+   ],
+   "frustration": [
+    0.217,
+    0.161,
+    0.165,
+    0.175
+   ],
+   "loneliness": [
+    0.11,
+    0.108,
+    0.11,
+    0.109
+   ],
+   "stress": [
+    0.199,
+    0.203,
+    0.21,
+    0.169
+   ],
+   "confidence": [
+    0.648,
+    0.627,
+    0.594,
+    0.58
+   ],
+   "jealousy": [
+    0.061,
+    0.021,
+    0.02,
+    0.022
+   ]
+  },
+  "vit.amalia": {
+   "satisfaction": [
+    0.547,
+    0.544,
+    0.53,
+    0.526
+   ],
+   "frustration": [
+    0.213,
+    0.201,
+    0.209,
+    0.204
+   ],
+   "loneliness": [
+    0.088,
+    0.092,
+    0.092,
+    0.087
+   ],
+   "stress": [
+    0.274,
+    0.339,
+    0.335,
+    0.335
+   ],
+   "confidence": [
+    0.523,
+    0.558,
+    0.56,
+    0.563
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.021,
+    0.02
+   ]
+  },
+  "vit.teo": {
+   "satisfaction": [
+    0.553,
+    0.523,
+    0.509,
+    0.509
+   ],
+   "frustration": [
+    0.2,
+    0.187,
+    0.189,
+    0.185
+   ],
+   "loneliness": [
+    0.097,
+    0.096,
+    0.093,
+    0.093
+   ],
+   "stress": [
+    0.17,
+    0.149,
+    0.149,
+    0.145
+   ],
+   "confidence": [
+    0.463,
+    0.476,
+    0.472,
+    0.486
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ]
+  },
+  "vit.beatriz": {
+   "satisfaction": [
+    0.603,
+    0.54,
+    0.541,
+    0.541
+   ],
+   "frustration": [
+    0.256,
+    0.217,
+    0.219,
+    0.212
+   ],
+   "loneliness": [
+    0.101,
+    0.103,
+    0.1,
+    0.1
+   ],
+   "stress": [
+    0.362,
+    0.456,
+    0.446,
+    0.437
+   ],
+   "confidence": [
+    0.669,
+    0.638,
+    0.653,
+    0.654
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ]
+  },
+  "vit.vera": {
+   "satisfaction": [
+    0.541,
+    0.522,
+    0.531,
+    0.54
+   ],
+   "frustration": [
+    0.243,
+    0.195,
+    0.194,
+    0.206
+   ],
+   "loneliness": [
+    0.07,
+    0.084,
+    0.08,
+    0.064
+   ],
+   "stress": [
+    0.264,
+    0.297,
+    0.297,
+    0.22
+   ],
+   "confidence": [
+    0.468,
+    0.495,
+    0.504,
+    0.504
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ]
+  },
+  "vit.otavio": {
+   "satisfaction": [
+    0.58,
+    0.561,
+    0.555,
+    0.56
+   ],
+   "frustration": [
+    0.246,
+    0.25,
+    0.259,
+    0.257
+   ],
+   "loneliness": [
+    0.1,
+    0.105,
+    0.107,
+    0.103
+   ],
+   "stress": [
+    0.336,
+    0.374,
+    0.381,
+    0.38
+   ],
+   "confidence": [
+    0.568,
+    0.575,
+    0.59,
+    0.579
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ]
+  },
+  "vit.ines": {
+   "satisfaction": [
+    0.56,
+    0.544,
+    0.546,
+    0.576
+   ],
+   "frustration": [
+    0.233,
+    0.188,
+    0.187,
+    0.191
+   ],
+   "loneliness": [
+    0.069,
+    0.075,
+    0.076,
+    0.068
+   ],
+   "stress": [
+    0.361,
+    0.447,
+    0.441,
+    0.418
+   ],
+   "confidence": [
+    0.528,
+    0.532,
+    0.527,
+    0.525
+   ],
+   "jealousy": [
+    0.02,
+    0.022,
+    0.021,
+    0.02
+   ]
+  },
+  "vit.davi": {
+   "satisfaction": [
+    0.625,
+    0.539,
+    0.534,
+    0.569
+   ],
+   "frustration": [
+    0.235,
+    0.196,
+    0.201,
+    0.197
+   ],
+   "loneliness": [
+    0.092,
+    0.102,
+    0.104,
+    0.09
+   ],
+   "stress": [
+    0.239,
+    0.277,
+    0.269,
+    0.228
+   ],
+   "confidence": [
+    0.63,
+    0.618,
+    0.608,
+    0.605
+   ],
+   "jealousy": [
+    0.02,
+    0.021,
+    0.024,
+    0.02
+   ]
+  },
+  "vit.ivo": {
+   "satisfaction": [
+    0.564,
+    0.564,
+    0.577,
+    0.58
+   ],
+   "frustration": [
+    0.241,
+    0.194,
+    0.195,
+    0.195
+   ],
+   "loneliness": [
+    0.056,
+    0.055,
+    0.056,
+    0.048
+   ],
+   "stress": [
+    0.239,
+    0.245,
+    0.249,
+    0.19
+   ],
+   "confidence": [
+    0.506,
+    0.522,
+    0.529,
+    0.531
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ]
+  },
+  "vit.marta": {
+   "satisfaction": [
+    0.662,
+    0.578,
+    0.572,
+    0.569
+   ],
+   "frustration": [
+    0.188,
+    0.173,
+    0.179,
+    0.204
+   ],
+   "loneliness": [
+    0.078,
+    0.073,
+    0.071,
+    0.065
+   ],
+   "stress": [
+    0.198,
+    0.202,
+    0.211,
+    0.184
+   ],
+   "confidence": [
+    0.67,
+    0.64,
+    0.646,
+    0.637
+   ],
+   "jealousy": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ]
+  },
+  "days": [
+   7,
+   30,
+   60,
+   90
+  ]
+ }
+}

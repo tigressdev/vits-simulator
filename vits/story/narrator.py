@@ -6,7 +6,7 @@ line used before loses its turn, so the same evening is not told twice with the 
 
 What a line may do: choose the manner, the gesture, the object that the engine recorded and
 the irony. What it may not do: name somebody who was not there, state an amount, a decision or
-a consequence that is not in the entry. ``tests/test_story_narrator.py`` checks the whole pool.
+a consequence that is not in the entry. ``tests/test_story_rules.py`` checks the whole pool.
 
 Tokens: {a} who acts, {b} the other one, {a:ele/ela} by gender, {lugar} {hora} {dia} {coisa}
 {valor} {tema} {assunto} {diz} {sentido} {lembranca} {vista} {par} and the ones a kind adds.
@@ -26,7 +26,7 @@ TENS = {0: "", 5: " e cinco", 10: " e dez", 15: " e quinze", 20: " e vinte", 25:
 UNITS = ("zero", "uma", "duas", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez", "onze", "doze", "treze", "catorze", "quinze", "dezesseis", "dezessete", "dezoito", "dezenove")
 DOZENS = ("", "", "vinte", "trinta", "quarenta", "cinquenta", "sessenta", "setenta", "oitenta", "noventa")
 CRISIS = frozenset((T.CONFLICT, T.DISTANT, T.SUSPICIOUS, T.APART))
-SILENT_KINDS = frozenset(("impulso", "vinculo", "marcou", "sem_agenda", "marca", "pergunta", "contou"))   # recorded; told by another entry, or not at all
+SILENT_KINDS = frozenset(("atracao", "interesse_percebido", "apoio", "impulso", "vinculo", "marcou", "sem_agenda", "marca", "pergunta", "contou"))   # recorded; told by another entry, or not at all
 # Portuguese marks the gender of a pair: two women are "as duas". The author writes the usual form and this table does the rest.
 PAIRS = tuple((re.compile(rf"\b{m}\b"), f"{{p:{m}/{f}}}") for m, f in (
     ("Nenhum dos dois", "Nenhuma das duas"), ("nenhum dos dois", "nenhuma das duas"), ("Um dos dois", "Uma das duas"), ("um dos dois", "uma das duas"), ("Os dois", "As duas"), ("os dois", "as duas"),
@@ -118,8 +118,8 @@ def facts_of(w, e: dict) -> set[str]:
     return out
 
 
-def fits(line: dict, e: dict, out: str, facts: set[str]) -> int:
-    """Specificity of a line for an entry, or -1 when it does not apply."""
+def fits(line: dict, e: dict, out: str, facts: set[str], given=()) -> int:
+    """Specificity of a line for an entry, or -1 when it does not apply. ``given``: words supplied from outside the entry."""
     who, score = e["who"], 0
     if "by" in line:
         if line["by"] != who[0]:
@@ -149,7 +149,7 @@ def fits(line: dict, e: dict, out: str, facts: set[str]) -> int:
     for f in line.get("unless", ()):
         if f in facts:
             return -1
-    if any(f"{{{k}}}" in t and not e.get(NEEDS[k]) for t in line["_all"] for k in NEEDS):
+    if any(f"{{{k}}}" in t and k not in given and not e.get(NEEDS[k]) for t in line["_all"] for k in NEEDS):
         return -1
     return score
 
@@ -158,7 +158,7 @@ def fits(line: dict, e: dict, out: str, facts: set[str]) -> int:
 NEEDS = {"coisa": "thing", "valor": "amount", "tema": "topic", "assunto": "text", "diz": "says", "sentido": "sense", "lembranca": "echo", "vista": "seen", "historia": "said", "objeto": "obj"}
 
 
-def choose(w, key: str, e: dict) -> str:
+def choose(w, key: str, e: dict, given=()) -> str:
     """Best line for this entry. Lines already told give way to others, even less specific ones."""
     pool = w.content.story.lines_by.get(key) or w.content.story.lines_by.get(key.split(".")[0])
     if not pool:
@@ -166,7 +166,7 @@ def choose(w, key: str, e: dict) -> str:
     out, facts, said = outcome(e), facts_of(w, e), w.story["said"]
     best, top = None, -1e9
     for line in pool:
-        k = fits(line, e, out, facts)
+        k = fits(line, e, out, facts, given)
         if k < 0:
             continue
         for i, text in enumerate(line["_all"]):
@@ -198,7 +198,7 @@ def words(w, e: dict) -> dict:
 
 # -- telling -----------------------------------------------------------------------------------------------------------
 def tell(w, key: str, e: dict, extra: dict | None = None) -> str:
-    text = choose(w, key, e)
+    text = choose(w, key, e, [k for k, x in (extra or {}).items() if x])
     return fill(text, {**words(w, e), **(extra or {})}) if text else ""
 
 
@@ -239,6 +239,8 @@ def _key(e: dict) -> str:
         return f"encontro.{e['what']}"
     if kind == "passo":
         return f"passo.{e['rung']}"
+    if kind == "fase":
+        return f"fase.{e['to']}"
     if kind == "carta":
         return "carta.enviada" if e["sent"] else "carta.recebida"
     if kind == "soube":
@@ -250,10 +252,13 @@ def _key(e: dict) -> str:
 
 def _extra(w, e: dict) -> dict:
     """Words of a kind that are not in every entry."""
+    out = {}
     if e["kind"] in ("soube", "pergunta", "contou", "achou", "publico") and e.get("fid"):
         from .secrets import saying
-        return {"historia": e.get("said") or saying(w, e["fid"])}
-    return {}
+        out["historia"] = e.get("said") or saying(w, e["fid"])
+    if e["kind"] == "achou":
+        out["objeto"] = e["text"]
+    return out
 
 
 def _aside(w, e: dict) -> str:

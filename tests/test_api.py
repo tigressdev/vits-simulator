@@ -362,3 +362,19 @@ def test_export_and_import_through_http(site):
 
 def test_opening_day_is_a_monday(service):
     assert views.clock_view(service.world)["weekday"] == clock.WEEKDAYS[0] == "segunda"
+
+
+def test_two_lives_are_asked_checked_and_answered(service):
+    import time
+    before = snapshot.digest(service.world)
+    assert {"lines", "branches", "people", "facts", "limit"} <= set(service.lives())
+    for bad in ({}, {"line": "B"}, {"line": "B", "a": 3}, {"line": "B", "b": {"branches": 5}}, {"line": "B", "b": {"bond": [1]}}):
+        with pytest.raises(Refused):
+            service.whatif(bad)
+    job = service.whatif({"line": "C", "seed": 3, "days": 2, "b": {"branches": ["IR-B"]}, "extra": 1})
+    for _ in range(300):
+        got = service.jobs.view(job["id"])
+        if got["status"] != "rodando":
+            break
+        time.sleep(0.2)
+    assert got["status"] == "pronto" and len(got["result"]["worlds"]) == 2 and snapshot.digest(service.world) == before

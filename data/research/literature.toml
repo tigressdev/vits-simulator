@@ -679,3 +679,56 @@ limites = "Evidência de anos, não de dias. O valor 0,8 usado aqui é hipótese
 uso = "Adaptação incompleta: circunstâncias duradouras continuam pesando."
 base = "direção"
 quando = "agora"
+
+# ---------------------------------------------------------------- acrescentadas na 0.3 (camada de relações e histórias)
+[[ref]]
+id = "rusbult_1980"
+tema = "Relações amorosas"
+autores = "Rusbult, C. E."
+ano = 1980
+titulo = "Commitment and satisfaction in romantic associations: A test of the investment model"
+doi = "10.1016/0022-1031(80)90007-4"
+contribuicao = "O compromisso cresce com satisfação e investimento e diminui com alternativas."
+limites = "Estudo com amostra pequena e relações jovens. Não fornece os pesos usados aqui."
+uso = "Forma da conta que leva o compromisso ao nível que a relação sustenta. Os pesos são escolha do projeto."
+base = "direção"
+quando = "agora"
+
+[[ref]]
+id = "andersen_gill_1982"
+tema = "Tempo até evento"
+autores = "Andersen, P. K.; Gill, R. D."
+ano = 1982
+titulo = "Cox's Regression Model for Counting Processes: A Large Sample Study"
+doi = "10.1214/aos/1176345976"
+contribuicao = "Estende o risco proporcional a eventos que se repetem."
+limites = "É um método de estimação. Aqui serve só como forma para gerar eventos."
+uso = "Impulsos recorrentes de Tomás e dos outros relógios da camada de histórias."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "kaplan_meier_1958"
+tema = "Estatística"
+autores = "Kaplan, E. L.; Meier, P."
+ano = 1958
+titulo = "Nonparametric Estimation from Incomplete Observations"
+doi = "10.1080/01621459.1958.10501452"
+contribuicao = "Curva de sobrevivência quando parte das observações termina antes do evento."
+limites = "Supõe que parar de observar não depende do evento. Aqui todas as vidas param no mesmo dia."
+uso = "Tempo até a primeira briga aberta e até o próximo impulso."
+base = "forma"
+quando = "agora"
+
+[[ref]]
+id = "daley_kendall_1964"
+tema = "Boatos"
+autores = "Daley, D. J.; Kendall, D. G."
+ano = 1964
+titulo = "Epidemics and Rumours"
+doi = "10.1038/2041118a0"
+contribuicao = "Mostra que um boato não se espalha como uma doença: quem conta para de contar."
+limites = "População homogênea. Em Porto da Lua importa quem fala com quem."
+uso = "Só a direção: ninguém conta de novo a quem já sabe, então a história perde fôlego."
+base = "direção"
+quando = "agora"

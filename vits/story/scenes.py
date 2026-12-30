@@ -8,7 +8,7 @@ from __future__ import annotations
 from ..content import cents
 from ..narrative import rules
 from ..simulation.clock import DAY, at, day_of
-from . import bonds, couples, echo, secrets, terms as T
+from . import bonds, couples, echo, phases, secrets, standing, terms as T
 from .state import climate, climb, feel, log, mate, shift, tie
 
 
@@ -40,6 +40,7 @@ rules.PREDICATES.update({
     "tie": _tie,
     "feels": _feels,
     "single": lambda w, x: not mate(w, x),
+    "phase": lambda w, x: phases.name(w, x["who"]) in x["in"],
     "in_town": lambda w, x: w.story is not None and x not in w.story["away"],
     "story_public": lambda w, x: secrets.is_public(w, x),
 })
@@ -113,9 +114,10 @@ def _date(w, s, x):
 
 
 def _boundary(w, s, x):
+    """In a scene, ``who`` sets the limit and ``toward`` is the one who has to keep it."""
     from .moves import boundary
     if _both(s, x, "who", "toward"):
-        boundary(w, x["who"], x["toward"], x["days"], x["cause"])
+        boundary(w, x["toward"], x["who"], x["days"], x["cause"])
 
 
 def _publish(w, s, x):
@@ -132,12 +134,27 @@ def _money(w, s, x):
         flow[f"{x['from']}>{x['to']}"] = flow.get(f"{x['from']}>{x['to']}", 0.0) + amount
 
 
+def _support(w, s, x):
+    """Money or a door that somebody opens, with what it costs, what is expected back and whether no was possible."""
+    who, giver, amount = x["to"], x["from"], cents(x.get("amount", 0))
+    if not s.reaches(who) or giver in w.vits and not s.reaches(giver):
+        return
+    if amount and not giver.startswith("ext."):
+        amount = min(amount, w.ledger.balance(giver))
+    if amount > 0:
+        w.ledger.post(w.time, giver, who, amount, "apoio aos estudos", x["memo"])
+        flow = w.story["flow"]
+        flow[f"{giver}>{who}"] = flow.get(f"{giver}>{who}", 0.0) + amount
+    standing.benefit(w, giver, who, amount or cents(x.get("worth", 0)), "apoio", x.get("strings", 0.0))
+    log(w, "apoio", [giver, who], x["memo"], amount=amount, source=x["source"], strings=x.get("strings", 0.0), conditions=x.get("conditions", ""), expects=x.get("expects", ""), others=list(x.get("others", ())))
+
+
 def _mark(w, s, x):
     log(w, "marca", [v for v in x.get("who", ())], x["text"], mark=x["id"])
 
 
 rules.EFFECTS.update({"tie": _set_tie, "feels": _shift, "wound": _wound, "mend": _mend, "sign": _sign, "believe": _believe, "keep": _keep, "clue": _clue, "date": _date,
-                      "boundary": _boundary, "publish": _publish, "gift": _money, "mark": _mark})
+                      "boundary": _boundary, "publish": _publish, "gift": _money, "support": _support, "mark": _mark})
 
 
 # -- checks run when a scenario is composed --------------------------------------------------------------------------
@@ -172,6 +189,9 @@ def inspect(c) -> list[str]:
                 elif k == "story_public":
                     fact(where, x)
 
+    def minor(a, b):
+        return any(c.vits.get(p, {}).get("age", 99) < 18 for p in (a, b))
+
     for sid, x in s.scenes.items():
         condition(f"cena {sid}", x["when"])
         for st in x["stage"]:
@@ -193,6 +213,10 @@ def inspect(c) -> list[str]:
                                     person(where, z[p])
                         if "story_fact" in z:
                             fact(where, z["story_fact"])
+                        if k in ("tie", "feels", "rel", "date"):
+                            a, b = (z["a"], z["b"]) if k == "tie" else (z["from"], z["to"])
+                            if minor(a, b) and (k in ("tie", "date") or {"attraction", "desire", "commitment", "jealousy", "hope", "novelty"} & set(z)):
+                                bad.append(f"{where}: efeito amoroso envolvendo menor")
                         if k == "keep" and z["who"] != "presentes":
                             person(where, z["who"])
                         if k == "keep" and z.get("cat") and z["cat"] not in T.CATEGORIES:

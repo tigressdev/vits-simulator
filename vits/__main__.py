@@ -10,6 +10,7 @@ import webbrowser
 from pathlib import Path
 
 from . import __version__
+from .compute.profiles import PROFILES, environment
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -163,6 +164,34 @@ def cmd_check(a) -> int:
     return 0 if ok else 1
 
 
+def cmd_story(a) -> int:
+    from .experiments import whatif
+    from .story import overlay, trajectories
+    if a.what == "ramos":
+        for x in overlay.catalogue().values():
+            if not a.line or x["line"] == a.line:
+                print(f"{x['line']}  {x['id']:<7} {x['title']}. {x['question']}")
+        return 0
+    if a.what == "estudo":
+        from .experiments import romance
+        romance.execute(a.arm or None, jobs=a.jobs or None)
+        return 0
+    if a.file:
+        q = json.loads(Path(a.file).read_text(encoding="utf8"))
+    else:
+        side = lambda x: {"branches": [b for b in x.split("+") if b]}  # noqa: E731
+        q = {"line": a.line, "seed": a.seed, "days": a.days, "a": side(a.a), "b": side(a.b)}
+        if a.lembrancas is not None:
+            q["b"]["memory"] = a.lembrancas
+    try:
+        r = whatif.ask(q)
+    except whatif.Unclear as x:
+        print(f"{x}\nHistórias: " + "; ".join(f"{k} {trajectories.line_of(k)['title']}" for k in trajectories.LINES))
+        return 2
+    print(json.dumps(r, ensure_ascii=False, indent=1) if a.json else whatif.text(r))
+    return 1 if any(w["problems"] for w in r["worlds"]) else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     for stream in (sys.stdout, sys.stderr):  # a Windows console may still use an old code page
         if hasattr(stream, "reconfigure"):
@@ -192,7 +221,7 @@ def main(argv: list[str] | None = None) -> int:
     q.add_argument("--json", action="store_true", help="imprime todas as medidas")
     q.set_defaults(run=cmd_run)
     q = sub.add_parser("experiment", help="roda um experimento, ou todos")
-    q.add_argument("id", nargs="?", default="lista", help="EXP-01 a EXP-10, EXP-S ou todos")
+    q.add_argument("id", nargs="?", default="lista", help="EXP-01 a EXP-16, EXP-S ou todos")
     q.add_argument("--n", type=int, default=0, help="tamanho da amostra (padrão: o do pacote)")
     q.add_argument("--quick", action="store_true", help="versão curta, sem gravar")
     q.add_argument("--jobs", type=int, default=0, help="processos em paralelo")
@@ -205,13 +234,32 @@ def main(argv: list[str] | None = None) -> int:
     q = sub.add_parser("replay", help="repete uma sessão exportada e confere o resultado")
     q.add_argument("file", metavar="ARQUIVO")
     q.set_defaults(run=cmd_replay)
+    q = sub.add_parser("story", help="compara duas vidas, lista os ramos ou roda o estudo de romance")
+    q.add_argument("what", choices=("comparar", "ramos", "estudo"))
+    q.add_argument("arm", nargs="*", help="só no estudo: quais condições rodar")
+    q.add_argument("--line", default="", metavar="LETRA", help="história, de A a M")
+    q.add_argument("--seed", type=int, default=0)
+    q.add_argument("--days", type=int, default=30, help="até 60")
+    q.add_argument("--a", default="", metavar="RAMOS", help="ramos da primeira vida, por exemplo YI-C+CT-A2")
+    q.add_argument("--b", default="", metavar="RAMOS", help="ramos da segunda vida")
+    q.add_argument("--lembrancas", type=float, metavar="PESO", help="peso das lembranças na segunda vida, de 0 a 3")
+    q.add_argument("--file", metavar="ARQUIVO", help="pergunta completa em JSON; o formato está em vits/experiments/whatif.py")
+    q.add_argument("--json", action="store_true")
+    q.add_argument("--jobs", type=int, default=0, help="só no estudo: processos em paralelo, no máximo 4")
+    q.set_defaults(run=cmd_story)
+    from .compute import cli
+    cli.add(sub, str(ROOT / "reports"))
+    for name in ("experiment", "benchmark", "story", "compute"):
+        sub.choices[name].add_argument("--profile", choices=tuple(PROFILES), help="quanto do computador usar (padrão: balanced)")
+
     q = sub.add_parser("check", help="confere se esta instalação funciona")
     q.set_defaults(run=cmd_check)
     args = list(sys.argv[1:] if argv is None else argv)
     if not args or args[0].startswith("-") and args[0] not in ("-h", "--help", "--version"):
         args.insert(0, "serve")
     a = p.parse_args(args)
-    return a.run(a)
+    with environment(getattr(a, "profile", None)):
+        return a.run(a)
 
 
 if __name__ == "__main__":

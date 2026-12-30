@@ -1,0 +1,1125 @@
+{
+ "seed": 98,
+ "days": 45,
+ "people": [
+  "vit.luca",
+  "vit.nina",
+  "vit.caue",
+  "vit.gael"
+ ],
+ "first_anywhere": {
+  "index": 4,
+  "day": 0.14,
+  "a": {
+   "id": 463,
+   "day": 0.16,
+   "kind": "impulso",
+   "act": "",
+   "who": [
+    "vit.teo",
+    "vit.amalia"
+   ],
+   "text": "Téo e Amália: um impulso (Voltar a quem ficou para trás)."
+  },
+  "b": {
+   "id": 440,
+   "day": 0.14,
+   "kind": "contato",
+   "act": "puxar_assunto",
+   "who": [
+    "vit.luca",
+    "vit.nina"
+   ],
+   "text": "Luca começou pelo tempo. Quando Nina percebeu, já falavam sobre aluguel, farinha e liberdade, nessa ordem."
+  }
+ },
+ "first_here": {
+  "index": 2,
+  "day": 0.14,
+  "a": {
+   "id": 1876,
+   "day": 1.41,
+   "kind": "recusa",
+   "act": "puxar_assunto",
+   "who": [
+    "vit.gael",
+    "vit.nina"
+   ],
+   "text": "Nina disse não com farinha até o cotovelo. Gael não soube onde pôr as mãos."
+  },
+  "b": {
+   "id": 440,
+   "day": 0.14,
+   "kind": "contato",
+   "act": "puxar_assunto",
+   "who": [
+    "vit.luca",
+    "vit.nina"
+   ],
+   "text": "Luca começou pelo tempo. Quando Nina percebeu, já falavam sobre aluguel, farinha e liberdade, nessa ordem."
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.luca|vit.nina": {
+     "ab": [
+      0.74,
+      0.6,
+      0.82,
+      0.76,
+      0.66,
+      0.08,
+      0.8,
+      0.62,
+      0.12,
+      0.46,
+      0.4,
+      0.0,
+      0.38,
+      0.648,
+      0.757,
+      0.606
+     ],
+     "ba": [
+      0.52,
+      0.56,
+      0.44,
+      0.56,
+      0.48,
+      0.0,
+      0.56,
+      0.14,
+      0.1,
+      0.22,
+      0.18,
+      0.0,
+      0.1,
+      0.431,
+      0.558,
+      0.356
+     ],
+     "kind": "passado",
+     "climate": "fim",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.caue|vit.nina": {
+     "ab": [
+      0.46,
+      0.5,
+      0.38,
+      0.48,
+      0.52,
+      0.0,
+      0.14,
+      0.0,
+      0.52,
+      0.18,
+      0.3,
+      0.0,
+      0.0,
+      0.513,
+      0.403,
+      0.108
+     ],
+     "ba": [
+      0.48,
+      0.58,
+      0.28,
+      0.5,
+      0.56,
+      0.0,
+      0.1,
+      0.0,
+      0.52,
+      0.08,
+      0.32,
+      0.0,
+      0.0,
+      0.52,
+      0.409,
+      0.082
+     ]
+    },
+    "vit.gael|vit.nina": {
+     "ab": [
+      0.12,
+      0.2,
+      0.44,
+      0.36,
+      0.36,
+      0.0,
+      0.04,
+      0.0,
+      0.72,
+      0.18,
+      0.24,
+      0.0,
+      0.0,
+      0.319,
+      0.202,
+      0.04
+     ],
+     "ba": [
+      -0.05,
+      -0.1,
+      0.2,
+      0.0,
+      0.2,
+      0.16,
+      0.0,
+      0.0,
+      0.66,
+      0.04,
+      0.08,
+      0.0,
+      0.072,
+      0.066,
+      0.069,
+      0.0
+     ]
+    }
+   },
+   "final": {
+    "vit.luca|vit.nina": {
+     "ab": [
+      0.86,
+      0.731,
+      0.721,
+      0.787,
+      0.688,
+      0.138,
+      0.886,
+      0.487,
+      0.005,
+      0.254,
+      0.565,
+      0.0,
+      0.374,
+      0.692,
+      0.839,
+      0.618
+     ],
+     "ba": [
+      0.727,
+      0.691,
+      0.476,
+      0.598,
+      0.507,
+      0.026,
+      0.744,
+      0.303,
+      0.004,
+      0.138,
+      0.596,
+      0.0,
+      0.1,
+      0.548,
+      0.702,
+      0.49
+     ],
+     "kind": "passado",
+     "climate": "fim",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.caue|vit.nina": {
+     "ab": [
+      0.7,
+      0.643,
+      0.531,
+      0.538,
+      0.534,
+      0.046,
+      0.53,
+      0.299,
+      0.042,
+      0.195,
+      0.729,
+      0.0,
+      0.0,
+      0.683,
+      0.622,
+      0.372
+     ],
+     "ba": [
+      0.716,
+      0.698,
+      0.468,
+      0.562,
+      0.583,
+      0.024,
+      0.38,
+      0.26,
+      0.042,
+      0.168,
+      0.736,
+      0.0,
+      0.1,
+      0.583,
+      0.594,
+      0.279
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 4,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.gael|vit.nina": {
+     "ab": [
+      0.02,
+      0.19,
+      0.413,
+      0.425,
+      0.415,
+      0.289,
+      0.048,
+      0.055,
+      0.593,
+      0.245,
+      0.136,
+      0.0,
+      0.0,
+      0.177,
+      0.182,
+      0.047
+     ],
+     "ba": [
+      -0.119,
+      -0.139,
+      0.191,
+      0.003,
+      0.194,
+      0.252,
+      0.013,
+      0.0,
+      0.553,
+      0.081,
+      0.087,
+      0.0,
+      0.07,
+      0.022,
+      0.071,
+      0.016
+     ]
+    }
+   },
+   "events": [
+    {
+     "id": 1945,
+     "day": 1.45,
+     "kind": "passo",
+     "who": [
+      "vit.caue",
+      "vit.nina"
+     ],
+     "text": "Cauê e Nina falaram, pela primeira vez, de uma coisa que importava.",
+     "act": "",
+     "cause": "Cauê puxou conversa com Nina",
+     "times": 1
+    },
+    {
+     "id": 2598,
+     "day": 2.11,
+     "kind": "soube",
+     "who": [
+      "vit.nina"
+     ],
+     "text": "Uma frase entrou na cabeça de Nina e sentou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 2
+    },
+    {
+     "id": 12420,
+     "day": 10.59,
+     "kind": "cena",
+     "who": [
+      "vit.bento",
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "'Nina', disse Luca, e fechou a caixa com o joelho.",
+     "scene": "valsa_nina",
+     "choice": "Dizer que se chama Nina",
+     "by": "vit.luca",
+     "why": [
+      "Pode ouvir um segundo não",
+      "Romance",
+      "O que viveu com Nina"
+     ]
+    },
+    {
+     "id": 12429,
+     "day": 10.59,
+     "kind": "cena",
+     "who": [
+      "vit.bento",
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "'A valsa eu quero. O resto, não.' Luca tocou de novo, mais rápido.",
+     "scene": "valsa_nina",
+     "choice": "Dizer que quer a música, não o pedido",
+     "by": "vit.nina",
+     "why": [
+      "Autonomia",
+      "O que viveu com Luca",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 17021,
+     "day": 14.53,
+     "kind": "cena",
+     "who": [
+      "vit.gael",
+      "vit.nina"
+     ],
+     "text": "'O ponto a gente trata na Câmara, às dez', disse Nina. 'O jantar a gente vê se eu quero.' Trocou de mesa para mostrar que eram duas. Gael foi atrás com a pasta e sem a vela.",
+     "scene": "duas_mesas",
+     "choice": "Pedir que o ponto fique numa mesa e o jantar em outra",
+     "by": "vit.nina",
+     "why": [
+      "Autonomia",
+      "Medo de depender dos outros",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 17029,
+     "day": 14.54,
+     "kind": "cena",
+     "who": [
+      "vit.gael",
+      "vit.nina"
+     ],
+     "text": "'Tudo depende de quem ganhar', disse Gael. 'Então boa sorte na esquina de lá', disse Nina, e apontou a rua onde venta.",
+     "scene": "duas_mesas",
+     "choice": "Dizer que o ponto depende de quem ganhar",
+     "by": "vit.gael",
+     "why": [
+      "Poder",
+      "Honestidade",
+      "Amabilidade"
+     ]
+    },
+    {
+     "id": 19999,
+     "day": 17.44,
+     "kind": "cena",
+     "who": [
+      "vit.gael",
+      "vit.lua",
+      "vit.sol"
+     ],
+     "text": "'Eu compro um novo para você', disse Gael. Sol olhou para ele com pena técnica. 'Mas esse já está quase falando.'",
+     "scene": "peca_do_radio",
+     "choice": "Oferecer um rádio novo",
+     "by": "vit.gael",
+     "why": [
+      "Reconhecimento",
+      "Extroversão",
+      "Conscienciosidade"
+     ]
+    },
+    {
+     "id": 20122,
+     "day": 17.51,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.luca"
+     ],
+     "text": "'Como é a voz dele?', perguntou Luca. Íris olhou para o mar. 'Essa eu não vou te emprestar.' Luca tirou a mão das cordas e não pediu de novo.",
+     "scene": "voz_em_la_menor",
+     "choice": "Perguntar como é a voz dele",
+     "by": "vit.luca",
+     "why": [
+      "O que viveu com Íris",
+      "Afeto por Íris",
+      "Abertura"
+     ]
+    },
+    {
+     "id": 21027,
+     "day": 18.43,
+     "kind": "cena",
+     "who": [
+      "vit.nina"
+     ],
+     "text": "Nina assinou, conferiu a assinatura e pediu a chave. Entrou, trancou a porta por dentro e ficou uns minutos do lado certo do vidro.",
+     "scene": "porta_de_vidro",
+     "choice": "Assinar sozinha",
+     "by": "vit.nina",
+     "why": [
+      "Autonomia",
+      "Competência",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 25043,
+     "day": 21.53,
+     "kind": "cena",
+     "who": [
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "Luca guardou a aliança e começou a valsa. No segundo tempo faltou uma nota, e os dois olharam para o lugar onde ela devia estar.",
+     "scene": "caixa_do_violao",
+     "choice": "Pegar a aliança, guardar e tocar",
+     "by": "vit.luca",
+     "why": [
+      "Romance",
+      "Criatividade",
+      "Conforto"
+     ]
+    },
+    {
+     "id": 25048,
+     "day": 21.54,
+     "kind": "cena",
+     "who": [
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "Nina cantou a nota que faltava. Terminaram juntos, no mesmo compasso, e guardaram cada um as suas coisas. A aliança foi com ele. A nota, não se sabe.",
+     "scene": "caixa_do_violao",
+     "choice": "Cantar a parte que falta",
+     "by": "vit.nina",
+     "why": [
+      "O que viveu com Luca",
+      "Admiração por Luca",
+      "Criatividade"
+     ]
+    },
+    {
+     "id": 31912,
+     "day": 27.49,
+     "kind": "passo",
+     "who": [
+      "vit.nina",
+      "vit.caue"
+     ],
+     "text": "Nina e Cauê já tinham um passeio que era só dos dois.",
+     "act": "",
+     "cause": "café no Café Dois Relógios",
+     "times": 1
+    },
+    {
+     "id": 36954,
+     "day": 32.24,
+     "kind": "soube",
+     "who": [
+      "vit.luca"
+     ],
+     "text": "Luca começou a somar: Davi e Inês andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    },
+    {
+     "id": 48737,
+     "day": 42.14,
+     "kind": "soube",
+     "who": [
+      "vit.caue"
+     ],
+     "text": "Cauê não sabia. Agora também não sabia, mas de outro jeito: dona Amália e seu Téo já foram outra coisa um para o outro?",
+     "act": "",
+     "cause": "Eva contou",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.luca|vit.nina": [],
+    "vit.caue|vit.nina": [
+     [
+      1.45,
+      "vinculo",
+      "",
+      "aproximacao",
+      "Cauê puxou conversa com Nina"
+     ],
+     [
+      1.45,
+      "passo",
+      0,
+      2,
+      "Cauê puxou conversa com Nina"
+     ],
+     [
+      27.49,
+      "passo",
+      2,
+      4,
+      "café no Café Dois Relógios"
+     ]
+    ]
+   },
+   "open": [
+    "Entre Luca e Nina continua um assunto: um pedido feito diante de todo mundo.",
+    "Entre Cauê e Nina continua um assunto: o que os dois são, afinal.",
+    "Cauê e Nina ainda não deram um nome ao que têm.",
+    "Gael e Nina não têm uma relação amorosa neste ponto."
+   ],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.luca|vit.nina": {
+     "ab": [
+      0.74,
+      0.6,
+      0.82,
+      0.76,
+      0.66,
+      0.08,
+      0.8,
+      0.62,
+      0.12,
+      0.46,
+      0.4,
+      0.0,
+      0.38,
+      0.672,
+      0.757,
+      0.606
+     ],
+     "ba": [
+      0.52,
+      0.56,
+      0.44,
+      0.56,
+      0.48,
+      0.02,
+      0.56,
+      0.24,
+      0.1,
+      0.22,
+      0.44,
+      0.0,
+      0.1,
+      0.541,
+      0.558,
+      0.377
+     ],
+     "kind": "passado",
+     "climate": "fim",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.caue|vit.nina": {
+     "ab": [
+      0.46,
+      0.5,
+      0.38,
+      0.48,
+      0.52,
+      0.0,
+      0.14,
+      0.0,
+      0.52,
+      0.18,
+      0.3,
+      0.0,
+      0.0,
+      0.513,
+      0.403,
+      0.108
+     ],
+     "ba": [
+      0.48,
+      0.58,
+      0.28,
+      0.5,
+      0.56,
+      0.0,
+      0.1,
+      0.0,
+      0.52,
+      0.08,
+      0.32,
+      0.0,
+      0.0,
+      0.52,
+      0.409,
+      0.082
+     ]
+    },
+    "vit.gael|vit.nina": {
+     "ab": [
+      0.12,
+      0.2,
+      0.44,
+      0.36,
+      0.36,
+      0.0,
+      0.04,
+      0.0,
+      0.72,
+      0.18,
+      0.24,
+      0.0,
+      0.0,
+      0.319,
+      0.202,
+      0.04
+     ],
+     "ba": [
+      -0.05,
+      -0.1,
+      0.2,
+      0.0,
+      0.2,
+      0.16,
+      0.0,
+      0.0,
+      0.66,
+      0.04,
+      0.08,
+      0.0,
+      0.072,
+      0.066,
+      0.069,
+      0.0
+     ]
+    }
+   },
+   "final": {
+    "vit.luca|vit.nina": {
+     "ab": [
+      0.895,
+      0.759,
+      0.839,
+      0.784,
+      0.674,
+      0.16,
+      0.904,
+      0.565,
+      0.0,
+      0.418,
+      0.848,
+      0.0,
+      0.312,
+      0.783,
+      0.856,
+      0.652
+     ],
+     "ba": [
+      0.849,
+      0.757,
+      0.665,
+      0.621,
+      0.5,
+      0.009,
+      0.812,
+      0.462,
+      0.021,
+      0.375,
+      0.787,
+      0.0,
+      0.095,
+      0.788,
+      0.772,
+      0.57
+     ],
+     "kind": "aproximacao",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.132,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.caue|vit.nina": {
+     "ab": [
+      0.705,
+      0.641,
+      0.553,
+      0.524,
+      0.528,
+      0.026,
+      0.441,
+      0.218,
+      0.038,
+      0.221,
+      0.707,
+      0.0,
+      0.0,
+      0.677,
+      0.594,
+      0.307
+     ],
+     "ba": [
+      0.717,
+      0.7,
+      0.476,
+      0.551,
+      0.578,
+      0.0,
+      0.393,
+      0.064,
+      0.038,
+      0.186,
+      0.764,
+      0.0,
+      0.0,
+      0.693,
+      0.596,
+      0.257
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 5,
+     "tension": 0.041,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.gael|vit.nina": {
+     "ab": [
+      0.093,
+      0.191,
+      0.418,
+      0.365,
+      0.372,
+      0.181,
+      0.045,
+      0.062,
+      0.626,
+      0.189,
+      0.114,
+      0.0,
+      0.0,
+      0.234,
+      0.195,
+      0.045
+     ],
+     "ba": [
+      -0.072,
+      -0.106,
+      0.189,
+      0.0,
+      0.2,
+      0.142,
+      0.004,
+      0.0,
+      0.586,
+      0.088,
+      0.112,
+      0.0,
+      0.07,
+      0.072,
+      0.07,
+      0.006
+     ]
+    }
+   },
+   "events": [
+    {
+     "id": 2235,
+     "day": 1.58,
+     "kind": "passo",
+     "who": [
+      "vit.caue",
+      "vit.nina"
+     ],
+     "text": "Cauê e Nina falaram, pela primeira vez, de uma coisa que importava.",
+     "act": "",
+     "cause": "Cauê trocou mensagens com Nina",
+     "times": 1
+    },
+    {
+     "id": 13585,
+     "day": 11.59,
+     "kind": "cena",
+     "who": [
+      "vit.bento",
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "'Nina', disse Luca, e fechou a caixa com o joelho.",
+     "scene": "valsa_nina",
+     "choice": "Dizer que se chama Nina",
+     "by": "vit.luca",
+     "why": [
+      "Pode ouvir um segundo não",
+      "O que viveu com Nina",
+      "Medo de ouvir um não"
+     ]
+    },
+    {
+     "id": 13594,
+     "day": 11.59,
+     "kind": "cena",
+     "who": [
+      "vit.bento",
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "'A valsa eu quero. O resto, não.' Luca tocou de novo, mais rápido.",
+     "scene": "valsa_nina",
+     "choice": "Dizer que quer a música, não o pedido",
+     "by": "vit.nina",
+     "why": [
+      "Autonomia",
+      "O que viveu com Luca",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 17020,
+     "day": 14.43,
+     "kind": "cena",
+     "who": [
+      "vit.nina"
+     ],
+     "text": "Nina assinou, conferiu a assinatura e pediu a chave. Entrou, trancou a porta por dentro e ficou uns minutos do lado certo do vidro.",
+     "scene": "porta_de_vidro",
+     "choice": "Assinar sozinha",
+     "by": "vit.nina",
+     "why": [
+      "Autonomia",
+      "Competência",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 17230,
+     "day": 14.53,
+     "kind": "cena",
+     "who": [
+      "vit.gael",
+      "vit.nina"
+     ],
+     "text": "Nina pagou o pão, que nem era bom, e disse que preferia continuar na esquina onde chove. 'Na esquina eu sei quem é o dono: ninguém.'",
+     "scene": "duas_mesas",
+     "choice": "Recusar os dois e pedir a conta do pão",
+     "by": "vit.nina",
+     "why": [
+      "Medo de depender dos outros",
+      "Autonomia",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 17231,
+     "day": 14.53,
+     "kind": "limite",
+     "who": [
+      "vit.nina",
+      "vit.gael"
+     ],
+     "text": "Nina pôs um limite. Gael ficou do lado de fora dele, como deve ser.",
+     "act": "",
+     "cause": "Nina recusou o ponto e o jantar",
+     "times": 1
+    },
+    {
+     "id": 20164,
+     "day": 17.44,
+     "kind": "cena",
+     "who": [
+      "vit.gael",
+      "vit.lua",
+      "vit.sol"
+     ],
+     "text": "'Estou atrasado', disse Gael, e atravessou o pátio. No portão ficou onze minutos fingindo que lia o mural da merenda.",
+     "scene": "peca_do_radio",
+     "choice": "Dizer que está atrasado",
+     "by": "vit.gael",
+     "why": [
+      "Poder",
+      "Medo de se expor",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 20321,
+     "day": 17.51,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.luca"
+     ],
+     "text": "'Como é a voz dele?', perguntou Luca. Íris olhou para o mar. 'Essa eu não vou te emprestar.' Luca tirou a mão das cordas e não pediu de novo.",
+     "scene": "voz_em_la_menor",
+     "choice": "Perguntar como é a voz dele",
+     "by": "vit.luca",
+     "why": [
+      "O que viveu com Íris",
+      "Afeto por Íris",
+      "Abertura"
+     ]
+    },
+    {
+     "id": 25158,
+     "day": 21.55,
+     "kind": "cena",
+     "who": [
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "Luca guardou a aliança e começou a valsa. No segundo tempo faltou uma nota, e os dois olharam para o lugar onde ela devia estar.",
+     "scene": "caixa_do_violao",
+     "choice": "Pegar a aliança, guardar e tocar",
+     "by": "vit.luca",
+     "why": [
+      "Criatividade",
+      "Romance",
+      "Conforto"
+     ]
+    },
+    {
+     "id": 25161,
+     "day": 21.55,
+     "kind": "cena",
+     "who": [
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "Nina cantou a nota que faltava. Terminaram juntos, no mesmo compasso, e guardaram cada um as suas coisas. A aliança foi com ele. A nota, não se sabe.",
+     "scene": "caixa_do_violao",
+     "choice": "Cantar a parte que falta",
+     "by": "vit.nina",
+     "why": [
+      "O que viveu com Luca",
+      "Admiração por Luca",
+      "Criatividade"
+     ]
+    },
+    {
+     "id": 31869,
+     "day": 27.49,
+     "kind": "passo",
+     "who": [
+      "vit.nina",
+      "vit.caue"
+     ],
+     "text": "Nina e Cauê já tinham um passeio que era só dos dois.",
+     "act": "",
+     "cause": "café no Café Dois Relógios",
+     "times": 1
+    },
+    {
+     "id": 34743,
+     "day": 30.19,
+     "kind": "soube",
+     "who": [
+      "vit.luca"
+     ],
+     "text": "Luca acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    },
+    {
+     "id": 49116,
+     "day": 42.26,
+     "kind": "contato",
+     "who": [
+      "vit.luca",
+      "vit.nina"
+     ],
+     "text": "Luca disse o que sentia. Levou menos tempo do que o medo tinha calculado. Nina não foi embora.",
+     "act": "declarar_se",
+     "cause": "declarar_se",
+     "times": 1
+    },
+    {
+     "id": 49698,
+     "day": 42.55,
+     "kind": "passo",
+     "who": [
+      "vit.nina",
+      "vit.caue"
+     ],
+     "text": "Nina e Cauê passaram do ponto em que ainda se diz que não foi nada.",
+     "act": "",
+     "cause": "Nina beijou Cauê",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.luca|vit.nina": [
+     [
+      10.64,
+      "vinculo",
+      "passado",
+      "aproximacao",
+      "jantar no Café Dois Relógios"
+     ],
+     [
+      10.64,
+      "clima",
+      "fim",
+      "reaproximacao",
+      "jantar no Café Dois Relógios"
+     ],
+     [
+      10.64,
+      "clima",
+      "reaproximacao",
+      "equilibrio_inquieto",
+      "a distância passou"
+     ]
+    ],
+    "vit.caue|vit.nina": [
+     [
+      1.58,
+      "vinculo",
+      "",
+      "aproximacao",
+      "Cauê trocou mensagens com Nina"
+     ],
+     [
+      1.58,
+      "passo",
+      0,
+      2,
+      "Cauê trocou mensagens com Nina"
+     ],
+     [
+      27.49,
+      "passo",
+      2,
+      4,
+      "café no Café Dois Relógios"
+     ],
+     [
+      42.55,
+      "passo",
+      4,
+      5,
+      "Nina beijou Cauê"
+     ]
+    ]
+   },
+   "open": [
+    "Cauê e Nina ainda não deram um nome ao que têm.",
+    "Gael e Nina não têm uma relação amorosa neste ponto."
+   ],
+   "problems": []
+  }
+ ],
+ "storyline": "I",
+ "titles": [
+  "Cenário neutro",
+  "E se ela já tivesse a loja (CF-N0)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:CF-N0"
+ ]
+}

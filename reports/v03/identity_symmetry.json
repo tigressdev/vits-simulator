@@ -1,0 +1,69 @@
+{
+ "days": 10,
+ "runs": 10,
+ "identical": 10,
+ "entries": 3037,
+ "rows": [
+  {
+   "seed": 0,
+   "scenario": "v03",
+   "entries": 257,
+   "same": true
+  },
+  {
+   "seed": 1,
+   "scenario": "v03",
+   "entries": 377,
+   "same": true
+  },
+  {
+   "seed": 0,
+   "scenario": "v03:IR-D",
+   "entries": 291,
+   "same": true
+  },
+  {
+   "seed": 1,
+   "scenario": "v03:IR-D",
+   "entries": 311,
+   "same": true
+  },
+  {
+   "seed": 0,
+   "scenario": "v03:N-G",
+   "entries": 325,
+   "same": true
+  },
+  {
+   "seed": 1,
+   "scenario": "v03:N-G",
+   "entries": 280,
+   "same": true
+  },
+  {
+   "seed": 0,
+   "scenario": "v03:L1+O-C",
+   "entries": 302,
+   "same": true
+  },
+  {
+   "seed": 1,
+   "scenario": "v03:L1+O-C",
+   "entries": 292,
+   "same": true
+  },
+  {
+   "seed": 0,
+   "scenario": "v03:T-A",
+   "entries": 307,
+   "same": true
+  },
+  {
+   "seed": 1,
+   "scenario": "v03:T-A",
+   "entries": 295,
+   "same": true
+  }
+ ],
+ "seconds": 71.7
+}

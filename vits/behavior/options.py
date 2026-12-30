@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from ..biology.body import discomfort, read
 from ..economy import household, market
+from ..psychology import memory
 from ..psychology.memory import DAY
 from ..society import relations, schedule
 from ..vocab import (AFFECTION, ATTRACTION, BLADDER, ENERGY, FAMILIARITY, HUNGER, RESENTMENT, TRUST)
@@ -424,6 +425,8 @@ def guilt_towards(w, v) -> dict[str, float]:
         if x["val"] < 0 and x["about"] and ("culpa" in x["tags"] or x["act"] in ("discutir", "confrontar")):
             if x["src"] == "autoral" or w.time - x["t"] < 12 * DAY:
                 for who in x["about"]:
+                    if not memory._speaks(w, v, x, who):
+                        continue
                     last = v.last.get(f"pedir_desculpas>{who}")
                     if last is None or last < x["t"]:
                         out[who] = max(out.get(who, 0.0), -x["val"] * x["imp"])
@@ -529,7 +532,7 @@ def _pairings(w, v, x, m, place, travel, here, lite, only=None) -> list[Option]:
     r = v.rel_to(x.id)
     romance = None
     if w.story is not None:
-        from ..story import hooks
+        from ..story import hooks, standing
     guess = 0.62 + 0.30 * r[AFFECTION] + 0.16 * r[FAMILIARITY] - 0.35 * r[RESENTMENT]
     if here and x.act is not None and w.acts[x.act].key in BUSY:
         guess -= 0.22
@@ -554,7 +557,8 @@ def _pairings(w, v, x, m, place, travel, here, lite, only=None) -> list[Option]:
         ok, info = _social_ok(w, v, x, a, m, r, here)
         if not ok or a.cost > m.purse:
             continue
-        out.append(Option(a, "lugar.orla" if a.id == "sair_juntos" else place, travel, target=x.id, info=info, scale=1.0 if a.grudge else guess))
+        why = standing.approach(w, v, x.id, a.id) if w.story is not None else None
+        out.append(Option(a, "lugar.orla" if a.id == "sair_juntos" else place, travel, target=x.id, info=info, scale=1.0 if a.grudge else guess, extra=(why,) if why else ()))
     return out
 
 

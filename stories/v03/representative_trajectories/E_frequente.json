@@ -1,0 +1,1577 @@
+{
+ "storyline": "E",
+ "scenario": "v03",
+ "seed": 38,
+ "mode": "deep",
+ "days": 60,
+ "people": [
+  "vit.iris",
+  "vit.ada"
+ ],
+ "initial": {
+  "vit.ada|vit.iris": {
+   "ab": [
+    0.36,
+    0.5,
+    0.42,
+    0.5,
+    0.62,
+    0.0,
+    0.22,
+    0.1,
+    0.54,
+    0.24,
+    0.32,
+    0.0,
+    0.0,
+    0.512,
+    0.405,
+    0.165
+   ],
+   "ba": [
+    0.44,
+    0.58,
+    0.48,
+    0.56,
+    0.62,
+    0.0,
+    0.24,
+    0.1,
+    0.58,
+    0.28,
+    0.36,
+    0.0,
+    0.0,
+    0.567,
+    0.451,
+    0.177
+   ],
+   "kind": "aproximacao",
+   "climate": "parceria",
+   "rung": 2,
+   "tension": 0.0,
+   "apart": 0,
+   "repairs": 0
+  }
+ },
+ "events": [
+  {
+   "id": 3666,
+   "day": 3.25,
+   "kind": "fase",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris fechou a janela mais cedo. Lá fora continuou tudo, sem consulta.",
+   "act": "",
+   "cause": "lembranças antigas",
+   "times": 2
+  },
+  {
+   "id": 5581,
+   "day": 5.0,
+   "kind": "fase",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris disse uma frase a mais do que tinha planejado. A frase ficou de pé.",
+   "act": "",
+   "cause": "ter tido apoio",
+   "times": 2
+  },
+  {
+   "id": 7963,
+   "day": 6.55,
+   "kind": "passo",
+   "who": [
+    "vit.ada",
+    "vit.iris"
+   ],
+   "text": "Ada e Íris já tinham um passeio que era só das duas.",
+   "act": "",
+   "cause": "café na Estação da Lua",
+   "times": 1
+  },
+  {
+   "id": 10705,
+   "day": 9.25,
+   "kind": "fase",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris soltou o cabelo curto, que não tem o que soltar. A intenção foi registrada.",
+   "act": "",
+   "cause": "atração por alguém",
+   "times": 3
+  },
+  {
+   "id": 11103,
+   "day": 9.5,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Uma frase entrou na cabeça de Íris e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "ouviu Gael contar",
+   "times": 2
+  },
+  {
+   "id": 12188,
+   "day": 10.49,
+   "kind": "passo",
+   "who": [
+    "vit.iris",
+    "vit.ada"
+   ],
+   "text": "Íris e Ada passaram do ponto em que ainda se diz que não foi nada.",
+   "act": "",
+   "cause": "Íris beijou Ada",
+   "times": 1
+  },
+  {
+   "id": 12227,
+   "day": 10.5,
+   "kind": "fase",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris escolheu a cadeira, a hora e o assunto. Ofereceu o resto.",
+   "act": "",
+   "cause": "lembranças antigas",
+   "times": 2
+  },
+  {
+   "id": 12257,
+   "day": 10.52,
+   "kind": "soube",
+   "who": [
+    "vit.ada"
+   ],
+   "text": "Para Ada, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois na orla",
+   "times": 1
+  },
+  {
+   "id": 14491,
+   "day": 12.42,
+   "kind": "soube",
+   "who": [
+    "vit.ada"
+   ],
+   "text": "Ada começou a somar: Nina disse não ao pedido de Luca. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Célia contou",
+   "times": 2
+  },
+  {
+   "id": 15545,
+   "day": 13.28,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris não sabia. Agora também não sabia, mas de outro jeito: Cauê e Davi têm alguma coisa?",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 1
+  },
+  {
+   "id": 15980,
+   "day": 13.5,
+   "kind": "fase",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris aceitou ajuda. Doeu menos do que preencher o formulário.",
+   "act": "",
+   "cause": "ter tido apoio",
+   "times": 4
+  },
+  {
+   "id": 17324,
+   "day": 14.58,
+   "kind": "passo",
+   "who": [
+    "vit.ada",
+    "vit.iris"
+   ],
+   "text": "Ada e Íris ganharam, afinal, um substantivo.",
+   "act": "",
+   "cause": "Íris disse à mãe quem Ada é",
+   "times": 1
+  },
+  {
+   "id": 19570,
+   "day": 16.65,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris acreditou: dona Amália e seu Téo já foram outra coisa um para o outro. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 1
+  },
+  {
+   "id": 22407,
+   "day": 19.29,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Uma frase entrou na cabeça de Íris e sentou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 1
+  },
+  {
+   "id": 25357,
+   "day": 21.53,
+   "kind": "soube",
+   "who": [
+    "vit.ada"
+   ],
+   "text": "Para Ada, estava decidido: Eva e Nilo andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois no sobrado dos Salles",
+   "times": 2
+  },
+  {
+   "id": 25538,
+   "day": 21.64,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris acreditou: Eva e Nilo andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "viu os dois no Café Dois Relógios",
+   "times": 2
+  },
+  {
+   "id": 28052,
+   "day": 24.08,
+   "kind": "soube",
+   "who": [
+    "vit.ada"
+   ],
+   "text": "Ada começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Célia contou",
+   "times": 2
+  },
+  {
+   "id": 28899,
+   "day": 24.62,
+   "kind": "contato",
+   "who": [
+    "vit.ada",
+    "vit.iris"
+   ],
+   "text": "Ada e Íris combinaram: só as duas. Disseram isso com a seriedade de quem assina e a pressa de quem não leu.",
+   "act": "combinar_exclusividade",
+   "cause": "combinar_exclusividade",
+   "times": 1
+  },
+  {
+   "id": 29355,
+   "day": 25.25,
+   "kind": "fase",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris mudou uma cadeira de lugar, depois mudou de volta. A cadeira não era o assunto.",
+   "act": "",
+   "cause": "lembranças antigas",
+   "times": 2
+  },
+  {
+   "id": 35736,
+   "day": 30.45,
+   "kind": "cena",
+   "who": [
+    "vit.iris",
+    "vit.raul"
+   ],
+   "text": "'Pode vir', disse Íris. 'Sente ali.' Ali ficava a dois metros. Raul sentou, e pela primeira vez em muitos anos foi do tamanho da cadeira.",
+   "scene": "duas_saidas",
+   "choice": "Dizer que pode vir, e que ela decide a distância",
+   "by": "vit.iris",
+   "why": [
+    "Autonomia",
+    "Romance",
+    "Esperança no vínculo: Raul"
+   ]
+  },
+  {
+   "id": 35748,
+   "day": 30.45,
+   "kind": "cena",
+   "who": [
+    "vit.iris",
+    "vit.raul"
+   ],
+   "text": "'Entendi', disse Raul. Era uma palavra que ele usava pouco e saiu enferrujada, mas saiu.",
+   "scene": "duas_saidas",
+   "choice": "Agradecer a clareza e fazer o que ela disse",
+   "by": "vit.raul",
+   "why": [
+    "A frase dela não deixou dúvida",
+    "O que viveu com Íris",
+    "Respeito por Íris"
+   ]
+  },
+  {
+   "id": 36127,
+   "day": 30.65,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris não sabia. Agora também não sabia, mas de outro jeito: Davi e Eva têm alguma coisa?",
+   "act": "",
+   "cause": "Gael contou",
+   "times": 1
+  },
+  {
+   "id": 49197,
+   "day": 41.51,
+   "kind": "soube",
+   "who": [
+    "vit.ada"
+   ],
+   "text": "Ada não sabia. Agora também não sabia, mas de outro jeito: Cauê e Nina andam se encontrando?",
+   "act": "",
+   "cause": "ouviu Eva contar",
+   "times": 2
+  },
+  {
+   "id": 51683,
+   "day": 43.6,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Uma frase entrou na cabeça de Íris e sentou: Cauê e Nina andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "Gael contou",
+   "times": 2
+  },
+  {
+   "id": 54948,
+   "day": 46.58,
+   "kind": "soube",
+   "who": [
+    "vit.ada"
+   ],
+   "text": "Ada começou a somar: Inês e Nilo têm alguma coisa. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Célia contou",
+   "times": 1
+  },
+  {
+   "id": 57545,
+   "day": 48.52,
+   "kind": "cena",
+   "who": [
+    "vit.bia",
+    "vit.iris"
+   ],
+   "text": "'Mãe, quem foi que morreu?', perguntou Íris. Bia estava com a mão na capa da lista e não a fechou.",
+   "scene": "nome_na_lista_do_sino",
+   "choice": "Perguntar por que o nome dele está ali",
+   "by": "vit.iris",
+   "why": [
+    "Justiça",
+    "Honestidade",
+    "Depois da resposta, as duas vão ter de jantar na mesma casa"
+   ]
+  },
+  {
+   "id": 57550,
+   "day": 48.53,
+   "kind": "cena",
+   "who": [
+    "vit.bia",
+    "vit.iris"
+   ],
+   "text": "'Ele foi embora', disse Bia. 'Você perguntava todo dia. Eu quis que uma resposta parasse em pé.' Pediu desculpa sem pedir perdão, que ela sabe distinguir.",
+   "scene": "nome_na_lista_do_sino",
+   "choice": "Contar por que pôs o nome",
+   "by": "vit.bia",
+   "why": [
+    "Medo de perder alguém",
+    "O que viveu com Íris",
+    "Afeto por Íris"
+   ]
+  },
+  {
+   "id": 59999,
+   "day": 50.62,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Íris não sabia. Agora também não sabia, mas de outro jeito: Amália e Téo andam se encontrando?",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 2
+  },
+  {
+   "id": 63403,
+   "day": 53.96,
+   "kind": "soube",
+   "who": [
+    "vit.iris"
+   ],
+   "text": "Para Íris, estava decidido: Amália e Téo andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "carta",
+   "times": 2
+  },
+  {
+   "id": 67357,
+   "day": 57.07,
+   "kind": "soube",
+   "who": [
+    "vit.ada"
+   ],
+   "text": "Uma frase entrou na cabeça de Ada e sentou: Amália e Téo andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "ouviu Luca contar",
+   "times": 1
+  }
+ ],
+ "evolution": {
+  "vit.ada|vit.iris": [
+   [
+    2,
+    0.412,
+    0.5,
+    0.42,
+    0.0,
+    0.451,
+    0.58,
+    0.48,
+    0.0,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    3,
+    0.412,
+    0.5,
+    0.42,
+    0.0,
+    0.451,
+    0.58,
+    0.48,
+    0.0,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    4,
+    0.412,
+    0.5,
+    0.42,
+    0.0,
+    0.451,
+    0.58,
+    0.48,
+    0.0,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    5,
+    0.411,
+    0.5,
+    0.42,
+    0.0,
+    0.45,
+    0.58,
+    0.48,
+    0.0,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    6,
+    0.411,
+    0.5,
+    0.42,
+    0.0,
+    0.45,
+    0.58,
+    0.48,
+    0.0,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    7,
+    0.411,
+    0.5,
+    0.42,
+    0.0,
+    0.45,
+    0.58,
+    0.48,
+    0.0,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    8,
+    0.495,
+    0.561,
+    0.516,
+    0.0,
+    0.519,
+    0.638,
+    0.558,
+    0.0,
+    "parceria",
+    0.0,
+    4
+   ],
+   [
+    9,
+    0.491,
+    0.556,
+    0.509,
+    0.0,
+    0.515,
+    0.634,
+    0.552,
+    0.0,
+    "parceria",
+    0.0,
+    4
+   ],
+   [
+    10,
+    0.493,
+    0.552,
+    0.503,
+    0.0,
+    0.512,
+    0.63,
+    0.547,
+    0.0,
+    "parceria",
+    0.0,
+    4
+   ],
+   [
+    11,
+    0.506,
+    0.549,
+    0.497,
+    0.0,
+    0.536,
+    0.668,
+    0.564,
+    0.0,
+    "parceria",
+    0.0,
+    4
+   ],
+   [
+    12,
+    0.554,
+    0.599,
+    0.573,
+    0.0,
+    0.583,
+    0.71,
+    0.644,
+    0.0,
+    "parceria",
+    0.036,
+    5
+   ],
+   [
+    13,
+    0.569,
+    0.62,
+    0.604,
+    0.0,
+    0.594,
+    0.722,
+    0.666,
+    0.0,
+    "parceria",
+    0.034,
+    5
+   ],
+   [
+    14,
+    0.6,
+    0.654,
+    0.645,
+    0.0,
+    0.622,
+    0.746,
+    0.703,
+    0.0,
+    "parceria",
+    0.031,
+    5
+   ],
+   [
+    15,
+    0.608,
+    0.666,
+    0.658,
+    0.0,
+    0.629,
+    0.753,
+    0.712,
+    0.0,
+    "parceria",
+    0.03,
+    5
+   ],
+   [
+    16,
+    0.621,
+    0.715,
+    0.667,
+    0.0,
+    0.637,
+    0.76,
+    0.724,
+    0.0,
+    "parceria",
+    0.027,
+    7
+   ],
+   [
+    17,
+    0.616,
+    0.705,
+    0.655,
+    0.0,
+    0.633,
+    0.751,
+    0.711,
+    0.0,
+    "parceria",
+    0.028,
+    7
+   ],
+   [
+    18,
+    0.606,
+    0.691,
+    0.639,
+    0.0,
+    0.624,
+    0.739,
+    0.696,
+    0.0,
+    "parceria",
+    0.029,
+    7
+   ],
+   [
+    19,
+    0.609,
+    0.685,
+    0.633,
+    0.0,
+    0.621,
+    0.732,
+    0.688,
+    0.0,
+    "parceria",
+    0.03,
+    7
+   ],
+   [
+    20,
+    0.6,
+    0.672,
+    0.619,
+    0.0,
+    0.613,
+    0.722,
+    0.674,
+    0.0,
+    "parceria",
+    0.031,
+    7
+   ],
+   [
+    21,
+    0.592,
+    0.661,
+    0.606,
+    0.0,
+    0.606,
+    0.713,
+    0.661,
+    0.0,
+    "parceria",
+    0.032,
+    7
+   ],
+   [
+    22,
+    0.598,
+    0.66,
+    0.606,
+    0.0,
+    0.613,
+    0.712,
+    0.66,
+    0.0,
+    "parceria",
+    0.032,
+    7
+   ],
+   [
+    23,
+    0.616,
+    0.681,
+    0.627,
+    0.0,
+    0.624,
+    0.722,
+    0.67,
+    0.0,
+    "parceria",
+    0.03,
+    7
+   ],
+   [
+    24,
+    0.608,
+    0.669,
+    0.614,
+    0.0,
+    0.617,
+    0.713,
+    0.658,
+    0.0,
+    "parceria",
+    0.031,
+    7
+   ],
+   [
+    25,
+    0.605,
+    0.665,
+    0.601,
+    0.0,
+    0.614,
+    0.709,
+    0.646,
+    0.0,
+    "parceria",
+    0.032,
+    7
+   ],
+   [
+    26,
+    0.626,
+    0.672,
+    0.609,
+    0.0,
+    0.626,
+    0.7,
+    0.655,
+    0.029,
+    "parceria",
+    0.039,
+    7
+   ],
+   [
+    27,
+    0.618,
+    0.661,
+    0.597,
+    0.0,
+    0.62,
+    0.692,
+    0.643,
+    0.028,
+    "parceria",
+    0.04,
+    7
+   ],
+   [
+    28,
+    0.622,
+    0.657,
+    0.593,
+    0.01,
+    0.618,
+    0.688,
+    0.635,
+    0.028,
+    "parceria",
+    0.042,
+    7
+   ],
+   [
+    29,
+    0.625,
+    0.654,
+    0.595,
+    0.01,
+    0.624,
+    0.688,
+    0.637,
+    0.027,
+    "parceria",
+    0.042,
+    7
+   ],
+   [
+    30,
+    0.623,
+    0.651,
+    0.588,
+    0.01,
+    0.615,
+    0.675,
+    0.63,
+    0.047,
+    "parceria",
+    0.048,
+    7
+   ],
+   [
+    31,
+    0.617,
+    0.642,
+    0.577,
+    0.01,
+    0.61,
+    0.67,
+    0.62,
+    0.047,
+    "parceria",
+    0.048,
+    7
+   ],
+   [
+    32,
+    0.61,
+    0.633,
+    0.568,
+    0.01,
+    0.606,
+    0.665,
+    0.612,
+    0.046,
+    "parceria",
+    0.049,
+    7
+   ],
+   [
+    33,
+    0.604,
+    0.619,
+    0.56,
+    0.022,
+    0.601,
+    0.654,
+    0.604,
+    0.058,
+    "parceria",
+    0.074,
+    7
+   ],
+   [
+    34,
+    0.598,
+    0.613,
+    0.551,
+    0.022,
+    0.597,
+    0.643,
+    0.596,
+    0.07,
+    "parceria",
+    0.088,
+    7
+   ],
+   [
+    35,
+    0.61,
+    0.622,
+    0.566,
+    0.022,
+    0.609,
+    0.654,
+    0.609,
+    0.068,
+    "parceria",
+    0.086,
+    7
+   ],
+   [
+    36,
+    0.618,
+    0.631,
+    0.573,
+    0.021,
+    0.624,
+    0.665,
+    0.616,
+    0.067,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    37,
+    0.616,
+    0.624,
+    0.564,
+    0.021,
+    0.62,
+    0.66,
+    0.608,
+    0.066,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    38,
+    0.628,
+    0.63,
+    0.577,
+    0.03,
+    0.632,
+    0.665,
+    0.619,
+    0.065,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    39,
+    0.624,
+    0.626,
+    0.568,
+    0.03,
+    0.63,
+    0.664,
+    0.611,
+    0.064,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    40,
+    0.619,
+    0.619,
+    0.559,
+    0.03,
+    0.626,
+    0.66,
+    0.603,
+    0.063,
+    "parceria",
+    0.085,
+    7
+   ],
+   [
+    41,
+    0.614,
+    0.613,
+    0.552,
+    0.029,
+    0.621,
+    0.656,
+    0.596,
+    0.062,
+    "parceria",
+    0.086,
+    7
+   ],
+   [
+    42,
+    0.624,
+    0.621,
+    0.564,
+    0.028,
+    0.63,
+    0.661,
+    0.605,
+    0.061,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    43,
+    0.624,
+    0.621,
+    0.561,
+    0.028,
+    0.632,
+    0.665,
+    0.606,
+    0.06,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    44,
+    0.623,
+    0.616,
+    0.563,
+    0.028,
+    0.632,
+    0.663,
+    0.608,
+    0.06,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    45,
+    0.632,
+    0.622,
+    0.56,
+    0.027,
+    0.636,
+    0.667,
+    0.605,
+    0.058,
+    "parceria",
+    0.083,
+    7
+   ],
+   [
+    46,
+    0.627,
+    0.615,
+    0.552,
+    0.027,
+    0.632,
+    0.662,
+    0.598,
+    0.058,
+    "parceria",
+    0.083,
+    7
+   ],
+   [
+    47,
+    0.631,
+    0.622,
+    0.552,
+    0.026,
+    0.638,
+    0.67,
+    0.601,
+    0.056,
+    "parceria",
+    0.082,
+    7
+   ],
+   [
+    48,
+    0.626,
+    0.615,
+    0.546,
+    0.026,
+    0.634,
+    0.665,
+    0.594,
+    0.056,
+    "parceria",
+    0.082,
+    7
+   ],
+   [
+    49,
+    0.621,
+    0.61,
+    0.539,
+    0.025,
+    0.63,
+    0.661,
+    0.588,
+    0.055,
+    "parceria",
+    0.083,
+    7
+   ],
+   [
+    50,
+    0.655,
+    0.639,
+    0.602,
+    0.035,
+    0.657,
+    0.68,
+    0.638,
+    0.054,
+    "parceria",
+    0.079,
+    7
+   ],
+   [
+    51,
+    0.652,
+    0.635,
+    0.594,
+    0.034,
+    0.654,
+    0.677,
+    0.632,
+    0.053,
+    "parceria",
+    0.08,
+    7
+   ],
+   [
+    52,
+    0.646,
+    0.628,
+    0.584,
+    0.034,
+    0.649,
+    0.672,
+    0.623,
+    0.052,
+    "parceria",
+    0.08,
+    7
+   ],
+   [
+    53,
+    0.64,
+    0.621,
+    0.575,
+    0.033,
+    0.644,
+    0.668,
+    0.615,
+    0.052,
+    "parceria",
+    0.081,
+    7
+   ],
+   [
+    54,
+    0.638,
+    0.616,
+    0.567,
+    0.033,
+    0.64,
+    0.664,
+    0.608,
+    0.051,
+    "parceria",
+    0.081,
+    7
+   ],
+   [
+    55,
+    0.636,
+    0.615,
+    0.559,
+    0.033,
+    0.637,
+    0.662,
+    0.601,
+    0.051,
+    "parceria",
+    0.081,
+    7
+   ],
+   [
+    56,
+    0.632,
+    0.609,
+    0.553,
+    0.032,
+    0.634,
+    0.658,
+    0.595,
+    0.05,
+    "parceria",
+    0.082,
+    7
+   ],
+   [
+    57,
+    0.628,
+    0.604,
+    0.546,
+    0.032,
+    0.63,
+    0.655,
+    0.589,
+    0.05,
+    "parceria",
+    0.083,
+    7
+   ],
+   [
+    58,
+    0.623,
+    0.6,
+    0.54,
+    0.031,
+    0.627,
+    0.651,
+    0.584,
+    0.049,
+    "parceria",
+    0.084,
+    7
+   ],
+   [
+    59,
+    0.635,
+    0.61,
+    0.555,
+    0.031,
+    0.649,
+    0.673,
+    0.611,
+    0.048,
+    "parceria",
+    0.081,
+    7
+   ],
+   [
+    60,
+    0.631,
+    0.605,
+    0.549,
+    0.03,
+    0.645,
+    0.668,
+    0.604,
+    0.048,
+    "parceria",
+    0.082,
+    7
+   ],
+   [
+    61,
+    0.635,
+    0.61,
+    0.557,
+    0.03,
+    0.648,
+    0.671,
+    0.609,
+    0.047,
+    "parceria",
+    0.082,
+    7
+   ]
+  ]
+ },
+ "climates": {
+  "vit.ada|vit.iris": [
+   [
+    6.55,
+    "passo",
+    2,
+    4,
+    "café na Estação da Lua"
+   ],
+   [
+    10.49,
+    "passo",
+    4,
+    5,
+    "Íris beijou Ada"
+   ],
+   [
+    14.58,
+    "passo",
+    5,
+    7,
+    "Íris disse à mãe quem Ada é"
+   ],
+   [
+    14.58,
+    "vinculo",
+    "aproximacao",
+    "namoro",
+    "Íris disse à mãe quem Ada é"
+   ]
+  ]
+ },
+ "final": {
+  "vit.ada|vit.iris": {
+   "ab": [
+    0.582,
+    0.61,
+    0.557,
+    0.524,
+    0.639,
+    0.03,
+    0.684,
+    0.502,
+    0.011,
+    0.189,
+    0.714,
+    0.0,
+    0.0,
+    0.66,
+    0.635,
+    0.506
+   ],
+   "ba": [
+    0.64,
+    0.671,
+    0.609,
+    0.584,
+    0.639,
+    0.047,
+    0.623,
+    0.456,
+    0.011,
+    0.219,
+    0.751,
+    0.0,
+    0.0,
+    0.681,
+    0.648,
+    0.459
+   ],
+   "kind": "namoro",
+   "climate": "parceria",
+   "rung": 7,
+   "tension": 0.082,
+   "apart": 0,
+   "repairs": 0
+  }
+ },
+ "minds": [
+  {
+   "who": "vit.iris",
+   "fact": "amor.amalia_teo",
+   "says": "dona Amália e seu Téo já foram outra coisa um para o outro",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "vit.gael",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "boato.caue.davi",
+   "says": "Cauê e Davi têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.46,
+   "how": "contaram",
+   "from": "vit.luca",
+   "true": false
+  },
+  {
+   "who": "vit.iris",
+   "fact": "boato.davi.eva",
+   "says": "Davi e Eva têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.24,
+   "how": "contaram",
+   "from": "vit.gael",
+   "true": false
+  },
+  {
+   "who": "vit.iris",
+   "fact": "caso.ada.iris",
+   "says": "Ada e Íris andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "caso.amalia.teo",
+   "says": "Amália e Téo andam se encontrando",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "caso.caue.nina",
+   "says": "Cauê e Nina andam se encontrando",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "contaram",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "vit.gael",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "prova",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "suspeita",
+   "p": 0.35,
+   "how": "contaram",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "encontro.iris_pai",
+   "says": "O paciente com outro sobrenome",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "pai.iris_vivo",
+   "says": "o pai de Íris e Luca não morreu",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "testemunhou",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.iris",
+   "fact": "recusa.nina",
+   "says": "Nina disse não ao pedido de Luca",
+   "level": "sabe",
+   "p": 0.9,
+   "how": "confissao",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.ada",
+   "fact": "boato.ines.nilo",
+   "says": "Inês e Nilo têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.49,
+   "how": "contaram",
+   "from": "vit.celia",
+   "true": false
+  },
+  {
+   "who": "vit.ada",
+   "fact": "caso.ada.iris",
+   "says": "Ada e Íris andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.ada",
+   "fact": "caso.amalia.teo",
+   "says": "Amália e Téo andam se encontrando",
+   "level": "suspeita",
+   "p": 0.35,
+   "how": "boato",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.ada",
+   "fact": "caso.caue.nina",
+   "says": "Cauê e Nina andam se encontrando",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.ada",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.ada",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "prova",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.ada",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "contaram",
+   "from": "vit.eva",
+   "true": true
+  },
+  {
+   "who": "vit.ada",
+   "fact": "recusa.nina",
+   "says": "dizem que Nina disse não ao pedido de Luca, e que não é de agora",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "contaram",
+   "from": "vit.eva",
+   "true": true
+  }
+ ],
+ "open": [],
+ "problems": [],
+ "entries": 3003,
+ "matches_stored_run": true,
+ "way": "frequente",
+ "chosen": "final mais comum, em 81 de 100 vidas do cenário neutro; a mais próxima de todas as que terminaram assim"
+}

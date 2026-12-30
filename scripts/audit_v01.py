@@ -343,7 +343,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seeds", type=int, default=50)
     ap.add_argument("--out", default=str(ROOT / "reports" / "baseline_v01.json"))
-    ap.add_argument("--workers", type=int, default=max(1, min(10, (os.cpu_count() or 4) - 4)))
+    ap.add_argument("--workers", type=int, default=max(1, min(4, (os.cpu_count() or 4) - 4)))
     args = ap.parse_args()
     t0 = time.perf_counter()
     seeds = range(args.seeds)

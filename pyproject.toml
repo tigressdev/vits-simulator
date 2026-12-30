@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vits-lab"
-version = "0.2.0"
+version = "0.3.0"
 description = "VITS Simulation Lab: laboratório local de simulação de vida em Porto da Lua"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -13,6 +13,8 @@ dependencies = []  # the simulation, the API and the laboratory use only the sta
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-xdist>=3.5", "hypothesis>=6.100", "numpy>=2", "scipy>=1.13", "coverage>=7"]
 e2e = ["playwright>=1.45"]
+cpu = ["numpy>=2", "scipy>=1.13", "psutil>=6"]  # batched calculations of the laboratory
+gpu = ["numpy>=2", "scipy>=1.13", "psutil>=6", "nvidia-ml-py>=13", "cupy-cuda13x>=14", "cuda-toolkit[cudart,nvrtc,cublas]==13.4.*"]  # the same, on an NVIDIA card
 
 [project.scripts]
 vits = "vits.__main__:main"

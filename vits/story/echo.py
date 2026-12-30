@@ -22,6 +22,7 @@ ALSO = {"dinheiro": ("divida", "vitcoin", "aperto"), "presente": ("presente",), 
         "silencio": ("solidao",), "elogio": ("orgulho",), "cuidado": ("cuidado", "familia"), "convite": ("amor", "rejeicao"), "passado": ("amor", "traicao"), "ciume": ("traicao", "rejeicao"),
         "desculpa": ("perdao", "culpa")}
 MAX_PULL = 1.1
+OTHERS = 0.35   # only with memory_roles: weight left to a memory about another person
 
 
 def sides(m: dict) -> tuple[float, float]:
@@ -63,6 +64,8 @@ def recall(w, v, about: str = "", theme: str = "") -> Echo:
     if got is not None and got[0] == stamp:
         return got[1]
     words = set((theme, *ALSO.get(theme, ()))) if theme else set()
+    from . import roles
+    roled = roles.on(w)
     pos = neg = best = worst = 0.0
     good = bad = None
     for m in v.memories:
@@ -70,8 +73,17 @@ def recall(w, v, about: str = "", theme: str = "") -> Echo:
         same = bool(words) and not words.isdisjoint(m["tags"])
         if not (near or same):
             continue
-        k = (1.25 if near and same else 0.9 if near else 0.34) * m["imp"] * m["conf"] * salience(m, day, w.p)
         a, b = sides(m)
+        part = 1.0
+        if near and roled:
+            part, a, b = roles.share(w, v, m, about)
+            if part == 0.0:                     # only named here: the subject may still ring, the person does not
+                if not same:
+                    continue
+                near, part, (a, b) = False, 1.0, sides(m)
+        elif roled and about and m["about"]:   # what somebody else did teaches a little about the subject, not about this person
+            part = OTHERS
+        k = (1.25 if near and same else 0.9 if near else 0.34) * part * m["imp"] * m["conf"] * salience(m, day, w.p)
         pos += k * a
         neg += k * b
         if k * a > best:
@@ -110,13 +122,14 @@ def appraise(w, x, giver: str, theme: str) -> tuple[float, float, dict]:
     Starts from the personal reading of the theme, moves with trust and scars, and then with
     what x has actually lived about this theme with this person and with anyone.
     """
+    from .phases import mind
     k = sense(w, x.id, theme, giver)
     trust = 0.5 * (x.rel_to(giver)[1] + 1.0)
     echo = recall(w, x, giver, theme)
     pos = k["pos"] * (0.55 + 0.65 * trust) + 0.25 * echo.pos
     neg = k["neg"] * (1.30 - 0.80 * trust) + 0.30 * feel(w, x.id, giver, T.SCAR) + 0.25 * echo.neg
     if theme == "dinheiro":  # whoever values autonomy hears a price in every banknote
-        neg += w.p.gift_suspicion * 0.16 * max(0.0, x.drives[4] - 0.35)
+        neg += w.p.gift_suspicion * 0.16 * max(0.0, mind(w, x)[1][4] - 0.35)
     return min(1.0, pos), min(1.0, neg), k
 
 

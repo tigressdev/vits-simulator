@@ -1,0 +1,1564 @@
+{
+ "storyline": "J",
+ "scenario": "v03",
+ "seed": 47,
+ "mode": "deep",
+ "days": 60,
+ "people": [
+  "vit.amalia",
+  "vit.teo"
+ ],
+ "initial": {
+  "vit.amalia|vit.teo": {
+   "ab": [
+    0.52,
+    0.58,
+    0.32,
+    0.5,
+    0.62,
+    0.16,
+    0.66,
+    0.12,
+    0.34,
+    0.12,
+    0.24,
+    0.0,
+    0.34,
+    0.533,
+    0.599,
+    0.401
+   ],
+   "ba": [
+    0.62,
+    0.6,
+    0.36,
+    0.66,
+    0.72,
+    0.1,
+    0.72,
+    0.14,
+    0.34,
+    0.15,
+    0.34,
+    0.0,
+    0.28,
+    0.641,
+    0.685,
+    0.435
+   ],
+   "kind": "passado",
+   "climate": "fim",
+   "rung": 6,
+   "tension": 0.0,
+   "apart": 0,
+   "repairs": 0
+  }
+ },
+ "events": [
+  {
+   "id": 1520,
+   "day": 1.07,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Téo começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "ouviu Luca contar",
+   "times": 2
+  },
+  {
+   "id": 4123,
+   "day": 3.46,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Téo não sabia. Agora também não sabia, mas de outro jeito: Davi e Eva têm alguma coisa?",
+   "act": "",
+   "cause": "Gael contou",
+   "times": 1
+  },
+  {
+   "id": 5611,
+   "day": 4.88,
+   "kind": "carta",
+   "who": [
+    "vit.amalia",
+    "vit.teo"
+   ],
+   "text": "Amália escreveu “Senhor Prado”. Riscou. Escreveu “Téo”. Ficou um tempo olhando o nome à vontade.",
+   "act": "",
+   "cause": "saudade",
+   "times": 10
+  },
+  {
+   "id": 5682,
+   "day": 5.01,
+   "kind": "carta",
+   "who": [
+    "vit.teo",
+    "vit.amalia"
+   ],
+   "text": "Téo escreveu no verso de um horário de trens. Do outro lado ainda se lia: sujeito a atraso.",
+   "act": "",
+   "cause": "saudade",
+   "times": 10
+  },
+  {
+   "id": 5849,
+   "day": 5.1,
+   "kind": "soube",
+   "who": [
+    "vit.amalia"
+   ],
+   "text": "Uma frase entrou na cabeça de Amália e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "Tomás contou",
+   "times": 2
+  },
+  {
+   "id": 6861,
+   "day": 5.69,
+   "kind": "carta",
+   "who": [
+    "vit.amalia",
+    "vit.teo"
+   ],
+   "text": "Téo recebeu a carta na plataforma. Conferiu o remetente, conferiu o relógio e anunciou, para ninguém, a chegada.",
+   "act": "",
+   "cause": "chegou",
+   "times": 10
+  },
+  {
+   "id": 7972,
+   "day": 6.51,
+   "kind": "carta",
+   "who": [
+    "vit.teo",
+    "vit.amalia"
+   ],
+   "text": "A carta de Téo chegou no meio da terça-feira. Amália serviu o chá com ela no bolso. Ninguém reparou que era a primeira vez que ela sorria para o bule.",
+   "act": "",
+   "cause": "chegou",
+   "times": 10
+  },
+  {
+   "id": 8398,
+   "day": 6.96,
+   "kind": "achou",
+   "who": [
+    "vit.luca",
+    "vit.teo"
+   ],
+   "text": "Luca não estava procurando. Estava ali: Uma carta para Téo, com letra de gente que aprendeu a escrever devagar.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 2
+  },
+  {
+   "id": 8734,
+   "day": 7.27,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Para Téo, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 2
+  },
+  {
+   "id": 9421,
+   "day": 7.96,
+   "kind": "achou",
+   "who": [
+    "vit.bia",
+    "vit.teo"
+   ],
+   "text": "Uma carta para Téo, com letra de gente que aprendeu a escrever devagar. Foi Bia quem viu.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 2
+  },
+  {
+   "id": 11212,
+   "day": 9.49,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Téo acreditou: Ada e Íris andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "viu os dois na Estação da Lua",
+   "times": 2
+  },
+  {
+   "id": 11932,
+   "day": 10.19,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Téo começou a somar: Davi e Inês andam se encontrando. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 1
+  },
+  {
+   "id": 15230,
+   "day": 13.06,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Téo não sabia. Agora também não sabia, mas de outro jeito: Inês e Marta têm alguma coisa?",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 1
+  },
+  {
+   "id": 18671,
+   "day": 15.96,
+   "kind": "achou",
+   "who": [
+    "vit.gael",
+    "vit.teo"
+   ],
+   "text": "Gael não estava procurando. Estava ali: Uma carta para Téo, com letra de gente que aprendeu a escrever devagar.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 2
+  },
+  {
+   "id": 21914,
+   "day": 18.96,
+   "kind": "achou",
+   "who": [
+    "vit.iris",
+    "vit.teo"
+   ],
+   "text": "Uma carta para Téo, com letra de gente que aprendeu a escrever devagar. Foi Íris quem viu.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 2
+  },
+  {
+   "id": 22740,
+   "day": 19.44,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Uma frase entrou na cabeça de Téo e sentou: Nina disse não ao pedido de Luca. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "ouviu Lídia contar",
+   "times": 2
+  },
+  {
+   "id": 24662,
+   "day": 21.05,
+   "kind": "soube",
+   "who": [
+    "vit.amalia"
+   ],
+   "text": "Amália começou a somar: Eva e Nilo andam se encontrando. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Tomás contou",
+   "times": 1
+  },
+  {
+   "id": 30659,
+   "day": 26.36,
+   "kind": "soube",
+   "who": [
+    "vit.amalia"
+   ],
+   "text": "Amália não sabia. Agora também não sabia, mas de outro jeito: Nina disse não ao pedido de Luca?",
+   "act": "",
+   "cause": "Lídia contou",
+   "times": 1
+  },
+  {
+   "id": 31122,
+   "day": 26.61,
+   "kind": "cena",
+   "who": [
+    "vit.amalia",
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "text": "Sem aspas. Inês pediu ao pai que contasse de novo por que a mãe foi embora. Levou um caderno. Disse que desta vez ia anotar.",
+   "scene": "sem_aspas",
+   "choice": "",
+   "by": "",
+   "why": []
+  },
+  {
+   "id": 31124,
+   "day": 26.61,
+   "kind": "cena",
+   "who": [
+    "vit.amalia",
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "text": "Otávio contou a versão de sempre, com as pausas nos lugares de sempre. Inês escreveu tudo e, no fim, pôs aspas. Uma no começo e outra no fim.",
+   "scene": "sem_aspas",
+   "choice": "Contar a versão de sempre",
+   "by": "vit.otavio",
+   "why": [
+    "Medo de se expor",
+    "Reconhecimento",
+    "Tradição"
+   ]
+  },
+  {
+   "id": 31128,
+   "day": 26.61,
+   "kind": "cena",
+   "who": [
+    "vit.amalia",
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "text": "Inês arrancou uma folha do caderno. 'Escreva para ela', disse. 'Sem brasão.' Otávio procurou a caneta em todos os bolsos, e ela emprestou a sua.",
+   "scene": "sem_aspas",
+   "choice": "Pedir que ele escreva à mãe e conte o que fez",
+   "by": "vit.ines",
+   "why": [
+    "Justiça",
+    "Família",
+    "Honestidade"
+   ]
+  },
+  {
+   "id": 39367,
+   "day": 33.96,
+   "kind": "achou",
+   "who": [
+    "vit.bia",
+    "vit.teo"
+   ],
+   "text": "Bia não estava procurando. Estava ali: Uma carta para Téo, com letra de gente que aprendeu a escrever devagar.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 2
+  },
+  {
+   "id": 46110,
+   "day": 39.92,
+   "kind": "contato",
+   "who": [
+    "vit.luca",
+    "vit.teo"
+   ],
+   "text": "“Não conta para ninguém”, disse Luca. Téo já estava procurando onde guardar.",
+   "act": "confidenciar",
+   "cause": "confidenciar",
+   "times": 1
+  },
+  {
+   "id": 46111,
+   "day": 39.92,
+   "kind": "soube",
+   "who": [
+    "vit.teo"
+   ],
+   "text": "Agora Téo sabia: Nina disse não ao pedido de Luca. Pôs a mão na parede, que continuava ali.",
+   "act": "",
+   "cause": "Luca contou",
+   "times": 2
+  },
+  {
+   "id": 54550,
+   "day": 47.2,
+   "kind": "contato",
+   "who": [
+    "vit.amalia",
+    "vit.teo"
+   ],
+   "text": "Amália perguntou se ainda dava tempo. Téo tirou do bolso o bilhete e leu em voz alta: volta.",
+   "act": "tentar_reconciliacao",
+   "cause": "tentar_reconciliacao",
+   "times": 1
+  },
+  {
+   "id": 55130,
+   "day": 47.48,
+   "kind": "soube",
+   "who": [
+    "vit.amalia"
+   ],
+   "text": "Uma frase entrou na cabeça de Amália e sentou: Ada e Íris andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "Otávio contou",
+   "times": 2
+  },
+  {
+   "id": 57712,
+   "day": 49.53,
+   "kind": "soube",
+   "who": [
+    "vit.amalia"
+   ],
+   "text": "Para Amália, estava decidido: Ada e Íris andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "ouviu Tomás contar",
+   "times": 2
+  },
+  {
+   "id": 58703,
+   "day": 50.49,
+   "kind": "soube",
+   "who": [
+    "vit.amalia"
+   ],
+   "text": "Amália começou a somar: Cauê e Nina andam se encontrando. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Tomás contou",
+   "times": 1
+  },
+  {
+   "id": 60186,
+   "day": 51.96,
+   "kind": "achou",
+   "who": [
+    "vit.iris",
+    "vit.teo"
+   ],
+   "text": "Uma carta para Téo, com letra de gente que aprendeu a escrever devagar. Foi Íris quem viu.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 2
+  },
+  {
+   "id": 68491,
+   "day": 59.0,
+   "kind": "soube",
+   "who": [
+    "vit.amalia"
+   ],
+   "text": "Amália não sabia. Agora também não sabia, mas de outro jeito: Eva e Tomás andam se encontrando?",
+   "act": "",
+   "cause": "Otávio contou",
+   "times": 1
+  }
+ ],
+ "evolution": {
+  "vit.amalia|vit.teo": [
+   [
+    2,
+    0.612,
+    0.593,
+    0.319,
+    0.158,
+    0.701,
+    0.622,
+    0.359,
+    0.099,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    3,
+    0.612,
+    0.593,
+    0.318,
+    0.156,
+    0.701,
+    0.622,
+    0.359,
+    0.097,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    4,
+    0.612,
+    0.593,
+    0.317,
+    0.154,
+    0.701,
+    0.622,
+    0.358,
+    0.096,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    5,
+    0.61,
+    0.583,
+    0.316,
+    0.157,
+    0.701,
+    0.622,
+    0.357,
+    0.095,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    6,
+    0.654,
+    0.639,
+    0.315,
+    0.155,
+    0.743,
+    0.686,
+    0.357,
+    0.094,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    7,
+    0.651,
+    0.636,
+    0.315,
+    0.153,
+    0.741,
+    0.681,
+    0.356,
+    0.092,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    8,
+    0.65,
+    0.633,
+    0.314,
+    0.151,
+    0.738,
+    0.677,
+    0.356,
+    0.091,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    9,
+    0.676,
+    0.664,
+    0.327,
+    0.149,
+    0.749,
+    0.691,
+    0.367,
+    0.09,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    10,
+    0.676,
+    0.661,
+    0.326,
+    0.147,
+    0.747,
+    0.688,
+    0.366,
+    0.089,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    11,
+    0.672,
+    0.656,
+    0.324,
+    0.146,
+    0.747,
+    0.683,
+    0.365,
+    0.088,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    12,
+    0.668,
+    0.652,
+    0.323,
+    0.144,
+    0.744,
+    0.679,
+    0.364,
+    0.087,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    13,
+    0.683,
+    0.667,
+    0.338,
+    0.142,
+    0.757,
+    0.696,
+    0.373,
+    0.086,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    14,
+    0.679,
+    0.662,
+    0.335,
+    0.14,
+    0.753,
+    0.691,
+    0.372,
+    0.084,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    15,
+    0.688,
+    0.673,
+    0.339,
+    0.138,
+    0.761,
+    0.703,
+    0.375,
+    0.083,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    16,
+    0.683,
+    0.667,
+    0.337,
+    0.137,
+    0.758,
+    0.697,
+    0.373,
+    0.082,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    17,
+    0.68,
+    0.663,
+    0.335,
+    0.135,
+    0.757,
+    0.696,
+    0.371,
+    0.081,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    18,
+    0.694,
+    0.684,
+    0.333,
+    0.133,
+    0.765,
+    0.71,
+    0.37,
+    0.08,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    19,
+    0.692,
+    0.678,
+    0.331,
+    0.132,
+    0.764,
+    0.704,
+    0.369,
+    0.079,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    20,
+    0.697,
+    0.685,
+    0.33,
+    0.13,
+    0.767,
+    0.709,
+    0.368,
+    0.078,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    21,
+    0.693,
+    0.679,
+    0.328,
+    0.128,
+    0.764,
+    0.703,
+    0.367,
+    0.077,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    22,
+    0.695,
+    0.683,
+    0.327,
+    0.127,
+    0.765,
+    0.706,
+    0.366,
+    0.076,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    23,
+    0.691,
+    0.677,
+    0.325,
+    0.125,
+    0.762,
+    0.7,
+    0.365,
+    0.075,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    24,
+    0.687,
+    0.672,
+    0.324,
+    0.124,
+    0.759,
+    0.695,
+    0.364,
+    0.074,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    25,
+    0.683,
+    0.667,
+    0.323,
+    0.122,
+    0.756,
+    0.691,
+    0.363,
+    0.073,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    26,
+    0.691,
+    0.676,
+    0.322,
+    0.121,
+    0.766,
+    0.706,
+    0.362,
+    0.072,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    27,
+    0.692,
+    0.675,
+    0.321,
+    0.119,
+    0.768,
+    0.705,
+    0.362,
+    0.071,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    28,
+    0.692,
+    0.676,
+    0.321,
+    0.118,
+    0.767,
+    0.705,
+    0.361,
+    0.07,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    29,
+    0.689,
+    0.671,
+    0.32,
+    0.116,
+    0.764,
+    0.7,
+    0.361,
+    0.069,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    30,
+    0.685,
+    0.666,
+    0.319,
+    0.115,
+    0.762,
+    0.695,
+    0.36,
+    0.069,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    31,
+    0.682,
+    0.662,
+    0.318,
+    0.113,
+    0.759,
+    0.691,
+    0.36,
+    0.068,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    32,
+    0.68,
+    0.658,
+    0.318,
+    0.112,
+    0.757,
+    0.687,
+    0.359,
+    0.067,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    33,
+    0.677,
+    0.654,
+    0.317,
+    0.11,
+    0.754,
+    0.683,
+    0.359,
+    0.066,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    34,
+    0.707,
+    0.693,
+    0.317,
+    0.109,
+    0.768,
+    0.709,
+    0.358,
+    0.085,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    35,
+    0.702,
+    0.687,
+    0.316,
+    0.108,
+    0.766,
+    0.703,
+    0.358,
+    0.084,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    36,
+    0.701,
+    0.682,
+    0.316,
+    0.106,
+    0.765,
+    0.699,
+    0.357,
+    0.083,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    37,
+    0.697,
+    0.676,
+    0.315,
+    0.105,
+    0.761,
+    0.68,
+    0.357,
+    0.093,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    38,
+    0.693,
+    0.671,
+    0.315,
+    0.104,
+    0.758,
+    0.677,
+    0.356,
+    0.092,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    39,
+    0.69,
+    0.667,
+    0.314,
+    0.102,
+    0.756,
+    0.674,
+    0.356,
+    0.09,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    40,
+    0.686,
+    0.663,
+    0.314,
+    0.101,
+    0.754,
+    0.672,
+    0.355,
+    0.089,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    41,
+    0.714,
+    0.696,
+    0.327,
+    0.1,
+    0.774,
+    0.698,
+    0.374,
+    0.088,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    42,
+    0.717,
+    0.702,
+    0.346,
+    0.099,
+    0.779,
+    0.708,
+    0.394,
+    0.087,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    43,
+    0.713,
+    0.696,
+    0.344,
+    0.097,
+    0.775,
+    0.703,
+    0.391,
+    0.086,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    44,
+    0.711,
+    0.69,
+    0.341,
+    0.096,
+    0.775,
+    0.698,
+    0.388,
+    0.085,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    45,
+    0.707,
+    0.684,
+    0.339,
+    0.095,
+    0.772,
+    0.694,
+    0.385,
+    0.084,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    46,
+    0.719,
+    0.698,
+    0.346,
+    0.094,
+    0.779,
+    0.705,
+    0.39,
+    0.083,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    47,
+    0.72,
+    0.699,
+    0.344,
+    0.093,
+    0.778,
+    0.704,
+    0.388,
+    0.081,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    48,
+    0.728,
+    0.706,
+    0.355,
+    0.091,
+    0.786,
+    0.712,
+    0.401,
+    0.08,
+    "fim",
+    0.0,
+    6
+   ],
+   [
+    49,
+    0.726,
+    0.706,
+    0.352,
+    0.087,
+    0.786,
+    0.718,
+    0.397,
+    0.075,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    50,
+    0.721,
+    0.7,
+    0.349,
+    0.086,
+    0.783,
+    0.712,
+    0.394,
+    0.074,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    51,
+    0.723,
+    0.701,
+    0.353,
+    0.085,
+    0.785,
+    0.716,
+    0.395,
+    0.073,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    52,
+    0.719,
+    0.695,
+    0.35,
+    0.084,
+    0.782,
+    0.71,
+    0.392,
+    0.072,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    53,
+    0.724,
+    0.699,
+    0.348,
+    0.083,
+    0.782,
+    0.708,
+    0.389,
+    0.071,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    54,
+    0.72,
+    0.693,
+    0.345,
+    0.082,
+    0.78,
+    0.704,
+    0.387,
+    0.071,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    55,
+    0.716,
+    0.688,
+    0.343,
+    0.081,
+    0.777,
+    0.699,
+    0.384,
+    0.07,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    56,
+    0.719,
+    0.689,
+    0.348,
+    0.08,
+    0.783,
+    0.706,
+    0.39,
+    0.069,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    57,
+    0.715,
+    0.684,
+    0.346,
+    0.079,
+    0.78,
+    0.702,
+    0.388,
+    0.068,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    58,
+    0.721,
+    0.691,
+    0.358,
+    0.097,
+    0.79,
+    0.713,
+    0.403,
+    0.067,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    59,
+    0.721,
+    0.691,
+    0.355,
+    0.095,
+    0.789,
+    0.712,
+    0.399,
+    0.066,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    60,
+    0.717,
+    0.686,
+    0.352,
+    0.094,
+    0.786,
+    0.707,
+    0.396,
+    0.065,
+    "parceria",
+    0.0,
+    2
+   ],
+   [
+    61,
+    0.718,
+    0.684,
+    0.349,
+    0.093,
+    0.792,
+    0.715,
+    0.393,
+    0.064,
+    "parceria",
+    0.0,
+    2
+   ]
+  ]
+ },
+ "climates": {
+  "vit.amalia|vit.teo": [
+   [
+    47.2,
+    "vinculo",
+    "passado",
+    "aproximacao",
+    "Amália pediu e Téo aceitou"
+   ],
+   [
+    47.2,
+    "clima",
+    "fim",
+    "parceria",
+    "Amália pediu e Téo aceitou"
+   ]
+  ]
+ },
+ "final": {
+  "vit.amalia|vit.teo": {
+   "ab": [
+    0.691,
+    0.684,
+    0.349,
+    0.557,
+    0.64,
+    0.093,
+    0.804,
+    0.453,
+    0.032,
+    0.107,
+    0.62,
+    0.0,
+    0.322,
+    0.669,
+    0.718,
+    0.562
+   ],
+   "ba": [
+    0.78,
+    0.715,
+    0.393,
+    0.701,
+    0.734,
+    0.064,
+    0.842,
+    0.482,
+    0.032,
+    0.126,
+    0.69,
+    0.0,
+    0.276,
+    0.756,
+    0.792,
+    0.592
+   ],
+   "kind": "aproximacao",
+   "climate": "parceria",
+   "rung": 2,
+   "tension": 0.0,
+   "apart": 0,
+   "repairs": 0
+  }
+ },
+ "minds": [
+  {
+   "who": "vit.amalia",
+   "fact": "amor.amalia_teo",
+   "says": "dona Amália e seu Téo já foram outra coisa um para o outro",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "caso.ada.iris",
+   "says": "Ada e Íris andam se encontrando",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "contaram",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "caso.amalia.teo",
+   "says": "Amália e Téo andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "caso.caue.nina",
+   "says": "Cauê e Nina andam se encontrando",
+   "level": "suspeita",
+   "p": 0.35,
+   "how": "contaram",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "contaram",
+   "from": "vit.otavio",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando",
+   "level": "sabe",
+   "p": 0.97,
+   "how": "prova",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "caso.eva.tomas",
+   "says": "Eva e Tomás andam se encontrando",
+   "level": "suspeita",
+   "p": 0.14,
+   "how": "contaram",
+   "from": "vit.otavio",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "suspeita",
+   "p": 0.4,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "recusa.nina",
+   "says": "Nina disse não ao pedido de Luca",
+   "level": "suspeita",
+   "p": 0.47,
+   "how": "contaram",
+   "from": "vit.lidia",
+   "true": true
+  },
+  {
+   "who": "vit.amalia",
+   "fact": "volta.beatriz",
+   "says": "Beatriz voltou para casa porque o marido controlava até o troco do pão",
+   "level": "suspeita",
+   "p": 0.5,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "amor.amalia_teo",
+   "says": "dona Amália e seu Téo já foram outra coisa um para o outro",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "boato.davi.eva",
+   "says": "Davi e Eva têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.39,
+   "how": "contaram",
+   "from": "vit.gael",
+   "true": false
+  },
+  {
+   "who": "vit.teo",
+   "fact": "boato.ines.marta",
+   "says": "Inês e Marta têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.25,
+   "how": "contaram",
+   "from": "vit.luca",
+   "true": false
+  },
+  {
+   "who": "vit.teo",
+   "fact": "caso.ada.iris",
+   "says": "Ada e Íris andam se encontrando",
+   "level": "sabe",
+   "p": 0.93,
+   "how": "testemunhou",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "caso.amalia.teo",
+   "says": "Amália e Téo andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando, com aluguel pago e tudo",
+   "level": "suspeita",
+   "p": 0.33,
+   "how": "contaram",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando",
+   "level": "sabe",
+   "p": 0.95,
+   "how": "prova",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "contaram",
+   "from": "vit.luca",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "pai.iris_vivo",
+   "says": "o pai de Íris e Luca não morreu",
+   "level": "suspeita",
+   "p": 0.42,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.teo",
+   "fact": "recusa.nina",
+   "says": "Nina disse não ao pedido de Luca",
+   "level": "sabe",
+   "p": 0.94,
+   "how": "confissao",
+   "from": "vit.luca",
+   "true": true
+  }
+ ],
+ "open": [],
+ "problems": [],
+ "entries": 2696,
+ "matches_stored_run": true,
+ "way": "incomum",
+ "chosen": "final que apareceu em 43 de 100 vidas do cenário neutro"
+}

@@ -249,8 +249,9 @@ def old_memory(w, v, m: dict) -> dict:
 
 def begin(w) -> None:
     """After the city has gone to sleep on its first night: start the clocks and send visitors away."""
-    from . import clocks, visitors
+    from . import clocks, phases, visitors
     visitors.hide(w)
+    phases.start(w)
     clocks.start(w)
 
 

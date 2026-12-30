@@ -1,0 +1,1426 @@
+{
+ "storyline": "M",
+ "scenario": "v03",
+ "seed": 55,
+ "mode": "deep",
+ "days": 60,
+ "people": [
+  "vit.otavio",
+  "vit.vera"
+ ],
+ "initial": {
+  "vit.otavio|vit.vera": {
+   "ab": [
+    0.0,
+    0.05,
+    0.0,
+    0.0,
+    0.1,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.134,
+    0.065,
+    0.0
+   ],
+   "ba": [
+    0.0,
+    0.05,
+    0.0,
+    0.0,
+    0.1,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.134,
+    0.065,
+    0.0
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": 635,
+   "day": 0.32,
+   "kind": "lembranca",
+   "who": [
+    "vit.beatriz",
+    "vit.otavio"
+   ],
+   "text": "Beatriz ficou um minuto parada com a gaveta aberta. A lembrança veio inteira: “Papai deu a Otávio o anel e a mim o molho de chaves. Disse que eram heranças iguais. As minhas abriam a despensa.”",
+   "act": "",
+   "cause": "abriu a gaveta",
+   "times": 6
+  },
+  {
+   "id": 1175,
+   "day": 0.63,
+   "kind": "lembranca",
+   "who": [
+    "vit.otavio",
+    "vit.ines"
+   ],
+   "text": "Otávio abriu a gaveta, não achou o que queria e lembrou do que não queria: “Inês já sabia de metade. Juntamos as duas.”",
+   "act": "",
+   "cause": "abriu a gaveta",
+   "times": 8
+  },
+  {
+   "id": 2373,
+   "day": 1.96,
+   "kind": "achou",
+   "who": [
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "text": "Inês não estava procurando. Estava ali: Atrás das contas antigas de papai há um envelope com uma letra que eu conheço.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 1
+  },
+  {
+   "id": 17494,
+   "day": 15.05,
+   "kind": "contato",
+   "who": [
+    "vit.davi",
+    "vit.vera"
+   ],
+   "text": "“Eu não disse nada”, começou Davi. E disse: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Veio à cabeça de Vera: “Conversei com Davi em casa e esqueci da hora.”",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 2
+  },
+  {
+   "id": 17495,
+   "day": 15.05,
+   "kind": "soube",
+   "who": [
+    "vit.vera"
+   ],
+   "text": "Vera começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Davi contou",
+   "times": 2
+  },
+  {
+   "id": 17892,
+   "day": 15.4,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Uma frase entrou na cabeça de Otávio e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "ouviu Tomás contar",
+   "times": 2
+  },
+  {
+   "id": 19201,
+   "day": 16.54,
+   "kind": "soube",
+   "who": [
+    "vit.vera"
+   ],
+   "text": "Vera não sabia. Agora também não sabia, mas de outro jeito: Nina disse não ao pedido de Luca?",
+   "act": "",
+   "cause": "Davi contou",
+   "times": 1
+  },
+  {
+   "id": 19366,
+   "day": 16.64,
+   "kind": "contato",
+   "who": [
+    "vit.tomas",
+    "vit.otavio"
+   ],
+   "text": "Tomás jurou segredo e contou: Davi e Inês andam se encontrando. Pelo menos foi assim que me contaram, com a mão no peito. Jurou depois, para dar tempo.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 1
+  },
+  {
+   "id": 25109,
+   "day": 21.59,
+   "kind": "contato",
+   "who": [
+    "vit.lidia",
+    "vit.vera"
+   ],
+   "text": "Lídia contou com três alfinetes na boca, e por isso Vera pediu que repetisse: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Veio à cabeça de Vera: “Contei a Lídia o que vinha engolindo. Voltei para casa mais leve.”",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 2
+  },
+  {
+   "id": 25110,
+   "day": 21.59,
+   "kind": "soube",
+   "who": [
+    "vit.vera"
+   ],
+   "text": "Para Vera, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "Lídia contou",
+   "times": 2
+  },
+  {
+   "id": 26074,
+   "day": 22.52,
+   "kind": "cena",
+   "who": [
+    "vit.davi",
+    "vit.vera"
+   ],
+   "text": "Quando, nunca se. Davi contou à tia que Inês prometeu falar com o pai. Vera parou de dobrar a toalha e perguntou qual tinha sido a palavra exata.",
+   "scene": "quando_nunca_se",
+   "choice": "",
+   "by": "",
+   "why": []
+  },
+  {
+   "id": 26075,
+   "day": 22.52,
+   "kind": "cena",
+   "who": [
+    "vit.davi",
+    "vit.vera"
+   ],
+   "text": "'Eu já esperei um quando', disse Vera. 'Tinha data, tinha agenda e tinha letra bonita.' Davi quis saber de quem era a letra. 'De ninguém que ajude nesta conversa.'",
+   "scene": "quando_nunca_se",
+   "choice": "Contar que já acreditou num quando",
+   "by": "vit.vera",
+   "why": [
+    "O que viveu com Davi",
+    "Confiança por Davi",
+    "Honestidade"
+   ]
+  },
+  {
+   "id": 26088,
+   "day": 22.53,
+   "kind": "cena",
+   "who": [
+    "vit.davi",
+    "vit.vera"
+   ],
+   "text": "'Inês não é um quando', disse Davi. Vera olhou para ele por mais tempo do que a frase pedia. 'Então ótimo', disse. Queria que fosse.",
+   "scene": "quando_nunca_se",
+   "choice": "Dizer que Inês não é um quando",
+   "by": "vit.davi",
+   "why": [
+    "O que viveu com Inês",
+    "Confiança por Inês",
+    "Esperança no vínculo: Inês"
+   ]
+  },
+  {
+   "id": 32021,
+   "day": 27.61,
+   "kind": "cena",
+   "who": [
+    "vit.amalia",
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "text": "Sem aspas. Inês pediu ao pai que contasse de novo por que a mãe foi embora. Levou um caderno. Disse que desta vez ia anotar.",
+   "scene": "sem_aspas",
+   "choice": "",
+   "by": "",
+   "why": []
+  },
+  {
+   "id": 32025,
+   "day": 27.61,
+   "kind": "cena",
+   "who": [
+    "vit.amalia",
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "text": "Otávio lembrou que tinha uma cadeira secando. 'Ela seca sozinha', disse Inês. Ele foi conferir. Inês escreveu a hora em que a porta fechou.",
+   "scene": "sem_aspas",
+   "choice": "Retirar-se por causa da cola",
+   "by": "vit.otavio",
+   "why": [
+    "Medo de se expor",
+    "Assertividade",
+    "Segurança"
+   ]
+  },
+  {
+   "id": 32244,
+   "day": 27.96,
+   "kind": "achou",
+   "who": [
+    "vit.otavio",
+    "vit.amalia"
+   ],
+   "text": "Uma carta para Amália, com letra de gente que aprendeu a escrever devagar. Foi Otávio quem viu.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 1
+  },
+  {
+   "id": 32246,
+   "day": 27.96,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Uma frase entrou na cabeça de Otávio e sentou: Amália e Téo andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "carta",
+   "times": 2
+  },
+  {
+   "id": 32684,
+   "day": 28.37,
+   "kind": "contato",
+   "who": [
+    "vit.amalia",
+    "vit.otavio"
+   ],
+   "text": "Amália pediu que Otávio sentasse. Quando alguém pede isso, a notícia já chegou. Veio à cabeça de Otávio: “Amália já sabia de metade. Juntamos as duas.”",
+   "act": "contar_a_verdade",
+   "cause": "contar_a_verdade",
+   "times": 1
+  },
+  {
+   "id": 32685,
+   "day": 28.37,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Agora Otávio sabia: dona Amália e seu Téo já foram outra coisa um para o outro. Pôs a mão na parede, que continuava ali.",
+   "act": "",
+   "cause": "Amália contou por conta própria",
+   "times": 1
+  },
+  {
+   "id": 33164,
+   "day": 28.62,
+   "kind": "contato",
+   "who": [
+    "vit.nina",
+    "vit.vera"
+   ],
+   "text": "Nina contou a Vera, em voz de biblioteca: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Vera pensou numa coisa antiga. “Conversei com Nina em casa e esqueci da hora.”",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 2
+  },
+  {
+   "id": 38412,
+   "day": 33.49,
+   "kind": "soube",
+   "who": [
+    "vit.vera"
+   ],
+   "text": "Vera acreditou: Ada e Íris andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "viu os dois na Estação da Lua",
+   "times": 2
+  },
+  {
+   "id": 38416,
+   "day": 33.49,
+   "kind": "soube",
+   "who": [
+    "vit.vera"
+   ],
+   "text": "Vera soube: Ada e Íris andam se encontrando. Não havia mais o que perguntar, e foi pior.",
+   "act": "",
+   "cause": "viu os dois na Estação da Lua",
+   "times": 2
+  },
+  {
+   "id": 40142,
+   "day": 34.98,
+   "kind": "contato",
+   "who": [
+    "vit.amalia",
+    "vit.otavio"
+   ],
+   "text": "Amália contou a Otávio uma coisa que não tinha contado a ninguém: Amália e Téo andam se encontrando. Otávio ofereceu café e nenhuma opinião.",
+   "act": "confidenciar",
+   "cause": "confidenciar",
+   "times": 1
+  },
+  {
+   "id": 40143,
+   "day": 34.98,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Agora Otávio sabia: Amália e Téo andam se encontrando. Pôs a mão na parede, que continuava ali.",
+   "act": "",
+   "cause": "Amália contou",
+   "times": 2
+  },
+  {
+   "id": 46735,
+   "day": 40.58,
+   "kind": "recusa",
+   "who": [
+    "vit.celia",
+    "vit.otavio"
+   ],
+   "text": "Célia pediu. Otávio disse não. A conversa continuou sobre outra coisa, com um buraco no meio.",
+   "act": "contar_boato",
+   "cause": "vontade de companhia",
+   "times": 1
+  },
+  {
+   "id": 50208,
+   "day": 43.58,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Para Otávio, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois no casarão dos Valença",
+   "times": 2
+  },
+  {
+   "id": 53252,
+   "day": 46.44,
+   "kind": "contato",
+   "who": [
+    "vit.otavio",
+    "vit.amalia"
+   ],
+   "text": "Amália não perguntou. Otávio respondeu assim mesmo: Davi e Inês andam se encontrando. Quem viu foi Beatriz.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 1
+  },
+  {
+   "id": 62869,
+   "day": 54.6,
+   "kind": "contato",
+   "who": [
+    "vit.nina",
+    "vit.vera"
+   ],
+   "text": "Vera não perguntou. Nina respondeu assim mesmo: dona Amália e seu Téo já foram outra coisa um para o outro. Vera se lembrou: “Liguei para Nina sem assunto e desliguei com três.”",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 2
+  },
+  {
+   "id": 62870,
+   "day": 54.6,
+   "kind": "soube",
+   "who": [
+    "vit.vera"
+   ],
+   "text": "Vera começou a somar: dona Amália e seu Téo já foram outra coisa um para o outro. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Nina contou",
+   "times": 1
+  },
+  {
+   "id": 66723,
+   "day": 58.01,
+   "kind": "boato",
+   "who": [
+    "vit.tomas",
+    "vit.vera"
+   ],
+   "text": "A história mudou de nome no caminho. Agora era sobre Tomás e Vera, que não tinham feito nada.",
+   "act": "",
+   "cause": "a história mudou de nome no caminho",
+   "times": 1
+  }
+ ],
+ "evolution": {
+  "vit.otavio|vit.vera": [
+   [
+    2,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    "",
+    0.0,
+    0
+   ],
+   [
+    3,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    "",
+    0.0,
+    0
+   ],
+   [
+    4,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.018,
+    "",
+    0.0,
+    0
+   ],
+   [
+    5,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.018,
+    "",
+    0.0,
+    0
+   ],
+   [
+    6,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.018,
+    "",
+    0.0,
+    0
+   ],
+   [
+    7,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.018,
+    "",
+    0.0,
+    0
+   ],
+   [
+    8,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.017,
+    "",
+    0.0,
+    0
+   ],
+   [
+    9,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.017,
+    "",
+    0.0,
+    0
+   ],
+   [
+    10,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.017,
+    "",
+    0.0,
+    0
+   ],
+   [
+    11,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.017,
+    "",
+    0.0,
+    0
+   ],
+   [
+    12,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.017,
+    "",
+    0.0,
+    0
+   ],
+   [
+    13,
+    0.065,
+    0.05,
+    0.0,
+    0.0,
+    0.063,
+    0.018,
+    0.0,
+    0.017,
+    "",
+    0.0,
+    0
+   ],
+   [
+    14,
+    0.065,
+    0.05,
+    0.0,
+    0.019,
+    0.063,
+    0.018,
+    0.0,
+    0.016,
+    "",
+    0.0,
+    0
+   ],
+   [
+    15,
+    0.065,
+    0.05,
+    0.0,
+    0.018,
+    0.063,
+    0.018,
+    0.0,
+    0.016,
+    "",
+    0.0,
+    0
+   ],
+   [
+    16,
+    0.065,
+    0.05,
+    0.0,
+    0.018,
+    0.063,
+    0.018,
+    0.0,
+    0.016,
+    "",
+    0.0,
+    0
+   ],
+   [
+    17,
+    0.065,
+    0.05,
+    0.0,
+    0.018,
+    0.063,
+    0.018,
+    0.0,
+    0.016,
+    "",
+    0.0,
+    0
+   ],
+   [
+    18,
+    0.065,
+    0.05,
+    0.0,
+    0.018,
+    0.063,
+    0.018,
+    0.0,
+    0.016,
+    "",
+    0.0,
+    0
+   ],
+   [
+    19,
+    0.065,
+    0.05,
+    0.0,
+    0.017,
+    0.063,
+    0.018,
+    0.0,
+    0.016,
+    "",
+    0.0,
+    0
+   ],
+   [
+    20,
+    0.065,
+    0.05,
+    0.0,
+    0.017,
+    0.063,
+    0.018,
+    0.0,
+    0.015,
+    "",
+    0.0,
+    0
+   ],
+   [
+    21,
+    0.065,
+    0.05,
+    0.0,
+    0.017,
+    0.063,
+    0.018,
+    0.0,
+    0.015,
+    "",
+    0.0,
+    0
+   ],
+   [
+    22,
+    0.065,
+    0.05,
+    0.0,
+    0.017,
+    0.063,
+    0.018,
+    0.0,
+    0.015,
+    "",
+    0.0,
+    0
+   ],
+   [
+    23,
+    0.065,
+    0.05,
+    0.0,
+    0.017,
+    0.063,
+    0.018,
+    0.0,
+    0.015,
+    "",
+    0.0,
+    0
+   ],
+   [
+    24,
+    0.065,
+    0.05,
+    0.0,
+    0.016,
+    0.063,
+    0.018,
+    0.0,
+    0.015,
+    "",
+    0.0,
+    0
+   ],
+   [
+    25,
+    0.065,
+    0.05,
+    0.0,
+    0.016,
+    0.063,
+    0.018,
+    0.0,
+    0.015,
+    "",
+    0.0,
+    0
+   ],
+   [
+    26,
+    0.065,
+    0.05,
+    0.0,
+    0.016,
+    0.063,
+    0.018,
+    0.0,
+    0.015,
+    "",
+    0.0,
+    0
+   ],
+   [
+    27,
+    0.065,
+    0.05,
+    0.0,
+    0.016,
+    0.063,
+    0.018,
+    0.0,
+    0.014,
+    "",
+    0.0,
+    0
+   ],
+   [
+    28,
+    0.065,
+    0.05,
+    0.0,
+    0.016,
+    0.063,
+    0.018,
+    0.0,
+    0.014,
+    "",
+    0.0,
+    0
+   ],
+   [
+    29,
+    0.065,
+    0.05,
+    0.0,
+    0.016,
+    0.063,
+    0.018,
+    0.0,
+    0.014,
+    "",
+    0.0,
+    0
+   ],
+   [
+    30,
+    0.065,
+    0.05,
+    0.0,
+    0.015,
+    0.063,
+    0.018,
+    0.0,
+    0.014,
+    "",
+    0.0,
+    0
+   ],
+   [
+    31,
+    0.065,
+    0.05,
+    0.0,
+    0.015,
+    0.063,
+    0.018,
+    0.0,
+    0.014,
+    "",
+    0.0,
+    0
+   ],
+   [
+    32,
+    0.065,
+    0.05,
+    0.0,
+    0.015,
+    0.063,
+    0.018,
+    0.0,
+    0.014,
+    "",
+    0.0,
+    0
+   ],
+   [
+    33,
+    0.065,
+    0.05,
+    0.0,
+    0.015,
+    0.063,
+    0.018,
+    0.0,
+    0.014,
+    "",
+    0.0,
+    0
+   ],
+   [
+    34,
+    0.065,
+    0.05,
+    0.0,
+    0.015,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    35,
+    0.065,
+    0.05,
+    0.0,
+    0.014,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    36,
+    0.065,
+    0.05,
+    0.0,
+    0.014,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    37,
+    0.065,
+    0.05,
+    0.0,
+    0.014,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    38,
+    0.065,
+    0.05,
+    0.0,
+    0.014,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    39,
+    0.065,
+    0.05,
+    0.0,
+    0.014,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    40,
+    0.065,
+    0.05,
+    0.0,
+    0.014,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    41,
+    0.065,
+    0.05,
+    0.0,
+    0.013,
+    0.063,
+    0.018,
+    0.0,
+    0.013,
+    "",
+    0.0,
+    0
+   ],
+   [
+    42,
+    0.065,
+    0.05,
+    0.0,
+    0.013,
+    0.063,
+    0.018,
+    0.0,
+    0.012,
+    "",
+    0.0,
+    0
+   ],
+   [
+    43,
+    0.065,
+    0.05,
+    0.0,
+    0.013,
+    0.063,
+    0.018,
+    0.0,
+    0.012,
+    "",
+    0.0,
+    0
+   ],
+   [
+    44,
+    0.065,
+    0.05,
+    0.0,
+    0.013,
+    0.063,
+    0.018,
+    0.0,
+    0.012,
+    "",
+    0.0,
+    0
+   ],
+   [
+    45,
+    0.065,
+    0.05,
+    0.0,
+    0.013,
+    0.063,
+    0.018,
+    0.0,
+    0.012,
+    "",
+    0.0,
+    0
+   ],
+   [
+    46,
+    0.065,
+    0.05,
+    0.0,
+    0.013,
+    0.063,
+    0.018,
+    0.0,
+    0.012,
+    "",
+    0.0,
+    0
+   ],
+   [
+    47,
+    0.065,
+    0.05,
+    0.0,
+    0.013,
+    0.063,
+    0.018,
+    0.0,
+    0.012,
+    "",
+    0.0,
+    0
+   ],
+   [
+    48,
+    0.065,
+    0.05,
+    0.0,
+    0.012,
+    0.061,
+    -0.02,
+    0.0,
+    0.033,
+    "",
+    0.0,
+    0
+   ],
+   [
+    49,
+    0.065,
+    0.05,
+    0.0,
+    0.012,
+    0.061,
+    -0.02,
+    0.0,
+    0.033,
+    "",
+    0.0,
+    0
+   ],
+   [
+    50,
+    0.065,
+    0.05,
+    0.0,
+    0.012,
+    0.061,
+    -0.02,
+    0.0,
+    0.032,
+    "",
+    0.0,
+    0
+   ],
+   [
+    51,
+    0.065,
+    0.05,
+    0.0,
+    0.012,
+    0.061,
+    -0.02,
+    0.0,
+    0.032,
+    "",
+    0.0,
+    0
+   ],
+   [
+    52,
+    0.065,
+    0.05,
+    0.0,
+    0.012,
+    0.061,
+    -0.02,
+    0.0,
+    0.032,
+    "",
+    0.0,
+    0
+   ],
+   [
+    53,
+    0.065,
+    0.05,
+    0.0,
+    0.012,
+    0.061,
+    -0.02,
+    0.0,
+    0.031,
+    "",
+    0.0,
+    0
+   ],
+   [
+    54,
+    0.065,
+    0.05,
+    0.0,
+    0.012,
+    0.061,
+    -0.02,
+    0.0,
+    0.031,
+    "",
+    0.0,
+    0
+   ],
+   [
+    55,
+    0.065,
+    0.05,
+    0.0,
+    0.011,
+    0.061,
+    -0.02,
+    0.0,
+    0.031,
+    "",
+    0.0,
+    0
+   ],
+   [
+    56,
+    0.065,
+    0.05,
+    0.0,
+    0.011,
+    0.061,
+    -0.02,
+    0.0,
+    0.031,
+    "",
+    0.0,
+    0
+   ],
+   [
+    57,
+    0.065,
+    0.05,
+    0.0,
+    0.011,
+    0.061,
+    -0.02,
+    0.0,
+    0.03,
+    "",
+    0.0,
+    0
+   ],
+   [
+    58,
+    0.065,
+    0.05,
+    0.0,
+    0.011,
+    0.061,
+    -0.02,
+    0.0,
+    0.03,
+    "",
+    0.0,
+    0
+   ],
+   [
+    59,
+    0.065,
+    0.05,
+    0.0,
+    0.011,
+    0.061,
+    -0.02,
+    0.0,
+    0.03,
+    "",
+    0.0,
+    0
+   ],
+   [
+    60,
+    0.065,
+    0.05,
+    0.0,
+    0.011,
+    0.061,
+    -0.02,
+    0.0,
+    0.029,
+    "",
+    0.0,
+    0
+   ],
+   [
+    61,
+    0.065,
+    0.05,
+    0.0,
+    0.011,
+    0.061,
+    -0.02,
+    0.0,
+    0.029,
+    "",
+    0.0,
+    0
+   ]
+  ]
+ },
+ "climates": {},
+ "final": {
+  "vit.otavio|vit.vera": {
+   "ab": [
+    -0.019,
+    0.05,
+    0.0,
+    0.0,
+    0.1,
+    0.011,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.13,
+    0.065,
+    0.0
+   ],
+   "ba": [
+    0.0,
+    -0.02,
+    0.0,
+    0.0,
+    0.097,
+    0.029,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.11,
+    0.061,
+    0.0
+   ]
+  }
+ },
+ "minds": [
+  {
+   "who": "vit.otavio",
+   "fact": "amor.amalia_teo",
+   "says": "dona Amália e seu Téo já foram outra coisa um para o outro",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "confissao",
+   "from": "vit.amalia",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "caso.amalia.teo",
+   "says": "Amália e Téo andam se encontrando",
+   "level": "sabe",
+   "p": 0.95,
+   "how": "confissao",
+   "from": "vit.amalia",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "versao.otavio",
+   "says": "a história que Otávio conta sobre a mãe dos meninos não é bem assim",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.vera",
+   "fact": "amor.amalia_teo",
+   "says": "dona Amália e seu Téo já foram outra coisa um para o outro",
+   "level": "suspeita",
+   "p": 0.48,
+   "how": "contaram",
+   "from": "vit.nina",
+   "true": true
+  },
+  {
+   "who": "vit.vera",
+   "fact": "caso.ada.iris",
+   "says": "Ada e Íris andam se encontrando",
+   "level": "sabe",
+   "p": 0.93,
+   "how": "testemunhou",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.vera",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "contaram",
+   "from": "vit.lidia",
+   "true": true
+  },
+  {
+   "who": "vit.vera",
+   "fact": "recusa.nina",
+   "says": "Nina disse não ao pedido de Luca",
+   "level": "suspeita",
+   "p": 0.36,
+   "how": "contaram",
+   "from": "vit.davi",
+   "true": true
+  }
+ ],
+ "open": [
+  "Otávio e Vera não têm uma relação amorosa neste ponto."
+ ],
+ "problems": [],
+ "entries": 2177,
+ "matches_stored_run": true,
+ "way": "incomum",
+ "chosen": "final que apareceu em 1 de 100 vidas do cenário neutro"
+}

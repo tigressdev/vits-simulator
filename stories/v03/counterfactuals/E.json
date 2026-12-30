@@ -1,0 +1,750 @@
+{
+ "seed": 38,
+ "days": 45,
+ "people": [
+  "vit.ada",
+  "vit.iris"
+ ],
+ "first_anywhere": {
+  "index": 21,
+  "day": 0.54,
+  "a": {
+   "id": 1020,
+   "day": 0.54,
+   "kind": "lembranca",
+   "act": "",
+   "who": [
+    "vit.bia",
+    "vit.iris"
+   ],
+   "text": "Bia foi procurar outra coisa e demorou na gaveta. Era a lista do sino."
+  },
+  "b": {
+   "id": 1038,
+   "day": 0.55,
+   "kind": "contato",
+   "act": "elogiar",
+   "who": [
+    "vit.eva",
+    "vit.nilo"
+   ],
+   "text": "Eva elogiou Nilo sem preparar a frase. Foi por isso que ela ficou boa. Eva pensou numa coisa antiga. “Fiquei no telhado da gráfica com Nilo até a luz voltar. Ele não filmou. Disse que aquela parte era nossa.”"
+  }
+ },
+ "first_here": {
+  "index": 1,
+  "day": 4.09,
+  "a": {
+   "id": 4683,
+   "day": 4.09,
+   "kind": "recusa",
+   "act": "mensagem",
+   "who": [
+    "vit.raul",
+    "vit.iris"
+   ],
+   "text": "Raul mandou uma mensagem a Íris sobre o prédio do ambulatório. Assinou com nome e sobrenome. Ela não respondeu."
+  },
+  "b": {
+   "id": 4848,
+   "day": 4.22,
+   "kind": "recusa",
+   "act": "mensagem",
+   "who": [
+    "vit.raul",
+    "vit.iris"
+   ],
+   "text": "Raul escreveu a Íris: “Precisando.” Faltava o resto da frase, e ele sabia qual era."
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.36,
+      0.5,
+      0.42,
+      0.5,
+      0.62,
+      0.0,
+      0.22,
+      0.1,
+      0.54,
+      0.24,
+      0.32,
+      0.0,
+      0.0,
+      0.512,
+      0.405,
+      0.165
+     ],
+     "ba": [
+      0.44,
+      0.58,
+      0.48,
+      0.56,
+      0.62,
+      0.0,
+      0.24,
+      0.1,
+      0.58,
+      0.28,
+      0.36,
+      0.0,
+      0.0,
+      0.567,
+      0.451,
+      0.177
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 2,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.593,
+      0.615,
+      0.552,
+      0.524,
+      0.642,
+      0.027,
+      0.641,
+      0.494,
+      0.006,
+      0.213,
+      0.819,
+      0.0,
+      0.0,
+      0.662,
+      0.627,
+      0.479
+     ],
+     "ba": [
+      0.631,
+      0.662,
+      0.598,
+      0.574,
+      0.634,
+      0.058,
+      0.588,
+      0.449,
+      0.006,
+      0.238,
+      0.749,
+      0.0,
+      0.0,
+      0.662,
+      0.632,
+      0.437
+     ],
+     "kind": "namoro",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.083,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 7963,
+     "day": 6.55,
+     "kind": "passo",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada e Íris já tinham um passeio que era só das duas.",
+     "act": "",
+     "cause": "café na Estação da Lua",
+     "times": 1
+    },
+    {
+     "id": 11103,
+     "day": 9.5,
+     "kind": "soube",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Uma frase entrou na cabeça de Íris e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "ouviu Gael contar",
+     "times": 2
+    },
+    {
+     "id": 12188,
+     "day": 10.49,
+     "kind": "passo",
+     "who": [
+      "vit.iris",
+      "vit.ada"
+     ],
+     "text": "Íris e Ada passaram do ponto em que ainda se diz que não foi nada.",
+     "act": "",
+     "cause": "Íris beijou Ada",
+     "times": 1
+    },
+    {
+     "id": 12257,
+     "day": 10.52,
+     "kind": "soube",
+     "who": [
+      "vit.ada"
+     ],
+     "text": "Para Ada, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois na orla",
+     "times": 1
+    },
+    {
+     "id": 14491,
+     "day": 12.42,
+     "kind": "soube",
+     "who": [
+      "vit.ada"
+     ],
+     "text": "Ada começou a somar: Nina disse não ao pedido de Luca. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Célia contou",
+     "times": 2
+    },
+    {
+     "id": 15545,
+     "day": 13.28,
+     "kind": "soube",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Íris não sabia. Agora também não sabia, mas de outro jeito: Cauê e Davi têm alguma coisa?",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 1
+    },
+    {
+     "id": 17323,
+     "day": 14.58,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.bia",
+      "vit.iris",
+      "vit.lua",
+      "vit.luca",
+      "vit.teo"
+     ],
+     "text": "'Mãe, a Ada e eu estamos juntas', disse Íris. A panela tampou sozinha. Ada pediu licença para se sentar, como se faz em cabine alheia.",
+     "scene": "mais_um_prato",
+     "choice": "Dizer quem Ada é",
+     "by": "vit.iris",
+     "why": [
+      "Medo de se expor",
+      "Autonomia",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 17324,
+     "day": 14.58,
+     "kind": "passo",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada e Íris ganharam, afinal, um substantivo.",
+     "act": "",
+     "cause": "Íris disse à mãe quem Ada é",
+     "times": 1
+    },
+    {
+     "id": 18216,
+     "day": 15.5,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Íris contou do menino que engoliu uma moeda de cinco. Ada perguntou se devolveram o troco. As duas ficaram até acender o farol.",
+     "scene": "a_parte_que_cabe",
+     "choice": "Falar do plantão da semana",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "O que é dela pode ficar com ela",
+      "Segurança"
+     ]
+    },
+    {
+     "id": 19570,
+     "day": 16.65,
+     "kind": "soube",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Íris acreditou: dona Amália e seu Téo já foram outra coisa um para o outro. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 1
+    },
+    {
+     "id": 20410,
+     "day": 17.5,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.luca"
+     ],
+     "text": "'Tenho dias ruins', disse Íris. Luca não perguntou o tamanho. Tocou a música errada do começo ao fim até ela rir.",
+     "scene": "voz_em_la_menor",
+     "choice": "Contar que tem dias ruins, e não por quê",
+     "by": "vit.iris",
+     "why": [
+      "Afeto por Luca",
+      "O que viveu com Luca",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 28899,
+     "day": 24.62,
+     "kind": "contato",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada e Íris combinaram: só as duas. Disseram isso com a seriedade de quem assina e a pressa de quem não leu.",
+     "act": "combinar_exclusividade",
+     "cause": "combinar_exclusividade",
+     "times": 1
+    },
+    {
+     "id": 35736,
+     "day": 30.45,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Pode vir', disse Íris. 'Sente ali.' Ali ficava a dois metros. Raul sentou, e pela primeira vez em muitos anos foi do tamanho da cadeira.",
+     "scene": "duas_saidas",
+     "choice": "Dizer que pode vir, e que ela decide a distância",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Romance",
+      "Esperança no vínculo: Raul"
+     ]
+    },
+    {
+     "id": 49197,
+     "day": 41.51,
+     "kind": "soube",
+     "who": [
+      "vit.ada"
+     ],
+     "text": "Ada não sabia. Agora também não sabia, mas de outro jeito: Cauê e Nina andam se encontrando?",
+     "act": "",
+     "cause": "ouviu Eva contar",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.ada|vit.iris": [
+     [
+      6.55,
+      "passo",
+      2,
+      4,
+      "café na Estação da Lua"
+     ],
+     [
+      10.49,
+      "passo",
+      4,
+      5,
+      "Íris beijou Ada"
+     ],
+     [
+      14.58,
+      "passo",
+      5,
+      7,
+      "Íris disse à mãe quem Ada é"
+     ],
+     [
+      14.58,
+      "vinculo",
+      "aproximacao",
+      "namoro",
+      "Íris disse à mãe quem Ada é"
+     ]
+    ]
+   },
+   "open": [],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.36,
+      0.5,
+      0.42,
+      0.5,
+      0.62,
+      0.0,
+      0.22,
+      0.1,
+      0.54,
+      0.24,
+      0.32,
+      0.0,
+      0.0,
+      0.512,
+      0.405,
+      0.165
+     ],
+     "ba": [
+      0.44,
+      0.58,
+      0.48,
+      0.56,
+      0.62,
+      0.0,
+      0.24,
+      0.1,
+      0.58,
+      0.12,
+      0.16,
+      0.0,
+      0.0,
+      0.567,
+      0.451,
+      0.177
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 2,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.615,
+      0.644,
+      0.565,
+      0.556,
+      0.641,
+      0.036,
+      0.561,
+      0.383,
+      0.05,
+      0.219,
+      0.84,
+      0.0,
+      0.0,
+      0.683,
+      0.616,
+      0.407
+     ],
+     "ba": [
+      0.653,
+      0.678,
+      0.611,
+      0.585,
+      0.634,
+      0.012,
+      0.533,
+      0.331,
+      0.034,
+      0.209,
+      0.798,
+      0.0,
+      0.0,
+      0.694,
+      0.625,
+      0.38
+     ],
+     "kind": "namoro",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.055,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 5958,
+     "day": 5.22,
+     "kind": "soube",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Íris começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 2
+    },
+    {
+     "id": 10202,
+     "day": 8.62,
+     "kind": "cena",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Íris molhou o papel na pia até o sobrenome virar uma mancha azul. O que ela quiser saber, vai ter de perguntar a alguém que possa responder.",
+     "scene": "segundo_sobrenome",
+     "choice": "Deixar paciente ser paciente",
+     "by": "vit.iris",
+     "why": [
+      "Segurança",
+      "Conscienciosidade",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 10404,
+     "day": 9.04,
+     "kind": "soube",
+     "who": [
+      "vit.ada"
+     ],
+     "text": "Uma frase entrou na cabeça de Ada e sentou: Nina disse não ao pedido de Luca. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Célia contou",
+     "times": 2
+    },
+    {
+     "id": 10951,
+     "day": 9.47,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "Íris pediu contrato, valor e testemunha. 'Prefiro dever à Câmara', disse. Raul mandou bater três vias e ficou olhando a assinatura dela secar.",
+     "scene": "terreo",
+     "choice": "Aceitar com contrato público e aluguel escrito",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Conscienciosidade",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 11211,
+     "day": 9.62,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada virou a chave e o terceiro vagão acendeu de ponta a ponta. 'Linha livre', disse. Íris entrou sem contar as portas.",
+     "scene": "vagao_aceso",
+     "choice": "Acender um vagão inteiro para ela",
+     "by": "vit.ada",
+     "why": [
+      "Romance",
+      "Esperança no vínculo: Íris",
+      "Afeto"
+     ]
+    },
+    {
+     "id": 11223,
+     "day": 9.62,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "'Eu quero. Devagar', disse Íris. Ada respondeu que tinha trabalhado a vida inteira com horários, e que atrasado não era o mesmo que cancelado.",
+     "scene": "vagao_aceso",
+     "choice": "Dizer que quer, e que precisa ir devagar",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Honestidade",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 11224,
+     "day": 9.62,
+     "kind": "passo",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada e Íris já tinham um passeio que era só das duas.",
+     "act": "",
+     "cause": "combinaram ir devagar",
+     "times": 1
+    },
+    {
+     "id": 19918,
+     "day": 17.51,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.luca"
+     ],
+     "text": "'Ele está vivo', disse Íris. Luca continuou com o acorde preso nos dedos. O som acabou antes de a mão soltar.",
+     "scene": "voz_em_la_menor",
+     "choice": "Contar que o pai está vivo",
+     "by": "vit.iris",
+     "why": [
+      "O que viveu com Luca",
+      "Justiça",
+      "Confiança por Luca"
+     ]
+    },
+    {
+     "id": 25844,
+     "day": 22.5,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Íris contou do menino que engoliu uma moeda de cinco. Ada perguntou se devolveram o troco. As duas ficaram até acender o farol.",
+     "scene": "a_parte_que_cabe",
+     "choice": "Falar do plantão da semana",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "O que é dela pode ficar com ela",
+      "Segurança"
+     ]
+    },
+    {
+     "id": 36948,
+     "day": 32.49,
+     "kind": "passo",
+     "who": [
+      "vit.iris",
+      "vit.ada"
+     ],
+     "text": "Íris e Ada passaram do ponto em que ainda se diz que não foi nada.",
+     "act": "",
+     "cause": "Íris beijou Ada",
+     "times": 1
+    },
+    {
+     "id": 39146,
+     "day": 34.29,
+     "kind": "contato",
+     "who": [
+      "vit.iris",
+      "vit.ada"
+     ],
+     "text": "“Eu não venho aqui pelo trem”, disse Íris. Ada demorou uma estação inteira para responder. Respondeu: “Eu sei. Eu também não.”",
+     "act": "declarar_se",
+     "cause": "declarar_se",
+     "times": 1
+    },
+    {
+     "id": 40809,
+     "day": 35.57,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.bia",
+      "vit.iris",
+      "vit.lua",
+      "vit.luca",
+      "vit.teo"
+     ],
+     "text": "'Mãe, a Ada e eu estamos juntas', disse Íris. A panela tampou sozinha. Ada pediu licença para se sentar, como se faz em cabine alheia.",
+     "scene": "mais_um_prato",
+     "choice": "Dizer quem Ada é",
+     "by": "vit.iris",
+     "why": [
+      "Medo de se expor",
+      "Autonomia",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 40810,
+     "day": 35.57,
+     "kind": "passo",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada e Íris ganharam, afinal, um substantivo.",
+     "act": "",
+     "cause": "Íris disse à mãe quem Ada é",
+     "times": 1
+    },
+    {
+     "id": 49755,
+     "day": 43.55,
+     "kind": "soube",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Para Íris, estava decidido: dona Amália e seu Téo já foram outra coisa um para o outro. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.ada|vit.iris": [
+     [
+      9.62,
+      "passo",
+      2,
+      4,
+      "combinaram ir devagar"
+     ],
+     [
+      32.49,
+      "passo",
+      4,
+      5,
+      "Íris beijou Ada"
+     ],
+     [
+      35.57,
+      "passo",
+      5,
+      7,
+      "Íris disse à mãe quem Ada é"
+     ],
+     [
+      35.57,
+      "vinculo",
+      "aproximacao",
+      "namoro",
+      "Íris disse à mãe quem Ada é"
+     ]
+    ]
+   },
+   "open": [],
+   "problems": []
+  }
+ ],
+ "storyline": "E",
+ "titles": [
+  "Cenário neutro",
+  "Recolhimento (IR-E)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:IR-E"
+ ]
+}

@@ -187,6 +187,9 @@ on = "lembranca"
 text = ["{a} abriu a gaveta das coisas guardadas. Estava lá {objeto}.", "{a} foi procurar outra coisa e demorou na gaveta. Era {objeto}."]
 [[line]]
 on = "lembranca"
+text = ["{a} ficou um minuto {a:parado/parada} com a gaveta aberta. A lembrança veio inteira: “{assunto}”", "{a} abriu a gaveta, não achou o que queria e lembrou do que não queria: “{assunto}”"]
+[[line]]
+on = "lembranca"
 by = "vit.teo"
 text = ["Téo tirou o bilhete do bolso, leu a segunda metade e guardou. O vinco já é mais velho do que a república."]
 [[line]]
@@ -304,3 +307,45 @@ text = ["{vista} viu.", "{vista} estava por perto e olhou para o outro lado, dev
 on = "aparte.testemunha"
 if = ["secreto"]
 text = ["{vista} viu e continuou andando, com mais uma coisa para carregar.", "Havia uma testemunha que ninguém tinha convidado: {vista}."]
+
+# ------------------------------------------------------------------ estados transitórios: o que se vê de fora, sem explicar por quê
+[[line]]
+on = "fase.controle"
+text = ["{a} pôs a semana em ordem alfabética. Funcionou até o J.", "{a} acordou antes do despertador e olhou para ele com alguma superioridade."]
+[[line]]
+on = "fase.inquietude"
+text = ["{a} mudou uma cadeira de lugar, depois mudou de volta. A cadeira não era o assunto.", "{a} deu duas voltas no quarteirão para comprar uma coisa que já tinha em casa."]
+[[line]]
+on = "fase.busca"
+text = ["{a} achou o próprio dia pequeno e saiu procurando a costura.", "{a} respondeu “talvez” a uma coisa que sempre respondeu “não”. Gostou do som."]
+[[line]]
+on = "fase.vitrine"
+text = ["{a} trocou de roupa para ir comprar pão. O pão não comentou.", "{a} reparou que estavam reparando. Não apressou o passo."]
+[[line]]
+on = "fase.recolhimento"
+text = ["{a} deixou o telefone tocar até ele desistir. Os dois ficaram aliviados.", "{a} fechou a janela mais cedo. Lá fora continuou tudo, sem consulta."]
+[[line]]
+on = "fase.abertura"
+text = ["{a} disse uma frase a mais do que tinha planejado. A frase ficou de pé.", "{a} deixou alguém carregar a sacola. Só um quarteirão, e só a leve."]
+[[line]]
+on = "fase.limite"
+text = ["{a} disse “não posso” e resistiu a explicar. O silêncio fez o resto do serviço.", "{a} passou a chave na porta e guardou a chave no próprio bolso."]
+[[line]]
+on = "fase.amparo"
+text = ["{a} dormiu a noite inteira e desconfiou.", "{a} aceitou ajuda. Doeu menos do que preencher o formulário."]
+[[line]]
+on = "fase.controle"
+by = "vit.iris"
+text = ["Íris conferiu o estoque, as escalas e as saídas. Tudo no lugar, inclusive ela.", "Íris fez uma lista e cumpriu a lista. A lista agradeceu ficando quieta."]
+[[line]]
+on = "fase.busca"
+by = "vit.iris"
+text = ["Íris entrou numa sala com uma porta só e ficou até o fim da conversa.", "Íris soltou o cabelo curto, que não tem o que soltar. A intenção foi registrada."]
+[[line]]
+on = "fase.vitrine"
+by = "vit.iris"
+text = ["Íris tirou o jaleco antes de sair. Costuma tirar em casa.", "Íris demorou um pouco mais do que precisava diante da vitrine. A vitrine devolveu o olhar."]
+[[line]]
+on = "fase.limite"
+by = "vit.iris"
+text = ["Íris escolheu a cadeira, a hora e o assunto. Ofereceu o resto."]

@@ -216,9 +216,13 @@ def relations_view(w, v) -> list[dict]:
     return out
 
 
+KEPT = "Uma noite de que lembra em pedaços. Não conta a ninguém, e a interface também não."
+
+
 def memories_view(w, v) -> list[dict]:
     day = clock.day_of(w.time)
-    out = [{"id": m["id"], "t": m["t"], "when": when(m["t"]) if m["t"] >= 0 else None, "ago_days": max(0, (w.time - m["t"]) // clock.DAY), "text": m["text"], "about": m["about"],
+    kept = {m["id"] for m in w.content.story.memories if m.get("reserved")} if w.story is not None else ()
+    out = [{"id": m["id"], "t": m["t"], "when": when(m["t"]) if m["t"] >= 0 else None, "ago_days": max(0, (w.time - m["t"]) // clock.DAY), "text": KEPT if m.get("ref") in kept else m["text"], "about": m["about"],
             "witnesses": m["wit"], "valence": m["val"], "importance": m["imp"], "confidence": m["conf"], "salience": round(memory.salience(m, day, w.p), 3), "recalled": m["n"],
             "tags": m["tags"], "source": m["src"], "event": m["event"]} for m in v.memories]
     out.sort(key=lambda d: (-d["salience"] * (0.35 + d["importance"]), -d["t"]))

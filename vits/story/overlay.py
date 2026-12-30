@@ -19,15 +19,15 @@ from functools import lru_cache
 
 from .. import vocab as V
 from ..content import DATA, Action, Content, ContentError, load, validate
-from . import narrator, scenes, terms as T
+from . import narrator, phases, roles, scenes, terms as T
 
 ROOT = DATA / "story_v03"
 NAME = "v03"
-FOLDERS = ("canon", "approved", "scenarios", "relationships", "memories", "secrets", "historical_events", "interpretations", "narrative_templates")
+FOLDERS = ("canon", "approved", "scenarios", "relationships", "memories", "secrets", "historical_events", "interpretations", "psychology", "narrative_templates")
 KINDS = {"ramo": "Ramo experimental", "contrafactual": "Contrafactual", "controle": "Condição de controle"}
 FACT_FIELDS = ("canon_status", "authorial_source", "involved_characters", "actual_truth", "publicly_known", "known_by", "suspected_by", "believed_by",
                "evidence", "discovery_conditions", "historical_timestamp", "possible_consequences")
-PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "orientation", "drop_memory", "drop_tie", "drop_debt", "drop_clue")
+PATCHES = ("fact", "know", "tie", "bond", "memory", "person", "event", "flag", "external", "params", "clue", "departure", "orientation", "drop_memory", "drop_tie", "drop_debt", "drop_clue", "rhythm", "drop_rhythm", "awakening", "drop_awakening", "phase", "standing")
 
 
 class Story:
@@ -49,12 +49,19 @@ class Story:
         self.clues: list[dict] = []
         self.externals: dict[str, dict] = {}
         self.departures: list[dict] = []          # people who leave for good on a given day (experimental branches)
+        self.phases: dict[str, dict] = {}         # passing states, the same words for everybody
+        self.rhythms: dict[str, dict] = {}        # who moves between them, and what moves each person
+        self.awakenings: dict[str, dict] = {}     # attraction the author lets grow, by "who>to"
+        self.testimonies: list[dict] = []         # one event, told apart: what happened, what is remembered, what is believed
         self.readings: dict[str, dict[str, dict]] = {}
         self.themes: dict[str, dict] = {}
         self.gossip: dict[str, dict] = {}
         self.pairs: set[str] = set()              # adult pairs the author allows beyond the usual age gap
         self.biology: dict[str, list[str]] = {}   # biological parents, known or not
         self.drawn: dict[str, dict] = {}          # orientation: whom each adult can feel attracted to
+        self.reference: dict[str, list[float]] = {}   # drives as approved, before any scenario changes them (V0.3.1)
+        self.roles: dict[tuple[str, str], dict] = {}  # who is who inside authored memories (V0.3.1)
+        self.standings: dict[str, dict] = {}          # name of a house, ambition and glamour of a person (V0.3.1)
         self.templates: dict[str, dict] = {}
         self.styles: dict[str, dict] = {}
         self.lines_by: dict[str, list[dict]] = {}  # sentences of the narrator, by the kind of entry they tell
@@ -156,11 +163,17 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
         _fact(s, dict(f, canon_status="original"), base)
     for f in gather(raw, "fact"):
         _fact(s, f, base)
+    s.phases = {x["id"]: x for x in gather(raw, "phase", "psychology")}
+    s.testimonies = gather(raw, "testimony")
     chosen = [dict(s.catalogue[b]) for b in branches]
     for group, folder in (("tie", "relationships"), ("bond", "relationships"), ("memory", "memories"), ("person", "approved"), ("event", "historical_events"),
-                          ("know", "secrets"), ("clue", "secrets"), ("orientation", "relationships")):
+                          ("know", "secrets"), ("clue", "secrets"), ("orientation", "relationships"),
+                          ("rhythm", "psychology"), ("awakening", "psychology")):
         for x in gather(raw, group, folder):
             _apply(c, s, group, x)
+    s.reference = {k: [float(v["drives"].get(d, 0.0 if d == "romance" and v["age"] < 18 else 0.12)) for d in V.DRIVES] for k, v in c.vits.items()}
+    s.roles = {roles.key(x["who"], x["text"]): x for x in gather(raw, "role", "memories")}
+    s.standings = {x["who"]: x for x in gather(raw, "standing", "relationships")}
     pool = {x["id"]: x for x in gather(raw, "external", "scenarios")}
     for b in chosen:
         for group in PATCHES:
@@ -180,6 +193,7 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
     for x in gather(raw, "allowance", "relationships"):
         s.pairs.add(T.pair(x["a"], x["b"]))
     s.biology = {x["child"]: list(x["parents"]) for x in gather(raw, "biology", "relationships")}
+    phases.prepare(s)
     s.events.sort(key=lambda e: (-e["years"], e["id"]))
     for name, data in raw.items():
         if name.startswith("narrative_templates/"):
@@ -197,7 +211,7 @@ def compose(branches: tuple[str, ...] = (), check: bool = True) -> Content:
     if s.externals:
         _lodge(c, s, raw)
     if check:
-        problems = validate(c) + inspect(c) + scenes.inspect(c) + narrator.inspect(c)
+        problems = validate(c) + inspect(c) + phases.inspect(c) + scenes.inspect(c) + narrator.inspect(c) + roles.inspect(c)
         if problems:
             raise ContentError(problems)
     return c
@@ -257,6 +271,21 @@ def _apply(c: Content, s: Story, group: str, x, pool: dict | None = None) -> Non
         c.personal_debts = [d for d in c.personal_debts if (d["debtor"], d["creditor"]) != (x["debtor"], x["creditor"])]
     elif group == "orientation":
         s.drawn[x["who"]] = {**s.drawn.get(x["who"], {}), **x}
+    elif group == "rhythm":
+        old = s.rhythms.get(x["who"], {})
+        s.rhythms[x["who"]] = {**old, **x, "to": {k: {**old.get("to", {}).get(k, {}), **x.get("to", {}).get(k, {})} for k in {**old.get("to", {}), **x.get("to", {})}}}
+    elif group == "phase":
+        old = s.phases.get(x["id"], {})
+        s.phases[x["id"]] = {**old, **{k: {**old[k], **z} if isinstance(z, dict) and isinstance(old.get(k), dict) else z for k, z in x.items()}}
+    elif group == "drop_rhythm":
+        s.rhythms.pop(x["who"], None)
+    elif group == "awakening":
+        k = T.way(x["who"], x["to"])
+        s.awakenings[k] = {**s.awakenings.get(k, {}), **x}
+    elif group == "drop_awakening":
+        s.awakenings.pop(T.way(x["who"], x["to"]), None)
+    elif group == "standing":
+        s.standings[x["who"]] = {**s.standings.get(x["who"], {}), **x}
     elif group == "departure":
         s.departures.append(x)
     elif group == "flag":
@@ -320,6 +349,17 @@ def _stranger(vid: str, x: dict, house: str) -> dict:
 
 
 # -- checking ---------------------------------------------------------------------------------------------------
+def related(c: Content, a: str, b: str) -> bool:
+    """Common ancestors within three generations, known to the characters or not. Same rule as ``hooks.blood``."""
+    def roots(x):
+        out, layer = {x}, [x]
+        for _ in range(3):
+            layer = [p for y in layer for p in (*c.story.biology.get(y, ()), *c.vits.get(y, {}).get("parents", ()))]
+            out.update(layer)
+        return out
+    return bool(roots(a) & roots(b))
+
+
 def inspect(c: Content) -> list[str]:
     """Consistency of the story itself: chronology, ages, sources, knowledge and genealogy."""
     from .echo import THEMES_USED
@@ -359,6 +399,8 @@ def inspect(c: Content) -> list[str]:
         young = min(vits[t["a"]]["age"], vits[t["b"]]["age"])
         if young - t.get("years", 0) < 18:
             bad.append(f"laço {key}: começou antes dos 18 anos de alguém")
+        if related(c, t["a"], t["b"]):
+            bad.append(f"laço {key}: parentes biológicos nunca formam par, saibam ou não")
         if t["kind"] not in T.TIE_PT:
             bad.append(f"laço {key}: tipo desconhecido '{t['kind']}'")
         if t.get("climate", T.STABLE) not in T.CLIMATES:
@@ -371,6 +413,16 @@ def inspect(c: Content) -> list[str]:
                 bad.append(f"vínculo {key}.{k}: {x} fora dos limites")
         if min(vits[b["from"]]["age"], vits[b["to"]]["age"]) < 18 and any(b.get(k) for k in ("attraction", "desire", "novelty", "commitment", "hope", "jealousy")):
             bad.append(f"vínculo {key}: dimensão amorosa envolvendo menor")
+        if any(b.get(k) for k in ("attraction", "desire", "commitment", "hope", "jealousy")) and related(c, b["from"], b["to"]):
+            bad.append(f"vínculo {key}: dimensão amorosa entre parentes biológicos")
+    for t in s.testimonies:
+        where = f"relato de {t.get('who')} sobre {t.get('fact')}"
+        bad += [f"{where}: falta '{k}'" for k in ("happened", "remembers", "believes", "corroborated", "withholds", "meaning", "gaps", "basis") if not t.get(k)]
+        if t.get("fact") not in s.facts or person(where, t.get("who")) and t["who"] not in s.facts[t["fact"]].get("involved_characters", ()):
+            bad.append(f"{where}: fato desconhecido ou pessoa que não esteve nele")
+    for key, k in s.awakenings.items():
+        if related(c, k["who"], k["to"]):
+            bad.append(f"atração {key}: parentes biológicos")
     for m in s.memories:
         where = f"memória de {m['who']}: {m['text'][:36]}"
         if not person(where, m["who"]):

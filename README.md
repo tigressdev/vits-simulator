@@ -17,6 +17,7 @@ Um simulador de vida pensado para celular, em que se descobrem famílias que já
 | `v0.2.0` (`main`) | Simulação, laboratório web, experimentos | Congelada |
 | `develop` | v0.2.0 com documentação e uma correção de teste | Base para trabalho novo |
 | `feature/v03-romance-story-lab` | Relações, memória, segredos e histórias | Em desenvolvimento |
+| `experiment/v031-human-relationships` | Revisão das relações, desligada por padrão | Em revisão |
 
 ## Instalar e abrir
 
@@ -49,6 +50,8 @@ python -m pytest -n 4 -m "not e2e"        # testes
 
 ## Documentos
 
+- [Relatório geral](docs/RELATORIO_GERAL_2026-12-30.md): o que foi feito, constatado e o que decidir
+- `VITS_LABORATORIO_COMPLETO.html`: as páginas do laboratório em abas; baixe e abra no navegador
 - [ARCHITECTURE.md](ARCHITECTURE.md): partes do sistema e princípios do modelo
 - [PROJECT_STATE.md](PROJECT_STATE.md): o que está pronto, o que falta e limitações
 - [CONTRIBUTING.md](CONTRIBUTING.md): branches, commits, testes e worktrees

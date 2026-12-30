@@ -1,0 +1,680 @@
+{
+ "seed": 23,
+ "days": 45,
+ "people": [
+  "vit.cecilia",
+  "vit.otavio",
+  "vit.vera"
+ ],
+ "first_anywhere": {
+  "index": 13,
+  "day": 0.32,
+  "a": {
+   "id": 700,
+   "day": 0.35,
+   "kind": "lembranca",
+   "act": "",
+   "who": [
+    "vit.teo",
+    "vit.amalia"
+   ],
+   "text": "Téo tirou o bilhete do bolso, leu a segunda metade e guardou. O vinco já é mais velho do que a república."
+  },
+  "b": {
+   "id": 664,
+   "day": 0.32,
+   "kind": "lembranca",
+   "act": "",
+   "who": [
+    "vit.teo",
+    "vit.amalia"
+   ],
+   "text": "Téo tirou o bilhete do bolso, leu a segunda metade e guardou. O vinco já é mais velho do que a república."
+  }
+ },
+ "first_here": {
+  "index": 0,
+  "day": 0.59,
+  "a": {
+   "id": 5540,
+   "day": 4.64,
+   "kind": "soube",
+   "act": "",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Otávio começou a somar: Davi e Inês andam se encontrando. Faltavam parcelas. Continuou somando."
+  },
+  "b": {
+   "id": 1182,
+   "day": 0.59,
+   "kind": "soube",
+   "act": "",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Otávio acreditou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Não tinha visto. Tinha ouvido com atenção."
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.otavio|vit.vera": {
+     "ab": [
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.134,
+      0.065,
+      0.0
+     ],
+     "ba": [
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.134,
+      0.065,
+      0.0
+     ]
+    }
+   },
+   "final": {
+    "vit.otavio|vit.vera": {
+     "ab": [
+      -0.019,
+      0.05,
+      0.0,
+      0.0,
+      0.1,
+      0.014,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.128,
+      0.065,
+      0.0
+     ],
+     "ba": [
+      0.0,
+      -0.02,
+      0.0,
+      0.0,
+      0.097,
+      0.028,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.11,
+      0.061,
+      0.0
+     ]
+    }
+   },
+   "events": [
+    {
+     "id": 5540,
+     "day": 4.64,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Otávio começou a somar: Davi e Inês andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "ouviu Gael contar",
+     "times": 2
+    },
+    {
+     "id": 13375,
+     "day": 11.58,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "O inventário da gaveta. 'Faltam vinte e três peças', diz Otávio, com a ponta do lápis.",
+     "scene": "prata_inventario",
+     "choice": "",
+     "by": "",
+     "why": []
+    },
+    {
+     "id": 13377,
+     "day": 11.59,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "'Polimento', repetiu Beatriz. Otávio anotou a palavra entre aspas.",
+     "scene": "prata_inventario",
+     "choice": "Culpar o polimento outra vez",
+     "by": "vit.beatriz",
+     "why": [
+      "Autonomia",
+      "Segurança",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 13977,
+     "day": 12.23,
+     "kind": "soube",
+     "who": [
+      "vit.vera"
+     ],
+     "text": "Vera não sabia. Agora também não sabia, mas de outro jeito: Nina disse não ao pedido de Luca?",
+     "act": "",
+     "cause": "Davi contou",
+     "times": 1
+    },
+    {
+     "id": 17227,
+     "day": 14.96,
+     "kind": "achou",
+     "who": [
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "Inês não estava procurando. Estava ali: Atrás das contas antigas de papai há um envelope com uma letra que eu conheço.",
+     "act": "",
+     "cause": "estava à vista",
+     "times": 1
+    },
+    {
+     "id": 18444,
+     "day": 16.1,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Uma frase entrou na cabeça de Otávio e sentou: Ada e Íris andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    },
+    {
+     "id": 23852,
+     "day": 20.52,
+     "kind": "cena",
+     "who": [
+      "vit.davi",
+      "vit.vera"
+     ],
+     "text": "Vera perguntou se ele já tinha jantado. Davi disse que sim. Ela serviu assim mesmo, e os dois entenderam que o assunto estava no prato.",
+     "scene": "quando_nunca_se",
+     "choice": "Perguntar se ele jantou",
+     "by": "vit.vera",
+     "why": [
+      "Segurança",
+      "Abertura",
+      "Conforto"
+     ]
+    },
+    {
+     "id": 25962,
+     "day": 22.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'É a Noa, vovó. Minha contadora', disse Tomás. 'De novo?', perguntou Amália. Não ficou claro a quem.",
+     "scene": "cha_de_terca",
+     "choice": "Dizer que é a contadora",
+     "by": "vit.tomas",
+     "why": [
+      "Autonomia",
+      "Honestidade",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 25974,
+     "day": 22.5,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'Noa Varela', disse ela. 'Corretora. O seu neto me deve uma moeda e uma conversa.' Amália pousou o bule. 'Então a senhora fique para o jantar.'",
+     "scene": "cha_de_terca",
+     "choice": "Apresentar-se ela mesma",
+     "by": "vit.noa",
+     "why": [
+      "Reconhecimento",
+      "Assertividade",
+      "Autonomia"
+     ]
+    },
+    {
+     "id": 30718,
+     "day": 26.61,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "Otávio contou a versão de sempre, com as pausas nos lugares de sempre. Inês escreveu tudo e, no fim, pôs aspas. Uma no começo e outra no fim.",
+     "scene": "sem_aspas",
+     "choice": "Contar a versão de sempre",
+     "by": "vit.otavio",
+     "why": [
+      "Reconhecimento",
+      "Medo de se expor",
+      "Tradição"
+     ]
+    },
+    {
+     "id": 30728,
+     "day": 26.61,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "Inês arrancou uma folha do caderno. 'Escreva para ela', disse. 'Sem brasão.' Otávio procurou a caneta em todos os bolsos, e ela emprestou a sua.",
+     "scene": "sem_aspas",
+     "choice": "Pedir que ele escreva à mãe e conte o que fez",
+     "by": "vit.ines",
+     "why": [
+      "Justiça",
+      "Honestidade",
+      "Família"
+     ]
+    },
+    {
+     "id": 31857,
+     "day": 27.51,
+     "kind": "soube",
+     "who": [
+      "vit.vera"
+     ],
+     "text": "Para Vera, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois na casa dos Monteiro",
+     "times": 1
+    },
+    {
+     "id": 41747,
+     "day": 36.35,
+     "kind": "boato",
+     "who": [
+      "vit.noa",
+      "vit.vera"
+     ],
+     "text": "Alguém trocou um nome. Noa e Vera passaram a ter um caso sem o incômodo de se encontrar.",
+     "act": "",
+     "cause": "a história mudou de nome no caminho",
+     "times": 1
+    },
+    {
+     "id": 47554,
+     "day": 41.34,
+     "kind": "recusa",
+     "who": [
+      "vit.celia",
+      "vit.otavio"
+     ],
+     "text": "Não era um bom momento, disse Otávio. Célia teve a delicadeza de não perguntar pelo bom.",
+     "act": "contar_boato",
+     "cause": "vontade de companhia",
+     "times": 1
+    }
+   ],
+   "climates": {},
+   "open": [
+    "Otávio e Vera não têm uma relação amorosa neste ponto."
+   ],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.otavio|vit.vera": {
+     "ab": [
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.134,
+      0.065,
+      0.0
+     ],
+     "ba": [
+      0.0,
+      0.05,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.134,
+      0.065,
+      0.0
+     ]
+    }
+   },
+   "final": {
+    "vit.otavio|vit.vera": {
+     "ab": [
+      -0.019,
+      0.05,
+      0.0,
+      0.0,
+      0.1,
+      0.013,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.129,
+      0.065,
+      0.0
+     ],
+     "ba": [
+      0.0,
+      0.018,
+      0.0,
+      0.0,
+      0.099,
+      0.012,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.124,
+      0.063,
+      0.0
+     ]
+    }
+   },
+   "events": [
+    {
+     "id": 1182,
+     "day": 0.59,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Otávio acreditou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "viu os dois no casarão dos Valença",
+     "times": 1
+    },
+    {
+     "id": 7475,
+     "day": 6.26,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Para Otávio, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no casarão dos Valença",
+     "times": 1
+    },
+    {
+     "id": 8663,
+     "day": 7.15,
+     "kind": "chegada",
+     "who": [
+      "vit.cecilia"
+     ],
+     "text": "Cecília desceu do trem e olhou a estação como quem confere um troco.",
+     "act": "",
+     "cause": "desceu do trem",
+     "times": 1
+    },
+    {
+     "id": 12385,
+     "day": 10.47,
+     "kind": "cena",
+     "who": [
+      "vit.cecilia",
+      "vit.ines",
+      "vit.tomas"
+     ],
+     "text": "'Você ainda numera as coisas?', perguntou Cecília. Inês disse que não. Depois disse: 'Primeiro, sim. Segundo, quem lhe contou?' 'Você tinha seis anos', disse Cecília.",
+     "scene": "papel_carbono",
+     "choice": "Perguntar primeiro como eles estão",
+     "by": "vit.cecilia",
+     "why": [
+      "Família",
+      "Afeto",
+      "Pode ouvir que estão bem"
+     ]
+    },
+    {
+     "id": 12389,
+     "day": 10.48,
+     "kind": "cena",
+     "who": [
+      "vit.cecilia",
+      "vit.ines",
+      "vit.tomas"
+     ],
+     "text": "'Carta chega mais longe do que gente covarde', disse Cecília. 'Eu devia ter batido na porta.' Inês não esperava uma resposta sem defesa. Não tinha outra pergunta pronta.",
+     "scene": "papel_carbono",
+     "choice": "Perguntar por que não veio pessoalmente",
+     "by": "vit.ines",
+     "why": [
+      "Justiça",
+      "O que viveu com Cecília",
+      "Ressentimento por Cecília"
+     ]
+    },
+    {
+     "id": 12507,
+     "day": 10.54,
+     "kind": "soube",
+     "who": [
+      "vit.vera"
+     ],
+     "text": "Vera não sabia. Agora também não sabia, mas de outro jeito: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê?",
+     "act": "",
+     "cause": "ouviu Davi contar",
+     "times": 2
+    },
+    {
+     "id": 15893,
+     "day": 13.33,
+     "kind": "soube",
+     "who": [
+      "vit.cecilia"
+     ],
+     "text": "Uma frase entrou na cabeça de Cecília e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "ouviu Tomás contar",
+     "times": 1
+    },
+    {
+     "id": 22668,
+     "day": 19.26,
+     "kind": "soube",
+     "who": [
+      "vit.vera"
+     ],
+     "text": "Vera começou a somar: Ada e Íris andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Lídia contou",
+     "times": 1
+    },
+    {
+     "id": 23094,
+     "day": 19.48,
+     "kind": "soube",
+     "who": [
+      "vit.vera"
+     ],
+     "text": "Vera não sabia. Agora também não sabia, mas de outro jeito: Nina disse não ao pedido de Luca?",
+     "act": "",
+     "cause": "Davi contou",
+     "times": 1
+    },
+    {
+     "id": 24547,
+     "day": 20.52,
+     "kind": "cena",
+     "who": [
+      "vit.davi",
+      "vit.vera"
+     ],
+     "text": "Vera perguntou se ele já tinha jantado. Davi disse que sim. Ela serviu assim mesmo, e os dois entenderam que o assunto estava no prato.",
+     "scene": "quando_nunca_se",
+     "choice": "Perguntar se ele jantou",
+     "by": "vit.vera",
+     "why": [
+      "Segurança",
+      "Abertura",
+      "Conforto"
+     ]
+    },
+    {
+     "id": 34163,
+     "day": 28.61,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "Otávio lembrou que tinha uma cadeira secando. 'Ela seca sozinha', disse Inês. Ele foi conferir. Inês escreveu a hora em que a porta fechou.",
+     "scene": "sem_aspas",
+     "choice": "Retirar-se por causa da cola",
+     "by": "vit.otavio",
+     "why": [
+      "Medo de se expor",
+      "Assertividade",
+      "Segurança"
+     ]
+    },
+    {
+     "id": 35018,
+     "day": 29.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'É a Noa, vovó. Minha contadora', disse Tomás. 'De novo?', perguntou Amália. Não ficou claro a quem.",
+     "scene": "cha_de_terca",
+     "choice": "Dizer que é a contadora",
+     "by": "vit.tomas",
+     "why": [
+      "Reconhecimento",
+      "Honestidade",
+      "Autonomia"
+     ]
+    },
+    {
+     "id": 40557,
+     "day": 34.25,
+     "kind": "contato",
+     "who": [
+      "vit.lidia",
+      "vit.vera"
+     ],
+     "text": "Lídia contou com três alfinetes na boca, e por isso Vera pediu que repetisse: dizem que Eva e Nilo andam se encontrando, e que não é de agora.",
+     "act": "contar_boato",
+     "cause": "contar_boato",
+     "times": 3
+    },
+    {
+     "id": 45723,
+     "day": 38.6,
+     "kind": "contato",
+     "who": [
+      "vit.otavio",
+      "vit.bia"
+     ],
+     "text": "O assunto passou de Otávio para Bia junto com o açúcar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Pelo menos foi assim que me contaram, com a mão no peito. Otávio se lembrou: “Bia me contou uma coisa pequena em casa. Guardei.”",
+     "act": "contar_boato",
+     "cause": "contar_boato",
+     "times": 1
+    }
+   ],
+   "climates": {},
+   "open": [
+    "Otávio e Vera não têm uma relação amorosa neste ponto."
+   ],
+   "problems": []
+  }
+ ],
+ "storyline": "M",
+ "titles": [
+  "Cenário neutro",
+  "Cecília volta (O-C)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:O-C"
+ ]
+}

@@ -316,7 +316,16 @@ line = "D"
 status = "original"
 public = false
 title = "Um paciente com outro sobrenome"
-text = "Íris atende o próprio pai num plantão. Algo grave ligado àquela história ficou sem resolver. O conteúdo está em aberto."
+text = "Íris atende o próprio pai num plantão e o reconhece."
+[[event]]
+id = "h.jantar_iris"
+years = 2.45
+who = ["vit.iris"]
+line = "D"
+status = "approved"
+public = false
+title = "Uma noite que ela não contou"
+text = "Ele a convidou para jantar. Houve uma violência. Íris lembra em pedaços e não disse a ninguém."
 [[event]]
 id = "h.corrida"
 years = 1.92

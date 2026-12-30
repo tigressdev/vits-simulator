@@ -1,0 +1,85 @@
+# Quem tem estados descritos pela autora, e o que leva cada pessoa de um estado a outro.
+# Sem um ritmo, a pessoa segue exatamente como antes. Qualquer adulto da cidade pode receber um.
+#
+#   stay_days   tempo típico entre mudanças, em dias; quem acabou de mudar raramente muda de novo
+#   opening     chance de a história começar em cada estado
+#   to.<estado> rate: ritmo de base (relativo); os outros campos dizem o que torna essa mudança mais ou menos provável
+#               stress, tedium, loneliness, rejected, confidence: emoção de agora contra o normal da pessoa
+#               tired (0 a 1), at_work (0 ou 1)
+#               admired: gestos de atenção recebidos há pouco; pushed: insistência depois de um não
+#               supported: cuidado de gente em quem confia; close: apego por alguém, acima de 0,2
+#               pull: a maior atração que sente; regret: algo que fez e lhe pesou
+#               shadow: quanto pesam as lembranças listadas em "shadows"
+#   Não há ordem fixa entre os estados: de qualquer um se pode ir a qualquer outro.
+
+[[rhythm]]
+who = "vit.iris"
+canon = "approved"
+basis = "Atualização autoral de Íris, seção 04: uma só pessoa que passa por estados ao longo da vida. Os números são calibração da equipe."
+stay_days = 6.5
+opening = { controle = 0.46, inquietude = 0.12, busca = 0.08, vitrine = 0.08, recolhimento = 0.08, abertura = 0.08, limite = 0.04, amparo = 0.06 }
+shadows = ["iris.atendimento", "iris.depois", "iris.jantar"]
+[rhythm.to.controle]
+rate = 0.32
+at_work = 0.9
+stress = 0.6
+regret = 0.5
+[rhythm.to.inquietude]
+rate = 0.16
+tedium = 1.8
+stress = 0.8
+shadow = 0.5
+at_work = -0.8
+[rhythm.to.busca]
+rate = 0.14
+pull = 1.4
+tedium = 1.6
+confidence = 1.2
+admired = 0.7
+regret = -1.0
+tired = -1.0
+at_work = -0.9
+[rhythm.to.vitrine]
+rate = 0.13
+admired = 1.4
+rejected = 0.9
+loneliness = 0.7
+regret = -0.6
+at_work = -0.4
+[rhythm.to.recolhimento]
+rate = 0.11
+stress = 1.8
+tired = 1.2
+shadow = 0.8
+rejected = 0.8
+supported = -1.0
+[rhythm.to.abertura]
+rate = 0.09
+close = 1.2
+supported = 1.4
+loneliness = 0.8
+pushed = -1.4
+[rhythm.to.limite]
+rate = 0.08
+pushed = 2.0
+regret = 1.4
+shadow = 0.8
+[rhythm.to.amparo]
+rate = 0.09
+supported = 2.0
+regret = 0.4
+stress = -0.6
+
+# Atração que pode crescer. Só existe entre adultos sem parentesco, dentro da orientação de quem sente, e nunca vem de dinheiro.
+#   ceiling  até onde pode ir; rate: quanto um bom encontro aproxima desse teto
+#   from     de onde vem: attention (elogio, presente, convite, cuidado), admiration, status, novelty,
+#            availability (o quanto a outra pessoa se abriu), shared (convívio recente), validation (vontade de ser vista, só no estado de agora),
+#            desire (vontade de novidade, só no estado de agora)
+[[awakening]]
+who = "vit.iris"
+to = "vit.raul"
+ceiling = 0.76
+rate = 0.09
+from = { attention = 0.22, admiration = 0.28, status = 0.10, novelty = 0.16, availability = 0.24, shared = 0.14, validation = 0.60, desire = 0.60 }
+canon = "approved"
+basis = "Atualização autoral de Íris, seção 05: começa baixa e pode se intensificar. O teto e as velocidades são calibração da equipe."

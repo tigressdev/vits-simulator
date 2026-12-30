@@ -1,0 +1,2713 @@
+{
+ "seeds": {
+  "base": 100,
+  "CF-IR0": 60,
+  "CT-IR1": 30,
+  "CT-IR2": 30,
+  "IR-H": 30,
+  "IR-A": 30,
+  "IR-B": 30,
+  "IR-C": 30,
+  "IR-D": 30,
+  "IR-E": 30,
+  "IR-F": 30
+ },
+ "paired": {
+  "CF-IR0": {
+   "atracao": {
+    "value": -0.0078,
+    "lo": -0.0155,
+    "hi": -0.0005,
+    "sd": 0.0295,
+    "n": 60,
+    "dz": -0.2634,
+    "up": 0.3333,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": 0.0289,
+    "lo": 0.0025,
+    "hi": 0.0551,
+    "sd": 0.1057,
+    "n": 60,
+    "dz": 0.2733,
+    "up": 0.5333,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "leitura": {
+    "value": 0.0072,
+    "lo": -0.0168,
+    "hi": 0.0293,
+    "sd": 0.0921,
+    "n": 60,
+    "dz": 0.078,
+    "up": 0.6167,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": 0.0113,
+    "lo": -0.001,
+    "hi": 0.0251,
+    "sd": 0.0518,
+    "n": 60,
+    "dz": 0.2183,
+    "up": 0.5,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "ada": {
+    "value": -0.0224,
+    "lo": -0.0382,
+    "hi": -0.0063,
+    "sd": 0.0636,
+    "n": 60,
+    "dz": -0.3531,
+    "up": 0.3833,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": -0.0196,
+    "lo": -0.0312,
+    "hi": -0.0079,
+    "sd": 0.0464,
+    "n": 60,
+    "dz": -0.4235,
+    "up": 0.3833,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.018,
+    "lo": -0.0107,
+    "hi": 0.0531,
+    "sd": 0.1257,
+    "n": 60,
+    "dz": 0.1436,
+    "up": 0.2333,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0031,
+    "lo": -0.0028,
+    "hi": 0.0104,
+    "sd": 0.0271,
+    "n": 60,
+    "dz": 0.1155,
+    "up": 0.0667,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "tensao": {
+    "value": -0.003,
+    "lo": -0.0114,
+    "hi": 0.0055,
+    "sd": 0.0344,
+    "n": 60,
+    "dz": -0.0877,
+    "up": 0.4667,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "solidao": {
+    "value": 0.006,
+    "lo": -0.0015,
+    "hi": 0.0146,
+    "sd": 0.034,
+    "n": 60,
+    "dz": 0.1769,
+    "up": 0.5167,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": -0.0218,
+    "lo": -0.0376,
+    "hi": -0.006,
+    "sd": 0.0644,
+    "n": 60,
+    "dz": -0.3394,
+    "up": 0.35,
+    "arm": "CF-IR0",
+    "base": "base"
+   }
+  },
+  "CT-IR1": {
+   "atracao": {
+    "value": -0.0033,
+    "lo": -0.0164,
+    "hi": 0.0089,
+    "sd": 0.036,
+    "n": 30,
+    "dz": -0.0916,
+    "up": 0.4333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": 0.0162,
+    "lo": -0.018,
+    "hi": 0.0477,
+    "sd": 0.0948,
+    "n": 30,
+    "dz": 0.1712,
+    "up": 0.6,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "leitura": {
+    "value": -0.0184,
+    "lo": -0.052,
+    "hi": 0.0143,
+    "sd": 0.0923,
+    "n": 30,
+    "dz": -0.1996,
+    "up": 0.4333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": 0.0068,
+    "lo": -0.0121,
+    "hi": 0.0244,
+    "sd": 0.0513,
+    "n": 30,
+    "dz": 0.1333,
+    "up": 0.5333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "ada": {
+    "value": 0.0011,
+    "lo": -0.0186,
+    "hi": 0.0221,
+    "sd": 0.0562,
+    "n": 30,
+    "dz": 0.019,
+    "up": 0.4667,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": 0.0026,
+    "lo": -0.0135,
+    "hi": 0.0201,
+    "sd": 0.0461,
+    "n": 30,
+    "dz": 0.0572,
+    "up": 0.4333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0342,
+    "lo": 0.0046,
+    "hi": 0.066,
+    "sd": 0.0872,
+    "n": 30,
+    "dz": 0.3918,
+    "up": 0.5,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "yara": {
+    "value": -0.0028,
+    "lo": -0.0085,
+    "hi": 0.0002,
+    "sd": 0.0155,
+    "n": 30,
+    "dz": -0.1781,
+    "up": 0.0333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "tensao": {
+    "value": 0.0011,
+    "lo": -0.0117,
+    "hi": 0.0159,
+    "sd": 0.0399,
+    "n": 30,
+    "dz": 0.0284,
+    "up": 0.4333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "solidao": {
+    "value": 0.0042,
+    "lo": -0.003,
+    "hi": 0.0108,
+    "sd": 0.0197,
+    "n": 30,
+    "dz": 0.2144,
+    "up": 0.6667,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": -0.0239,
+    "lo": -0.0415,
+    "hi": -0.0055,
+    "sd": 0.0497,
+    "n": 30,
+    "dz": -0.4812,
+    "up": 0.3333,
+    "arm": "CT-IR1",
+    "base": "base"
+   }
+  },
+  "CT-IR2": {
+   "atracao": {
+    "value": -0.0082,
+    "lo": -0.0213,
+    "hi": 0.0048,
+    "sd": 0.0369,
+    "n": 30,
+    "dz": -0.2213,
+    "up": 0.4,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": -0.01,
+    "lo": -0.0469,
+    "hi": 0.025,
+    "sd": 0.0992,
+    "n": 30,
+    "dz": -0.1012,
+    "up": 0.5667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "leitura": {
+    "value": -0.0219,
+    "lo": -0.0566,
+    "hi": 0.0103,
+    "sd": 0.0948,
+    "n": 30,
+    "dz": -0.2307,
+    "up": 0.3667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": 0.0024,
+    "lo": -0.0183,
+    "hi": 0.0214,
+    "sd": 0.0588,
+    "n": 30,
+    "dz": 0.0414,
+    "up": 0.5667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "ada": {
+    "value": 0.023,
+    "lo": 0.0029,
+    "hi": 0.0438,
+    "sd": 0.0584,
+    "n": 30,
+    "dz": 0.3934,
+    "up": 0.6,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": 0.0179,
+    "lo": 0.003,
+    "hi": 0.0344,
+    "sd": 0.045,
+    "n": 30,
+    "dz": 0.3981,
+    "up": 0.6,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0209,
+    "lo": -0.0131,
+    "hi": 0.0655,
+    "sd": 0.1157,
+    "n": 30,
+    "dz": 0.1803,
+    "up": 0.4333,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0033,
+    "lo": -0.0083,
+    "hi": 0.0182,
+    "sd": 0.037,
+    "n": 30,
+    "dz": 0.0892,
+    "up": 0.0667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "tensao": {
+    "value": -0.001,
+    "lo": -0.0117,
+    "hi": 0.009,
+    "sd": 0.0286,
+    "n": 30,
+    "dz": -0.0349,
+    "up": 0.5667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "solidao": {
+    "value": -0.0018,
+    "lo": -0.0071,
+    "hi": 0.0035,
+    "sd": 0.0149,
+    "n": 30,
+    "dz": -0.1229,
+    "up": 0.3333,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": -0.0188,
+    "lo": -0.0358,
+    "hi": -0.0009,
+    "sd": 0.0502,
+    "n": 30,
+    "dz": -0.3741,
+    "up": 0.3,
+    "arm": "CT-IR2",
+    "base": "base"
+   }
+  },
+  "IR-H": {
+   "atracao": {
+    "value": -0.0138,
+    "lo": -0.0236,
+    "hi": -0.0049,
+    "sd": 0.0268,
+    "n": 30,
+    "dz": -0.5168,
+    "up": 0.3333,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": -0.0226,
+    "lo": -0.0437,
+    "hi": -0.0015,
+    "sd": 0.0592,
+    "n": 30,
+    "dz": -0.3811,
+    "up": 0.3333,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "leitura": {
+    "value": -0.0093,
+    "lo": -0.0532,
+    "hi": 0.0316,
+    "sd": 0.1207,
+    "n": 30,
+    "dz": -0.0773,
+    "up": 0.6,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": 0.008,
+    "lo": -0.0119,
+    "hi": 0.0271,
+    "sd": 0.0561,
+    "n": 30,
+    "dz": 0.1433,
+    "up": 0.6,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "ada": {
+    "value": -0.0032,
+    "lo": -0.0256,
+    "hi": 0.0186,
+    "sd": 0.0633,
+    "n": 30,
+    "dz": -0.05,
+    "up": 0.5667,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": 0.0126,
+    "lo": -0.0069,
+    "hi": 0.0311,
+    "sd": 0.0551,
+    "n": 30,
+    "dz": 0.2294,
+    "up": 0.6667,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0379,
+    "lo": 0.0007,
+    "hi": 0.0786,
+    "sd": 0.1142,
+    "n": 30,
+    "dz": 0.3316,
+    "up": 0.3667,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0111,
+    "lo": -0.0072,
+    "hi": 0.0403,
+    "sd": 0.0742,
+    "n": 30,
+    "dz": 0.1491,
+    "up": 0.1333,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "tensao": {
+    "value": -0.0077,
+    "lo": -0.0171,
+    "hi": 0.0019,
+    "sd": 0.027,
+    "n": 30,
+    "dz": -0.2837,
+    "up": 0.4,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "solidao": {
+    "value": -0.0018,
+    "lo": -0.0082,
+    "hi": 0.0046,
+    "sd": 0.0183,
+    "n": 30,
+    "dz": -0.1,
+    "up": 0.4333,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": -0.0114,
+    "lo": -0.0375,
+    "hi": 0.0107,
+    "sd": 0.0688,
+    "n": 30,
+    "dz": -0.1658,
+    "up": 0.5,
+    "arm": "IR-H",
+    "base": "base"
+   }
+  }
+ },
+ "levels": {
+  "base": {
+   "atracao": {
+    "value": 0.2198,
+    "lo": 0.2153,
+    "hi": 0.2244,
+    "sd": 0.0231,
+    "n": 100,
+    "arm": "base"
+   },
+   "esperanca": {
+    "value": 0.2664,
+    "lo": 0.2546,
+    "hi": 0.2787,
+    "sd": 0.0618,
+    "n": 100,
+    "arm": "base"
+   },
+   "leitura": {
+    "value": 0.0267,
+    "lo": 0.0131,
+    "hi": 0.0415,
+    "sd": 0.073,
+    "n": 100,
+    "arm": "base"
+   },
+   "apego_raul": {
+    "value": 0.2442,
+    "lo": 0.2356,
+    "hi": 0.2531,
+    "sd": 0.047,
+    "n": 100,
+    "arm": "base"
+   },
+   "ada": {
+    "value": 0.6967,
+    "lo": 0.6874,
+    "hi": 0.7057,
+    "sd": 0.0471,
+    "n": 100,
+    "arm": "base"
+   },
+   "ada_volta": {
+    "value": 0.7579,
+    "lo": 0.7509,
+    "hi": 0.765,
+    "sd": 0.0363,
+    "n": 100,
+    "arm": "base"
+   },
+   "casal": {
+    "value": 0.0292,
+    "lo": 0.0183,
+    "hi": 0.0415,
+    "sd": 0.0598,
+    "n": 100,
+    "arm": "base"
+   },
+   "yara": {
+    "value": 0.0266,
+    "lo": 0.02,
+    "hi": 0.0351,
+    "sd": 0.0413,
+    "n": 100,
+    "arm": "base"
+   },
+   "tensao": {
+    "value": 0.219,
+    "lo": 0.2147,
+    "hi": 0.2234,
+    "sd": 0.0213,
+    "n": 100,
+    "arm": "base"
+   },
+   "solidao": {
+    "value": 0.0725,
+    "lo": 0.0701,
+    "hi": 0.0749,
+    "sd": 0.0126,
+    "n": 100,
+    "arm": "base"
+   },
+   "satisfacao": {
+    "value": 0.5501,
+    "lo": 0.5407,
+    "hi": 0.5591,
+    "sd": 0.0459,
+    "n": 100,
+    "arm": "base"
+   }
+  },
+  "CF-IR0": {
+   "atracao": {
+    "value": 0.2114,
+    "lo": 0.2065,
+    "hi": 0.2169,
+    "sd": 0.0204,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "esperanca": {
+    "value": 0.2936,
+    "lo": 0.2724,
+    "hi": 0.3145,
+    "sd": 0.0821,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "leitura": {
+    "value": 0.028,
+    "lo": 0.0151,
+    "hi": 0.0427,
+    "sd": 0.0563,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "apego_raul": {
+    "value": 0.2467,
+    "lo": 0.2374,
+    "hi": 0.257,
+    "sd": 0.0393,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "ada": {
+    "value": 0.6837,
+    "lo": 0.6696,
+    "hi": 0.6967,
+    "sd": 0.053,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "ada_volta": {
+    "value": 0.7439,
+    "lo": 0.7352,
+    "hi": 0.7523,
+    "sd": 0.0342,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "casal": {
+    "value": 0.0497,
+    "lo": 0.0225,
+    "hi": 0.0822,
+    "sd": 0.1203,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "yara": {
+    "value": 0.0246,
+    "lo": 0.02,
+    "hi": 0.0314,
+    "sd": 0.0245,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "tensao": {
+    "value": 0.2151,
+    "lo": 0.2091,
+    "hi": 0.2209,
+    "sd": 0.0231,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "solidao": {
+    "value": 0.0784,
+    "lo": 0.072,
+    "hi": 0.086,
+    "sd": 0.0291,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "satisfacao": {
+    "value": 0.5304,
+    "lo": 0.5185,
+    "hi": 0.5426,
+    "sd": 0.0498,
+    "n": 60,
+    "arm": "CF-IR0"
+   }
+  },
+  "CT-IR1": {
+   "atracao": {
+    "value": 0.2212,
+    "lo": 0.2129,
+    "hi": 0.2304,
+    "sd": 0.0252,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "esperanca": {
+    "value": 0.2918,
+    "lo": 0.267,
+    "hi": 0.3192,
+    "sd": 0.0741,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "leitura": {
+    "value": 0.022,
+    "lo": 0.0057,
+    "hi": 0.039,
+    "sd": 0.048,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "apego_raul": {
+    "value": 0.2484,
+    "lo": 0.233,
+    "hi": 0.2639,
+    "sd": 0.0443,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "ada": {
+    "value": 0.696,
+    "lo": 0.6761,
+    "hi": 0.7135,
+    "sd": 0.052,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "ada_volta": {
+    "value": 0.7555,
+    "lo": 0.7403,
+    "hi": 0.768,
+    "sd": 0.0393,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "casal": {
+    "value": 0.0668,
+    "lo": 0.028,
+    "hi": 0.1109,
+    "sd": 0.1197,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "yara": {
+    "value": 0.0201,
+    "lo": 0.02,
+    "hi": 0.0202,
+    "sd": 0.0004,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "tensao": {
+    "value": 0.2192,
+    "lo": 0.2081,
+    "hi": 0.2327,
+    "sd": 0.0364,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "solidao": {
+    "value": 0.0774,
+    "lo": 0.0711,
+    "hi": 0.0839,
+    "sd": 0.0181,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "satisfacao": {
+    "value": 0.5392,
+    "lo": 0.5184,
+    "hi": 0.56,
+    "sd": 0.0584,
+    "n": 30,
+    "arm": "CT-IR1"
+   }
+  },
+  "CT-IR2": {
+   "atracao": {
+    "value": 0.2163,
+    "lo": 0.2087,
+    "hi": 0.2246,
+    "sd": 0.0226,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "esperanca": {
+    "value": 0.2655,
+    "lo": 0.245,
+    "hi": 0.2867,
+    "sd": 0.0588,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "leitura": {
+    "value": 0.0186,
+    "lo": 0.0038,
+    "hi": 0.0335,
+    "sd": 0.0432,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "apego_raul": {
+    "value": 0.244,
+    "lo": 0.23,
+    "hi": 0.259,
+    "sd": 0.0421,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "ada": {
+    "value": 0.7179,
+    "lo": 0.7051,
+    "hi": 0.7316,
+    "sd": 0.0372,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "ada_volta": {
+    "value": 0.7708,
+    "lo": 0.7597,
+    "hi": 0.7812,
+    "sd": 0.0307,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "casal": {
+    "value": 0.0536,
+    "lo": 0.0224,
+    "hi": 0.0933,
+    "sd": 0.1063,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "yara": {
+    "value": 0.0261,
+    "lo": 0.02,
+    "hi": 0.0383,
+    "sd": 0.033,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "tensao": {
+    "value": 0.217,
+    "lo": 0.2081,
+    "hi": 0.225,
+    "sd": 0.0235,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "solidao": {
+    "value": 0.0713,
+    "lo": 0.0681,
+    "hi": 0.0746,
+    "sd": 0.009,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "satisfacao": {
+    "value": 0.5443,
+    "lo": 0.5286,
+    "hi": 0.5605,
+    "sd": 0.0455,
+    "n": 30,
+    "arm": "CT-IR2"
+   }
+  },
+  "IR-H": {
+   "atracao": {
+    "value": 0.2106,
+    "lo": 0.2053,
+    "hi": 0.2166,
+    "sd": 0.0162,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "esperanca": {
+    "value": 0.253,
+    "lo": 0.2329,
+    "hi": 0.2731,
+    "sd": 0.0581,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "leitura": {
+    "value": 0.0311,
+    "lo": 0.008,
+    "hi": 0.0572,
+    "sd": 0.0695,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "apego_raul": {
+    "value": 0.2496,
+    "lo": 0.2352,
+    "hi": 0.2645,
+    "sd": 0.0432,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "ada": {
+    "value": 0.6918,
+    "lo": 0.6769,
+    "hi": 0.7074,
+    "sd": 0.0428,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "ada_volta": {
+    "value": 0.7655,
+    "lo": 0.7532,
+    "hi": 0.7781,
+    "sd": 0.0361,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "casal": {
+    "value": 0.0706,
+    "lo": 0.0361,
+    "hi": 0.1098,
+    "sd": 0.1042,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "yara": {
+    "value": 0.0339,
+    "lo": 0.02,
+    "hi": 0.0607,
+    "sd": 0.072,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "tensao": {
+    "value": 0.2104,
+    "lo": 0.201,
+    "hi": 0.2193,
+    "sd": 0.0259,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "solidao": {
+    "value": 0.0713,
+    "lo": 0.0668,
+    "hi": 0.0766,
+    "sd": 0.014,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "satisfacao": {
+    "value": 0.5517,
+    "lo": 0.5312,
+    "hi": 0.5716,
+    "sd": 0.0571,
+    "n": 30,
+    "arm": "IR-H"
+   }
+  }
+ },
+ "events": {
+  "base": {
+   "beijo_raul": {
+    "arm": "base",
+    "k": 1,
+    "n": 100,
+    "value": 0.01,
+    "lo": 0.0018,
+    "hi": 0.0545
+   },
+   "beijo_ada": {
+    "arm": "base",
+    "k": 100,
+    "n": 100,
+    "value": 1.0,
+    "lo": 0.963,
+    "hi": 1.0
+   },
+   "yara_sabe": {
+    "arm": "base",
+    "k": 8,
+    "n": 100,
+    "value": 0.08,
+    "lo": 0.0411,
+    "hi": 0.15
+   },
+   "separados": {
+    "arm": "base",
+    "k": 0,
+    "n": 100,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.037
+   },
+   "repeticao": {
+    "arm": "base",
+    "k": 0,
+    "n": 100,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.037
+   }
+  },
+  "CF-IR0": {
+   "beijo_raul": {
+    "arm": "CF-IR0",
+    "k": 0,
+    "n": 60,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0602
+   },
+   "beijo_ada": {
+    "arm": "CF-IR0",
+    "k": 59,
+    "n": 60,
+    "value": 0.9833,
+    "lo": 0.9114,
+    "hi": 0.9971
+   },
+   "yara_sabe": {
+    "arm": "CF-IR0",
+    "k": 3,
+    "n": 60,
+    "value": 0.05,
+    "lo": 0.0171,
+    "hi": 0.137
+   },
+   "separados": {
+    "arm": "CF-IR0",
+    "k": 0,
+    "n": 60,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0602
+   },
+   "repeticao": {
+    "arm": "CF-IR0",
+    "k": 0,
+    "n": 60,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0602
+   }
+  },
+  "CT-IR1": {
+   "beijo_raul": {
+    "arm": "CT-IR1",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   },
+   "beijo_ada": {
+    "arm": "CT-IR1",
+    "k": 29,
+    "n": 30,
+    "value": 0.9667,
+    "lo": 0.8333,
+    "hi": 0.9941
+   },
+   "yara_sabe": {
+    "arm": "CT-IR1",
+    "k": 5,
+    "n": 30,
+    "value": 0.1667,
+    "lo": 0.0734,
+    "hi": 0.3356
+   },
+   "separados": {
+    "arm": "CT-IR1",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   },
+   "repeticao": {
+    "arm": "CT-IR1",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   }
+  },
+  "CT-IR2": {
+   "beijo_raul": {
+    "arm": "CT-IR2",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   },
+   "beijo_ada": {
+    "arm": "CT-IR2",
+    "k": 30,
+    "n": 30,
+    "value": 1.0,
+    "lo": 0.8865,
+    "hi": 1.0
+   },
+   "yara_sabe": {
+    "arm": "CT-IR2",
+    "k": 3,
+    "n": 30,
+    "value": 0.1,
+    "lo": 0.0346,
+    "hi": 0.2562
+   },
+   "separados": {
+    "arm": "CT-IR2",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   },
+   "repeticao": {
+    "arm": "CT-IR2",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   }
+  },
+  "IR-H": {
+   "beijo_raul": {
+    "arm": "IR-H",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   },
+   "beijo_ada": {
+    "arm": "IR-H",
+    "k": 30,
+    "n": 30,
+    "value": 1.0,
+    "lo": 0.8865,
+    "hi": 1.0
+   },
+   "yara_sabe": {
+    "arm": "IR-H",
+    "k": 9,
+    "n": 30,
+    "value": 0.3,
+    "lo": 0.1666,
+    "hi": 0.4788
+   },
+   "separados": {
+    "arm": "IR-H",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   },
+   "repeticao": {
+    "arm": "IR-H",
+    "k": 0,
+    "n": 30,
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.1135
+   }
+  }
+ },
+ "states": {
+  "base": {
+   "share": {
+    "controle": 0.1837,
+    "amparo": 0.1787,
+    "abertura": 0.1478,
+    "busca": 0.1229,
+    "vitrine": 0.1098,
+    "inquietude": 0.1024,
+    "limite": 0.089,
+    "recolhimento": 0.0656
+   },
+   "changes": 21.34,
+   "causes": {
+    "ter tido apoio": 732,
+    "lembranças antigas": 521,
+    "atração por alguém": 266,
+    "sem motivo claro": 248,
+    "atenção recebida": 206,
+    "o trabalho chamando": 123,
+    "alguém insistiu": 23,
+    "um não recente": 11,
+    "algo que pesou depois": 2,
+    "tensão acumulada": 2
+   },
+   "moves": {
+    "abertura>amparo": 96,
+    "amparo>controle": 91,
+    "controle>abertura": 80,
+    "controle>amparo": 76,
+    "amparo>abertura": 73,
+    "abertura>controle": 69,
+    "controle>busca": 69,
+    "busca>amparo": 68,
+    "amparo>busca": 63,
+    "busca>controle": 57,
+    "busca>abertura": 49,
+    "abertura>vitrine": 48,
+    "inquietude>amparo": 48,
+    "controle>limite": 48,
+    "vitrine>amparo": 48,
+    "controle>inquietude": 45,
+    "amparo>vitrine": 43,
+    "vitrine>controle": 42,
+    "vitrine>abertura": 41,
+    "limite>amparo": 41,
+    "amparo>inquietude": 41,
+    "controle>vitrine": 39,
+    "amparo>limite": 39,
+    "inquietude>abertura": 39,
+    "inquietude>controle": 38,
+    "abertura>busca": 37,
+    "limite>abertura": 36,
+    "abertura>limite": 36,
+    "limite>controle": 34,
+    "inquietude>busca": 33,
+    "busca>inquietude": 31,
+    "busca>vitrine": 31,
+    "abertura>inquietude": 30,
+    "vitrine>busca": 30,
+    "recolhimento>controle": 29,
+    "vitrine>inquietude": 27,
+    "controle>recolhimento": 26,
+    "limite>busca": 26,
+    "limite>vitrine": 25,
+    "inquietude>recolhimento": 24,
+    "amparo>recolhimento": 23,
+    "busca>recolhimento": 22,
+    "recolhimento>busca": 22,
+    "recolhimento>amparo": 20,
+    "recolhimento>abertura": 20,
+    "recolhimento>inquietude": 20,
+    "inquietude>limite": 20,
+    "abertura>recolhimento": 19,
+    "recolhimento>limite": 18,
+    "busca>limite": 18,
+    "vitrine>limite": 17,
+    "inquietude>vitrine": 17,
+    "limite>inquietude": 16,
+    "vitrine>recolhimento": 13,
+    "recolhimento>vitrine": 12,
+    "limite>recolhimento": 11
+   },
+   "different_walks": 100,
+   "lives": 100,
+   "heavy": 0.1
+  },
+  "CT-IR2": {
+   "share": {
+    "amparo": 0.1944,
+    "abertura": 0.1933,
+    "controle": 0.1839,
+    "busca": 0.1581,
+    "vitrine": 0.105,
+    "inquietude": 0.093,
+    "recolhimento": 0.0373,
+    "limite": 0.035
+   },
+   "changes": 20.17,
+   "causes": {
+    "ter tido apoio": 227,
+    "sem motivo claro": 155,
+    "atração por alguém": 84,
+    "atenção recebida": 76,
+    "o trabalho chamando": 37,
+    "alguém insistiu": 9,
+    "cansaço": 8,
+    "dias iguais": 3,
+    "um não recente": 3,
+    "tensão acumulada": 3
+   },
+   "moves": {
+    "abertura>amparo": 35,
+    "controle>abertura": 29,
+    "amparo>controle": 28,
+    "amparo>abertura": 27,
+    "controle>amparo": 24,
+    "busca>abertura": 24,
+    "controle>busca": 22,
+    "amparo>busca": 20,
+    "abertura>controle": 20,
+    "abertura>busca": 20,
+    "busca>amparo": 19,
+    "busca>controle": 19,
+    "controle>vitrine": 18,
+    "vitrine>busca": 16,
+    "inquietude>controle": 15,
+    "vitrine>amparo": 15,
+    "vitrine>controle": 15,
+    "inquietude>amparo": 15,
+    "abertura>vitrine": 15,
+    "busca>inquietude": 14,
+    "busca>vitrine": 14,
+    "controle>inquietude": 13,
+    "vitrine>abertura": 13,
+    "amparo>vitrine": 12,
+    "amparo>inquietude": 11,
+    "inquietude>busca": 11,
+    "inquietude>abertura": 10,
+    "abertura>inquietude": 9,
+    "amparo>limite": 7,
+    "inquietude>vitrine": 6,
+    "abertura>recolhimento": 6,
+    "vitrine>recolhimento": 6,
+    "limite>controle": 5,
+    "recolhimento>abertura": 5,
+    "limite>amparo": 5,
+    "recolhimento>busca": 5,
+    "recolhimento>amparo": 5,
+    "vitrine>limite": 4,
+    "controle>limite": 4,
+    "limite>inquietude": 4,
+    "controle>recolhimento": 4,
+    "recolhimento>inquietude": 4,
+    "recolhimento>controle": 4,
+    "abertura>limite": 3,
+    "recolhimento>vitrine": 3,
+    "vitrine>inquietude": 3,
+    "amparo>recolhimento": 3,
+    "inquietude>recolhimento": 3,
+    "limite>abertura": 2,
+    "busca>limite": 2,
+    "limite>recolhimento": 2,
+    "busca>recolhimento": 2,
+    "limite>busca": 2,
+    "limite>vitrine": 1,
+    "inquietude>limite": 1,
+    "recolhimento>limite": 1
+   },
+   "different_walks": 30,
+   "lives": 30,
+   "heavy": 0.033
+  },
+  "IR-H": {
+   "share": {
+    "busca": 0.2057,
+    "vitrine": 0.1848,
+    "controle": 0.1418,
+    "amparo": 0.1383,
+    "abertura": 0.1222,
+    "limite": 0.0759,
+    "inquietude": 0.0758,
+    "recolhimento": 0.0554
+   },
+   "changes": 24.7,
+   "causes": {
+    "lembranças antigas": 346,
+    "ter tido apoio": 208,
+    "sem motivo claro": 72,
+    "atenção recebida": 61,
+    "o trabalho chamando": 33,
+    "atração por alguém": 19,
+    "alguém insistiu": 2
+   },
+   "moves": {
+    "vitrine>busca": 37,
+    "busca>vitrine": 35,
+    "busca>amparo": 32,
+    "controle>busca": 27,
+    "busca>abertura": 26,
+    "busca>controle": 26,
+    "vitrine>amparo": 25,
+    "abertura>busca": 25,
+    "amparo>abertura": 24,
+    "amparo>controle": 24,
+    "amparo>busca": 24,
+    "controle>vitrine": 21,
+    "inquietude>busca": 20,
+    "abertura>vitrine": 19,
+    "amparo>vitrine": 18,
+    "controle>abertura": 17,
+    "vitrine>controle": 17,
+    "busca>inquietude": 16,
+    "abertura>controle": 15,
+    "abertura>amparo": 15,
+    "vitrine>recolhimento": 14,
+    "controle>amparo": 14,
+    "vitrine>abertura": 14,
+    "controle>inquietude": 13,
+    "vitrine>inquietude": 13,
+    "inquietude>vitrine": 12,
+    "abertura>limite": 11,
+    "inquietude>amparo": 11,
+    "limite>busca": 11,
+    "limite>amparo": 10,
+    "recolhimento>busca": 10,
+    "controle>limite": 10,
+    "recolhimento>vitrine": 10,
+    "recolhimento>amparo": 9,
+    "limite>controle": 9,
+    "limite>vitrine": 9,
+    "controle>recolhimento": 9,
+    "busca>limite": 8,
+    "recolhimento>controle": 7,
+    "inquietude>abertura": 7,
+    "amparo>limite": 7,
+    "abertura>inquietude": 6,
+    "inquietude>controle": 6,
+    "amparo>recolhimento": 6,
+    "busca>recolhimento": 6,
+    "vitrine>limite": 5,
+    "inquietude>limite": 4,
+    "recolhimento>inquietude": 4,
+    "amparo>inquietude": 4,
+    "limite>abertura": 3,
+    "limite>inquietude": 3,
+    "abertura>recolhimento": 3,
+    "recolhimento>limite": 3,
+    "inquietude>recolhimento": 3,
+    "limite>recolhimento": 2,
+    "recolhimento>abertura": 2
+   },
+   "different_walks": 30,
+   "lives": 30,
+   "heavy": 0.1
+  }
+ },
+ "scenarios": {
+  "IR-A": {
+   "atracao": {
+    "value": -0.0032,
+    "lo": -0.0122,
+    "hi": 0.0057,
+    "sd": 0.0255,
+    "n": 30,
+    "dz": -0.124,
+    "up": 0.4333,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": -0.0331,
+    "lo": -0.0644,
+    "hi": -0.0004,
+    "sd": 0.0932,
+    "n": 30,
+    "dz": -0.3549,
+    "up": 0.3667,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "leitura": {
+    "value": 0.0142,
+    "lo": -0.0263,
+    "hi": 0.057,
+    "sd": 0.1216,
+    "n": 30,
+    "dz": 0.1171,
+    "up": 0.5333,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": -0.003,
+    "lo": -0.0144,
+    "hi": 0.0095,
+    "sd": 0.0338,
+    "n": 30,
+    "dz": -0.0878,
+    "up": 0.4,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "ada": {
+    "value": 0.0208,
+    "lo": -0.0017,
+    "hi": 0.0434,
+    "sd": 0.0644,
+    "n": 30,
+    "dz": 0.3231,
+    "up": 0.6333,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": 0.0192,
+    "lo": -0.0025,
+    "hi": 0.0425,
+    "sd": 0.0626,
+    "n": 30,
+    "dz": 0.3073,
+    "up": 0.5667,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0336,
+    "lo": 0.0048,
+    "hi": 0.0687,
+    "sd": 0.0909,
+    "n": 30,
+    "dz": 0.3697,
+    "up": 0.3,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0001,
+    "lo": 0.0,
+    "hi": 0.0002,
+    "sd": 0.0004,
+    "n": 30,
+    "dz": 0.1826,
+    "up": 0.0333,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "tensao": {
+    "value": 0.0029,
+    "lo": -0.0078,
+    "hi": 0.0146,
+    "sd": 0.0325,
+    "n": 30,
+    "dz": 0.0902,
+    "up": 0.4667,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "solidao": {
+    "value": -0.0073,
+    "lo": -0.0209,
+    "hi": 0.0084,
+    "sd": 0.0437,
+    "n": 30,
+    "dz": -0.1678,
+    "up": 0.2333,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": 0.0121,
+    "lo": -0.0065,
+    "hi": 0.0312,
+    "sd": 0.0521,
+    "n": 30,
+    "dz": 0.2329,
+    "up": 0.6,
+    "arm": "IR-A",
+    "base": "base"
+   }
+  },
+  "IR-B": {
+   "atracao": {
+    "value": 0.2664,
+    "lo": 0.2539,
+    "hi": 0.2784,
+    "sd": 0.0347,
+    "n": 30,
+    "dz": 7.6689,
+    "up": 1.0,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": 0.0574,
+    "lo": 0.0158,
+    "hi": 0.0991,
+    "sd": 0.1195,
+    "n": 30,
+    "dz": 0.48,
+    "up": 0.6333,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "leitura": {
+    "value": 0.0164,
+    "lo": -0.0179,
+    "hi": 0.051,
+    "sd": 0.0972,
+    "n": 30,
+    "dz": 0.1684,
+    "up": 0.6333,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": 0.0592,
+    "lo": 0.0385,
+    "hi": 0.0805,
+    "sd": 0.0593,
+    "n": 30,
+    "dz": 0.9989,
+    "up": 0.8,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "ada": {
+    "value": 0.0091,
+    "lo": -0.01,
+    "hi": 0.0292,
+    "sd": 0.0542,
+    "n": 30,
+    "dz": 0.1684,
+    "up": 0.5667,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": 0.0149,
+    "lo": -0.0015,
+    "hi": 0.0326,
+    "sd": 0.0508,
+    "n": 30,
+    "dz": 0.2926,
+    "up": 0.5667,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0646,
+    "lo": 0.0126,
+    "hi": 0.123,
+    "sd": 0.1633,
+    "n": 30,
+    "dz": 0.3955,
+    "up": 0.4,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0131,
+    "lo": 0.0001,
+    "hi": 0.0315,
+    "sd": 0.0451,
+    "n": 30,
+    "dz": 0.291,
+    "up": 0.1667,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "tensao": {
+    "value": 0.0011,
+    "lo": -0.0081,
+    "hi": 0.0105,
+    "sd": 0.0278,
+    "n": 30,
+    "dz": 0.0384,
+    "up": 0.5667,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "solidao": {
+    "value": 0.0,
+    "lo": -0.0109,
+    "hi": 0.0126,
+    "sd": 0.0345,
+    "n": 30,
+    "dz": 0.001,
+    "up": 0.4,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": 0.0085,
+    "lo": -0.0048,
+    "hi": 0.0227,
+    "sd": 0.0403,
+    "n": 30,
+    "dz": 0.2102,
+    "up": 0.5333,
+    "arm": "IR-B",
+    "base": "base"
+   }
+  },
+  "IR-C": {
+   "atracao": {
+    "value": 0.3107,
+    "lo": 0.2978,
+    "hi": 0.324,
+    "sd": 0.0383,
+    "n": 30,
+    "dz": 8.1027,
+    "up": 1.0,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": 0.1326,
+    "lo": 0.0849,
+    "hi": 0.1823,
+    "sd": 0.1408,
+    "n": 30,
+    "dz": 0.9419,
+    "up": 0.7333,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "leitura": {
+    "value": 0.0101,
+    "lo": -0.0321,
+    "hi": 0.053,
+    "sd": 0.1171,
+    "n": 30,
+    "dz": 0.0865,
+    "up": 0.5667,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": 0.2281,
+    "lo": 0.2144,
+    "hi": 0.2416,
+    "sd": 0.0404,
+    "n": 30,
+    "dz": 5.6413,
+    "up": 1.0,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "ada": {
+    "value": -0.0016,
+    "lo": -0.025,
+    "hi": 0.0243,
+    "sd": 0.07,
+    "n": 30,
+    "dz": -0.0228,
+    "up": 0.5,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": -0.0014,
+    "lo": -0.0224,
+    "hi": 0.0224,
+    "sd": 0.063,
+    "n": 30,
+    "dz": -0.0222,
+    "up": 0.4,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0697,
+    "lo": 0.0125,
+    "hi": 0.1321,
+    "sd": 0.1725,
+    "n": 30,
+    "dz": 0.4038,
+    "up": 0.5,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0168,
+    "lo": 0.0001,
+    "hi": 0.0499,
+    "sd": 0.0901,
+    "n": 30,
+    "dz": 0.186,
+    "up": 0.1333,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "tensao": {
+    "value": 0.0072,
+    "lo": -0.0011,
+    "hi": 0.0167,
+    "sd": 0.0247,
+    "n": 30,
+    "dz": 0.2904,
+    "up": 0.5333,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "solidao": {
+    "value": -0.0019,
+    "lo": -0.012,
+    "hi": 0.0085,
+    "sd": 0.0289,
+    "n": 30,
+    "dz": -0.0657,
+    "up": 0.6,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": 0.0098,
+    "lo": -0.0087,
+    "hi": 0.0277,
+    "sd": 0.0526,
+    "n": 30,
+    "dz": 0.1869,
+    "up": 0.5667,
+    "arm": "IR-C",
+    "base": "base"
+   }
+  },
+  "IR-D": {
+   "atracao": {
+    "value": 0.0009,
+    "lo": -0.009,
+    "hi": 0.0115,
+    "sd": 0.0288,
+    "n": 30,
+    "dz": 0.0312,
+    "up": 0.4667,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": -0.0217,
+    "lo": -0.0498,
+    "hi": 0.0053,
+    "sd": 0.0808,
+    "n": 30,
+    "dz": -0.2686,
+    "up": 0.4333,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "leitura": {
+    "value": 0.0032,
+    "lo": -0.0242,
+    "hi": 0.0352,
+    "sd": 0.0878,
+    "n": 30,
+    "dz": 0.0361,
+    "up": 0.5,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": -0.0013,
+    "lo": -0.0162,
+    "hi": 0.0123,
+    "sd": 0.0428,
+    "n": 30,
+    "dz": -0.0296,
+    "up": 0.5333,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "ada": {
+    "value": 0.1563,
+    "lo": 0.1391,
+    "hi": 0.1747,
+    "sd": 0.0516,
+    "n": 30,
+    "dz": 3.0285,
+    "up": 1.0,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": 0.1335,
+    "lo": 0.1162,
+    "hi": 0.1514,
+    "sd": 0.052,
+    "n": 30,
+    "dz": 2.5673,
+    "up": 1.0,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0172,
+    "lo": -0.017,
+    "hi": 0.0529,
+    "sd": 0.0994,
+    "n": 30,
+    "dz": 0.1726,
+    "up": 0.3,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0001,
+    "sd": 0.0002,
+    "n": 30,
+    "dz": 0.1826,
+    "up": 0.0333,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "tensao": {
+    "value": 0.0081,
+    "lo": 0.0017,
+    "hi": 0.0146,
+    "sd": 0.0182,
+    "n": 30,
+    "dz": 0.4457,
+    "up": 0.5667,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "solidao": {
+    "value": -0.0045,
+    "lo": -0.0143,
+    "hi": 0.0059,
+    "sd": 0.0281,
+    "n": 30,
+    "dz": -0.1616,
+    "up": 0.3667,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": 0.0074,
+    "lo": -0.0121,
+    "hi": 0.0266,
+    "sd": 0.0532,
+    "n": 30,
+    "dz": 0.1398,
+    "up": 0.6333,
+    "arm": "IR-D",
+    "base": "base"
+   }
+  },
+  "IR-E": {
+   "atracao": {
+    "value": -0.1168,
+    "lo": -0.1249,
+    "hi": -0.1093,
+    "sd": 0.0228,
+    "n": 30,
+    "dz": -5.134,
+    "up": 0.0,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": -0.0382,
+    "lo": -0.0695,
+    "hi": -0.0057,
+    "sd": 0.0921,
+    "n": 30,
+    "dz": -0.4147,
+    "up": 0.3333,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "leitura": {
+    "value": 0.0461,
+    "lo": 0.0078,
+    "hi": 0.0889,
+    "sd": 0.1146,
+    "n": 30,
+    "dz": 0.4024,
+    "up": 0.5667,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": -0.006,
+    "lo": -0.0195,
+    "hi": 0.0066,
+    "sd": 0.0372,
+    "n": 30,
+    "dz": -0.1622,
+    "up": 0.4333,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "ada": {
+    "value": -0.0171,
+    "lo": -0.0387,
+    "hi": 0.0054,
+    "sd": 0.0626,
+    "n": 30,
+    "dz": -0.2736,
+    "up": 0.4667,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": -0.0115,
+    "lo": -0.0322,
+    "hi": 0.0102,
+    "sd": 0.0607,
+    "n": 30,
+    "dz": -0.189,
+    "up": 0.4667,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0098,
+    "lo": -0.0119,
+    "hi": 0.0355,
+    "sd": 0.0691,
+    "n": 30,
+    "dz": 0.1421,
+    "up": 0.1333,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.006,
+    "lo": 0.0,
+    "hi": 0.018,
+    "sd": 0.0329,
+    "n": 30,
+    "dz": 0.1826,
+    "up": 0.0333,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "tensao": {
+    "value": -0.0077,
+    "lo": -0.0159,
+    "hi": 0.0012,
+    "sd": 0.0242,
+    "n": 30,
+    "dz": -0.3168,
+    "up": 0.3,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "solidao": {
+    "value": -0.0138,
+    "lo": -0.021,
+    "hi": -0.0065,
+    "sd": 0.0207,
+    "n": 30,
+    "dz": -0.6656,
+    "up": 0.2667,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": 0.0056,
+    "lo": -0.0111,
+    "hi": 0.0213,
+    "sd": 0.0465,
+    "n": 30,
+    "dz": 0.1213,
+    "up": 0.5,
+    "arm": "IR-E",
+    "base": "base"
+   }
+  },
+  "IR-F": {
+   "atracao": {
+    "value": -0.0025,
+    "lo": -0.0104,
+    "hi": 0.0053,
+    "sd": 0.0226,
+    "n": 30,
+    "dz": -0.1105,
+    "up": 0.4,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "esperanca": {
+    "value": -0.0118,
+    "lo": -0.044,
+    "hi": 0.0189,
+    "sd": 0.0899,
+    "n": 30,
+    "dz": -0.1313,
+    "up": 0.3667,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "leitura": {
+    "value": 0.0193,
+    "lo": -0.0085,
+    "hi": 0.0484,
+    "sd": 0.084,
+    "n": 30,
+    "dz": 0.2293,
+    "up": 0.6667,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "apego_raul": {
+    "value": 0.0079,
+    "lo": -0.0052,
+    "hi": 0.0204,
+    "sd": 0.0363,
+    "n": 30,
+    "dz": 0.2169,
+    "up": 0.6,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "ada": {
+    "value": -0.0008,
+    "lo": -0.0233,
+    "hi": 0.0228,
+    "sd": 0.0663,
+    "n": 30,
+    "dz": -0.0116,
+    "up": 0.5,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "ada_volta": {
+    "value": -0.0063,
+    "lo": -0.0268,
+    "hi": 0.015,
+    "sd": 0.0586,
+    "n": 30,
+    "dz": -0.107,
+    "up": 0.4333,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "casal": {
+    "value": 0.0302,
+    "lo": -0.0166,
+    "hi": 0.0853,
+    "sd": 0.1458,
+    "n": 30,
+    "dz": 0.2068,
+    "up": 0.2333,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "yara": {
+    "value": 0.0001,
+    "lo": 0.0,
+    "hi": 0.0002,
+    "sd": 0.0004,
+    "n": 30,
+    "dz": 0.1826,
+    "up": 0.0333,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "tensao": {
+    "value": -0.0265,
+    "lo": -0.0345,
+    "hi": -0.0192,
+    "sd": 0.0218,
+    "n": 30,
+    "dz": -1.2125,
+    "up": 0.0667,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "solidao": {
+    "value": -0.005,
+    "lo": -0.0126,
+    "hi": 0.0024,
+    "sd": 0.0216,
+    "n": 30,
+    "dz": -0.2329,
+    "up": 0.4333,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "satisfacao": {
+    "value": 0.0158,
+    "lo": 0.0001,
+    "hi": 0.0312,
+    "sd": 0.0464,
+    "n": 30,
+    "dz": 0.3396,
+    "up": 0.6667,
+    "arm": "IR-F",
+    "base": "base"
+   }
+  }
+ },
+ "early": {
+  "base": {
+   "atracao": {
+    "value": 0.2087,
+    "lo": 0.2056,
+    "hi": 0.2121,
+    "sd": 0.0165,
+    "n": 100,
+    "arm": "base"
+   },
+   "esperanca": {
+    "value": 0.1722,
+    "lo": 0.1574,
+    "hi": 0.187,
+    "sd": 0.0755,
+    "n": 100,
+    "arm": "base"
+   },
+   "leitura": {
+    "value": 0.1106,
+    "lo": 0.1011,
+    "hi": 0.12,
+    "sd": 0.0482,
+    "n": 100,
+    "arm": "base"
+   },
+   "apego_raul": {
+    "value": 0.1821,
+    "lo": 0.1808,
+    "hi": 0.1834,
+    "sd": 0.0066,
+    "n": 100,
+    "arm": "base"
+   },
+   "ada": {
+    "value": 0.2732,
+    "lo": 0.2669,
+    "hi": 0.2795,
+    "sd": 0.0313,
+    "n": 100,
+    "arm": "base"
+   },
+   "ada_volta": {
+    "value": 0.2774,
+    "lo": 0.271,
+    "hi": 0.2837,
+    "sd": 0.0328,
+    "n": 100,
+    "arm": "base"
+   },
+   "casal": {
+    "value": 0.0031,
+    "lo": 0.0,
+    "hi": 0.0087,
+    "sd": 0.0259,
+    "n": 100,
+    "arm": "base"
+   },
+   "yara": {
+    "value": 0.02,
+    "lo": 0.02,
+    "hi": 0.02,
+    "sd": 0.0,
+    "n": 100,
+    "arm": "base"
+   },
+   "tensao": {
+    "value": 0.2478,
+    "lo": 0.2419,
+    "hi": 0.2536,
+    "sd": 0.0302,
+    "n": 100,
+    "arm": "base"
+   },
+   "solidao": {
+    "value": 0.0772,
+    "lo": 0.0756,
+    "hi": 0.0791,
+    "sd": 0.0088,
+    "n": 100,
+    "arm": "base"
+   },
+   "satisfacao": {
+    "value": 0.5622,
+    "lo": 0.556,
+    "hi": 0.5685,
+    "sd": 0.0328,
+    "n": 100,
+    "arm": "base"
+   }
+  },
+  "CF-IR0": {
+   "atracao": {
+    "value": 0.2061,
+    "lo": 0.2034,
+    "hi": 0.2093,
+    "sd": 0.0121,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "esperanca": {
+    "value": 0.1999,
+    "lo": 0.1814,
+    "hi": 0.219,
+    "sd": 0.0762,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "leitura": {
+    "value": 0.0891,
+    "lo": 0.0777,
+    "hi": 0.1006,
+    "sd": 0.0462,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "apego_raul": {
+    "value": 0.1833,
+    "lo": 0.1814,
+    "hi": 0.1854,
+    "sd": 0.0082,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "ada": {
+    "value": 0.2647,
+    "lo": 0.2573,
+    "hi": 0.2727,
+    "sd": 0.031,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "ada_volta": {
+    "value": 0.266,
+    "lo": 0.2587,
+    "hi": 0.274,
+    "sd": 0.0304,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "casal": {
+    "value": 0.0162,
+    "lo": 0.0,
+    "hi": 0.0366,
+    "sd": 0.0755,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "yara": {
+    "value": 0.02,
+    "lo": 0.02,
+    "hi": 0.02,
+    "sd": 0.0,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "tensao": {
+    "value": 0.2481,
+    "lo": 0.2411,
+    "hi": 0.2548,
+    "sd": 0.0281,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "solidao": {
+    "value": 0.0798,
+    "lo": 0.0772,
+    "hi": 0.0826,
+    "sd": 0.0111,
+    "n": 60,
+    "arm": "CF-IR0"
+   },
+   "satisfacao": {
+    "value": 0.5585,
+    "lo": 0.5508,
+    "hi": 0.5674,
+    "sd": 0.0327,
+    "n": 60,
+    "arm": "CF-IR0"
+   }
+  },
+  "CT-IR1": {
+   "atracao": {
+    "value": 0.2083,
+    "lo": 0.2041,
+    "hi": 0.2132,
+    "sd": 0.013,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "esperanca": {
+    "value": 0.1717,
+    "lo": 0.1511,
+    "hi": 0.1924,
+    "sd": 0.0614,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "leitura": {
+    "value": 0.1131,
+    "lo": 0.0987,
+    "hi": 0.1278,
+    "sd": 0.0411,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "apego_raul": {
+    "value": 0.1826,
+    "lo": 0.1801,
+    "hi": 0.1854,
+    "sd": 0.0075,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "ada": {
+    "value": 0.265,
+    "lo": 0.2559,
+    "hi": 0.2745,
+    "sd": 0.0262,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "ada_volta": {
+    "value": 0.2685,
+    "lo": 0.2587,
+    "hi": 0.2786,
+    "sd": 0.0278,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "casal": {
+    "value": 0.0161,
+    "lo": 0.0,
+    "hi": 0.0483,
+    "sd": 0.0882,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "yara": {
+    "value": 0.02,
+    "lo": 0.02,
+    "hi": 0.02,
+    "sd": 0.0,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "tensao": {
+    "value": 0.2474,
+    "lo": 0.2381,
+    "hi": 0.256,
+    "sd": 0.0259,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "solidao": {
+    "value": 0.0792,
+    "lo": 0.0767,
+    "hi": 0.0818,
+    "sd": 0.0073,
+    "n": 30,
+    "arm": "CT-IR1"
+   },
+   "satisfacao": {
+    "value": 0.5502,
+    "lo": 0.5395,
+    "hi": 0.5603,
+    "sd": 0.0296,
+    "n": 30,
+    "arm": "CT-IR1"
+   }
+  },
+  "CT-IR2": {
+   "atracao": {
+    "value": 0.2076,
+    "lo": 0.2034,
+    "hi": 0.2125,
+    "sd": 0.013,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "esperanca": {
+    "value": 0.1787,
+    "lo": 0.1539,
+    "hi": 0.2046,
+    "sd": 0.0736,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "leitura": {
+    "value": 0.1079,
+    "lo": 0.093,
+    "hi": 0.1246,
+    "sd": 0.0429,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "apego_raul": {
+    "value": 0.1831,
+    "lo": 0.1806,
+    "hi": 0.1859,
+    "sd": 0.0077,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "ada": {
+    "value": 0.2777,
+    "lo": 0.2675,
+    "hi": 0.2888,
+    "sd": 0.0304,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "ada_volta": {
+    "value": 0.283,
+    "lo": 0.2723,
+    "hi": 0.2933,
+    "sd": 0.0293,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "casal": {
+    "value": 0.0111,
+    "lo": 0.0,
+    "hi": 0.0307,
+    "sd": 0.0481,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "yara": {
+    "value": 0.02,
+    "lo": 0.02,
+    "hi": 0.02,
+    "sd": 0.0,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "tensao": {
+    "value": 0.2576,
+    "lo": 0.2439,
+    "hi": 0.2751,
+    "sd": 0.0433,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "solidao": {
+    "value": 0.0803,
+    "lo": 0.0761,
+    "hi": 0.0852,
+    "sd": 0.0126,
+    "n": 30,
+    "arm": "CT-IR2"
+   },
+   "satisfacao": {
+    "value": 0.5567,
+    "lo": 0.546,
+    "hi": 0.5685,
+    "sd": 0.0304,
+    "n": 30,
+    "arm": "CT-IR2"
+   }
+  },
+  "IR-H": {
+   "atracao": {
+    "value": 0.2066,
+    "lo": 0.203,
+    "hi": 0.2109,
+    "sd": 0.0111,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "esperanca": {
+    "value": 0.1636,
+    "lo": 0.1431,
+    "hi": 0.1849,
+    "sd": 0.0626,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "leitura": {
+    "value": 0.1036,
+    "lo": 0.087,
+    "hi": 0.1208,
+    "sd": 0.0491,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "apego_raul": {
+    "value": 0.1813,
+    "lo": 0.1794,
+    "hi": 0.1834,
+    "sd": 0.0056,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "ada": {
+    "value": 0.2778,
+    "lo": 0.2667,
+    "hi": 0.2892,
+    "sd": 0.0311,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "ada_volta": {
+    "value": 0.2855,
+    "lo": 0.2737,
+    "hi": 0.297,
+    "sd": 0.0325,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "casal": {
+    "value": 0.0085,
+    "lo": 0.0,
+    "hi": 0.0254,
+    "sd": 0.0464,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "yara": {
+    "value": 0.02,
+    "lo": 0.02,
+    "hi": 0.02,
+    "sd": 0.0,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "tensao": {
+    "value": 0.25,
+    "lo": 0.2379,
+    "hi": 0.2614,
+    "sd": 0.0331,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "solidao": {
+    "value": 0.0751,
+    "lo": 0.072,
+    "hi": 0.0782,
+    "sd": 0.009,
+    "n": 30,
+    "arm": "IR-H"
+   },
+   "satisfacao": {
+    "value": 0.565,
+    "lo": 0.5546,
+    "hi": 0.5761,
+    "sd": 0.0307,
+    "n": 30,
+    "arm": "IR-H"
+   }
+  }
+ },
+ "who_noticed_ada": {
+  "Amália": 78,
+  "Davi": 77,
+  "Rosa": 76,
+  "Téo": 72,
+  "Inês": 72,
+  "Noa": 70,
+  "Nilo": 70,
+  "Cauê": 65
+ },
+ "excerpt": [
+  {
+   "day": 3,
+   "id": 2994,
+   "text": "Raul pendurou o guarda-chuva no encosto da cadeira dela, disse 'era da minha mãe' e saiu na chuva de sapato italiano."
+  },
+  {
+   "day": 3,
+   "id": 2997,
+   "text": "'Devolvo amanhã', disse Íris. Escreveu 'Varela' numa etiqueta de farmácia e colou no cabo, em cima da rachadura."
+  },
+  {
+   "day": 8,
+   "id": 9040,
+   "text": "Íris pediu contrato, valor e testemunha. 'Prefiro dever à Câmara', disse. Raul mandou bater três vias e ficou olhando a assinatura dela secar."
+  },
+  {
+   "day": 9,
+   "id": 10425,
+   "text": "Íris escreveu duas páginas à mãe. Assinou, leu, tirou o começo e depois tirou a assinatura. Sobrou uma pergunta de ninguém para ninguém."
+  },
+  {
+   "day": 10,
+   "id": 11484,
+   "text": "'Eu prefiro as noites em que você vem', disse Ada, olhando o manômetro. O manômetro marcava zero e ela conferiu mesmo assim."
+  },
+  {
+   "day": 10,
+   "id": 11487,
+   "text": "'Eu quero. Devagar', disse Íris. Ada respondeu que tinha trabalhado a vida inteira com horários, e que atrasado não era o mesmo que cancelado."
+  },
+  {
+   "day": 11,
+   "id": 12239,
+   "text": "'Esse guarda-chuva é seu?', perguntou Yara. 'Não', disse Íris. As duas ficaram um instante com o não."
+  },
+  {
+   "day": 11,
+   "id": 12253,
+   "text": "Íris perguntou de café, de horário e de preocupação. Yara respondeu que café, dois, horário, tarde, e parou na terceira."
+  },
+  {
+   "day": 16,
+   "id": 18122,
+   "text": "'Eu não quero que o senhor venha aqui sem ser por trabalho', disse Íris. Não explicou, não pediu desculpa e não sorriu para amaciar."
+  },
+  {
+   "day": 21,
+   "id": 24065,
+   "text": "Íris contou do menino que engoliu uma moeda de cinco. Ada perguntou se devolveram o troco. As duas ficaram até acender o farol."
+  },
+  {
+   "day": 27,
+   "id": 30599,
+   "text": "'Item um', leu Bia. 'Guardar dois lugares na primeira fila.' Perguntou se havia objeção. O salão, que tem eco, não apresentou nenhuma."
+  },
+  {
+   "day": 28,
+   "id": 32025,
+   "text": "Ada e Íris combinaram: só as duas. Disseram isso com a seriedade de quem assina e a pressa de quem não leu."
+  }
+ ],
+ "tests": {
+  "T01": "passou",
+  "T02": "passou",
+  "T03": "passou",
+  "T04": "passou",
+  "T05": "passou",
+  "T06": "passou",
+  "T07": "passou",
+  "T08": "passou",
+  "T09": "passou",
+  "T10": "passou",
+  "T11": "passou",
+  "T12": "passou",
+  "T13": "passou",
+  "T14": "passou",
+  "T15": "passou",
+  "T16": "passou",
+  "T17": "passou"
+ }
+}

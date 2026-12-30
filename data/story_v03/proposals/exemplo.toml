@@ -1,0 +1,14 @@
+# Exemplo de proposta. O jogo não lê esta pasta.
+#   python -m vits.story.patch data/story_v03/proposals/exemplo.toml --days 7
+# Copie, mude os valores e entregue o arquivo. Quem integra lê o relatório e edita a história à mão.
+
+[proposal]
+id = "exemplo-ritmo"
+source = "Exemplo escrito pela equipe, sem estudo por trás"
+evidence = "Nenhuma. Serve para mostrar o formato."
+
+[branch]
+question = "E se Íris mudasse de estado com mais frequência?"
+changes = "Estados mais curtos e vontade de novidade um pouco mais provável."
+rhythm = [ { who = "vit.iris", stay_days = 5.0, to = { busca = { rate = 0.16 } } } ]
+phase = [ { id = "busca", drives = { romance = 0.20 } } ]

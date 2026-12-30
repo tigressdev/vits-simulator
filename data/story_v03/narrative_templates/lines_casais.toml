@@ -283,10 +283,19 @@ text = ["{p:Um/Uma} saiu da conversa mais leve. O peso não sumiu: mudou de lado
 on = "conversa_franca"
 pair = ["vit.raul", "vit.yara"]
 out = "good"
-text = [
-  "Yara disse: {assunto}. Raul abriu a boca, fechou e puxou a cadeira. Ela considerou a cadeira um argumento.",
-  "Raul ouviu sem olhar o telefone, que estava na outra sala. Ele mesmo tinha posto lá.",
-]
+is = { whose = "vit.yara" }
+text = ["Yara disse: {assunto}. Raul abriu a boca, fechou e puxou a cadeira. Ela considerou a cadeira um argumento."]
+[[line]]
+on = "conversa_franca"
+pair = ["vit.raul", "vit.yara"]
+out = "good"
+is = { whose = "vit.raul" }
+text = ["Raul disse: {assunto}. Yara largou a caneta. Largar a caneta, nela, é quase um abraço."]
+[[line]]
+on = "conversa_franca"
+pair = ["vit.raul", "vit.yara"]
+out = "good"
+text = ["Raul ouviu sem olhar o telefone, que estava na outra sala. Ele mesmo tinha posto lá."]
 [[line]]
 on = "conversa_franca"
 pair = ["vit.raul", "vit.yara"]

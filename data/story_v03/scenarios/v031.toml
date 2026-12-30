@@ -1,0 +1,171 @@
+# Condições experimentais da revisão V0.3.1. Nada aqui é cânone e nada entra em jogo sem ser escolhido por nome.
+# V31-*: liga uma chave do modelo. EVA-*: muda uma coisa só na vida de Eva, que continua com 19 anos.
+[[branch]]
+id = "V31-P"
+line = "H"
+title = "Atração que se aprende"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave plastic_attraction."
+drivers = "O mesmo elenco, a mesma ficha, outra regra."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+params = { plastic_attraction = 1.0 }
+[[branch]]
+id = "V31-N"
+line = "H"
+title = "Ambição sem supressão"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave drive_independence."
+drivers = "O mesmo elenco, a mesma ficha, outra regra."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+params = { drive_independence = 1.0 }
+[[branch]]
+id = "V31-M"
+line = "H"
+title = "Papéis nas lembranças"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave memory_roles."
+drivers = "O mesmo elenco, a mesma ficha, outra regra."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+params = { memory_roles = 1.0 }
+[[branch]]
+id = "V31-S"
+line = "H"
+title = "Dinheiro, prestígio e obrigação"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave status_layer."
+drivers = "O mesmo elenco, a mesma ficha, outra regra."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+params = { status_layer = 1.0 }
+[[branch]]
+id = "EVA-W"
+line = "H"
+title = "Eva com ambição econômica"
+kind = "contrafactual"
+question = "Dá para querer dinheiro sem deixar de querer justiça?"
+changes = "Riqueza, reconhecimento e segurança pesam mais para Eva. Justiça e autonomia não são tocadas."
+drivers = "Ambição."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+person = [ { who = "vit.eva", drives = { wealth = 0.78, recognition = 0.70, security = 0.45 }, why = "Condição experimental da revisão V0.3.1" } ]
+[[branch]]
+id = "EVA-S"
+line = "H"
+title = "Eva e o mundo dos Valença"
+kind = "contrafactual"
+question = "Fascínio por uma casa vira atração por alguém dela?"
+changes = "Eva tem curiosidade pela casa Valença. Nenhum vínculo com moradores muda."
+drivers = "Curiosidade e prestígio."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+standing = [ { who = "vit.eva", glamour = 0.45, fascination = { "casa.valenca" = 0.70 } } ]
+[[branch]]
+id = "EVA-B"
+line = "H"
+title = "Eva amiga de Beatriz"
+kind = "contrafactual"
+question = "O que uma amiga que conhece o preço da dependência muda nas escolhas de Eva?"
+changes = "Amizade entre Eva e Beatriz, com a lembrança de um leilão."
+drivers = "Amizade, conselho."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+bond = [
+  { from = "vit.eva", to = "vit.beatriz", affection = 0.46, trust = 0.42, admiration = 0.52, respect = 0.56, familiarity = 0.44 },
+  { from = "vit.beatriz", to = "vit.eva", affection = 0.44, trust = 0.36, admiration = 0.34, respect = 0.40, familiarity = 0.44 },
+]
+memory = [
+  { id = "eva.leilao", who = "vit.eva", text = "Beatriz me levou para ver um leilão por dentro. Um relógio saiu pela metade do preço. Ela disse que quem vende com pressa já vendeu antes.", days = 38, pos = 0.66, neg = 0.10, importance = 0.66, about = ["vit.beatriz", "vit.raul"], tags = ["amizade", "dinheiro", "aprendizado"], basis = "Condição experimental EVA-B", invented = true },
+  { id = "beatriz.eva_leilao", who = "vit.beatriz", text = "Eva leu a letra miúda do catálogo em voz alta, no meio do leilão. Perdi dois lances e ganhei a tarde.", days = 38, pos = 0.62, neg = 0.16, importance = 0.56, about = ["vit.eva"], tags = ["amizade", "riso"], basis = "Condição experimental EVA-B", invented = true },
+]
+[[branch]]
+id = "EVA-I"
+line = "H"
+title = "Eva amiga de Íris"
+kind = "contrafactual"
+question = "Um conselho de Íris muda o que Eva pensa de Íris, sem mudar o que pensa do pai?"
+changes = "Uma lembrança boa de um conselho sobre estudar com dinheiro próprio. Raul é citado, não elogiado."
+drivers = "Conselho, autonomia."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+bond = [
+  { from = "vit.eva", to = "vit.iris", affection = 0.38, trust = 0.46, admiration = 0.50, respect = 0.56, familiarity = 0.34 },
+  { from = "vit.iris", to = "vit.eva", affection = 0.36, trust = 0.34, admiration = 0.30, respect = 0.40, familiarity = 0.34 },
+]
+memory = [
+  { id = "eva.iris_conselho", who = "vit.eva", text = "Íris me explicou como ela pagou a faculdade sem dever a ninguém. Eu falava do meu pai. Ela falava de prazo de inscrição.", days = 52, pos = 0.78, neg = 0.05, importance = 0.72, about = ["vit.iris", "vit.raul"], tags = ["amizade", "aprendizado", "dinheiro"], basis = "Condição experimental EVA-I", invented = true },
+]
+[[branch]]
+id = "EVA-A1"
+line = "H"
+title = "Dinheiro do pai"
+kind = "contrafactual"
+question = "Eva aceita estudar com dinheiro ou apoio de família? Com que condições?"
+changes = "Uma proposta de financiamento dos estudos, da fonte: família. Recusar é sempre possível."
+drivers = "Estudo, autonomia, desconfiança."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+excludes = ["EVA-A2", "EVA-A3", "EVA-A4", "EVA-A5"]
+[[branch]]
+id = "EVA-A2"
+line = "H"
+title = "Edital da escola"
+kind = "contrafactual"
+question = "Eva aceita estudar com dinheiro ou apoio de bolsa independente? Com que condições?"
+changes = "Uma proposta de financiamento dos estudos, da fonte: bolsa independente. Recusar é sempre possível."
+drivers = "Estudo, autonomia, desconfiança."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+excludes = ["EVA-A1", "EVA-A3", "EVA-A4", "EVA-A5"]
+[[branch]]
+id = "EVA-A3"
+line = "H"
+title = "Crédito do banco"
+kind = "contrafactual"
+question = "Eva aceita estudar com dinheiro ou apoio de instituição? Com que condições?"
+changes = "Uma proposta de financiamento dos estudos, da fonte: instituição. Recusar é sempre possível."
+drivers = "Estudo, autonomia, desconfiança."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+excludes = ["EVA-A1", "EVA-A2", "EVA-A4", "EVA-A5"]
+[[branch]]
+id = "EVA-A4"
+line = "H"
+title = "Convite de Otávio"
+kind = "contrafactual"
+question = "Eva aceita estudar com dinheiro ou apoio de mecenas? Com que condições?"
+changes = "Uma proposta de financiamento dos estudos, da fonte: mecenas. Recusar é sempre possível."
+drivers = "Estudo, autonomia, desconfiança."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+excludes = ["EVA-A1", "EVA-A2", "EVA-A3", "EVA-A5"]
+[[branch]]
+id = "EVA-A5"
+line = "H"
+title = "Carta dos Valença"
+kind = "contrafactual"
+question = "Eva aceita estudar com dinheiro ou apoio de rede aristocrática? Com que condições?"
+changes = "Uma proposta de financiamento dos estudos, da fonte: rede aristocrática. Recusar é sempre possível."
+drivers = "Estudo, autonomia, desconfiança."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "baixo"
+sameness = "não avaliado"
+excludes = ["EVA-A1", "EVA-A2", "EVA-A3", "EVA-A4"]

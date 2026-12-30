@@ -117,6 +117,16 @@ export interface Comparison {
   people: { id: string; distance: number }[]; results: { lite: string[]; deep: string[] }; wealth: { lite: Record<string, number>; deep: Record<string, number> }; events: { lite: Entry[]; deep: Entry[] }; problems: string[];
   vit?: { id: string; lite: Record<string, number>; deep: Record<string, number>; needs: { lite: number[]; deep: number[] } };
 }
+export interface LivesForm {
+  lines: { id: string; title: string; people: string[]; pairs: [string, string][] }[]; limit: number; facts: { id: string; title: string }[];
+  branches: { id: string; line: string; title: string; question: string; changes: string; kind: string; excludes: string[]; requires: string[] }[];
+  people: { id: string; name: string; age: number; house: string; traits: Record<string, number>; drives: Record<string, number> }[];
+}
+export interface Lives {
+  question: { line: string; seed: number; days: number }; titles: [string, string]; first_here: { day: number; a: { text: string } | null; b: { text: string } | null } | null;
+  pairs: { pair: [string, string]; ends: [string, string]; rows: { who: string; to: string; what: string; a: number; b: number }[] }[];
+  worlds: { events: { id: number; day: number; text: string }[]; open: string[]; problems: string[] }[];
+}
 export interface Save { file: string; name: string; label: string; seed: number; mode: string; scenario: string; engine: string; bytes: number; saved: number; auto: boolean }
 
 /** The page moved on before the answer came. It is not a failure, so it keeps its own name. */

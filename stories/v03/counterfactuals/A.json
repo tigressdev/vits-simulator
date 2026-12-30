@@ -1,0 +1,773 @@
+{
+ "seed": 9,
+ "days": 45,
+ "people": [
+  "vit.raul",
+  "vit.yara"
+ ],
+ "first_anywhere": {
+  "index": 143,
+  "day": 3.96,
+  "a": {
+   "id": 4644,
+   "day": 3.96,
+   "kind": "achou",
+   "act": "",
+   "who": [
+    "vit.bia",
+    "vit.teo"
+   ],
+   "text": "Uma carta para Téo, com letra de gente que aprendeu a escrever devagar. Foi Bia quem viu."
+  },
+  "b": {
+   "id": 4645,
+   "day": 3.96,
+   "kind": "achou",
+   "act": "",
+   "who": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "text": "Raul não estava procurando. Estava ali: Dentro da caixa de plantas da passarela havia uma folha com a letra de Ivo Salles. As contas estavam certas. O resto da folha não era conta."
+  }
+ },
+ "first_here": {
+  "index": 13,
+  "day": 3.96,
+  "a": {
+   "id": 4773,
+   "day": 4.06,
+   "kind": "recusa",
+   "act": "convidar_jantar",
+   "who": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "text": "Yara disse que estava cansada. Raul disse que ela sempre estava. Ela disse “desde quando?”, e não era sobre o sono."
+  },
+  "b": {
+   "id": 4645,
+   "day": 3.96,
+   "kind": "achou",
+   "act": "",
+   "who": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "text": "Raul não estava procurando. Estava ali: Dentro da caixa de plantas da passarela havia uma folha com a letra de Ivo Salles. As contas estavam certas. O resto da folha não era conta."
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.7,
+      0.72,
+      0.48,
+      0.72,
+      0.78,
+      0.42,
+      0.92,
+      0.86,
+      0.05,
+      0.24,
+      0.56,
+      0.04,
+      0.22,
+      0.529,
+      0.794,
+      0.752
+     ],
+     "ba": [
+      0.68,
+      0.56,
+      0.44,
+      0.42,
+      0.54,
+      0.34,
+      0.9,
+      0.84,
+      0.05,
+      0.18,
+      0.46,
+      0.03,
+      0.36,
+      0.42,
+      0.708,
+      0.733
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.769,
+      0.777,
+      0.481,
+      0.724,
+      0.78,
+      0.374,
+      0.94,
+      0.788,
+      0.0,
+      0.292,
+      0.57,
+      0.0,
+      0.204,
+      0.598,
+      0.828,
+      0.742
+     ],
+     "ba": [
+      0.79,
+      0.672,
+      0.459,
+      0.428,
+      0.571,
+      0.282,
+      0.917,
+      0.842,
+      0.0,
+      0.162,
+      0.71,
+      0.0,
+      0.296,
+      0.571,
+      0.763,
+      0.745
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.275,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 2375,
+     "day": 1.96,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "recibo",
+     "times": 2
+    },
+    {
+     "id": 5968,
+     "day": 5.13,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: Nina disse não ao pedido de Luca?",
+     "act": "",
+     "cause": "ouviu Eva contar",
+     "times": 1
+    },
+    {
+     "id": 10312,
+     "day": 8.45,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.yara"
+     ],
+     "text": "'Esse guarda-chuva é seu?', perguntou Yara. 'Não', disse Íris. As duas ficaram um instante com o não.",
+     "scene": "guarda_chuva_no_canto",
+     "choice": "Perguntar de quem é",
+     "by": "vit.yara",
+     "why": [
+      "Conhecimento",
+      "Justiça",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 10313,
+     "day": 8.45,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Para Yara, estava decidido: O que Raul reparou. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "a resposta de Íris sobre o guarda-chuva",
+     "times": 1
+    },
+    {
+     "id": 11783,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Yara pôs o copo na mesa de cabeceira e não saiu. Raul tirou os óculos que tinha acabado de achar, e ficou escutando sem eles.",
+     "scene": "copo_agua",
+     "choice": "Levar o copo e sentar na beira da cama",
+     "by": "vit.yara",
+     "why": [
+      "Medo de se expor",
+      "Vai ter de dizer o que está pensando",
+      "Esperança no vínculo: Raul"
+     ]
+    },
+    {
+     "id": 11787,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "'Nunca agradeci a água', disse Raul no escuro. Yara fez a conta em silêncio e depois em voz alta: mil quatrocentos e poucos copos.",
+     "scene": "copo_agua",
+     "choice": "Agradecer por quatro anos de água",
+     "by": "vit.raul",
+     "why": [
+      "Reconhecimento",
+      "Apego: Yara",
+      "Família"
+     ]
+    },
+    {
+     "id": 17197,
+     "day": 14.41,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Uma frase entrou na cabeça de Raul e sentou: dona Amália e seu Téo já foram outra coisa um para o outro. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Gael contou",
+     "times": 1
+    },
+    {
+     "id": 17199,
+     "day": 14.41,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara começou a somar: dona Amália e seu Téo já foram outra coisa um para o outro. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "ouviu Gael contar",
+     "times": 1
+    },
+    {
+     "id": 21588,
+     "day": 18.49,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: Amália e Raul têm alguma coisa?",
+     "act": "",
+     "cause": "Eva contou",
+     "times": 1
+    },
+    {
+     "id": 23708,
+     "day": 20.23,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "viu os dois na orla",
+     "times": 1
+    },
+    {
+     "id": 28512,
+     "day": 24.47,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Uma frase entrou na cabeça de Raul e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Gael contou",
+     "times": 1
+    },
+    {
+     "id": 33602,
+     "day": 28.64,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Para Raul, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no Café Dois Relógios",
+     "times": 1
+    },
+    {
+     "id": 35421,
+     "day": 30.44,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Entendi', disse Raul. Era uma palavra que ele usava pouco e saiu enferrujada, mas saiu.",
+     "scene": "duas_saidas",
+     "choice": "Agradecer a clareza e fazer o que ela disse",
+     "by": "vit.raul",
+     "why": [
+      "A frase dela não deixou dúvida",
+      "O que viveu com Íris",
+      "Respeito por Íris"
+     ]
+    },
+    {
+     "id": 47517,
+     "day": 40.93,
+     "kind": "recusa",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Yara disse que estava cansada. Raul disse que ela sempre estava. Ela disse “desde quando?”, e não era sobre o sono.",
+     "act": "elogiar",
+     "cause": "isso são horas",
+     "times": 2
+    }
+   ],
+   "climates": {
+    "vit.raul|vit.yara": []
+   },
+   "open": [
+    "Entre Raul e Yara continua um assunto: Yara elogia o concreto e nunca o homem que o pagou.",
+    "Yara ainda desconfia de Raul."
+   ],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.7,
+      0.72,
+      0.48,
+      0.72,
+      0.78,
+      0.42,
+      0.92,
+      0.86,
+      0.05,
+      0.24,
+      0.56,
+      0.04,
+      0.22,
+      0.529,
+      0.794,
+      0.752
+     ],
+     "ba": [
+      0.68,
+      0.56,
+      0.44,
+      0.42,
+      0.54,
+      0.34,
+      0.9,
+      0.84,
+      0.05,
+      0.18,
+      0.46,
+      0.03,
+      0.36,
+      0.42,
+      0.708,
+      0.733
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.372,
+      0.191,
+      0.333,
+      0.72,
+      0.639,
+      0.419,
+      0.901,
+      0.688,
+      0.006,
+      0.168,
+      0.33,
+      0.0,
+      0.687,
+      0.258,
+      0.627,
+      0.687
+     ],
+     "ba": [
+      0.41,
+      0.367,
+      0.346,
+      0.421,
+      0.514,
+      0.416,
+      0.887,
+      0.772,
+      0.006,
+      0.068,
+      0.392,
+      0.0,
+      0.41,
+      0.294,
+      0.594,
+      0.704
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.413,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 2376,
+     "day": 1.96,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "recibo",
+     "times": 1
+    },
+    {
+     "id": 4645,
+     "day": 3.96,
+     "kind": "achou",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul não estava procurando. Estava ali: Dentro da caixa de plantas da passarela havia uma folha com a letra de Ivo Salles. As contas estavam certas. O resto da folha não era conta.",
+     "act": "",
+     "cause": "estava à vista",
+     "times": 1
+    },
+    {
+     "id": 4647,
+     "day": 3.96,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Raul soube: Yara e Ivo tiveram um caso na época da obra da passarela. Pela primeira vez em anos não ligou para ninguém.",
+     "act": "",
+     "cause": "planta",
+     "times": 2
+    },
+    {
+     "id": 4649,
+     "day": 3.96,
+     "kind": "clima",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul levantou a voz. Yara levantou um dado. A casa inteira escolheu um cômodo distante.",
+     "act": "",
+     "cause": "Raul soube: Yara e Ivo tiveram um caso na época da obra da passarela",
+     "times": 6
+    },
+    {
+     "id": 11667,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Yara pôs o copo na mesa de cabeceira e não saiu. Raul tirou os óculos que tinha acabado de achar, e ficou escutando sem eles.",
+     "scene": "copo_agua",
+     "choice": "Levar o copo e sentar na beira da cama",
+     "by": "vit.yara",
+     "why": [
+      "Medo de se expor",
+      "Vai ter de dizer o que está pensando",
+      "Esperança no vínculo: Raul"
+     ]
+    },
+    {
+     "id": 11673,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "'Nunca agradeci a água', disse Raul no escuro. Yara fez a conta em silêncio e depois em voz alta: mil quatrocentos e poucos copos.",
+     "scene": "copo_agua",
+     "choice": "Agradecer por quatro anos de água",
+     "by": "vit.raul",
+     "why": [
+      "Reconhecimento",
+      "Apego: Yara",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 12425,
+     "day": 10.45,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.yara"
+     ],
+     "text": "Yara agradeceu a consulta, atravessou a sala e saiu com o guarda-chuva da sogra debaixo do braço. Fazia sol. Íris não disse nada, e as duas entenderam a mesma coisa.",
+     "scene": "guarda_chuva_no_canto",
+     "choice": "Levar o guarda-chuva ao sair",
+     "by": "vit.yara",
+     "why": [
+      "Está seco lá fora",
+      "Família",
+      "Impulsividade"
+     ]
+    },
+    {
+     "id": 16655,
+     "day": 14.06,
+     "kind": "contato",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul perguntou como quem pede um copo de água. Yara respondeu olhando o copo. Yara pensou numa coisa antiga. “Pus o guarda-chuva no lugar dele, atrás da porta. Raul viu e não perguntou onde eu tinha achado.”",
+     "act": "interrogar",
+     "cause": "interrogar",
+     "times": 1
+    },
+    {
+     "id": 17174,
+     "day": 14.44,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Vamos chegar a um meio-termo', disse Raul. Íris abriu a porta e ficou segurando a maçaneta até ele achar o meio-termo do lado de fora.",
+     "scene": "duas_saidas",
+     "choice": "Responder como quem negocia",
+     "by": "vit.raul",
+     "why": [
+      "Poder",
+      "Medo de ouvir um não",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 18568,
+     "day": 15.61,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "'Ivo Salles', disse Raul, no tom em que lê cheque devolvido. Yara fechou a janela. Moram no último andar e mesmo assim ela fechou a janela.",
+     "scene": "caixa_plantas",
+     "choice": "Dizer o nome de Ivo em voz alta",
+     "by": "vit.raul",
+     "why": [
+      "Poder",
+      "Reconhecimento",
+      "Assertividade"
+     ]
+    },
+    {
+     "id": 18576,
+     "day": 15.61,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "'Acabou há quinze anos', disse Yara. Raul reparou que ela não tinha dito o que era que tinha acabado.",
+     "scene": "caixa_plantas",
+     "choice": "Dizer só que acabou há quinze anos",
+     "by": "vit.yara",
+     "why": [
+      "Segurança",
+      "Família",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 34714,
+     "day": 29.96,
+     "kind": "clima",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul e Yara dividiram a casa sem combinar. A sala ficou com ninguém.",
+     "act": "",
+     "cause": "a briga cansou antes dos dois",
+     "times": 2
+    },
+    {
+     "id": 36551,
+     "day": 31.49,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Para Yara, estava decidido: Eva e Nilo andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois na cobertura dos Varela",
+     "times": 1
+    },
+    {
+     "id": 45009,
+     "day": 38.98,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Uma frase entrou na cabeça de Raul e sentou: Eva e Nilo andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Noa contou",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.raul|vit.yara": [
+     [
+      3.96,
+      "clima",
+      "equilibrio_inquieto",
+      "conflito",
+      "Raul soube: Yara e Ivo tiveram um caso na época da obra da passarela"
+     ],
+     [
+      7.96,
+      "clima",
+      "conflito",
+      "equilibrio_inquieto",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      8.51,
+      "clima",
+      "equilibrio_inquieto",
+      "suspeita",
+      "Raul começou a desconfiar"
+     ],
+     [
+      12.55,
+      "clima",
+      "suspeita",
+      "conflito",
+      "uma discussão que Raul começou"
+     ],
+     [
+      14.96,
+      "clima",
+      "conflito",
+      "distancia",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      15.61,
+      "clima",
+      "distancia",
+      "conflito",
+      "Raul disse o nome de Ivo"
+     ],
+     [
+      18.96,
+      "clima",
+      "conflito",
+      "equilibrio_inquieto",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      25.0,
+      "clima",
+      "equilibrio_inquieto",
+      "conflito",
+      "uma discussão que Raul começou"
+     ],
+     [
+      29.96,
+      "clima",
+      "conflito",
+      "distancia",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      31.99,
+      "clima",
+      "distancia",
+      "conflito",
+      "uma discussão que Raul começou"
+     ],
+     [
+      36.96,
+      "clima",
+      "conflito",
+      "equilibrio_inquieto",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      39.58,
+      "clima",
+      "equilibrio_inquieto",
+      "conflito",
+      "uma discussão que Raul começou"
+     ],
+     [
+      42.96,
+      "clima",
+      "conflito",
+      "equilibrio_inquieto",
+      "a briga cansou antes dos dois"
+     ]
+    ]
+   },
+   "open": [
+    "Entre Raul e Yara continua um assunto: as noites em que um dos dois não está."
+   ],
+   "problems": []
+  }
+ ],
+ "storyline": "A",
+ "titles": [
+  "Cenário neutro",
+  "Raul descobre durante o jogo (YI-C)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:YI-C"
+ ]
+}

@@ -1,0 +1,17 @@
+# Um acontecimento e o que uma pessoa guarda dele são coisas separadas. Cada campo tem uma resposta própria.
+# Lacunas ficam lacunas: ninguém, nem o narrador, completa o que a pessoa não lembra.
+
+[[testimony]]
+fact = "plantao.iris"
+who = "vit.iris"
+canon = "approved"
+basis = "Atualização autoral de Íris, seção 02"
+happened = "O pai biológico a violentou na noite de um jantar para o qual ele a convidou."
+remembers = "O convite, a bebida contra a ansiedade, e acordar. Do meio, pedaços."
+believes = "Que foi violentada, e que foi ele. Não precisa dos pedaços que faltam para saber isso."
+corroborated = "Por ninguém."
+withholds = "Tudo. Não disse à mãe, ao irmão, a colegas nem a Ada."
+meaning = "Raiva, vergonha que ela sabe não ser dela, e a necessidade de escolher onde senta. A autora pode mudar esta leitura."
+meaning_status = "provisional"
+gaps = ["a ordem das horas", "o que foi dito", "como chegou em casa"]
+gaps_basis = "As lacunas existem por decisão da autora. Quais são elas é proposta da equipe."
