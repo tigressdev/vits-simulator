@@ -1,0 +1,35 @@
+diff --git a/data/story_v03/parameters.toml b/data/story_v03/parameters.toml
+index 7e37a82..cdeb433 100644
+--- a/data/story_v03/parameters.toml
++++ b/data/story_v03/parameters.toml
+@@ -616,6 +616,14 @@ range = [0.05, 0.6]
+ unit = "interesse"
+ meaning = "Abaixo disto, ninguém se aproxima nem é percebido por interesse. Hipótese de desenho."
+ [[param]]
++id = "admire_talk"
++name = "conversa também mostra competência"
++group = "alcançabilidade (proposta)"
++value = 0.0
++range = [0.0, 1.0]
++unit = "chave"
++meaning = "1 deixa que uma boa conversa com alguém competente ou culto ensine admiração, até o nível do que a pessoa mostra."
++[[param]]
+ id = "carry_layer"
+ name = "repercussão entre áreas da vida"
+ group = "liberdade relacional V0.4"
+diff --git a/vits/story/moves.py b/vits/story/moves.py
+index 495d85a..938da08 100644
+--- a/vits/story/moves.py
++++ b/vits/story/moves.py
+@@ -533,6 +533,11 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
+ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> dict | None:
+     """Consequences of any contact in story mode. Returns the log entry of a story move, or None."""
+     warm = (s or {}).get("heat", 0.0)
++    if w.p.admire_talk >= 0.5 and a.id in ("conversar", "telefonar", "debater") and done >= 0.4:
++        for me, o in ((v, x), (x, v)):            # a good hour with somebody capable also shows that they are
++            show = 0.5 * o.drives[V.DRIVE_IX["competence"]] + 0.5 * o.drives[V.DRIVE_IX["knowledge"]]
++            if q[me.id] > 0.15 and show > me.rel_to(o.id)[V.ADMIRATION]:
++                relations.change(w, me, o.id, ((V.ADMIRATION, 0.8), (V.RESPECT, 0.4)), w.p.relation_step * (0.2 + 1.5 * q[me.id]) * show)
+     known = tie(w, v.id, x.id) is not None or f"{v.id}>{x.id}" in w.story["bond"] or f"{x.id}>{v.id}" in w.story["bond"]
+     if s is None:
+         phases.befriended(w, v, x, a, q, done)

@@ -81,26 +81,94 @@ def outcomes(d: dict) -> str:
     return table(head, rows)
 
 
-REG = (("casais novos", "Casais novos, por vida", 1), ("atracoes que nascem", "Atrações que nascem", 1), ("atracoes que somem", "Atrações que somem", 1), ("conversas na cidade", "Conversas na cidade", 0), ("pares que conversam", "Pares que conversam", 0), ("admiracao na cidade", "Admiração somada na cidade", 1), ("registros de laco", "Registros de laço", 0), ("projetos de eva", "Projetos de Eva", 1))
-
-
-def regression(d: dict) -> str:
-    arms = [k for k in d["bracos"] if k.startswith("I-")]
-    if not arms:
-        return ""
-
-    def cell(k, m, digits):
-        x = d["bracos"][k]["diferenca_de_C0"][m]
-        text = f"{number(x[0], digits, True)} <small>({number(x[1], digits, True)} a {number(x[2], digits, True)})</small>"
-        return f"<b>{text}</b>" if x[1] > 0 or x[2] < 0 else text
-    return table(["Diferença em relação ao controle", *(e(F.NAMES[k]) for k in arms)], [[e(label), *(cell(k, m, digits) for k in arms)] for m, label, digits in REG])
-
-
 def minds(d: dict) -> str:
     rows = []
     for q, how, answer, where in F.MINDS:
         rows.append([f"<b>{e(q)}</b>", {"sim": "Sim", "parte": "Em parte", "nao": "Não"}[how], e(answer), f"<code>{e(where)}</code>"])
     return table(["Pergunta", "O motor consegue?", "O que o teste mostrou", "Onde está"], rows)
+
+
+KINDS = (("conversar", "3 conversas por semana"), ("desabafar", "3 desabafos por semana"), ("confidenciar", "1 segredo contado por semana"), ("ajudar", "1 ajuda por semana"), ("ensinar", "1 aula por semana"), ("debater", "1 debate por semana"), ("perguntar_passado", "1 pergunta sobre o passado por semana"))
+
+
+def zero(d: dict) -> str:
+    """Two strangers and ninety days of one kind of hour: what is left in the first of them, today and with the two proposals."""
+    x, rows = d["vinculos_do_zero"], []
+    pair = "amizade da mesma idade"
+    for act, label in KINDS:
+        now, then = x[f"{pair}|{act}|hoje"][0], x[f"{pair}|{act}|com as mudanças"][0]
+        rows.append([f"<b>{label}</b>", *(f"{number(100 * now[i], 0)} <small>→ {number(100 * then[i], 0)}</small>" for i in (1, 3, 2, 7, 10))])
+    return table(["Entre dois desconhecidos", "Afeto", "Confiança", "Admiração", "Apego", "Confidência"], rows)
+
+
+def funnel(d: dict, who: dict) -> str:
+    out = []
+    for way, x in d["orientacao_em_camadas"].items():
+        if way == "origem":
+            continue
+        a, b = (who[z] for z in way.split(">"))
+        n = x["sementes"]
+        rows = [{"label": "a orientação dá espaço", "value": n}, {"label": "soube disso sobre si" if x["precisa_descobrir"] else "não precisa descobrir", "value": x["descobriu"]["vezes"] if x["precisa_descobrir"] else n}, {"label": "sentiu atração", "value": x["atraída"]["vezes"]}, {"label": "a pessoa virou possibilidade", "value": x["imaginou um passo"]["vezes"]}]
+        out.append(figure(chart("bars", title=f"{a} por {b}: em quantas de {n} sementes", rows=rows, digits=0, top=n)))
+    return f'<div class="pics">{"".join(out)}</div>'
+
+
+def pairs(d: dict, who: dict) -> str:
+    v, n = d["diversidade"], d["diversidade"]["vidas"]
+    name = lambda p: " e ".join(who[z] for z in p.split("|"))  # noqa: E731
+    rows = [t for t in v["tabela"] if not t["ja_juntos"] and t["tipo"] == "aberto nos dois sentidos" and (t["perto"] or t["avancos"] or max(t["inicio"]) >= 0.2)]
+    return table(["Par", "Escrito no início", "Vidas em que virou casal", "Ainda juntos no fim", "Avanços somados"], [[f"<b>{name(t['par'])}</b>", " e ".join(number(100 * z, 0) for z in t["inicio"]), f"{t['perto']} de {n}", str(t["ainda_perto_no_fim"]), str(t["avancos"])] for t in sorted(rows, key=lambda t: (-t["perto"], -t["avancos"]))])
+
+
+def start(d: dict) -> str:
+    x = d["inicio_escrito"]
+    label = {"C0": "como a ficha escreve", "SEM-ESCRITO": "sem a atração escrita", "ESCRITO-SORTEADO": "a mesma atração em pares sorteados"}
+    rows = [[f"<b>{label[k]}</b>", tag("obs" if k == "C0" else "ctl"), str(z["vidas"]), str(z["pares_unicos"]), str(z["formacoes"]), f"{ci(z['vidas_com_algum'])}%", str(z["entre_os_pares_da_ficha"]), str(z["entre_os_pares_sorteados"]) if z["sorteados_somados"] else "não se aplica", str(z["fora_dos_dois"])] for k, z in x.items() if k != "origem"]
+    return table(["No primeiro dia", "Origem", "Vidas", "Pares únicos", "Formações", "Vidas com casal novo", "Nos pares da ficha", "Nos pares sorteados", "Em outros pares"], rows) if rows else ""
+
+
+def answers(d: dict, who: dict) -> str:
+    rows = []
+    for k, z in d["consentimento"].items():
+        left, asks = k.split(", ")
+        says, *feels = left.split(" ")
+        rows.append([f"<b>{who[says]}</b> {' '.join(feels)}; {who[asks.split(' ')[0]]} pede", *(f"{number(100 * z[a], 0)}%" for a in ("conversar", "convidar_cafe", "flertar", "beijar"))])
+    return table(["Quem responde", "Sim a uma conversa", "Sim a um café", "Sim a um flerte", "Sim a um beijo"], rows)
+
+
+def alone(d: dict, who: dict) -> str:
+    rows = []
+    for k, z in d["autonomia"].items():
+        if k == "origem":
+            continue
+        v, arm = k.split(" | ")
+        few = lambda x, m=4: ", ".join(f"{who.get(o, o)} ({t})" for o, t in list(x.items())[:m]) or "ninguém"  # noqa: E731
+        rows.append([f"<b>{who[v]}</b><br><small>{'com Eva na cidade' if arm == 'C0' else 'sem Eva'}</small>", tag("obs" if arm == "C0" else "ctl"), ci(z["projetos_terminados"], 1, 1), ci(z["conversas_sem_contar_eva"], 0, 1), few(z["com_quem"]), few(z["sente_alguma_coisa_por"]), few(z["intimidade_com"]), f"{ci(z['vidas_sem_ninguem'])}%"])
+    return table(["Pessoa", "Origem", "Projetos por vida", "Conversas com outros", "Com quem mais", "Sente algo por (vidas)", "Intimidade com (vidas)", "Vidas sem ninguém"], rows) if rows else ""
+
+
+def seven(d: dict) -> str:
+    out = []
+    for k in R.CHANGES:
+        z = d["sete_mudancas"].get(k)
+        if not z:
+            continue
+        f, patch = F.CHANGES[k], ROOT / "reports" / "v04" / "propostas" / F.CHANGES[k]["patch"]
+        body = "\n".join(x for x in patch.read_text(encoding="utf8").splitlines() if not x.startswith(("diff --git", "index ")))
+        dig = lambda m: 2 if abs(z["antes"][m][0]) < 10 else 0  # noqa: E731
+
+        def cell(m):
+            x = z["diferenca"][m]
+            t = f"{number(x[0], dig(m), True)} <small>({number(x[1], dig(m), True)} a {number(x[2], dig(m), True)})</small>"
+            return f"<b>{t}</b>" if x[1] > 0 or x[2] < 0 else t
+        rows = [[e(m[0].upper() + m[1:]), number(z["antes"][m][0], dig(m)), cell(m)] for m in z["antes"]]
+        c, t = z["custo_relativo"], z["segundos_de_processador"]
+        out.append(f"""<details class="chg"><summary><b>{e(F.NAMES[k])}</b> <span class="tag v-{f['mark']}">{e(f['verdict'])}</span></summary>
+<p><b>Hipótese.</b> {e(f['why'])}</p><p><b>O que se viu.</b> {tag("ctl")} {e(f['saw'])}</p><p><b>O resto da cidade.</b> {e(f['city'])}</p><p><b>Regressões.</b> {e(f['risk'])} Problemas de integridade: {z['problemas_de_integridade']} em {z['sementes_pareadas']} vidas. Atração onde não podia haver: {z['atracao_onde_nao_podia']}.</p>
+<p><b>Custo.</b> {number(100 * c[0], 1, True)}% de processador por vida ({number(100 * c[1], 1, True)} a {number(100 * c[2], 1, True)}); {number(t[0], 0)} segundos por vida de 60 dias.</p><p><b>Recomendação.</b> {tag("hip")} {e(f['advice'])}</p>
+{table(["Média por vida", "Sem a mudança", "Diferença, nas mesmas sementes"], rows)}<p>Pares únicos que viraram casal: {z['pares_unicos'][0]} antes, {z['pares_unicos'][1]} depois.</p>
+<details><summary>Ver o diff proposto, ainda não aplicado</summary><pre tabindex="0">{e(body)}</pre></details></details>""")
+    return "".join(out)
 
 
 def build_page(d: dict) -> str:
@@ -113,19 +181,25 @@ def build_page(d: dict) -> str:
     scr = d["roteirizado"]["scripts"]
     weeks = "".join(figure(chart("bars", title=f"{who[a]} por {who[b]}: em quantas de 16 sementes a atração chega a 30", rows=[{"label": f"{s}, {t}", "value": scr[f"{a}>{b}|{s}|{act} 3x"]["chegam"]} for s in ("do zero", "com a admiração do dossiê", "com amizade formada") for act, t in (("conversar", "conversas"), ("desabafar", "confidências"))], digits=0, top=16)) for a, b in lab.FOUR)
     need = table(["Vínculo", "Origem", "O que precisa existir", "O que pode impedir"], [[f"<b>{e(a)}</b>", tag(k), e(b), e(c)] for a, k, b, c in F.NEEDS])
+    three = "".join(f"<h3>{t}</h3><ul>{''.join(f'<li>{tag(k)} {e(x)}</li>' for k, x in rows)}</ul>" for t, rows in (("Achados confirmados", F.CONFIRMED), ("Hipóteses ainda abertas", [("hip", x) for x in F.OPEN])))
     data = json.dumps({"arms": lives(d, who), "names": F.NAMES, "ways": [f"{who[a]} por {who[b]}" for a, b in lab.FOUR], "hues": HUES[:4]}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     body = f"""<header class="hero"><div class="wide"><h1>O que pode acontecer com Eva</h1><p class="lead">Quais histórias entre Eva, Beatriz e Otávio o motor permite, quais ele só permite com sorte, e quais ainda não consegue contar.</p></div></header>
-<nav class="top" aria-label="Partes da página"><div class="wide"><a href="#cinco">Bloqueios</a><a href="#direcoes">Quatro direções</a><a href="#vidas">Comparar vidas</a><a href="#condicoes">Condições</a><a href="#cenarios">Cenários</a><a href="#mente">Psicologia</a><a href="#casais">Casais</a><a href="#efeitos">Efeitos</a><a href="#decisoes">Decisões</a></div></nav>
+<nav class="top" aria-label="Partes da página"><div class="wide"><a href="#cinco">Bloqueios</a><a href="#listas">Confirmado e aberto</a><a href="#zero">Vínculos</a><a href="#casais">Casais</a><a href="#camadas">Descoberta</a><a href="#prudencia">Prudência</a><a href="#autonomia">Autonomia</a><a href="#mudancas">Sete mudanças</a><a href="#direcoes">Quatro direções</a><a href="#vidas">Comparar vidas</a><a href="#cenarios">Cenários</a><a href="#mente">Psicologia</a><a href="#decisoes">Decisões</a></div></nav>
 <main class="wide"><section id="cinco"><h2>Os cinco principais bloqueios</h2><ol class="found">{five}</ol></section>
 <section id="origem"><h2>Como ler esta página</h2><dl class="key">{"".join(f"<dt>{tag(k)}</dt><dd>{e(x)}</dd>" for k, x in F.KEY)}</dl></section>
+<section id="listas"><h2>O que está confirmado e o que segue aberto</h2>{three}<p>As decisões que dependem de Helen estão <a href="#decisoes">no fim da página</a>.</p></section>
+<section id="zero"><h2>Um vínculo pode nascer do zero?</h2>{tag("ctl")}<p>Dois adultos que mal se conhecem, 90 dias, sempre o mesmo tipo de hora. O primeiro número é o motor de hoje. O número pequeno é o mesmo teste com registro de laço e admiração por conversa.</p>{zero(d)}{said(F.ZERO)}<h3>Onde o caminho se interrompe</h3>{table(["Passo", "O que acontece", "Onde está"], [[f"<b>{e(a)}</b>", e(b), f"<code>{e(c)}</code>"] for a, b, c in F.BREAKS])}</section>
+<section id="casais"><h2>Por que os casais se repetem</h2>{tag("obs")}{pairs(d, who)}{born}{said(F.COUPLES)}<h3>E se a ficha não escrevesse a atração?</h3>{start(d)}{said(F.START)}</section>
+<section id="camadas"><h2>Poder sentir, saber, sentir e agir</h2>{tag("ctl")}<p>Três confidências por semana durante 120 dias, em 40 sementes. Ninguém teve a orientação mudada.</p>{funnel(d, who)}{said(F.LAYERS)}</section>
+<section id="prudencia"><h2>Desejo, prudência e recuo</h2>{tag("calc")}{answers(d, who)}{said(F.CARE)}</section>
+<section id="autonomia"><h2>Beatriz, Otávio e Eva sem depender uns dos outros</h2>{alone(d, who)}{said(F.ALONE)}</section>
+<section id="mudancas"><h2>As sete mudanças em teste</h2><p>Nenhuma foi aplicada ao jogo. Mais romance não conta como melhora. Em negrito, as diferenças que passaram do acaso.</p>{seven(d)}{said(F.EFFECTS)}</section>
 <section id="direcoes"><h2>As quatro direções</h2><p>Cada sentimento tem dono. O que Eva sente por Beatriz não diz nada sobre o que Beatriz sente por Eva.</p>{"".join(direction(x, d, who) for x in R.WAYS)}</section>
 <section id="vidas"><h2>Compare duas vidas</h2><p>Escolha um cenário e duas sementes. Tudo o que não é o controle é uma intervenção controlada, e não existe no jogo.</p>
 <div class="pickers"><label>Cenário<select id="arm"></select></label><label>Primeira vida<select id="s1"></select></label><label>Segunda vida<select id="s2"></select></label></div><p id="what"></p><ul class="legend" id="leg"></ul><div id="two" class="two"></div></section>
 <section id="condicoes"><h2>O que cada vínculo precisa</h2>{need}<h3>Se a convivência fosse garantida</h3>{tag("ctl")}<p>Três horas boas por semana durante 90 dias, impostas pelo laboratório. Nas direções com Beatriz, a descoberta já estava feita.</p><div class="pics">{weeks}</div></section>
 <section id="cenarios"><h2>Cenários e resultados</h2>{outcomes(d)}{said(F.SCENES)}</section>
 <section id="mente"><h2>O que cabe na psicologia de Eva</h2>{tag("calc")}{minds(d)}</section>
-<section id="casais"><h2>Por que os casais se repetem</h2>{tag("obs")}{born}{said(F.COUPLES)}</section>
-<section id="efeitos"><h2>O que cada mudança faria com o resto da cidade</h2>{tag("ctl")}<p>Média por vida, com intervalo de 95%. Em negrito, o que passou do acaso.</p>{regression(d)}{said(F.EFFECTS)}</section>
 <section id="decisoes"><h2>O que só Helen decide</h2>{tag("hip")}<ol>{"".join(f"<li>{e(x)}</li>" for x in F.DECISIONS)}</ol></section>
 <section><h2>Limites</h2><ul>{"".join(f"<li>{e(x)}</li>" for x in F.LIMITS)}</ul></section></main>
 <footer class="end"><div class="wide"><p class="small">Laboratório, fora do cânone. Nenhuma regra do jogo foi mudada.</p></div></footer><script type="application/json" id="data">{data}</script>"""
@@ -134,6 +208,7 @@ def build_page(d: dict) -> str:
 
 CSS = """
 .tag{margin-right:.4rem}.t-obs{color:#fbf6ea;background:#006b59;border-color:#006b59}.t-ctl{color:#fbf6ea;background:#31508a;border-color:#31508a}.t-calc{color:#31508a}.t-prog{color:var(--ink)}.t-hip{color:#7a4f00;border-style:dashed}
+.chg{border-top:1px solid var(--rule);padding:.6rem 0}.chg summary{cursor:pointer;min-height:2.75rem;padding:.5rem 0}.v-sim{color:#fbf6ea;background:#006b59;border-color:#006b59}.v-ajuste{color:#7a4f00;border-color:#7a4f00}.v-nao{color:#9c2f16;border-color:#9c2f16}.chg pre{overflow-x:auto;font-size:.8rem;line-height:1.45;padding:1rem;border:1px solid var(--rule);max-width:100%}
 .found .tag{margin:.4rem 0 0}.key{display:grid;grid-template-columns:max-content 1fr;gap:.5rem 1rem;max-width:46rem;align-items:start}.key dd{margin:0}.way{border-top:1px solid var(--rule);padding:1.4rem 0}.way h3{margin-top:0}td .tag{margin:0}
 .pickers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin:1rem 0}.pickers label{display:grid;gap:.3rem}.pickers select{font:inherit;font-size:1rem;padding:.6rem;min-height:2.75rem;width:100%;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink)}
 .pics,.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.4rem 2.4rem}.two h3{margin-top:.6rem}.two svg{display:block;width:100%;height:auto;margin:.2rem 0 1rem}.two .log li{grid-template-columns:4.6rem 1fr}
