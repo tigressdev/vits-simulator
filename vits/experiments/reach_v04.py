@@ -2,7 +2,7 @@
 
     python -m vits.experiments.reach_v04 --fixed                    gates and ceilings over many seeds, no city runs
     python -m vits.experiments.reach_v04 --script scripts           two people, imposed weeks, no city (also absence, fallen, minds)
-    python -m vits.experiments.reach_v04 [--jobs 4] [--seeds 12] [--days 60] [arm ...]
+    python -m vits.experiments.reach_v04 [--jobs 4] [--seeds 12] [--days 60] [arm ...]      twice the seeds for the arms in WIDE
 
 Three kinds of evidence, never mixed:
 
@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
+import random
 import time
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
@@ -31,7 +32,7 @@ from ..simulation import engine
 from ..simulation.clock import DAY
 from ..simulation.scenario import build
 from ..society import encounters, relations
-from ..story import acts, bonds, carry, chemistry, clocks, moves, openness, plastic, pursuit, terms as T, views
+from ..story import acts, bonds, carry, chemistry, clocks, moves, openness, plastic, pursuit, terms as T, views, visitors
 from ..story.state import ensure, feel, tie
 from . import eva_v04 as eva
 from .eva_v04 import BEA, EVA, IX, OTA
@@ -56,6 +57,9 @@ ARMS: dict[str, dict] = {
     "R04B": {"what": "Eva e Beatriz já se desejam (0,45) e sabem", "kind": "condição", "want": {(EVA, BEA): WANT, (BEA, EVA): WANT}, "known": (EVA, BEA)},
     "R05": {"what": "Eva já deseja os dois (0,45) e sabe; eles não", "kind": "condição", "want": {(EVA, OTA): WANT, (EVA, BEA): WANT}, "known": (EVA,)},
     "R06": {"what": "Eva já deseja Beatriz e descobre o caso do lote", "kind": "condição", "want": {(EVA, BEA): WANT}, "known": (EVA,), "branches": eva.ARMS["DILEMA"]},
+    "SEM-EVA": {"what": "Eva viaja no primeiro dia e não volta: o que Beatriz e Otávio fazem sem ela", "kind": "condição", "away": (EVA,)},
+    "SEM-ESCRITO": {"what": "quem não é casal começa sem a atração que a ficha escreve; afeto e história ficam", "kind": "condição", "written": "apaga"},
+    "ESCRITO-SORTEADO": {"what": "a mesma quantidade de atração escrita, dada a pares sorteados que não a tinham", "kind": "condição", "written": "sorteia"},
     "I-laco": {"what": "boas conversas repetidas também criam registro de laço", "kind": "ablação", "swap": ("laco",)},
     "I-limiar": {"what": "o relógio da corte considera quem atrai a partir de 0,20", "kind": "ablação", "swap": ("limiar",)},
     "I-porta": {"what": "a descoberta não exige química mínima de 0,35", "kind": "ablação", "swap": ("porta",)},
@@ -63,7 +67,13 @@ ARMS: dict[str, dict] = {
     "I-pergunta": {"what": "perguntar sobre a vida do outro deixa de exigir flerte", "kind": "ablação", "swap": ("pergunta",)},
     "I-procura": {"what": "admirar alguém também dá vontade de conversar com essa pessoa", "kind": "ablação", "swap": ("procura",)},
     "I-juntos": {"what": "laço, admiração, procura e pergunta juntos", "kind": "ablação", "swap": ("laco", "admira", "procura", "pergunta")},
+    "J0": {"what": "a cidade com as fichas do jogo, sem o dossiê e sem as ocasiões do laboratório", "kind": "controle", "branches": GAME},
+    "J-juntos": {"what": "as mesmas quatro mudanças, com as fichas do jogo", "kind": "ablação", "branches": GAME, "swap": ("laco", "admira", "procura", "pergunta")},
 }
+
+
+#: more lives where the question is about the whole city
+WIDE = ("C0", "SEM-EVA", "SEM-ESCRITO", "ESCRITO-SORTEADO", *(k for k in ARMS if k.startswith("I-")))
 
 
 # -- one function replaced while a life runs -----------------------------------------------------------------------------
@@ -168,15 +178,47 @@ def swapped(names, content):
                 setattr(where, key, old)
 
 
+#: couples and affairs of the opening night, as every report of V0.4 counts them
+OLD = frozenset(("vit.davi|vit.ines", "vit.ivo|vit.marta", "vit.luca|vit.nina", "vit.noa|vit.tomas", "vit.raul|vit.yara"))
+
+
+def together(w) -> frozenset:
+    """Pairs that are already a couple, or an affair, when the city opens."""
+    return OLD | frozenset(k for k, t in w.story["tie"].items() if t["rung"] >= T.KISS and t["climate"] != T.ENDED and t["kind"] != T.PAST)
+
+
+def rewrite(w, how: str, seed: int) -> dict:
+    """Moves the attraction written on the first day away from the pairs that have it, to ask what the written start decides.
+
+    Only pairs who may love each other and are not a couple yet. The draw depends on the seed alone, never on who would look good together."""
+    who, old = sorted(v.id for v in w.vits.values() if v.adult), together(w)
+    free = [(a, b) for i, a in enumerate(who) for b in who[i + 1:] if f"{a}|{b}" not in old and clocks.may(w, w.vits[a], w.vits[b]) and clocks.may(w, w.vits[b], w.vits[a])]
+    look = lambda a, b: (w.vits[a].rel_to(b)[ATT], w.vits[b].rel_to(a)[ATT])  # noqa: E731
+    had, bare = [p for p in free if min(look(*p)) >= 0.20], [p for p in free if max(look(*p)) < 0.05]
+    given = [look(*p) for p in had]
+    for a, b in had:
+        w.vits[a].bond(b)[ATT] = w.vits[b].bond(a)[ATT] = 0.0
+    new = random.Random(f"escrito/{seed}").sample(bare, len(had)) if how == "sorteia" else []
+    for (a, b), z in zip(new, given):
+        w.vits[a].bond(b)[ATT], w.vits[b].bond(a)[ATT] = z
+        ensure(w, a, b)
+        ensure(w, b, a)
+    return {"apagados": [f"{a}|{b}" for a, b in had], "escritos": [f"{a}|{b}" for a, b in new]}
+
+
 def world(arm: str, seed: int, trace: int = 1):
     """A world of this arm on its first day."""
     c = ARMS[arm]
     w = build(seed, "deep", f"v03:{c.get('branches', eva.ARMS['DOSSIE'])}", c.get("over"), trace=trace)
+    for who in c.get("away", ()):
+        visitors.leave(w, who, visitors.FOREVER)
     for who in c.get("known", ()):
         w.story.setdefault("self", {}).setdefault(who, {})["f"] = {"felt": 0.5, "known": True, "t": w.time, "by": ""}
     for (a, b), z in c.get("want", {}).items():
         w.vits[a].bond(b)[ATT] = z
         ensure(w, a, b)
+    if c.get("written"):
+        w.lab = rewrite(w, c["written"], seed)
     return w
 
 
@@ -185,7 +227,7 @@ KEEP = eva.KEEP + ("impulso", "quase", "passo", "marcou", "encontro", "bolo", "c
 
 
 def run(job: dict) -> dict:
-    t0 = time.perf_counter()
+    t0, cpu = time.perf_counter(), time.process_time()
     w = world(job["arm"], job["seed"])
     c, S, opening = ARMS[job["arm"]], w.story, w.time
     who = [v.id for v in w.vits.values() if v.adult]
@@ -213,6 +255,7 @@ def run(job: dict) -> dict:
     top = dict(att0)
     ties0, met0 = set(S["tie"]), {(a, b): (w.vits[a].met.get(b) or (0, 0))[1] for a in who for b in who if a < b}
     adm0 = sum(w.vits[a].rel_to(b)[ADM] for a in who for b in who if a != b)
+    rows0 = set(S["bond"])
     photo(0)
     deciding.carry_out = carry_out
     try:
@@ -233,7 +276,15 @@ def run(job: dict) -> dict:
     kissed = sorted(k for k, t in S["tie"].items() if k not in ties0 and t["rung"] >= T.KISS or k in ties0 and t["rung"] >= T.KISS and t["kind"] not in (T.MARRIAGE, T.PAST))
     talks = {o: (w.vits[EVA].met.get(o) or (0, 0))[1] - met0[tuple(sorted((EVA, o)))] for o in others}
     knows = [[v, f, k["p"], k.get("how", ""), k.get("from", "")] for v, x in sorted(S["know"].items()) for f, k in x.items() if {EVA, BEA} <= set(S["fact"].get(f, {}).get("pair", ())) or {EVA, OTA} <= set(S["fact"].get(f, {}).get("pair", ()))]
-    return {"arm": job["arm"], "seed": job["seed"], "days": job["days"], "shots": shots, "events": evs, "held": {k: {**h, "p": round(h["p"], 3)} for k, h in held.items()}, "talks": {o: n for o, n in talks.items() if n > 0},
+    talked = lambda a, b: (w.vits[a].met.get(b) or (0, 0))[1] - met0[a, b]  # noqa: E731
+    fresh = {}                                                             # pairs that began with no record of any kind
+    for a, b in met0:
+        if not {f"{a}>{b}", f"{b}>{a}"} & rows0 and talked(a, b) >= 8 and w.vits[a].home != w.vits[b].home:
+            fresh[f"{a}|{b}"] = [talked(a, b), *([f"{x}>{y}" in S["bond"], *(round(z, 3) for z in (*(w.vits[x].rel_to(y)[i] for i in (AFF, TRU, ADM, ATT)), feel(w, x, y, T.ATTACHMENT), feel(w, x, y, T.DISCLOSURE)))] for x, y in ((a, b), (b, a)))]
+    people = {v: {"projects": list(w.vits[v].stats["projects"]), "progress": round(w.vits[v].project["progress"], 3) if w.vits[v].project else None, "min": {k: round(z) for k, z in w.vits[v].stats["min"].items()},
+                  "talks": {o: talked(*sorted((v, o))) for o in who if o != v and talked(*sorted((v, o))) > 0}, "wants": {k.split(">")[1]: round(z, 3) for k, z in top.items() if k.startswith(f"{v}>") and z >= 0.15},
+                  "ties": {o: [t["kind"], t["rung"], t["climate"]] for o in who for t in (tie(w, v, o),) if o != v and t}} for v in (EVA, BEA, OTA)}
+    return {"arm": job["arm"], "written": getattr(w, "lab", None), "people": people, "fresh": fresh, "cpu": round(time.process_time() - cpu, 1), "seed": job["seed"], "days": job["days"], "shots": shots, "events": evs, "held": {k: {**h, "p": round(h["p"], 3)} for k, h in held.items()}, "talks": {o: n for o, n in talks.items() if n > 0},
             "worth": round(S.get("worth", {}).get(EVA, {}).get("x", 0.0), 3), "projects": list(w.vits[EVA].stats["projects"]), "progress": round(w.vits[EVA].project["progress"], 3),
             "ties": {o: [t["kind"], t["rung"], t["climate"]] for o in others for t in (tie(w, EVA, o),) if t}, "knows": knows, "self": {k: {g: [round(x["felt"], 3), x["known"], x["by"]] for g, x in z.items()} for k, z in S.get("self", {}).items()},
             "city": {"kissed": kissed, "crossed": sorted(k for k, z in top.items() if z >= LINE > att0[k]), "faded": sorted(k for k, z in att0.items() if z >= LINE > w.vits[k.split(">")[0]].rel_to(k.split(">")[1])[ATT]),
@@ -318,20 +369,28 @@ def fixed(seeds: int = 1000, ways=(*FOUR, (EVA, NILO), (NILO, EVA), (EVA, DAVI),
 KINDS = {"romance": lambda a: a.adult and a.group in ("romance", "social", "cuidado"), "confidência": lambda a: a.id in ("desabafar", "confidenciar"), "conversa": lambda a: a.id in ("conversar", "brincar", "ajudar", "ensinar", "debater", "fofocar")}
 
 
+def bring(w, *people: str, place: str = "lugar.cafe") -> None:
+    """Puts people in a room, awake and free. The day begins at dawn: without this they are asleep, and count as absent."""
+    for x in people:
+        v = w.vits[x]
+        w.move(v, place)
+        v.act, v.asleep = None, False
+
+
 def posed(who: str, poses: dict[str, tuple], seeds: int = 40, over=None, back: dict | None = None, known: bool = True, urge: str = "") -> dict:
     """Chances of each kind of act, among everything ``who`` could do with these people, on meeting them in the café at half past seven.
 
     ``urge``: the courtship clock has already rung for this person. Without it nobody imagines a romantic step.
     Every number comes from the decision functions of the game, asked once per seed. Nobody acts. Also returns the
     largest reasons against the most likely romantic act and the chance that the other person says yes to an invitation."""
-    out = {o: {k: [] for k in (*KINDS, "sim ao café", "sim ao flerte")} | {"contra": Counter()} for o in poses}
+    out = {o: {k: [] for k in (*KINDS, "sim ao café", "sim ao flerte", "valor de conversar", "interesse")} | {"contra": Counter()} for o in poses}
     none = []
     for s in range(seeds):
         w = build(300 + s, "deep", f"v03:{GAME}", over, trace=0)
         w.time += 13 * 60 + 30
         v = w.vits[who]
+        bring(w, who, *poses)
         for x in (v, *(w.vits[o] for o in poses)):
-            x.place, x.act = "lugar.cafe", None
             x.needs[:] = [max(70.0, z) for z in x.needs]
         if known:
             for z in (who, *poses):
@@ -347,7 +406,7 @@ def posed(who: str, poses: dict[str, tuple], seeds: int = 40, over=None, back: d
                 ensure(w, one, two)
         if urge:
             w.story["urge"][f"{who}|{T.COURT}"] = [w.time, urge]
-        _, every, scored, _ = deciding.survey(w, v)
+        m, every, scored, _ = deciding.survey(w, v)
         both = [(o, z) for o, z in zip(every, scored) if o.target in poses]
         every, scored = [o for o, _ in both], [z for _, z in both]
         probs = deciding.C.probabilities([x for x, _ in scored], *deciding.C.settings(w, v))
@@ -363,6 +422,8 @@ def posed(who: str, poses: dict[str, tuple], seeds: int = 40, over=None, back: d
                 for _, label, z in every[k].extra:
                     if z < -0.05:
                         out[o]["contra"][label] += z / seeds
+            out[o]["valor de conversar"].append(max(scored[k][0] for k in mine if every[k].a.id == "conversar"))   # raw: a share saturates with one person in the room
+            out[o]["interesse"].append(options.interest(v, m, o))
             for name, act in (("sim ao café", "convidar_cafe"), ("sim ao flerte", "flertar")):
                 out[o][name].append(encounters.respond(w, w.vits[o], v, w.content.actions[act])["p"])
         none.append(1.0 - seen)
@@ -407,7 +468,7 @@ def night(w, *who) -> None:
     carry.daily(w)
 
 
-def scripted(seed: int, a: str, b: str, weekly: float, act: str, q: float, days: int = 90, pose=None, stop: int = 0, swap=(), known=False, back: int = 0) -> list:
+def scripted(seed: int, a: str, b: str, weekly: float, act: str, q: float, days: int = 90, pose=None, stop: int = 0, swap=(), known=False, back: int = 0, seen_by=False) -> list:
     """Every day: seven dimensions of a about b, plus attachment, desire, hope and confidences."""
     w = build(seed, "deep", f"v03:{GAME}", None, trace=0)
     if known:
@@ -420,7 +481,8 @@ def scripted(seed: int, a: str, b: str, weekly: float, act: str, q: float, days:
         if pose[0] > 0:
             ensure(w, a, b)
             ensure(w, b, a)
-    read = lambda: [round(w.vits[a].rel_to(b)[i], 4) for i in IX] + [round(feel(w, a, b, i), 4) for i in (T.ATTACHMENT, T.DESIRE, T.HOPE, T.DISCLOSURE)]  # noqa: E731
+    side = lambda x, y: [round(w.vits[x].rel_to(y)[i], 4) for i in IX] + [round(feel(w, x, y, i), 4) for i in (T.ATTACHMENT, T.DESIRE, T.HOPE, T.DISCLOSURE)]  # noqa: E731
+    read = lambda: side(a, b)  # noqa: E731
     out, owed = [read()], 0.0
     with swapped(swap, w.content):
         for d in range(days):
@@ -433,7 +495,7 @@ def scripted(seed: int, a: str, b: str, weekly: float, act: str, q: float, days:
                     w.time -= 960
             night(w, a, b)
             out.append(read())
-    return out
+    return [side(a, b), side(b, a)] if seen_by else out
 
 
 def crossed(paths: list[list]) -> dict:
@@ -503,6 +565,125 @@ def minds(n: int = 24) -> dict:
     return out
 
 
+def stages(n: int = 40, days: int = 120) -> dict:
+    """Four different things, dated one by one, with three confidences a week: noticing, finding out, being drawn, and only then imagining a step.
+
+    Nothing is known beforehand and no orientation is changed: the discovery opens, or not, by the rules of the game."""
+    out = {}
+    for a, b in ((EVA, BEA), (BEA, EVA), (EVA, OTA)):
+        rows = []
+        for s in range(200, 200 + n):
+            w = build(s, "deep", f"v03:{GAME}", None, trace=0)
+            g, day, owed = w.vits[b].card["gender"], {"notou": None, "descobriu": None, "atraída": None, "imaginou um passo": None}, 0.0
+            clear = clocks.may(w, w.vits[a], w.vits[b])
+            for d in range(1, days + 1):
+                owed += 3 / 7
+                while owed >= 1:
+                    owed -= 1
+                    w.time += 960
+                    hour(w, a, b, "desabafar", 0.45)
+                    w.time -= 960
+                night(w, a, b)
+                now = {"notou": chemistry.noticed(w, a, b) >= LINE, "descobriu": not clear and w.story.get("self", {}).get(a, {}).get(g, {}).get("known", False), "atraída": w.vits[a].rel_to(b)[ATT] >= LINE,
+                       "imaginou um passo": b in clocks.prospects(w, w.vits[a])}
+                for k, z in now.items():
+                    if z and day[k] is None:
+                        day[k] = d
+            rows.append({"seed": s, "click": round(chemistry.click(w, a, b), 3), "gosto": round(plastic.taste(w, a, b), 3), "afeto": round(w.vits[a].rel_to(b)[AFF], 3), "abre": openness.on(w) and not clear, **day})
+        out[f"{a}>{b}"] = rows
+    return out
+
+
+ACTS = (("conversar", 3), ("desabafar", 3), ("confidenciar", 1), ("ajudar", 1), ("ensinar", 1), ("debater", 1), ("perguntar_passado", 1))
+
+
+def emergence(n: int = 6) -> dict:
+    """Two people with nothing written about each other, ninety days of one kind of hour. What each side ends up feeling.
+
+    The pairs are everybody's, not only Eva's: two friends of the same age, a mentor and a student, two people who could never be a couple."""
+    pairs = {"amizade da mesma idade": ("vit.nilo", "vit.luca"), "mentoria": (BEA, EVA), "sem romance possível": ("vit.celia", BEA), "romance possível": (OTA, "vit.celia")}
+    out = {}
+    for name, (a, b) in pairs.items():
+        for act, weekly in ACTS:
+            for swap in ((), ("laco", "admira")):
+                ends = [(scripted(s, a, b, weekly, act, 0.45, swap=swap, seen_by=True)) for s in range(200, 200 + n)]
+                mid = lambda xs: round(sorted(xs)[len(xs) // 2], 3)  # noqa: E731
+                out[f"{name}|{act}|{'com as mudanças' if swap else 'hoje'}"] = [[mid([e[k][i] for e in ends]) for i in range(11)] for k in (0, 1)]
+    return out
+
+
+def retreat(n: int = 24) -> dict:
+    """Both feel the same wish. One proposes, the other steps back. What is left in each of them that day and a month later."""
+    out = {}
+    for name, (a, b) in {"Eva propõe, Otávio recua": (EVA, OTA), "Otávio propõe, Eva recua": (OTA, EVA)}.items():
+        rows = []
+        for s in range(200, 200 + n):
+            w = build(s, "deep", f"v03:{GAME}", None, trace=0)
+            for x, y in ((a, b), (b, a)):
+                r = w.vits[x].bond(y)
+                for i, z in zip(IX, (0.6, 0.4, 0.45, 0.4, 0.45, 0.0, 0.5)):
+                    r[i] = z
+                ensure(w, x, y)
+            look = lambda: [[round(w.vits[x].rel_to(y)[i], 3) for i in IX] + [round(feel(w, x, y, T.DESIRE), 3), round(feel(w, x, y, T.HOPE), 3)] for x, y in ((a, b), (b, a))]  # noqa: E731
+            act = w.content.actions["convidar_cafe"]
+            reply = encounters.respond(w, w.vits[b], w.vits[a], act)
+            first = look()
+            moves.declined(w, w.vits[a], w.vits[b], act, moves.spec(w, act), reply)
+            day = look()
+            wait = (w.story["wait"][f"{a}>{b}"] - w.time) / DAY
+            image = dict(w.vits[b].stats.get("image", {}))
+            for _ in range(30):
+                night(w, a, b)
+            rows.append({"p_sim": reply["p"], "motivo": min(reply["terms"], key=lambda z: z[1])[0], "espera_dias": round(wait, 1), "antes": first, "no_dia": day, "um_mes": look(), "culpa": image})
+        mid = lambda k, side: [round(sorted(r[k][side][i] for r in rows)[n // 2], 3) for i in range(9)]  # noqa: E731
+        out[name] = {"n": n, "chance_de_sim": round(sum(r["p_sim"] for r in rows) / n, 3), "motivos": dict(Counter(r["motivo"] for r in rows)), "espera_dias": round(sum(r["espera_dias"] for r in rows) / n, 1),
+                     "quem_propôs": {k: mid(k, 0) for k in ("antes", "no_dia", "um_mes")}, "quem_recuou": {k: mid(k, 1) for k in ("antes", "no_dia", "um_mes")}}
+    return out
+
+
+def influence() -> dict:
+    """What the weight of a difference reads: age, money, office and temper. And what it does not read: who teaches whom, and who opens doors."""
+    w = build(0, "deep", f"v03:{GAME}", None, trace=0)
+    ask = lambda a, b: openness.asymmetry(w, w.vits[a], w.vits[b])  # noqa: E731
+    out = {"pares": {f"{a}>{b}": [ask(a, b)[0], round(ask(a, b)[1], 3), round(bonds.power_gap(w, a, b), 3)] for a, b in (*FOUR, (EVA, NILO), ("vit.noa", OTA), ("vit.luca", BEA), ("vit.ines", BEA))}}
+    before = ask(EVA, BEA), ask(BEA, EVA)
+    for _ in range(12):
+        w.time += 960
+        hour(w, BEA, EVA, "ensinar", 0.5)
+        w.time -= 960
+        night(w, BEA, EVA)
+    w.story.setdefault("stand", {}).setdefault("owes", {})[f"{EVA}>{BEA}"] = 0.6
+    out["depois de doze aulas e um favor devido"] = {"muda para Eva": ask(EVA, BEA)[1] != before[0][1], "muda para Beatriz": ask(BEA, EVA)[1] != before[1][1], "antes": [round(z[1], 3) for z in before], "depois": [round(ask(EVA, BEA)[1], 3), round(ask(BEA, EVA)[1], 3)]}
+    return out
+
+
+def consent(n: int = 24) -> dict:
+    """Chance of a yes to each step, by what the person who answers feels. The one who asks wants it in every line."""
+    out = {}
+    pose = lambda att, aff=0.4: (att, aff, 0.45, 0.4, 0.45, 0.0, 0.5)  # noqa: E731
+    for name, z in (("não sente nada", 0.0), ("sente alguma coisa", 0.25), ("deseja", 0.6)):
+        for asks, says in ((OTA, EVA), (EVA, OTA)):
+            line = {}
+            for act in ("conversar", "convidar_cafe", "flertar", "beijar"):
+                ps = []
+                for s in range(300, 300 + n):
+                    w = build(s, "deep", f"v03:{GAME}", None, trace=0)
+                    w.time += 13 * 60 + 30
+                    for x, y, k in ((asks, says, 0.6), (says, asks, z)):
+                        r = w.vits[x].bond(y)
+                        for i, q in zip(IX, pose(k)):
+                            r[i] = q
+                        bring(w, x)
+                        ensure(w, x, y)
+                    ps.append(encounters.respond(w, w.vits[says], w.vits[asks], w.content.actions[act])["p"])
+                line[act] = round(sum(ps) / n, 3)
+            out[f"{says} {name}, {asks} pede"] = line
+    return out
+
+
+SCRIPTS = ("scripts", "absence", "fallen", "minds", "stages", "emergence", "retreat", "influence", "consent")
+
+
 def load(name: str) -> dict[int, dict]:
     p = HOME / f"{name}.jsonl.gz"
     if not p.exists():
@@ -522,7 +703,7 @@ def main(argv=None) -> None:
     q.add_argument("--seeds", type=int, default=12)
     q.add_argument("--days", type=int, default=60)
     q.add_argument("--fixed", type=int, nargs="?", const=1000)
-    q.add_argument("--script", choices=("scripts", "absence", "fallen", "minds"))
+    q.add_argument("--script", choices=SCRIPTS)
     q = q.parse_args(argv)
     HOME.mkdir(parents=True, exist_ok=True)
     if q.fixed:
@@ -534,7 +715,7 @@ def main(argv=None) -> None:
     with ProcessPoolExecutor(min(4, q.jobs)) as pool:
         for name in q.arm or ARMS:
             old = {s: r for s, r in load(name).items() if r["days"] == q.days}
-            todo = [{"seed": s, "days": q.days, "arm": name} for s in seeds_of(name, q.seeds) if s not in old]
+            todo = [{"seed": s, "days": q.days, "arm": name} for s in seeds_of(name, q.seeds * (2 if name in WIDE else 1)) if s not in old]
             if not todo:
                 continue
             t0 = time.perf_counter()
