@@ -37,7 +37,7 @@ def entry(e: dict) -> list[tuple[str, str, str]]:
             return [(c, who[0], who[1])]
         return [(c, who[0], who[1])] + ([("romantic_rejection", who[1], who[0])] if c == "romantic_initiative" else [("withdrawal", who[1], who[0])])
     if k == "limite":
-        return [("boundary", who[1], who[0])]   # the log names first the one who has to keep it
+        return [("boundary", who[0], who[1])]   # the log names first the one who asked, then the one who has to keep it
     if k == "apoio":
         return [("patronage", who[0], who[-1])]
     return []
