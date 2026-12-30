@@ -55,6 +55,7 @@ GET = {
     "saves": lambda s, p, q: s.list_saves(),
     "jobs": lambda s, p, q: s.jobs.view(whole({"id": p[0]}, "id")),
     "experiments": lambda s, p, q: s.experiments(),
+    "lives": lambda s, p, q: s.lives(),
 }
 POST = {
     "advance": lambda s, p, b: s.advance(b.get("minutes", 0), b.get("until", "")),
@@ -66,6 +67,7 @@ POST = {
     "import": lambda s, p, b: s.restore(b),
     "compare": lambda s, p, b: s.compare(real(b, "days", 7), b.get("start", "abertura"), whole(b, "seeds", 1), b.get("vit", "")),
     "experiment": lambda s, p, b: s.experiment(b.get("id", ""), whole(b, "seeds")),
+    "whatif": lambda s, p, b: s.whatif(b),
     "cancel": lambda s, p, b: s.jobs.cancel(whole(b, "id")),
 }
 

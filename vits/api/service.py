@@ -295,6 +295,27 @@ class Service:
         title = f"Lite e Deep por {days:g} dias, " + ("a partir de agora" if state else f"{seeds} semente{'s' if seeds > 1 else ''}")
         return self.jobs.start("comparacao", title, lambda progress: compare(seed, float(days), int(seeds), recipe, state, vit, progress))
 
+    def lives(self) -> dict:
+        """What can be asked about two lives, for a form."""
+        from ..experiments import whatif
+        return whatif.options()
+
+    def whatif(self, question: dict) -> dict:
+        """Two cities from the same seed, one difference between them. The open game is not touched."""
+        from ..experiments import whatif
+        from ..experiments.runner import Pool
+        try:
+            q = whatif.check({k: v for k, v in question.items() if k in ("line", "pair", "seed", "days", "mode", "a", "b")})
+        except whatif.Unclear as x:
+            raise Refused(str(x)) from None
+        except (TypeError, AttributeError, KeyError, ValueError):
+            raise Refused("Não entendi a pergunta.") from None
+
+        def work(progress):
+            with Pool(need=1) as pool:
+                return pool.map(whatif.ask, [q], progress)[0]
+        return self.jobs.start("vidas", f"Duas vidas por {q['days']:g} dias, semente {q['seed']}", work)
+
     def experiments(self) -> dict:
         from ..experiments import catalogue
         return catalogue.listing(self.root)

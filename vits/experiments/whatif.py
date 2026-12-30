@@ -67,6 +67,8 @@ def world(x: dict | None, mode: str) -> dict:
     for vid, fid in [*x.get("learn", ()), *x.get("forget", ())]:
         if vid not in c.vits or fid not in facts:
             raise Unclear("Esse segredo ou essa pessoa não existe neste cenário.")
+        if facts[fid].get("reserved"):
+            raise Unclear("Essa parte da história só a própria pessoa pode contar.")
     for vid, fid in x.get("learn", ()):
         if c.vits[vid]["age"] < 18:
             raise Unclear("Crianças não recebem segredos de adultos.")
@@ -141,13 +143,28 @@ def ask(q: dict) -> dict:
             "worlds": [{"events": w["events"], "open": w["open"], "problems": w["problems"]} for w in out["worlds"]]}
 
 
+def text(r: dict) -> str:
+    """The answer for a terminal."""
+    q, first = r["question"], r["first_here"]
+    names = {k: v["name"] for k, v in overlay.compose().vits.items()}
+    out = [f"Semente {q['seed']}, {q['days']} dias.", f"  A: {r['titles'][0]}", f"  B: {r['titles'][1]}", "Primeira diferença entre estas pessoas: " + (f"dia {int(first['day']) + 1}." if first else "nenhuma neste prazo.")]
+    for p in r["pairs"]:
+        who = " e ".join(names.get(x, x) for x in p["pair"])
+        out += ["", f"{who}: {p['ends'][0]} | {p['ends'][1]}"]
+        out += [f"  {names.get(x['who'], x['who'])}, {x['what']:<11}{x['a']:>7.2f}{x['b']:>7.2f}".replace(".", ",") for x in p["rows"]]
+    for name, w in zip("AB", r["worlds"]):
+        out += ["", f"O que aconteceu em {name}:"] + [f"  dia {int(e['day']) + 1}: {e['text']}" for e in w["events"]]
+        out += [f"  PROBLEMA: {x}" for x in w["problems"][:3]]
+    return "\n".join(out)
+
+
 def options() -> dict:
     """What can be asked, for a form."""
     c = overlay.compose(())
     return {"lines": [{"id": s, "title": tr.line_of(s)["title"], "people": tr.line_of(s)["people"], "pairs": [list(p) for p in tr.LINES[s][0]]} for s in tr.LINES],
             "branches": [{"id": b["id"], "line": b["line"], "title": b["title"], "question": b["question"], "changes": b["changes"], "kind": b["kind"], "excludes": list(b.get("excludes", ())), "requires": list(b.get("requires", ()))} for b in overlay.catalogue().values()],
             "people": [{"id": k, "name": v["name"], "age": v["age"], "house": v.get("house", ""), "traits": {t: v["traits"][t] for t in V.TRAITS}, "drives": {d: v["drives"].get(d, 0.12) for d in V.DRIVES}} for k, v in c.vits.items()],
-            "facts": [{"id": k, "title": f["title"]} for k, f in c.story.facts.items() if not f.get("publicly_known")], "limit": LIMIT}
+            "facts": [{"id": k, "title": f["title"]} for k, f in c.story.facts.items() if not f.get("publicly_known") and not f.get("reserved")], "limit": LIMIT}
 
 
-__all__ = ["ask", "check", "options", "Unclear"]
+__all__ = ["ask", "check", "options", "text", "Unclear"]
