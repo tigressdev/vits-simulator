@@ -40,6 +40,7 @@ Nada desta lista virou cânone. Cada item diz o que existe no código e o que fa
 10. **Cauê e Rosa.** Sem o teto de idade entre adultos, Cauê passa a se sentir atraído por Rosa (média 0,53 em 40 vidas de 60 dias). Ela não corresponde, e nenhum beijo aconteceu. Você quer isso na história?
 11. **Íris e Ada.** Continuam se beijando em 37 de 40 vidas, e Íris e Raul em nenhuma. A atração já escrita entre as duas pesa desde o primeiro dia. Ela deve começar mais baixa?
 12. **Salvar e reabrir na V0.3 e na V0.3.1.** Uma vida longa muda depois de reaberta. A correção existe e vale só na V0.4. Aplicar também na `main` muda o futuro de vidas longas já publicadas. Aplico?
+13. **Quem nunca toma iniciativa.** Otávio, Beatriz e Vera não fazem nenhum avanço romântico em 40 de 40 vidas. Eles podem se interessar por muita gente, mas começam sem atração por ninguém, e o motor só deixa flertar a partir de 0,30. Para Otávio ser o sedutor que você descreveu, há dois caminhos: escrever por quem ele já se interessa, ou permitir flerte leve, sem paixão, para quem tem esse temperamento. Qual?
 
 ## Do dossiê e do addendum de Eva
 

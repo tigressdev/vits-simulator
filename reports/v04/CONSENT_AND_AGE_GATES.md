@@ -32,3 +32,10 @@ Não foram implementadas. O kit só as admite como narrativa crítica e não sex
 ## Entendimento tácito não é permissão
 
 `tacit_layer` só reduz o custo que a própria pessoa sente ao cruzar a linha, em até 40%. Não muda a resposta de terceiros. Não vale em público nem com alguém querido do outro. Cada lado tem o seu número, e um lado pode acreditar em um acordo que o outro não tem.
+
+## Conferência nas vidas simuladas
+
+Nas 40 vidas da V0.4 corrigida (sementes 100 a 139), procurei atração acima de 0,01 entre pessoas que as regras não permitem no começo da vida. Nenhum caso envolve menor, parente ou gente da mesma casa. Só apareceram três direções, todas entre adultos sem parentesco:
+
+- **Ada por Davi, 0,10 em 40 de 40 vidas.** Vem da ficha da V0.2, não muda e nunca vira avanço. Parece contradizer a orientação de Ada e merece uma olhada sua.
+- **Beatriz por Vera (5 vidas) e por Nina (1 vida).** São a descoberta de atração por mulheres, liberada para Beatriz.
