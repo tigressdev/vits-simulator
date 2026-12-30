@@ -230,6 +230,8 @@ $('arm').onchange=fill;$('s1').onchange=draw;$('s2').onchange=draw;if(Object.key
 
 
 def main() -> None:
+    if F.waiting():
+        raise SystemExit("faltam conclusões: " + ", ".join(F.waiting()))
     d = json.loads(R.OUT.read_text(encoding="utf8"))
     OUT.write_text(build_page(d), encoding="utf8", newline="\n")
     print(OUT.name, f"{OUT.stat().st_size / 1024:.0f} KB")
