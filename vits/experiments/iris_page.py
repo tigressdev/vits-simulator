@@ -245,7 +245,7 @@ def build(s: dict, tests: dict[str, str], lines: list[dict]) -> str:
     found = lambda rows: "<ul class='found'>" + "".join(f"<li><b>{e(a)}</b><p>{e(b)}</p></li>" for a, b in rows) + "</ul>"  # noqa: E731
     log = "<ul class='log'>" + "".join(f"<li><span>dia {x['day']}</span><div>{e(x['text'])} <code>[{x['id']}]</code></div></li>" for x in lines) + "</ul>"
     body = f"""
-<header class="hero"><div class="wide"><h1>Íris Prado</h1><p class="lead">Médica, 31 anos. Conta as saídas de cada sala e, em algumas noites, tem vontade de não usar nenhuma.</p></div></header>
+<header class="hero"><div class="wide"><h1>Íris Prado</h1><p class="lead">Médica, 31 anos. Conta as saídas de cada sala. Ultimamente, também escolhe em quais quer entrar.</p></div></header>
 <nav class="top" aria-label="Partes da página"><div class="wide"><a href="#pedido">Pedido</a><a href="#ficha">Ficha</a><a href="#lembranca">Lembrança</a><a href="#estados">Estados</a><a href="#caminhos">Caminhos</a><a href="#resultados">Resultados</a><a href="#surpresas">Surpresas</a><a href="#aberto">Em aberto</a><a href="#testes">Testes</a></div></nav>
 <main class="wide">
 <div class="notice"><p><b>Esta página cita uma violência sexual, sem descrevê-la.</b> É a história de uma personagem de ficção.</p></div>
