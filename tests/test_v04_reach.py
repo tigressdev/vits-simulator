@@ -5,7 +5,7 @@ test is expected to change with it.
 """
 import pytest
 
-from vits.behavior import deciding
+from vits.behavior import deciding, options
 from vits.experiments import reach_v04 as lab
 from vits.simulation import engine, snapshot
 from vits.simulation.scenario import build
@@ -21,9 +21,10 @@ ATTACHMENT, DISCLOSURE = 7, 10
 def test_every_replacement_is_undone_even_after_an_error():
     w = build(0, "deep", f"v03:{lab.GAME}", None, trace=0)
     a, s = w.content.actions["perguntar_passado"], w.content.story.moves["perguntar_passado"]
-    look = lambda: (moves.after, moves.circle, clocks.prospects, openness.explore, openness.chemistry, deciding.carry_out, a.adult, s.get("step"), s.get("reach"))  # noqa: E731
+    talk = w.content.actions["conversar"]
+    look = lambda: (moves.after, moves.circle, clocks.prospects, openness.explore, openness.chemistry, deciding.carry_out, a.adult, options.interest, talk.bond, s.get("step"), s.get("reach"))  # noqa: E731
     before = look()
-    with pytest.raises(RuntimeError), lab.swapped(("laco", "limiar", "porta", "admira", "pergunta"), w.content):
+    with pytest.raises(RuntimeError), lab.swapped(("laco", "limiar", "porta", "admira", "procura", "pergunta"), w.content):
         assert look() != before
         raise RuntimeError
     assert look() == before
@@ -59,6 +60,12 @@ def test_a_replacement_names_nobody():
 def test_talking_alone_builds_no_bond_and_no_admiration():
     end = lab.scripted(200, EVA, BEATRIZ, 3, "conversar", 0.45)[-1]
     assert end[AFF] > 0.7 and end[2] == 0.0 and end[ATTACHMENT] == end[DISCLOSURE] == 0.0
+
+
+def test_admiring_somebody_brings_nobody_closer():
+    pose = lambda adm: {BEATRIZ: (0.0, 0.4, adm, 0.35, 0.45, 0.0, 0.5)}  # noqa: E731
+    low, high = (lab.posed(EVA, pose(k), seeds=6)[BEATRIZ] for k in (0.0, 0.8))
+    assert low["conversa"] == high["conversa"] and low["confidência"] == high["confidência"]
 
 
 def test_silence_wears_only_who_already_had_a_record():

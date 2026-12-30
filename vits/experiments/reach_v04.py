@@ -25,7 +25,7 @@ from contextlib import contextmanager
 from types import SimpleNamespace
 
 from .. import vocab as V
-from ..behavior import deciding
+from ..behavior import deciding, options
 from ..compute.backend import CACHE
 from ..simulation import engine
 from ..simulation.clock import DAY
@@ -61,7 +61,8 @@ ARMS: dict[str, dict] = {
     "I-porta": {"what": "a descoberta não exige química mínima de 0,35", "kind": "ablação", "swap": ("porta",)},
     "I-admira": {"what": "uma boa conversa com alguém competente também ensina admiração", "kind": "ablação", "swap": ("admira",)},
     "I-pergunta": {"what": "perguntar sobre a vida do outro deixa de exigir flerte", "kind": "ablação", "swap": ("pergunta",)},
-    "I-tres": {"what": "laço, admiração e pergunta juntos", "kind": "ablação", "swap": ("laco", "admira", "pergunta")},
+    "I-procura": {"what": "admirar alguém também dá vontade de conversar com essa pessoa", "kind": "ablação", "swap": ("procura",)},
+    "I-juntos": {"what": "laço, admiração, procura e pergunta juntos", "kind": "ablação", "swap": ("laco", "admira", "procura", "pergunta")},
 }
 
 
@@ -136,12 +137,22 @@ def _pergunta(content):
     return [(moves, "circle", circle), (a, "adult", False), (s, "step", 0), (s, "reach", 0)]
 
 
+def _procura(content):
+    """Admiring somebody is one more reason to talk to them. Today it is none. Same size as the weight of trust in a confidence."""
+    a, was = content.actions["conversar"], options.interest
+
+    def interest(v, m, other):
+        r = v.rel.get(other)
+        return was(v, m, other) + (0.45 * r[ADM] if r is not None else 0.0)
+    return [(options, "interest", interest), (a, "bond", (*a.bond, (ADM, 0.6)))]
+
+
 @contextmanager
 def swapped(names, content):
     done = []
     try:
         for n in names:
-            for where, key, new in (_pergunta(content) if n == "pergunta" else {"laco": _laco, "limiar": _limiar, "porta": _porta, "admira": _admira}[n]()):
+            for where, key, new in ({"pergunta": _pergunta, "procura": _procura}[n](content) if n in ("pergunta", "procura") else {"laco": _laco, "limiar": _limiar, "porta": _porta, "admira": _admira}[n]()):
                 if isinstance(where, dict):
                     done.append((where, key, where.get(key)))
                     where[key] = new
@@ -182,8 +193,8 @@ def run(job: dict) -> dict:
     held: dict[str, dict] = {}
     was = deciding.carry_out
 
-    def carry_out(w_, v, m, options, scored, probs, i, blocked, by):       # reads what was possible and what was chosen
-        for k, o in enumerate(options):
+    def carry_out(w_, v, m, every, scored, probs, i, blocked, by):         # reads what was possible and what was chosen
+        for k, o in enumerate(every):
             if o.a.adult and o.target and v.rel_to(o.target)[ATT] >= LINE:
                 h = held.setdefault(f"{v.id}>{o.target}", {"open": 0, "did": 0, "p": 0.0, "against": {}, "for": {}})
                 h["open"] += 1
@@ -192,7 +203,7 @@ def run(job: dict) -> dict:
                 for _, label, z in o.extra:
                     side = h["against" if z < 0 else "for"]
                     side[label] = round(side.get(label, 0.0) + z, 3)
-        return was(w_, v, m, options, scored, probs, i, blocked, by)
+        return was(w_, v, m, every, scored, probs, i, blocked, by)
 
     def photo(d):
         shots.append([d, {o: [[round(w.vits[a].rel_to(b)[i], 3) for i in IX] for a, b in ((EVA, o), (o, EVA))] for o in others},
@@ -336,20 +347,20 @@ def posed(who: str, poses: dict[str, tuple], seeds: int = 40, over=None, back: d
                 ensure(w, one, two)
         if urge:
             w.story["urge"][f"{who}|{T.COURT}"] = [w.time, urge]
-        _, options, scored, _ = deciding.survey(w, v)
-        both = [(o, z) for o, z in zip(options, scored) if o.target in poses]
-        options, scored = [o for o, _ in both], [z for _, z in both]
+        _, every, scored, _ = deciding.survey(w, v)
+        both = [(o, z) for o, z in zip(every, scored) if o.target in poses]
+        every, scored = [o for o, _ in both], [z for _, z in both]
         probs = deciding.C.probabilities([x for x, _ in scored], *deciding.C.settings(w, v))
         seen = 0.0
         for o in poses:
-            mine = [k for k, x in enumerate(options) if x.target == o]
+            mine = [k for k, x in enumerate(every) if x.target == o]
             for name, test in KINDS.items():
-                out[o][name].append(sum(probs[k] for k in mine if test(options[k].a)))
-            love = [k for k in mine if KINDS["romance"](options[k].a)]
+                out[o][name].append(sum(probs[k] for k in mine if test(every[k].a)))
+            love = [k for k in mine if KINDS["romance"](every[k].a)]
             seen += sum(probs[k] for k in love)
             if love:
                 k = max(love, key=lambda k: probs[k])
-                for _, label, z in options[k].extra:
+                for _, label, z in every[k].extra:
                     if z < -0.05:
                         out[o]["contra"][label] += z / seeds
             for name, act in (("sim ao café", "convidar_cafe"), ("sim ao flerte", "flertar")):
