@@ -83,7 +83,7 @@ Pergunta: as histórias entre Eva, Beatriz e Otávio são possíveis, e o que as
 - São possíveis pela regra e improváveis na cidade. Nenhum bloqueio é dirigido aos três. **[observado]**
 - Conversar não cria laço: 1.587 lados sem registro ao fim de 24 vidas, nenhum com apego. **[observado]**
 - Os casais nascem de amizades escritas na ficha. Entregues a pares sorteados, criaram 15 casais em 10 pares diferentes. **[observado em condição controlada]**
-- Sete mudanças foram medidas e nenhuma foi aplicada. Uma está pronta para revisão. Nenhuma criou um casal que já não existisse. **[proposto]**
+- Sete mudanças foram medidas e nenhuma foi aplicada. Uma está pronta para revisão. Nenhuma criou um par novo de casal. **[proposto]**
 
 Ver [a auditoria](../../VITS_V04_EVA_STORYLINE_REACHABILITY_AUDIT.md), a página `VITS_V04_EVA_REACHABILITY_LAB.html` e os diffs em `propostas/`.
 
