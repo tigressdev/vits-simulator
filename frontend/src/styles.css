@@ -461,10 +461,10 @@ h4 { font: 700 16px/1.2 var(--sans); margin: 14px 0 2px; }
 .lab .receipt { background: var(--papel); }
 .lab .figures { margin-top: 16px; }
 .lab .section .more { border-top: 1px solid var(--risco); }
-.recipe { display: grid; gap: 12px; margin-top: 12px; }
+.recipe { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 12px; }
 .lab > .recipe { padding: 14px; }
-.recipe > label { display: grid; gap: 3px; font-weight: 700; }
-.recipe > label:has(input[type="range"]) { grid-template-columns: 82px 1fr 34px; align-items: center; }
+.recipe > label { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; font-weight: 700; }
+.recipe > label:has(input[type="range"]) { grid-template-columns: 82px minmax(0, 1fr) 34px; align-items: center; }
 .recipe .row input { flex: 1; min-width: 0; }
 .pick { display: flex; gap: 10px; align-items: center; font-weight: 700; margin-top: 14px; }
 .pick select { flex: 1; font-weight: 400; }
