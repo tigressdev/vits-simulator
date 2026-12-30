@@ -1,0 +1,30 @@
+braco,descricao,ramos,parametros
+V03,"V0.3, tudo desligado",nenhum,{}
+V031,V0.3.1 completa,V31-P+V31-N+V31-M+V31-S,{}
+so-L,V0.3.1 e causas específicas,V31-P+V31-N+V31-M+V31-S+V4-L,{}
+so-C,V0.3.1 e consolidação,V31-P+V31-N+V31-M+V31-S+V4-C,{}
+so-Q,V0.3.1 e química física,V31-P+V31-N+V31-M+V31-S+V4-Q,{}
+so-E,V0.3.1 e ocasiões,V31-P+V31-N+V31-M+V31-S+V4-E,{}
+so-I,V0.3.1 e iniciativa e cansaço,V31-P+V31-N+V31-M+V31-S+V4-I,{}
+so-M,V0.3.1 e memória subjetiva,V31-P+V31-N+V31-M+V31-S+V4-M,{}
+so-A,V0.3.1 e sem teto de idade,V31-P+V31-N+V31-M+V31-S+V4-A,{}
+so-O,V0.3.1 e orientação em descoberta (com química),V31-P+V31-N+V31-M+V31-S+V4-O+V4-Q,{}
+so-S,V0.3.1 e status com limiares,V31-P+V31-N+V31-M+V31-S+V4-S,{}
+so-T,V0.3.1 e entendimento tácito,V31-P+V31-N+V31-M+V31-S+V4-T,{}
+so-F,V0.3.1 e fichas aprovadas (com química),V31-P+V31-N+V31-M+V31-S+V4-F+V4-Q,{}
+convivio,"V0.3.1, causas, consolidação, química e ocasiões",V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E,{}
+TUDO,V0.4 completa,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+sem-C,V0.4 sem consolidação,V31-P+V31-N+V31-M+V31-S+V4-L+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+sem-Q,V0.4 sem química física,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+sem-E,V0.4 sem ocasiões,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+sem-I,V0.4 sem iniciativa e cansaço,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+sem-M,V0.4 sem memória subjetiva,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+sem-A,V0.4 sem sem teto de idade,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-O+V4-S+V4-T+V4-F,{}
+sem-O,V0.4 sem orientação em descoberta,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-S+V4-T+V4-F,{}
+sem-S,V0.4 sem status com limiares,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-T+V4-F,{}
+sem-T,V0.4 sem entendimento tácito,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-F,{}
+sem-F,V0.4 sem fichas aprovadas,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T,{}
+N5,"V0.4 com drive_independence em 0,5",V31-P+V31-M+V31-S+V4-N5+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F,{}
+P-JANTAR,V0.4 e a proposta: jantar de Íris e Raul,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-JANTAR,{}
+P-LUCA,V0.4 e a proposta: Luca em descoberta,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-LUCA,{}
+P-EVABEA,V0.4 e a proposta: Eva e Beatriz no leilão,V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-EVABEA,{}
