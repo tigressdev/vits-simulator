@@ -33,7 +33,7 @@ Beijo em 0 de 40 vidas na V0.4, 0 de 40 na V0.3.1 e 0 de 40 na V0.3.
 **Semente 116** (a menor). Íris: 20 → 24. Raul: 88 → 50.
 - dia 3: Íris e Raul chegaram a: conversa pessoal. Um guarda-chuva emprestado.
 - dia 24: A atração de Raul por Íris caiu de 88 para 78. Causa: uma quebra de confiança e recusas.
-- dia 38: A atração de Raul por Íris caiu de 78 para 67. Causa: uma quebra de confiança e uma conversa que fluiu ou não.
+- dia 38: A atração de Raul por Íris caiu de 78 para 67. Causa: uma quebra de confiança e uma conversa.
 - dia 58: A atração de Raul por Íris caiu de 67 para 55. Causa: a proximidade e mágoa.
 
 **Semente 131** (a do meio). Íris: 20 → 19. Raul: 88 → 78.
@@ -77,7 +77,7 @@ Beijo em 33 de 40 vidas na V0.4, 36 de 40 na V0.3.1 e 37 de 40 na V0.3.
 
 **Semente 114** (a do meio). Eva: 30 → 42. Nilo: 46 → 85.
 - dia 3: Nilo e Eva chegaram a: conversa pessoal. Nilo trocou mensagens com Eva.
-- dia 11: A atração de Nilo por Eva subiu de 46 para 56. Causa: admiração e uma conversa que fluiu ou não.
+- dia 11: A atração de Nilo por Eva subiu de 46 para 56. Causa: admiração e uma conversa.
 - dia 16: A atração de Nilo por Eva subiu de 56 para 67. Causa: admiração e a presença.
 - dia 20: Eva e Nilo chegaram a: encontro a dois. Café no Café Dois Relógios.
 - dia 21: A atração de Nilo por Eva subiu de 67 para 77. Causa: a presença e admiração.
@@ -97,14 +97,14 @@ Beijo em 8 de 40 vidas na V0.4, 0 de 40 na V0.3.1 e 0 de 40 na V0.3.
 - nenhum acontecimento registrado entre os dois
 
 **Semente 109** (a do meio). Eva: 0 → 59. Davi: 0 → 18.
-- dia 6: A atração de Eva por Davi subiu de 0 para 10. Causa: uma conversa que fluiu ou não e respeito.
-- dia 11: A atração de Eva por Davi subiu de 10 para 21. Causa: uma conversa que fluiu ou não e ligações.
-- dia 18: A atração de Eva por Davi subiu de 21 para 31. Causa: uma conversa que fluiu ou não e respeito.
-- dia 27: A atração de Eva por Davi subiu de 31 para 42. Causa: o humor e uma conversa que fluiu ou não.
-- dia 32: A atração de Davi por Eva subiu de 0 para 10. Causa: uma conversa que fluiu ou não e elogios.
+- dia 6: A atração de Eva por Davi subiu de 0 para 10. Causa: uma conversa e respeito.
+- dia 11: A atração de Eva por Davi subiu de 10 para 21. Causa: uma conversa e ligações.
+- dia 18: A atração de Eva por Davi subiu de 21 para 31. Causa: uma conversa e respeito.
+- dia 27: A atração de Eva por Davi subiu de 31 para 42. Causa: o humor e uma conversa.
+- dia 32: A atração de Davi por Eva subiu de 0 para 10. Causa: uma conversa e elogios.
 
 **Semente 118** (a maior). Eva: 0 → 87. Davi: 0 → 62.
-- dia 8: A atração de Eva por Davi subiu de 2 para 12. Causa: respeito e uma conversa que fluiu ou não.
+- dia 8: A atração de Eva por Davi subiu de 2 para 12. Causa: respeito e uma conversa.
 - dia 9: A atração de Davi por Eva subiu de 1 para 14. Causa: admiração e confiança.
 - dia 11: A atração de Eva por Davi subiu de 12 para 23. Causa: um desabafo e respeito.
 - dia 13: A atração de Davi por Eva subiu de 14 para 26. Causa: o humor e confiança.
@@ -223,7 +223,7 @@ Beijo em 0 de 40 vidas na V0.4, 0 de 40 na V0.3.1 e 0 de 40 na V0.3.
 **Semente 104** (a do meio). Nina: 20 → 19. Gael: 44 → 32.
 - dia 27: Gael parou de procurar Nina. Causa: recusas repetidas. Tentativas: 7. Recusas: 3.
 - dia 38: Gael deixou de procurar, e Nina sentiu: alívio.
-- dia 54: A atração de Gael por Nina caiu de 44 para 33. Causa: recusas e uma conversa que fluiu ou não.
+- dia 54: A atração de Gael por Nina caiu de 44 para 33. Causa: recusas e uma conversa.
 
 **Semente 131** (a maior). Nina: 20 → 20. Gael: 44 → 43.
 - dia 14: Nina recusou o ponto e o jantar. Durante um tempo, Gael não propõe nada a Nina.
@@ -238,17 +238,17 @@ Beijo em 0 de 40 vidas na V0.4, 0 de 40 na V0.3.1 e 0 de 40 na V0.3.
 - nenhum acontecimento registrado entre os dois
 
 **Semente 111** (a do meio). Cauê: 0 → 58. Rosa: 0 → 0.
-- dia 8: A atração de Cauê por Rosa subiu de 0 para 11. Causa: uma conversa que fluiu ou não e admiração.
-- dia 13: A atração de Cauê por Rosa subiu de 11 para 22. Causa: uma conversa que fluiu ou não e admiração.
-- dia 22: A atração de Cauê por Rosa subiu de 22 para 30. Causa: uma conversa que fluiu ou não e admiração.
-- dia 47: A atração de Cauê por Rosa subiu de 30 para 40. Causa: admiração e uma conversa que fluiu ou não.
+- dia 8: A atração de Cauê por Rosa subiu de 0 para 11. Causa: uma conversa e admiração.
+- dia 13: A atração de Cauê por Rosa subiu de 11 para 22. Causa: uma conversa e admiração.
+- dia 22: A atração de Cauê por Rosa subiu de 22 para 30. Causa: uma conversa e admiração.
+- dia 47: A atração de Cauê por Rosa subiu de 30 para 40. Causa: admiração e uma conversa.
 - dia 57: A atração de Cauê por Rosa subiu de 40 para 51. Causa: admiração e respeito.
 
 **Semente 124** (a maior). Cauê: 0 → 90. Rosa: 0 → 0.
-- dia 6: A atração de Cauê por Rosa subiu de 2 para 14. Causa: uma conversa que fluiu ou não e o que um ensinou ao outro.
-- dia 9: A atração de Cauê por Rosa subiu de 14 para 25. Causa: uma conversa que fluiu ou não e admiração.
+- dia 6: A atração de Cauê por Rosa subiu de 2 para 14. Causa: uma conversa e o que um ensinou ao outro.
+- dia 9: A atração de Cauê por Rosa subiu de 14 para 25. Causa: uma conversa e admiração.
 - dia 11: A atração de Cauê por Rosa subiu de 25 para 32. Causa: ajuda no dia a dia e admiração.
-- dia 14: A atração de Cauê por Rosa subiu de 32 para 42. Causa: ajuda no dia a dia e uma conversa que fluiu ou não.
+- dia 14: A atração de Cauê por Rosa subiu de 32 para 42. Causa: ajuda no dia a dia e uma conversa.
 - dia 17: A atração de Cauê por Rosa subiu de 42 para 53. Causa: ajuda no dia a dia e admiração.
 
 ## Raul e Beatriz
@@ -262,7 +262,7 @@ Beijo em 0 de 40 vidas na V0.4, 0 de 40 na V0.3.1 e 0 de 40 na V0.3.
 - dia 20: Beatriz reparou em Raul. O que chamou atenção: a voz.
 
 **Semente 104** (a maior). Raul: 0 → 24. Beatriz: 0 → 6.
-- dia 8: A atração de Raul por Beatriz subiu de 2 para 12. Causa: prestígio e uma conversa que fluiu ou não.
+- dia 8: A atração de Raul por Beatriz subiu de 2 para 12. Causa: prestígio e uma conversa.
 
 ## Davi e Ada
 

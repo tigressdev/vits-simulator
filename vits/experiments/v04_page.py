@@ -37,6 +37,7 @@ def ci(x, digits=2) -> str:
 
 def sentence(ev: list, who: dict) -> str:
     _, k, p, cause, z = ev
+    cause = str(cause).replace("uma conversa que fluiu ou não", "uma conversa")      # the wording of the first runs
     a, b = (who.get(p[0], p[0]), who.get(p[1], p[1]) if len(p) > 1 else "")
     if k == "atracao":
         return f"A atração de {a} por {b} {'subiu' if z['to'] > z['frm'] else 'caiu'} de {number(100 * z['frm'], 0)} para {number(100 * z['to'], 0)}. Causa: {cause}."

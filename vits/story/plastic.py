@@ -38,7 +38,7 @@ WHY_PT = {"convivio": "a convivência", "admiracao": "admiração", "respeito": 
 #: A thing of value changed hands. Accepting it teaches nothing about wanting the giver; feeling bought still can put somebody off.
 MATERIAL = frozenset(("dar_dinheiro", "pedir_emprestimo", "oferecer_presente"))
 #: With ``cause_ledger`` the company of an hour is told by what filled it, never by a word that fits everything.
-HOUR = {"conversar": "uma conversa que fluiu ou não", "puxar_assunto": "o assunto que um puxou", "desabafar": "um desabafo", "confidenciar": "um segredo dividido", "ajudar": "ajuda no dia a dia", "ensinar": "o que um ensinou ao outro",
+HOUR = {"conversar": "uma conversa", "puxar_assunto": "o assunto que um puxou", "desabafar": "um desabafo", "confidenciar": "um segredo dividido", "ajudar": "ajuda no dia a dia", "ensinar": "o que um ensinou ao outro",
         "debater": "um debate", "fofocar": "rir dos outros juntos", "telefonar": "ligações", "mensagem": "mensagens", "relembrar": "lembranças em comum", "elogiar": "elogios", "flertar": "um flerte", "sair_juntos": "um passeio a dois",
         "encontro": "uma saída combinada", "convivio": "uma noite entre muita gente", "beijar": "um beijo", "noite_juntos": "a noite que passaram", "cuidar_do_outro": "cuidado recebido", "conversa_franca": "uma conversa franca",
         "perguntar_passado": "perguntas sobre a vida do outro", "convidar_cafe": "um convite para café", "convidar_jantar": "um convite para jantar", "discutir": "uma discussão", "confrontar": "um confronto", "cobrar": "uma cobrança",

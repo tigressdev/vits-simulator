@@ -86,7 +86,7 @@ def run(job: dict) -> dict:
     ties = {o: [t["kind"], t["rung"], t["climate"]] for o in others for t in (tie(w, EVA, o),) if t}
     return {"seed": job["seed"], "days": job["days"], "shots": shots, "worth": worth, "worth_all": {k: round(x["x"], 3) for k, x in S.get("worth", {}).items()}, "from": {k: round(x, 3) for k, x in S.get("worth", {}).get(EVA, {}).get("from", {}).items()},
             "events": evs, "why": why, "talks": {o: (e.met.get(o) or (0, 0))[1] - met0[o] for o in others if (e.met.get(o) or (0, 0))[1] > met0[o]}, "ties": ties,
-            "memories": {o: [lived(EVA, o), lived(o, EVA)] for o in TWO}, "projects": list(e.stats["projects"]), "between": between, "talks_bo": (w.vits[BEA].met.get(OTA) or (0, 0))[1] - bo0, "others": {o: round(max((w.vits[o].rel_to(x)[V.ATTRACTION] for x in others if x != o), default=0.0), 3) for o in others}, "doors_all": sum(x["kind"] == "porta" for x in S["log"]),
+            "memories": {o: [lived(EVA, o), lived(o, EVA)] for o in others if o in TWO or any("deed" in m and m["about"] and m["about"][0] == o for m in e.memories)}, "projects": list(e.stats["projects"]), "between": between, "talks_bo": (w.vits[BEA].met.get(OTA) or (0, 0))[1] - bo0, "others": {o: round(max((w.vits[o].rel_to(x)[V.ATTRACTION] for x in others if x != o), default=0.0), 3) for o in others}, "doors_all": sum(x["kind"] == "porta" for x in S["log"]),
             "problems": engine.problems(w), "seconds": round(time.perf_counter() - t0, 2)}
 
 

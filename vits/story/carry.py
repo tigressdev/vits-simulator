@@ -85,14 +85,14 @@ def daily(w) -> None:
                 x["from"][o] = x["from"].get(o, 0.0) + step
         if abs(x["x"] - x["told"]) >= 0.12:
             up, who = x["x"] > x["told"], max(sorted(x["from"]), key=lambda z: x["from"][z], default="")
-            log(w, "confianca", [vid, who] if who else [vid], "ter sido ouvido por alguém que admira" if up else "o efeito passou, ou veio uma crítica", frm=round(x["told"], 3), to=round(x["x"], 3))
+            log(w, "confianca", [vid, who] if who else [vid], "a atenção de alguém que admira" if up else "o efeito passou, ou veio uma crítica", frm=round(x["told"], 3), to=round(x["x"], 3))
             x["told"] = x["x"]
 
 
 def motive(w, v) -> tuple:
     """One more reason to do something of one's own."""
     z = of(w, v.id)
-    return (("context", "Confiança que ficou de ter sido ouvido", w.p.carry_weight * z * capacity(v)),) if z > 0.03 else ()
+    return (("context", "Confiança que outras pessoas deixaram", w.p.carry_weight * z * capacity(v)),) if z > 0.03 else ()
 
 
 # -- a door that opens ------------------------------------------------------------------------------------------
