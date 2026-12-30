@@ -1,0 +1,651 @@
+{
+ "seed": 88,
+ "days": 45,
+ "people": [
+  "vit.beatriz",
+  "vit.otavio"
+ ],
+ "first_anywhere": {
+  "index": 7,
+  "day": 0.26,
+  "a": {
+   "id": 567,
+   "day": 0.27,
+   "kind": "impulso",
+   "act": "",
+   "who": [
+    "vit.yara",
+    "vit.raul"
+   ],
+   "text": "Yara e Raul: um impulso (Contar o que esconde)."
+  },
+  "b": {
+   "id": 566,
+   "day": 0.26,
+   "kind": "lembranca",
+   "act": "",
+   "who": [
+    "vit.amalia",
+    "vit.teo"
+   ],
+   "text": "Amália foi procurar outra coisa e demorou na gaveta. Era um metrônomo parado."
+  }
+ },
+ "first_here": {
+  "index": 0,
+  "day": 3.54,
+  "a": {
+   "id": 4109,
+   "day": 3.54,
+   "kind": "soube",
+   "act": "",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Beatriz acreditou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Não tinha visto. Tinha ouvido com atenção."
+  },
+  "b": {
+   "id": 5594,
+   "day": 4.63,
+   "kind": "soube",
+   "act": "",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Para Otávio, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento."
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.beatriz|vit.otavio": {
+     "ab": [
+      0.44,
+      0.34,
+      0.0,
+      0.0,
+      0.22,
+      0.34,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.187,
+      0.252,
+      0.0
+     ],
+     "ba": [
+      0.48,
+      0.46,
+      0.0,
+      0.0,
+      0.36,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.291,
+      0.289,
+      0.0
+     ]
+    }
+   },
+   "final": {
+    "vit.beatriz|vit.otavio": {
+     "ab": [
+      -0.862,
+      -0.814,
+      0.0,
+      0.0,
+      0.062,
+      0.969,
+      0.268,
+      0.0,
+      0.02,
+      0.0,
+      0.174,
+      0.0,
+      0.175,
+      0.0,
+      0.097,
+      0.181
+     ],
+     "ba": [
+      -0.912,
+      -0.865,
+      0.0,
+      0.0,
+      0.071,
+      0.971,
+      0.075,
+      0.0,
+      0.021,
+      0.0,
+      0.119,
+      0.0,
+      0.209,
+      0.0,
+      0.038,
+      0.065
+     ]
+    }
+   },
+   "events": [
+    {
+     "id": 4109,
+     "day": 3.54,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Beatriz acreditou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "viu os dois no casarão dos Valença",
+     "times": 1
+    },
+    {
+     "id": 4156,
+     "day": 3.56,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Para Otávio, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no casarão dos Valença",
+     "times": 1
+    },
+    {
+     "id": 6922,
+     "day": 6.08,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Uma frase entrou na cabeça de Beatriz e sentou: Inês e Marta têm alguma coisa. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    },
+    {
+     "id": 8390,
+     "day": 7.14,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Otávio não sabia. Agora também não sabia, mas de outro jeito: Davi e Inês andam se encontrando?",
+     "act": "",
+     "cause": "ouviu Tomás contar",
+     "times": 2
+    },
+    {
+     "id": 9593,
+     "day": 8.35,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Otávio acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 2
+    },
+    {
+     "id": 17776,
+     "day": 15.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "Chá de terça. Amália recebe às terças. O bule não tem tampa, mas as perguntas têm. Ela ergue a xícara e quer saber quem é a moça.",
+     "scene": "cha_de_terca",
+     "choice": "",
+     "by": "",
+     "why": []
+    },
+    {
+     "id": 17778,
+     "day": 15.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'É a Noa, vovó. Minha contadora', disse Tomás. 'De novo?', perguntou Amália. Não ficou claro a quem.",
+     "scene": "cha_de_terca",
+     "choice": "Dizer que é a contadora",
+     "by": "vit.tomas",
+     "why": [
+      "Autonomia",
+      "Honestidade",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 22279,
+     "day": 19.45,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Para Beatriz, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no casarão dos Valença",
+     "times": 1
+    },
+    {
+     "id": 30435,
+     "day": 26.61,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "Otávio contou a versão de sempre, com as pausas nos lugares de sempre. Inês escreveu tudo e, no fim, pôs aspas. Uma no começo e outra no fim.",
+     "scene": "sem_aspas",
+     "choice": "Contar a versão de sempre",
+     "by": "vit.otavio",
+     "why": [
+      "Reconhecimento",
+      "Medo de se expor",
+      "Tradição"
+     ]
+    },
+    {
+     "id": 37520,
+     "day": 33.1,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Beatriz começou a somar: Eva e Nilo andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    },
+    {
+     "id": 42356,
+     "day": 36.96,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Otávio não sabia. Agora também não sabia, mas de outro jeito: Amália e Téo andam se encontrando?",
+     "act": "",
+     "cause": "carta",
+     "times": 1
+    },
+    {
+     "id": 46170,
+     "day": 40.25,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Uma frase entrou na cabeça de Otávio e sentou: Ada e Íris andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "ouviu Luca contar",
+     "times": 1
+    },
+    {
+     "id": 46981,
+     "day": 40.96,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Beatriz começou a somar: Amália e Téo andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "carta",
+     "times": 1
+    },
+    {
+     "id": 48915,
+     "day": 42.31,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Beatriz não sabia. Agora também não sabia, mas de outro jeito: Ada e Íris andam se encontrando?",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    }
+   ],
+   "climates": {},
+   "open": [
+    "Beatriz e Otávio não têm uma relação amorosa neste ponto."
+   ],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.beatriz|vit.otavio": {
+     "ab": [
+      0.44,
+      0.34,
+      0.0,
+      0.0,
+      0.22,
+      0.34,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.187,
+      0.252,
+      0.0
+     ],
+     "ba": [
+      0.48,
+      0.46,
+      0.0,
+      0.0,
+      0.36,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.291,
+      0.289,
+      0.0
+     ]
+    }
+   },
+   "final": {
+    "vit.beatriz|vit.otavio": {
+     "ab": [
+      -0.842,
+      -0.771,
+      0.0,
+      0.0,
+      0.098,
+      0.928,
+      0.364,
+      0.0,
+      0.015,
+      0.0,
+      0.176,
+      0.0,
+      0.155,
+      0.0,
+      0.132,
+      0.231
+     ],
+     "ba": [
+      -0.833,
+      -0.746,
+      0.0,
+      0.003,
+      0.16,
+      0.828,
+      0.308,
+      0.0,
+      0.015,
+      0.0,
+      0.13,
+      0.0,
+      0.185,
+      0.0,
+      0.125,
+      0.203
+     ]
+    }
+   },
+   "events": [
+    {
+     "id": 5594,
+     "day": 4.63,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Para Otávio, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois na Estação da Lua",
+     "times": 1
+    },
+    {
+     "id": 9502,
+     "day": 7.96,
+     "kind": "achou",
+     "who": [
+      "vit.otavio",
+      "vit.beatriz"
+     ],
+     "text": "Na terceira gaveta, embaixo das luvas de leilão, havia uma caderneta com o nome dela, e só o dela. Foi Otávio quem viu.",
+     "act": "",
+     "cause": "estava à vista",
+     "times": 1
+    },
+    {
+     "id": 9504,
+     "day": 7.96,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Otávio acreditou: Beatriz tem dinheiro guardado e deixou a casa no aperto. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "caderneta",
+     "times": 1
+    },
+    {
+     "id": 16698,
+     "day": 14.15,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Otávio começou a somar: Davi e Inês andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    },
+    {
+     "id": 18224,
+     "day": 15.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "Chá de terça. Amália recebe às terças. O bule não tem tampa, mas as perguntas têm. Ela ergue a xícara e quer saber quem é a moça.",
+     "scene": "cha_de_terca",
+     "choice": "",
+     "by": "",
+     "why": []
+    },
+    {
+     "id": 18229,
+     "day": 15.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'É a Noa, vovó. Minha contadora', disse Tomás. 'De novo?', perguntou Amália. Não ficou claro a quem.",
+     "scene": "cha_de_terca",
+     "choice": "Dizer que é a contadora",
+     "by": "vit.tomas",
+     "why": [
+      "Autonomia",
+      "Honestidade",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 18239,
+     "day": 15.5,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'Noa Varela', disse ela. 'Corretora. O seu neto me deve uma moeda e uma conversa.' Amália pousou o bule. 'Então a senhora fique para o jantar.'",
+     "scene": "cha_de_terca",
+     "choice": "Apresentar-se ela mesma",
+     "by": "vit.noa",
+     "why": [
+      "Reconhecimento",
+      "Assertividade",
+      "Autonomia"
+     ]
+    },
+    {
+     "id": 19648,
+     "day": 16.96,
+     "kind": "soube",
+     "who": [
+      "vit.otavio"
+     ],
+     "text": "Para Otávio, estava decidido: Amália e Téo andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "carta",
+     "times": 1
+    },
+    {
+     "id": 20176,
+     "day": 17.38,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Uma frase entrou na cabeça de Beatriz e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 2
+    },
+    {
+     "id": 31161,
+     "day": 26.61,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "'Eu guardei as cartas', disse Otávio. 'Ela não era instável. Eu é que precisava que fosse.' Inês escreveu a frase devagar e não achou onde pôr aspas.",
+     "scene": "sem_aspas",
+     "choice": "Dizer que escondeu as cartas",
+     "by": "vit.otavio",
+     "why": [
+      "O que viveu com Inês",
+      "Afeto por Inês",
+      "Depois disso não existe a parte em que ele é a vítima"
+     ]
+    },
+    {
+     "id": 31174,
+     "day": 26.62,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.ines",
+      "vit.otavio"
+     ],
+     "text": "'Preciso de um tempo sem a sua voz', disse Inês. Fechou o caderno. Naquela casa, para não ouvir Otávio, é preciso avisar também a escada.",
+     "scene": "sem_aspas",
+     "choice": "Dizer que precisa de um tempo sem ouvi-lo",
+     "by": "vit.ines",
+     "why": [
+      "Autonomia",
+      "O que viveu com Otávio",
+      "Ressentimento por Otávio"
+     ]
+    },
+    {
+     "id": 32660,
+     "day": 27.96,
+     "kind": "soube",
+     "who": [
+      "vit.beatriz"
+     ],
+     "text": "Beatriz acreditou: Amália e Téo andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "carta",
+     "times": 1
+    },
+    {
+     "id": 36310,
+     "day": 31.38,
+     "kind": "contato",
+     "who": [
+      "vit.tomas",
+      "vit.beatriz"
+     ],
+     "text": "Tomás jurou segredo e contou: alguém viu: Amália e Téo andam se encontrando. Jurou depois, para dar tempo. Beatriz pensou numa coisa antiga. “Tomás atendeu no primeiro toque.”",
+     "act": "contar_boato",
+     "cause": "contar_boato",
+     "times": 2
+    },
+    {
+     "id": 49587,
+     "day": 42.59,
+     "kind": "recusa",
+     "who": [
+      "vit.celia",
+      "vit.otavio"
+     ],
+     "text": "Célia pediu. Otávio disse não. A conversa continuou sobre outra coisa, com um buraco no meio.",
+     "act": "contar_boato",
+     "cause": "vontade de companhia",
+     "times": 1
+    }
+   ],
+   "climates": {},
+   "open": [
+    "Beatriz e Otávio não têm uma relação amorosa neste ponto."
+   ],
+   "problems": []
+  }
+ ],
+ "storyline": "K",
+ "titles": [
+  "Cenário neutro",
+  "A reserva secreta (K1)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:K1"
+ ]
+}

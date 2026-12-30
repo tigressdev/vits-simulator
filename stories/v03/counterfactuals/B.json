@@ -1,0 +1,1032 @@
+{
+ "seed": 11,
+ "days": 45,
+ "people": [
+  "vit.ivo",
+  "vit.yara",
+  "vit.raul",
+  "vit.marta"
+ ],
+ "first_anywhere": {
+  "index": 0,
+  "day": 0.05,
+  "a": {
+   "id": 319,
+   "day": 0.05,
+   "kind": "impulso",
+   "act": "",
+   "who": [
+    "vit.amalia",
+    "vit.teo"
+   ],
+   "text": "Amália e Téo: um impulso (Voltar a quem ficou para trás)."
+  },
+  "b": {
+   "id": 314,
+   "day": 0.05,
+   "kind": "contato",
+   "act": "cuidar_do_outro",
+   "who": [
+    "vit.yara",
+    "vit.raul"
+   ],
+   "text": "Yara separou o remédio do coração de Raul e pôs um copo de água em cima do jornal, bem na fotografia dele. Veio à cabeça de Raul: “Quando o coração falhou, Yara ficou oito noites numa cadeira de plástico e corrigiu a dosagem do soro. O médico agradeceu. Eu também.”"
+  }
+ },
+ "first_here": {
+  "index": 0,
+  "day": 0.05,
+  "a": {
+   "id": 1138,
+   "day": 0.59,
+   "kind": "contato",
+   "act": "cuidar_do_outro",
+   "who": [
+    "vit.ivo",
+    "vit.marta"
+   ],
+   "text": "Ivo pôs um alfinete novo no mapa de Marta, no lugar certo e sem ela pedir. Era a esquina onde tinham se conhecido."
+  },
+  "b": {
+   "id": 314,
+   "day": 0.05,
+   "kind": "contato",
+   "act": "cuidar_do_outro",
+   "who": [
+    "vit.yara",
+    "vit.raul"
+   ],
+   "text": "Yara separou o remédio do coração de Raul e pôs um copo de água em cima do jornal, bem na fotografia dele. Veio à cabeça de Raul: “Quando o coração falhou, Yara ficou oito noites numa cadeira de plástico e corrigiu a dosagem do soro. O médico agradeceu. Eu também.”"
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.ivo|vit.yara": {
+     "ab": [
+      0.2,
+      0.44,
+      0.24,
+      0.66,
+      0.74,
+      0.2,
+      0.36,
+      0.02,
+      0.3,
+      0.07,
+      0.1,
+      0.0,
+      0.16,
+      0.385,
+      0.42,
+      0.233
+     ],
+     "ba": [
+      0.24,
+      0.46,
+      0.2,
+      0.58,
+      0.7,
+      0.1,
+      0.4,
+      0.02,
+      0.3,
+      0.06,
+      0.1,
+      0.0,
+      0.18,
+      0.429,
+      0.433,
+      0.253
+     ],
+     "kind": "passado",
+     "climate": "fim",
+     "rung": 6,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.7,
+      0.72,
+      0.48,
+      0.72,
+      0.78,
+      0.42,
+      0.92,
+      0.86,
+      0.05,
+      0.24,
+      0.56,
+      0.04,
+      0.22,
+      0.529,
+      0.794,
+      0.752
+     ],
+     "ba": [
+      0.68,
+      0.56,
+      0.44,
+      0.42,
+      0.54,
+      0.34,
+      0.9,
+      0.84,
+      0.05,
+      0.18,
+      0.46,
+      0.03,
+      0.36,
+      0.42,
+      0.708,
+      0.733
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.ivo|vit.marta": {
+     "ab": [
+      0.62,
+      0.54,
+      0.4,
+      0.56,
+      0.62,
+      0.18,
+      0.74,
+      0.72,
+      0.08,
+      0.2,
+      0.58,
+      0.0,
+      0.08,
+      0.548,
+      0.664,
+      0.595
+     ],
+     "ba": [
+      0.64,
+      0.58,
+      0.42,
+      0.58,
+      0.66,
+      0.14,
+      0.74,
+      0.7,
+      0.08,
+      0.2,
+      0.58,
+      0.0,
+      0.06,
+      0.578,
+      0.68,
+      0.59
+     ],
+     "kind": "casamento",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.ivo|vit.yara": {
+     "ab": [
+      0.227,
+      0.452,
+      0.226,
+      0.66,
+      0.742,
+      0.121,
+      0.423,
+      0.113,
+      0.371,
+      0.082,
+      0.087,
+      0.0,
+      0.16,
+      0.437,
+      0.449,
+      0.28
+     ],
+     "ba": [
+      0.254,
+      0.47,
+      0.193,
+      0.58,
+      0.704,
+      0.075,
+      0.467,
+      0.128,
+      0.374,
+      0.079,
+      0.106,
+      0.0,
+      0.18,
+      0.456,
+      0.459,
+      0.306
+     ],
+     "kind": "passado",
+     "climate": "fim",
+     "rung": 6,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.713,
+      0.741,
+      0.478,
+      0.724,
+      0.785,
+      0.413,
+      0.938,
+      0.781,
+      0.0,
+      0.213,
+      0.592,
+      0.0,
+      0.205,
+      0.568,
+      0.806,
+      0.739
+     ],
+     "ba": [
+      0.758,
+      0.655,
+      0.457,
+      0.427,
+      0.566,
+      0.322,
+      0.909,
+      0.83,
+      0.0,
+      0.151,
+      0.683,
+      0.0,
+      0.301,
+      0.531,
+      0.747,
+      0.735
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.296,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.ivo|vit.marta": {
+     "ab": [
+      0.748,
+      0.648,
+      0.482,
+      0.571,
+      0.633,
+      0.159,
+      0.867,
+      0.821,
+      0.0,
+      0.191,
+      0.639,
+      0.0,
+      0.05,
+      0.667,
+      0.756,
+      0.706
+     ],
+     "ba": [
+      0.781,
+      0.697,
+      0.509,
+      0.589,
+      0.677,
+      0.151,
+      0.888,
+      0.834,
+      0.0,
+      0.216,
+      0.655,
+      0.0,
+      0.037,
+      0.7,
+      0.785,
+      0.724
+     ],
+     "kind": "casamento",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.155,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 6196,
+     "day": 5.33,
+     "kind": "soube",
+     "who": [
+      "vit.ivo"
+     ],
+     "text": "Ivo começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Célia contou",
+     "times": 1
+    },
+    {
+     "id": 8305,
+     "day": 7.0,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê?",
+     "act": "",
+     "cause": "Eva contou",
+     "times": 1
+    },
+    {
+     "id": 9443,
+     "day": 8.05,
+     "kind": "soube",
+     "who": [
+      "vit.marta"
+     ],
+     "text": "Para Marta, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "Célia contou",
+     "times": 1
+    },
+    {
+     "id": 11315,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Yara encheu o copo até dois dedos da borda e o deixou na cabeceira, ao lado dos óculos que ele procurava.",
+     "scene": "copo_agua",
+     "choice": "Encher o copo, como sempre",
+     "by": "vit.yara",
+     "why": [
+      "Apego: Raul",
+      "Conscienciosidade",
+      "Família"
+     ]
+    },
+    {
+     "id": 11319,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul virou para o lado da parede e respirou como quem dorme. Yara conhece a respiração dele dormindo. Não era aquela.",
+     "scene": "copo_agua",
+     "choice": "Virar para o lado da parede",
+     "by": "vit.raul",
+     "why": [
+      "O que viveu com Yara",
+      "Assertividade",
+      "Ressentimento por Yara"
+     ]
+    },
+    {
+     "id": 16266,
+     "day": 14.06,
+     "kind": "soube",
+     "who": [
+      "vit.ivo"
+     ],
+     "text": "Uma frase entrou na cabeça de Ivo e sentou: Ada e Íris andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Célia contou",
+     "times": 1
+    },
+    {
+     "id": 23824,
+     "day": 20.64,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Raul acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "viu os dois no Café Dois Relógios",
+     "times": 1
+    },
+    {
+     "id": 23825,
+     "day": 20.64,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Para Yara, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no Café Dois Relógios",
+     "times": 1
+    },
+    {
+     "id": 25641,
+     "day": 22.44,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Entendi', disse Raul. Era uma palavra que ele usava pouco e saiu enferrujada, mas saiu.",
+     "scene": "duas_saidas",
+     "choice": "Agradecer a clareza e fazer o que ela disse",
+     "by": "vit.raul",
+     "why": [
+      "A frase dela não deixou dúvida",
+      "O que viveu com Íris",
+      "Respeito por Íris"
+     ]
+    },
+    {
+     "id": 28350,
+     "day": 25.05,
+     "kind": "soube",
+     "who": [
+      "vit.marta"
+     ],
+     "text": "Marta começou a somar: Ada e Íris andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Célia contou",
+     "times": 1
+    },
+    {
+     "id": 29777,
+     "day": 26.27,
+     "kind": "cena",
+     "who": [
+      "vit.celia",
+      "vit.ivo",
+      "vit.malu",
+      "vit.marta",
+      "vit.nilo"
+     ],
+     "text": "Ivo pediu desculpa por extenso, com data e motivo. Marta leu em voz alta, riscou um advérbio e aprovou o resto.",
+     "scene": "pauta_do_almoco",
+     "choice": "Pedir desculpa por extenso",
+     "by": "vit.ivo",
+     "why": [
+      "Apego: Marta",
+      "Amabilidade",
+      "Família"
+     ]
+    },
+    {
+     "id": 31749,
+     "day": 27.64,
+     "kind": "soube",
+     "who": [
+      "vit.ivo"
+     ],
+     "text": "Ivo acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "viu os dois no Café Dois Relógios",
+     "times": 1
+    },
+    {
+     "id": 38473,
+     "day": 33.65,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: Nina disse não ao pedido de Luca?",
+     "act": "",
+     "cause": "Eva contou",
+     "times": 1
+    },
+    {
+     "id": 51015,
+     "day": 44.5,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Uma frase entrou na cabeça de Raul e sentou: Davi e Eva têm alguma coisa. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Noa contou",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.ivo|vit.yara": [],
+    "vit.raul|vit.yara": [],
+    "vit.ivo|vit.marta": []
+   },
+   "open": [
+    "Entre Raul e Yara continua um assunto: a cidade inteira cabe na agenda de Raul, e o jantar não."
+   ],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.ivo|vit.yara": {
+     "ab": [
+      0.2,
+      0.44,
+      0.06,
+      0.66,
+      0.74,
+      0.2,
+      0.1,
+      0.0,
+      0.3,
+      0.0,
+      0.08,
+      0.0,
+      0.0,
+      0.338,
+      0.342,
+      0.082
+     ],
+     "ba": [
+      0.24,
+      0.46,
+      0.06,
+      0.58,
+      0.7,
+      0.1,
+      0.1,
+      0.0,
+      0.3,
+      0.0,
+      0.08,
+      0.0,
+      0.0,
+      0.382,
+      0.343,
+      0.082
+     ]
+    },
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.7,
+      0.72,
+      0.48,
+      0.72,
+      0.78,
+      0.34,
+      0.92,
+      0.86,
+      0.05,
+      0.24,
+      0.56,
+      0.04,
+      0.14,
+      0.571,
+      0.794,
+      0.752
+     ],
+     "ba": [
+      0.68,
+      0.56,
+      0.44,
+      0.42,
+      0.54,
+      0.28,
+      0.9,
+      0.84,
+      0.05,
+      0.18,
+      0.46,
+      0.03,
+      0.24,
+      0.459,
+      0.708,
+      0.733
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.ivo|vit.marta": {
+     "ab": [
+      0.62,
+      0.54,
+      0.4,
+      0.56,
+      0.62,
+      0.18,
+      0.74,
+      0.72,
+      0.08,
+      0.2,
+      0.58,
+      0.0,
+      0.08,
+      0.548,
+      0.664,
+      0.595
+     ],
+     "ba": [
+      0.64,
+      0.58,
+      0.42,
+      0.58,
+      0.66,
+      0.14,
+      0.74,
+      0.7,
+      0.08,
+      0.2,
+      0.58,
+      0.0,
+      0.06,
+      0.578,
+      0.68,
+      0.59
+     ],
+     "kind": "casamento",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.ivo|vit.yara": {
+     "ab": [
+      0.198,
+      0.44,
+      0.086,
+      0.66,
+      0.742,
+      0.131,
+      0.09,
+      0.0,
+      0.407,
+      0.034,
+      0.097,
+      0.0,
+      0.0,
+      0.367,
+      0.338,
+      0.076
+     ],
+     "ba": [
+      0.235,
+      0.463,
+      0.058,
+      0.58,
+      0.704,
+      0.077,
+      0.09,
+      0.005,
+      0.407,
+      0.026,
+      0.097,
+      0.0,
+      0.0,
+      0.39,
+      0.339,
+      0.076
+     ]
+    },
+    "vit.raul|vit.yara": {
+     "ab": [
+      0.632,
+      0.672,
+      0.439,
+      0.722,
+      0.795,
+      0.487,
+      0.934,
+      0.775,
+      0.0,
+      0.117,
+      0.444,
+      0.0,
+      0.152,
+      0.481,
+      0.773,
+      0.734
+     ],
+     "ba": [
+      0.603,
+      0.452,
+      0.404,
+      0.423,
+      0.561,
+      0.539,
+      0.908,
+      0.799,
+      0.0,
+      0.083,
+      0.537,
+      0.0,
+      0.243,
+      0.342,
+      0.68,
+      0.725
+     ],
+     "kind": "casamento",
+     "climate": "equilibrio_inquieto",
+     "rung": 7,
+     "tension": 0.389,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.ivo|vit.marta": {
+     "ab": [
+      0.791,
+      0.67,
+      0.508,
+      0.575,
+      0.639,
+      0.184,
+      0.886,
+      0.83,
+      0.0,
+      0.215,
+      0.736,
+      0.0,
+      0.049,
+      0.682,
+      0.78,
+      0.721
+     ],
+     "ba": [
+      0.798,
+      0.716,
+      0.528,
+      0.59,
+      0.678,
+      0.193,
+      0.89,
+      0.834,
+      0.0,
+      0.219,
+      0.708,
+      0.0,
+      0.037,
+      0.694,
+      0.792,
+      0.725
+     ],
+     "kind": "casamento",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.166,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 6015,
+     "day": 5.22,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Raul acreditou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "viu os dois na cobertura dos Varela",
+     "times": 1
+    },
+    {
+     "id": 6016,
+     "day": 5.22,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Para Yara, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois na cobertura dos Varela",
+     "times": 1
+    },
+    {
+     "id": 12360,
+     "day": 10.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Yara secou o copo e o guardou de boca para baixo. Levou mais tempo do que levaria para enchê-lo.",
+     "scene": "copo_agua",
+     "choice": "Guardar o copo no armário",
+     "by": "vit.yara",
+     "why": [
+      "O que viveu com Raul",
+      "Ele vai notar. É para notar",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 12365,
+     "day": 10.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul virou para o lado da parede e respirou como quem dorme. Yara conhece a respiração dele dormindo. Não era aquela.",
+     "scene": "copo_agua",
+     "choice": "Virar para o lado da parede",
+     "by": "vit.raul",
+     "why": [
+      "O que viveu com Yara",
+      "Assertividade",
+      "Ressentimento por Yara"
+     ]
+    },
+    {
+     "id": 13723,
+     "day": 12.12,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara começou a somar: Nina disse não ao pedido de Luca. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Eva contou",
+     "times": 2
+    },
+    {
+     "id": 21816,
+     "day": 19.27,
+     "kind": "cena",
+     "who": [
+      "vit.celia",
+      "vit.ivo",
+      "vit.malu",
+      "vit.marta",
+      "vit.nilo"
+     ],
+     "text": "Ivo apresentou recurso. Alegou que a fenda não respeita horário comercial. Marta indeferiu com a boca cheia.",
+     "scene": "pauta_do_almoco",
+     "choice": "Recorrer da decisão",
+     "by": "vit.ivo",
+     "why": [
+      "Competência",
+      "Autonomia",
+      "Amabilidade"
+     ]
+    },
+    {
+     "id": 23739,
+     "day": 20.64,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Raul acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "viu os dois no Café Dois Relógios",
+     "times": 2
+    },
+    {
+     "id": 23740,
+     "day": 20.64,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Para Yara, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no Café Dois Relógios",
+     "times": 1
+    },
+    {
+     "id": 25760,
+     "day": 22.5,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: dona Amália e seu Téo já foram outra coisa um para o outro?",
+     "act": "",
+     "cause": "ouviu Tomás contar",
+     "times": 1
+    },
+    {
+     "id": 28899,
+     "day": 25.44,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Vamos chegar a um meio-termo', disse Raul. Íris abriu a porta e ficou segurando a maçaneta até ele achar o meio-termo do lado de fora.",
+     "scene": "duas_saidas",
+     "choice": "Responder como quem negocia",
+     "by": "vit.raul",
+     "why": [
+      "Poder",
+      "Medo de ouvir um não",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 39523,
+     "day": 34.48,
+     "kind": "clima",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul levantou a voz. Yara levantou um dado. A casa inteira escolheu um cômodo distante.",
+     "act": "",
+     "cause": "uma discussão que Yara começou",
+     "times": 1
+    },
+    {
+     "id": 42113,
+     "day": 36.98,
+     "kind": "soube",
+     "who": [
+      "vit.yara"
+     ],
+     "text": "Uma frase entrou na cabeça de Yara e sentou: Cauê e Nina andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Eva contou",
+     "times": 1
+    },
+    {
+     "id": 43510,
+     "day": 38.31,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Raul não sabia. Agora também não sabia, mas de outro jeito: dona Amália e seu Téo já foram outra coisa um para o outro?",
+     "act": "",
+     "cause": "Gael contou",
+     "times": 1
+    },
+    {
+     "id": 45342,
+     "day": 39.96,
+     "kind": "clima",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul e Yara chegaram a uma paz com manual de instruções.",
+     "act": "",
+     "cause": "a briga cansou antes dos dois",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.raul|vit.yara": [
+     [
+      34.48,
+      "clima",
+      "equilibrio_inquieto",
+      "conflito",
+      "uma discussão que Yara começou"
+     ],
+     [
+      39.96,
+      "clima",
+      "conflito",
+      "equilibrio_inquieto",
+      "a briga cansou antes dos dois"
+     ]
+    ],
+    "vit.ivo|vit.marta": []
+   },
+   "open": [
+    "Ivo e Yara não têm uma relação amorosa neste ponto.",
+    "Entre Raul e Yara continua um assunto: Yara elogia o concreto e nunca o homem que o pagou."
+   ],
+   "problems": []
+  }
+ ],
+ "storyline": "B",
+ "titles": [
+  "Cenário neutro",
+  "E se o caso nunca tivesse existido (CF-A0)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:CF-A0"
+ ]
+}

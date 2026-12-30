@@ -1,0 +1,1028 @@
+{
+ "seed": 87,
+ "days": 45,
+ "people": [
+  "vit.ada",
+  "vit.iris",
+  "vit.raul"
+ ],
+ "first_anywhere": {
+  "index": 11,
+  "day": 0.43,
+  "a": {
+   "id": 824,
+   "day": 0.43,
+   "kind": "contato",
+   "act": "puxar_assunto",
+   "who": [
+    "vit.iris",
+    "vit.ada"
+   ],
+   "text": "Ada e Íris conversaram sobre plantões que não acabam. Nas pausas nenhuma das duas procurou o que dizer."
+  },
+  "b": {
+   "id": 826,
+   "day": 0.43,
+   "kind": "contato",
+   "act": "puxar_assunto",
+   "who": [
+    "vit.iris",
+    "vit.ada"
+   ],
+   "text": "Íris contou as saídas do lugar em voz alta. Ada disse que tinha mais uma, atrás da caixa-d'água. Íris riu. Ada pensou numa coisa antiga. “Às duas da manhã Íris sentou no meu banco e não perguntou por que eu estava ali. Tomamos café de garrafa. Ela contou as portas do vagão em voz alta.”"
+  }
+ },
+ "first_here": {
+  "index": 1,
+  "day": 0.43,
+  "a": {
+   "id": 824,
+   "day": 0.43,
+   "kind": "contato",
+   "act": "puxar_assunto",
+   "who": [
+    "vit.iris",
+    "vit.ada"
+   ],
+   "text": "Ada e Íris conversaram sobre plantões que não acabam. Nas pausas nenhuma das duas procurou o que dizer."
+  },
+  "b": {
+   "id": 826,
+   "day": 0.43,
+   "kind": "contato",
+   "act": "puxar_assunto",
+   "who": [
+    "vit.iris",
+    "vit.ada"
+   ],
+   "text": "Íris contou as saídas do lugar em voz alta. Ada disse que tinha mais uma, atrás da caixa-d'água. Íris riu. Ada pensou numa coisa antiga. “Às duas da manhã Íris sentou no meu banco e não perguntou por que eu estava ali. Tomamos café de garrafa. Ela contou as portas do vagão em voz alta.”"
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.36,
+      0.5,
+      0.42,
+      0.5,
+      0.62,
+      0.0,
+      0.22,
+      0.1,
+      0.54,
+      0.24,
+      0.32,
+      0.0,
+      0.0,
+      0.512,
+      0.405,
+      0.165
+     ],
+     "ba": [
+      0.44,
+      0.58,
+      0.48,
+      0.56,
+      0.62,
+      0.0,
+      0.24,
+      0.1,
+      0.58,
+      0.28,
+      0.36,
+      0.0,
+      0.0,
+      0.567,
+      0.451,
+      0.177
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 2,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.iris|vit.raul": {
+     "ab": [
+      0.04,
+      0.12,
+      0.2,
+      0.3,
+      0.34,
+      0.0,
+      0.03,
+      0.0,
+      0.78,
+      0.04,
+      0.08,
+      0.0,
+      0.0,
+      0.243,
+      0.156,
+      0.031
+     ],
+     "ba": [
+      0.18,
+      0.36,
+      0.88,
+      0.56,
+      0.62,
+      0.0,
+      0.18,
+      0.1,
+      0.95,
+      0.24,
+      0.24,
+      0.0,
+      0.0,
+      0.486,
+      0.328,
+      0.14
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 1,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.627,
+      0.64,
+      0.555,
+      0.554,
+      0.649,
+      0.01,
+      0.56,
+      0.41,
+      0.032,
+      0.196,
+      0.784,
+      0.0,
+      0.0,
+      0.696,
+      0.62,
+      0.412
+     ],
+     "ba": [
+      0.661,
+      0.701,
+      0.607,
+      0.587,
+      0.642,
+      0.043,
+      0.513,
+      0.355,
+      0.034,
+      0.215,
+      0.784,
+      0.0,
+      0.0,
+      0.703,
+      0.624,
+      0.373
+     ],
+     "kind": "namoro",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.045,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.iris|vit.raul": {
+     "ab": [
+      0.124,
+      0.16,
+      0.218,
+      0.3,
+      0.355,
+      0.0,
+      0.06,
+      0.0,
+      0.616,
+      0.124,
+      0.288,
+      0.0,
+      0.0,
+      0.284,
+      0.199,
+      0.055
+     ],
+     "ba": [
+      0.246,
+      0.379,
+      0.88,
+      0.571,
+      0.629,
+      0.016,
+      0.196,
+      0.034,
+      0.715,
+      0.376,
+      0.313,
+      0.0,
+      0.0,
+      0.507,
+      0.36,
+      0.144
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 2,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 8863,
+     "day": 7.47,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Íris pediu contrato, valor e testemunha. 'Prefiro dever à Câmara', disse. Raul mandou bater três vias e ficou olhando a assinatura dela secar.",
+     "scene": "terreo",
+     "choice": "Aceitar com contrato público e aluguel escrito",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Conscienciosidade",
+      "Três semanas de papel"
+     ]
+    },
+    {
+     "id": 9859,
+     "day": 8.45,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.yara"
+     ],
+     "text": "Íris escreveu o nome de um colega e disse que era melhor assim. 'Melhor para quem?', perguntou Yara. 'Para a senhora poder dizer tudo', respondeu Íris.",
+     "scene": "guarda_chuva_no_canto",
+     "choice": "Encaminhar Yara a outro médico",
+     "by": "vit.iris",
+     "why": [
+      "Conscienciosidade",
+      "Ela vai perguntar por quê",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 10180,
+     "day": 8.62,
+     "kind": "cena",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Íris molhou o papel na pia até o sobrenome virar uma mancha azul. O que ela quiser saber, vai ter de perguntar a alguém que possa responder.",
+     "scene": "segundo_sobrenome",
+     "choice": "Deixar paciente ser paciente",
+     "by": "vit.iris",
+     "why": [
+      "Conscienciosidade",
+      "Segurança",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 11207,
+     "day": 9.62,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada virou a chave e o terceiro vagão acendeu de ponta a ponta. 'Linha livre', disse. Íris entrou sem contar as portas.",
+     "scene": "vagao_aceso",
+     "choice": "Acender um vagão inteiro para ela",
+     "by": "vit.ada",
+     "why": [
+      "Romance",
+      "Esperança no vínculo: Íris",
+      "Afeto"
+     ]
+    },
+    {
+     "id": 11211,
+     "day": 9.62,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "'Eu quero. Devagar', disse Íris. Ada respondeu que tinha trabalhado a vida inteira com horários, e que atrasado não era o mesmo que cancelado.",
+     "scene": "vagao_aceso",
+     "choice": "Dizer que quer, e que precisa ir devagar",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Esperança no vínculo: Ada",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 11241,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul virou para o lado da parede e respirou como quem dorme. Yara conhece a respiração dele dormindo. Não era aquela.",
+     "scene": "copo_agua",
+     "choice": "Virar para o lado da parede",
+     "by": "vit.raul",
+     "why": [
+      "O que viveu com Yara",
+      "Assertividade",
+      "Ressentimento por Yara"
+     ]
+    },
+    {
+     "id": 17552,
+     "day": 15.44,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Eu não quero que o senhor venha aqui sem ser por trabalho', disse Íris. Não explicou, não pediu desculpa e não sorriu para amaciar.",
+     "scene": "duas_saidas",
+     "choice": "Dizer não com a frase inteira",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Segurança",
+      "Esperança no vínculo: Raul"
+     ]
+    },
+    {
+     "id": 17556,
+     "day": 15.44,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Entendi', disse Raul. Era uma palavra que ele usava pouco e saiu enferrujada, mas saiu.",
+     "scene": "duas_saidas",
+     "choice": "Agradecer a clareza e fazer o que ela disse",
+     "by": "vit.raul",
+     "why": [
+      "A frase dela não deixou dúvida",
+      "Respeito por Íris",
+      "O que viveu com Íris"
+     ]
+    },
+    {
+     "id": 23477,
+     "day": 20.5,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.luca"
+     ],
+     "text": "'Tenho dias ruins', disse Íris. Luca não perguntou o tamanho. Tocou a música errada do começo ao fim até ela rir.",
+     "scene": "voz_em_la_menor",
+     "choice": "Contar que tem dias ruins, e não por quê",
+     "by": "vit.iris",
+     "why": [
+      "O que viveu com Luca",
+      "Afeto por Luca",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 29050,
+     "day": 25.57,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.bia",
+      "vit.iris",
+      "vit.lua",
+      "vit.teo"
+     ],
+     "text": "'Mãe, a Ada e eu estamos juntas', disse Íris. A panela tampou sozinha. Ada pediu licença para se sentar, como se faz em cabine alheia.",
+     "scene": "mais_um_prato",
+     "choice": "Dizer quem Ada é",
+     "by": "vit.iris",
+     "why": [
+      "Medo de se expor",
+      "Autonomia",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 33817,
+     "day": 29.5,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "'Houve uma noite', disse Íris. 'Não vou contar.' Ada concordou com a cabeça, sem perguntar o número do trem.",
+     "scene": "a_parte_que_cabe",
+     "choice": "Dizer que houve uma noite, e que não vai contar qual",
+     "by": "vit.iris",
+     "why": [
+      "O que viveu com Ada",
+      "Medo de se expor",
+      "Confiança por Ada"
+     ]
+    },
+    {
+     "id": 33831,
+     "day": 29.51,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada não disse nada por um tempo comprido. Era o contrário de não ter o que dizer.",
+     "scene": "a_parte_que_cabe",
+     "choice": "Ficar ali, sem perguntar",
+     "by": "vit.ada",
+     "why": [
+      "O que viveu com Íris",
+      "Respeito por Íris",
+      "Autonomia"
+     ]
+    },
+    {
+     "id": 41780,
+     "day": 36.5,
+     "kind": "fase",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Íris escolheu a cadeira, a hora e o assunto. Ofereceu o resto.",
+     "act": "",
+     "cause": "lembranças antigas",
+     "times": 1
+    },
+    {
+     "id": 43176,
+     "day": 37.64,
+     "kind": "soube",
+     "who": [
+      "vit.raul"
+     ],
+     "text": "Raul soube: Davi e Inês andam se encontrando. Pela primeira vez em anos não ligou para ninguém.",
+     "act": "",
+     "cause": "viu os dois no Café Dois Relógios",
+     "times": 2
+    }
+   ],
+   "climates": {
+    "vit.ada|vit.iris": [
+     [
+      6.55,
+      "passo",
+      2,
+      4,
+      "café na Estação da Lua"
+     ],
+     [
+      23.49,
+      "passo",
+      4,
+      5,
+      "Ada beijou Íris"
+     ],
+     [
+      25.57,
+      "passo",
+      5,
+      7,
+      "Íris disse à mãe quem Ada é"
+     ],
+     [
+      25.57,
+      "vinculo",
+      "aproximacao",
+      "namoro",
+      "Íris disse à mãe quem Ada é"
+     ]
+    ],
+    "vit.iris|vit.raul": [
+     [
+      5.13,
+      "passo",
+      1,
+      2,
+      "Raul trocou mensagens com Íris"
+     ]
+    ]
+   },
+   "open": [
+    "Raul quer mais do que Íris."
+   ],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.36,
+      0.5,
+      0.42,
+      0.5,
+      0.62,
+      0.0,
+      0.22,
+      0.1,
+      0.54,
+      0.24,
+      0.32,
+      0.0,
+      0.0,
+      0.512,
+      0.405,
+      0.165
+     ],
+     "ba": [
+      0.44,
+      0.64,
+      0.48,
+      0.56,
+      0.62,
+      0.0,
+      0.24,
+      0.1,
+      0.58,
+      0.28,
+      0.46,
+      0.0,
+      0.0,
+      0.578,
+      0.454,
+      0.177
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 2,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.iris|vit.raul": {
+     "ab": [
+      0.04,
+      0.12,
+      0.2,
+      0.3,
+      0.34,
+      0.0,
+      0.03,
+      0.0,
+      0.78,
+      0.04,
+      0.08,
+      0.0,
+      0.0,
+      0.243,
+      0.156,
+      0.031
+     ],
+     "ba": [
+      0.18,
+      0.36,
+      0.88,
+      0.56,
+      0.62,
+      0.0,
+      0.18,
+      0.1,
+      0.95,
+      0.24,
+      0.24,
+      0.0,
+      0.0,
+      0.486,
+      0.328,
+      0.14
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 1,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.ada|vit.iris": {
+     "ab": [
+      0.626,
+      0.645,
+      0.558,
+      0.536,
+      0.644,
+      0.027,
+      0.559,
+      0.412,
+      0.031,
+      0.213,
+      0.8,
+      0.199,
+      0.0,
+      0.653,
+      0.617,
+      0.412
+     ],
+     "ba": [
+      0.699,
+      0.75,
+      0.627,
+      0.581,
+      0.641,
+      0.031,
+      0.542,
+      0.372,
+      0.032,
+      0.251,
+      0.83,
+      0.0,
+      0.0,
+      0.735,
+      0.649,
+      0.394
+     ],
+     "kind": "namoro",
+     "climate": "parceria",
+     "rung": 7,
+     "tension": 0.065,
+     "apart": 0,
+     "repairs": 0
+    },
+    "vit.iris|vit.raul": {
+     "ab": [
+      0.006,
+      0.069,
+      0.198,
+      0.3,
+      0.33,
+      0.133,
+      0.034,
+      0.0,
+      0.646,
+      0.107,
+      0.129,
+      0.0,
+      0.0,
+      0.168,
+      0.142,
+      0.035
+     ],
+     "ba": [
+      0.228,
+      0.377,
+      0.876,
+      0.57,
+      0.628,
+      0.043,
+      0.203,
+      0.043,
+      0.745,
+      0.374,
+      0.405,
+      0.002,
+      0.0,
+      0.491,
+      0.355,
+      0.149
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 2,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 3867,
+     "day": 3.38,
+     "kind": "cena",
+     "who": [
+      "vit.eva",
+      "vit.nilo",
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul ofereceu um cargo, uma sala e um cartão com o nome dela. O cartão já estava impresso.",
+     "scene": "protesto_varela",
+     "choice": "Oferecer a ela a coordenação do projeto social da empresa",
+     "by": "vit.raul",
+     "why": [
+      "Reconhecimento",
+      "Poder",
+      "Pode soar como compra"
+     ]
+    },
+    {
+     "id": 5114,
+     "day": 4.45,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "Raul falou de metragem, caução e prazo. Íris anotou tudo. Quando ele saiu, a chuva tinha parado e nenhum dos dois tinha mencionado a chuva.",
+     "scene": "guarda_chuva",
+     "choice": "Falar do aluguel e só do aluguel",
+     "by": "vit.raul",
+     "why": [
+      "Apego: Yara",
+      "Riqueza",
+      "Compromisso: Yara"
+     ]
+    },
+    {
+     "id": 8859,
+     "day": 7.47,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Íris pediu contrato, valor e testemunha. 'Prefiro dever à Câmara', disse. Raul mandou bater três vias e ficou olhando a assinatura dela secar.",
+     "scene": "terreo",
+     "choice": "Aceitar com contrato público e aluguel escrito",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Conscienciosidade",
+      "Três semanas de papel"
+     ]
+    },
+    {
+     "id": 10147,
+     "day": 8.62,
+     "kind": "cena",
+     "who": [
+      "vit.iris"
+     ],
+     "text": "Íris escreveu duas páginas à mãe. Assinou, leu, tirou o começo e depois tirou a assinatura. Sobrou uma pergunta de ninguém para ninguém.",
+     "scene": "segundo_sobrenome",
+     "choice": "Escrever uma carta e não mandar",
+     "by": "vit.iris",
+     "why": [
+      "Ninguém responde ao que não foi enviado",
+      "Autonomia",
+      "Afeto"
+     ]
+    },
+    {
+     "id": 11142,
+     "day": 9.62,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada virou a chave e o terceiro vagão acendeu de ponta a ponta. 'Linha livre', disse. Íris entrou sem contar as portas.",
+     "scene": "vagao_aceso",
+     "choice": "Acender um vagão inteiro para ela",
+     "by": "vit.ada",
+     "why": [
+      "Romance",
+      "Esperança no vínculo: Íris",
+      "Aventura"
+     ]
+    },
+    {
+     "id": 11152,
+     "day": 9.62,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "'Eu quero. Devagar', disse Íris. Ada respondeu que tinha trabalhado a vida inteira com horários, e que atrasado não era o mesmo que cancelado.",
+     "scene": "vagao_aceso",
+     "choice": "Dizer que quer, e que precisa ir devagar",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Romance",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 11191,
+     "day": 9.64,
+     "kind": "cena",
+     "who": [
+      "vit.raul",
+      "vit.yara"
+     ],
+     "text": "Raul virou para o lado da parede e respirou como quem dorme. Yara conhece a respiração dele dormindo. Não era aquela.",
+     "scene": "copo_agua",
+     "choice": "Virar para o lado da parede",
+     "by": "vit.raul",
+     "why": [
+      "O que viveu com Yara",
+      "Assertividade",
+      "Ressentimento por Yara"
+     ]
+    },
+    {
+     "id": 23423,
+     "day": 20.51,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.luca"
+     ],
+     "text": "'Tenho dias ruins', disse Íris. Luca não perguntou o tamanho. Tocou a música errada do começo ao fim até ela rir.",
+     "scene": "voz_em_la_menor",
+     "choice": "Contar que tem dias ruins, e não por quê",
+     "by": "vit.iris",
+     "why": [
+      "O que viveu com Luca",
+      "Afeto por Luca",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 25740,
+     "day": 22.57,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.bia",
+      "vit.iris",
+      "vit.lua",
+      "vit.teo"
+     ],
+     "text": "'Mãe, a Ada e eu estamos juntas', disse Íris. A panela tampou sozinha. Ada pediu licença para se sentar, como se faz em cabine alheia.",
+     "scene": "mais_um_prato",
+     "choice": "Dizer quem Ada é",
+     "by": "vit.iris",
+     "why": [
+      "Medo de se expor",
+      "Autonomia",
+      "Justiça"
+     ]
+    },
+    {
+     "id": 33497,
+     "day": 29.5,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "'Houve uma noite', disse Íris. 'Não vou contar.' Ada concordou com a cabeça, sem perguntar o número do trem.",
+     "scene": "a_parte_que_cabe",
+     "choice": "Dizer que houve uma noite, e que não vai contar qual",
+     "by": "vit.iris",
+     "why": [
+      "O que viveu com Ada",
+      "Medo de se expor",
+      "Confiança por Ada"
+     ]
+    },
+    {
+     "id": 33510,
+     "day": 29.51,
+     "kind": "cena",
+     "who": [
+      "vit.ada",
+      "vit.iris"
+     ],
+     "text": "Ada não disse nada por um tempo comprido. Era o contrário de não ter o que dizer.",
+     "scene": "a_parte_que_cabe",
+     "choice": "Ficar ali, sem perguntar",
+     "by": "vit.ada",
+     "why": [
+      "O que viveu com Íris",
+      "Respeito por Íris",
+      "Autonomia"
+     ]
+    },
+    {
+     "id": 40180,
+     "day": 35.45,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Pode vir', disse Íris. 'Sente ali.' Ali ficava a dois metros. Raul sentou, e pela primeira vez em muitos anos foi do tamanho da cadeira.",
+     "scene": "duas_saidas",
+     "choice": "Dizer que pode vir, e que ela decide a distância",
+     "by": "vit.iris",
+     "why": [
+      "Autonomia",
+      "Romance",
+      "Esperança no vínculo: Raul"
+     ]
+    },
+    {
+     "id": 40192,
+     "day": 35.45,
+     "kind": "cena",
+     "who": [
+      "vit.iris",
+      "vit.raul"
+     ],
+     "text": "'Vamos chegar a um meio-termo', disse Raul. Íris abriu a porta e ficou segurando a maçaneta até ele achar o meio-termo do lado de fora.",
+     "scene": "duas_saidas",
+     "choice": "Responder como quem negocia",
+     "by": "vit.raul",
+     "why": [
+      "Poder",
+      "Medo de ouvir um não",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 50169,
+     "day": 44.34,
+     "kind": "soube",
+     "who": [
+      "vit.ada"
+     ],
+     "text": "Uma frase entrou na cabeça de Ada e sentou: Raul e Íris andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Davi contou",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.ada|vit.iris": [
+     [
+      9.62,
+      "passo",
+      2,
+      4,
+      "combinaram ir devagar"
+     ],
+     [
+      21.49,
+      "passo",
+      4,
+      5,
+      "Íris beijou Ada"
+     ],
+     [
+      22.57,
+      "passo",
+      5,
+      7,
+      "Íris disse à mãe quem Ada é"
+     ],
+     [
+      22.57,
+      "vinculo",
+      "aproximacao",
+      "namoro",
+      "Íris disse à mãe quem Ada é"
+     ]
+    ],
+    "vit.iris|vit.raul": [
+     [
+      16.61,
+      "passo",
+      1,
+      2,
+      "Raul trocou mensagens com Íris"
+     ]
+    ]
+   },
+   "open": [
+    "Ada ainda desconfia de Íris.",
+    "Raul quer mais do que Íris.",
+    "Raul ainda desconfia de Íris."
+   ],
+   "problems": []
+  }
+ ],
+ "storyline": "D",
+ "titles": [
+  "Cenário neutro",
+  "Limites e recuperação (IR-F)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:IR-F"
+ ]
+}

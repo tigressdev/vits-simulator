@@ -1,0 +1,780 @@
+{
+ "seed": 63,
+ "days": 45,
+ "people": [
+  "vit.noa",
+  "vit.tomas"
+ ],
+ "first_anywhere": {
+  "index": 15,
+  "day": 0.56,
+  "a": {
+   "id": 1082,
+   "day": 0.56,
+   "kind": "contato",
+   "act": "mensagem",
+   "who": [
+    "vit.tomas",
+    "vit.noa"
+   ],
+   "text": "Tomás mandou um coração e, logo depois, um prazo. Noa respondeu ao prazo. Noa pensou numa coisa antiga. “Tomás me apresentou à avó como sua contadora.”"
+  },
+  "b": {
+   "id": 1137,
+   "day": 0.59,
+   "kind": "impulso",
+   "act": "",
+   "who": [
+    "vit.eva",
+    "vit.nilo"
+   ],
+   "text": "Eva e Nilo: um impulso (Procurar quem atrai)."
+  }
+ },
+ "first_here": {
+  "index": 0,
+  "day": 0.56,
+  "a": {
+   "id": 1082,
+   "day": 0.56,
+   "kind": "contato",
+   "act": "mensagem",
+   "who": [
+    "vit.tomas",
+    "vit.noa"
+   ],
+   "text": "Tomás mandou um coração e, logo depois, um prazo. Noa respondeu ao prazo. Noa pensou numa coisa antiga. “Tomás me apresentou à avó como sua contadora.”"
+  },
+  "b": {
+   "id": 1547,
+   "day": 1.14,
+   "kind": "recusa",
+   "act": "mensagem",
+   "who": [
+    "vit.tomas",
+    "vit.noa"
+   ],
+   "text": "Tomás escreveu a Noa que estava com saudade. Noa respondeu no dia seguinte, com o número da parcela."
+  }
+ },
+ "worlds": [
+  {
+   "name": "a",
+   "initial": {
+    "vit.noa|vit.tomas": {
+     "ab": [
+      0.5,
+      0.12,
+      0.7,
+      0.2,
+      0.22,
+      0.42,
+      0.46,
+      0.34,
+      0.3,
+      0.5,
+      0.44,
+      0.1,
+      0.4,
+      0.124,
+      0.424,
+      0.34
+     ],
+     "ba": [
+      0.48,
+      0.5,
+      0.72,
+      0.56,
+      0.5,
+      0.0,
+      0.4,
+      0.16,
+      0.26,
+      0.46,
+      0.52,
+      0.05,
+      0.06,
+      0.446,
+      0.495,
+      0.275
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 6,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.noa|vit.tomas": {
+     "ab": [
+      0.295,
+      -0.153,
+      0.411,
+      0.243,
+      0.221,
+      0.425,
+      0.564,
+      0.177,
+      0.056,
+      0.145,
+      0.425,
+      0.0,
+      0.503,
+      0.024,
+      0.373,
+      0.449
+     ],
+     "ba": [
+      0.472,
+      0.437,
+      0.672,
+      0.601,
+      0.504,
+      0.426,
+      0.536,
+      0.169,
+      0.048,
+      0.198,
+      0.597,
+      0.0,
+      0.095,
+      0.32,
+      0.535,
+      0.43
+     ],
+     "kind": "aproximacao",
+     "climate": "suspeita",
+     "rung": 6,
+     "tension": 0.437,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 6795,
+     "day": 5.96,
+     "kind": "clima",
+     "who": [
+      "vit.noa",
+      "vit.tomas"
+     ],
+     "text": "Nada aconteceu entre Noa e Tomás. Era isso que vinha acontecendo.",
+     "act": "",
+     "cause": "coisas pequenas demais para uma briga",
+     "times": 1
+    },
+    {
+     "id": 9208,
+     "day": 7.62,
+     "kind": "soube",
+     "who": [
+      "vit.noa"
+     ],
+     "text": "Noa começou a somar: Tomás anda de olho em Eva. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "a pergunta de Eva",
+     "times": 1
+    },
+    {
+     "id": 9292,
+     "day": 7.96,
+     "kind": "clima",
+     "who": [
+      "vit.noa",
+      "vit.tomas"
+     ],
+     "text": "Havia agora, entre Noa e Tomás, uma pergunta. Ela punha a mesa com eles.",
+     "act": "",
+     "cause": "Noa começou a desconfiar",
+     "times": 3
+    },
+    {
+     "id": 13348,
+     "day": 11.55,
+     "kind": "cena",
+     "who": [
+      "vit.noa",
+      "vit.sol"
+     ],
+     "text": "'E o rádio, já pega a estação?', perguntou Noa. Sol explicou a antena inteira. Depois assinou o desenho com sete pontas e deixou um espaço.",
+     "scene": "oitava_ponta",
+     "choice": "Perguntar do rádio novo",
+     "by": "vit.noa",
+     "why": [
+      "O assunto muda. A pergunta fica embaixo da mesa",
+      "Honestidade",
+      "Conforto"
+     ]
+    },
+    {
+     "id": 17110,
+     "day": 14.6,
+     "kind": "soube",
+     "who": [
+      "vit.tomas"
+     ],
+     "text": "Para Tomás, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no casarão dos Valença",
+     "times": 1
+    },
+    {
+     "id": 17937,
+     "day": 15.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'É a Noa, vovó. Minha contadora', disse Tomás. 'De novo?', perguntou Amália. Não ficou claro a quem.",
+     "scene": "cha_de_terca",
+     "choice": "Dizer que é a contadora",
+     "by": "vit.tomas",
+     "why": [
+      "Autonomia",
+      "Honestidade",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 17950,
+     "day": 15.5,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'Noa Varela', disse ela. 'Corretora. O seu neto me deve uma moeda e uma conversa.' Amália pousou o bule. 'Então a senhora fique para o jantar.'",
+     "scene": "cha_de_terca",
+     "choice": "Apresentar-se ela mesma",
+     "by": "vit.noa",
+     "why": [
+      "Reconhecimento",
+      "Assertividade",
+      "Autonomia"
+     ]
+    },
+    {
+     "id": 21105,
+     "day": 18.48,
+     "kind": "soube",
+     "who": [
+      "vit.tomas"
+     ],
+     "text": "Tomás soube: a história que Otávio conta sobre a mãe dos meninos não é bem assim. Não havia mais o que perguntar, e foi pior.",
+     "act": "",
+     "cause": "Inês mostrou as cartas",
+     "times": 1
+    },
+    {
+     "id": 21117,
+     "day": 18.49,
+     "kind": "cena",
+     "who": [
+      "vit.ines",
+      "vit.tomas"
+     ],
+     "text": "'Ele deve ter tido um motivo', disse Tomás. 'Teve', disse Inês. Os dois olharam para a porta da oficina, onde alguém lixava uma cadeira devagar demais.",
+     "scene": "contas_antigas",
+     "choice": "Dizer que o pai deve ter tido um motivo",
+     "by": "vit.tomas",
+     "why": [
+      "Afeto por Otávio",
+      "O que viveu com Otávio",
+      "Honestidade"
+     ]
+    },
+    {
+     "id": 26153,
+     "day": 22.52,
+     "kind": "soube",
+     "who": [
+      "vit.noa"
+     ],
+     "text": "Noa não sabia. Agora também não sabia, mas de outro jeito: Davi e Inês andam se encontrando?",
+     "act": "",
+     "cause": "Raul contou",
+     "times": 1
+    },
+    {
+     "id": 26959,
+     "day": 23.39,
+     "kind": "soube",
+     "who": [
+      "vit.tomas"
+     ],
+     "text": "Uma frase entrou na cabeça de Tomás e sentou: dona Amália e seu Téo já foram outra coisa um para o outro. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 1
+    },
+    {
+     "id": 27391,
+     "day": 23.6,
+     "kind": "clima",
+     "who": [
+      "vit.noa",
+      "vit.tomas"
+     ],
+     "text": "Noa e Tomás brigaram. A louça assistiu em silêncio.",
+     "act": "",
+     "cause": "uma discussão que Noa começou",
+     "times": 2
+    },
+    {
+     "id": 34832,
+     "day": 30.18,
+     "kind": "soube",
+     "who": [
+      "vit.tomas"
+     ],
+     "text": "Tomás acreditou: Ada e Íris andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 1
+    },
+    {
+     "id": 45785,
+     "day": 39.54,
+     "kind": "soube",
+     "who": [
+      "vit.noa"
+     ],
+     "text": "Uma frase entrou na cabeça de Noa e sentou: Ivo e Íris têm alguma coisa. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Tomás contou",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.noa|vit.tomas": [
+     [
+      5.96,
+      "clima",
+      "parceria",
+      "desgaste",
+      "coisas pequenas demais para uma briga"
+     ],
+     [
+      7.96,
+      "clima",
+      "desgaste",
+      "suspeita",
+      "Noa começou a desconfiar"
+     ],
+     [
+      23.6,
+      "clima",
+      "suspeita",
+      "conflito",
+      "uma discussão que Noa começou"
+     ],
+     [
+      27.96,
+      "clima",
+      "conflito",
+      "distancia",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      28.96,
+      "clima",
+      "distancia",
+      "suspeita",
+      "Noa começou a desconfiar"
+     ],
+     [
+      39.55,
+      "clima",
+      "suspeita",
+      "conflito",
+      "uma discussão que Noa começou"
+     ],
+     [
+      42.96,
+      "clima",
+      "conflito",
+      "distancia",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      43.96,
+      "clima",
+      "distancia",
+      "suspeita",
+      "Noa começou a desconfiar"
+     ]
+    ]
+   },
+   "open": [
+    "Entre Noa e Tomás continua um assunto: a palavra contadora, dita diante do bule sem tampa.",
+    "Noa e Tomás ainda não deram um nome ao que têm.",
+    "Noa ainda desconfia de Tomás."
+   ],
+   "problems": []
+  },
+  {
+   "name": "b",
+   "initial": {
+    "vit.noa|vit.tomas": {
+     "ab": [
+      0.5,
+      0.26,
+      0.7,
+      0.2,
+      0.22,
+      0.3,
+      0.46,
+      0.34,
+      0.3,
+      0.5,
+      0.44,
+      0.1,
+      0.4,
+      0.198,
+      0.431,
+      0.34
+     ],
+     "ba": [
+      0.48,
+      0.5,
+      0.72,
+      0.56,
+      0.5,
+      0.0,
+      0.4,
+      0.16,
+      0.26,
+      0.46,
+      0.52,
+      0.05,
+      0.06,
+      0.446,
+      0.495,
+      0.275
+     ],
+     "kind": "aproximacao",
+     "climate": "parceria",
+     "rung": 6,
+     "tension": 0.0,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "final": {
+    "vit.noa|vit.tomas": {
+     "ab": [
+      0.62,
+      0.178,
+      0.573,
+      0.205,
+      0.203,
+      0.324,
+      0.579,
+      0.205,
+      0.088,
+      0.15,
+      0.437,
+      0.0,
+      0.719,
+      0.207,
+      0.505,
+      0.465
+     ],
+     "ba": [
+      0.549,
+      0.559,
+      0.682,
+      0.605,
+      0.54,
+      0.359,
+      0.513,
+      0.165,
+      0.077,
+      0.225,
+      0.386,
+      0.0,
+      0.077,
+      0.376,
+      0.567,
+      0.414
+     ],
+     "kind": "aproximacao",
+     "climate": "suspeita",
+     "rung": 6,
+     "tension": 0.4,
+     "apart": 0,
+     "repairs": 0
+    }
+   },
+   "events": [
+    {
+     "id": 6010,
+     "day": 5.27,
+     "kind": "soube",
+     "who": [
+      "vit.tomas"
+     ],
+     "text": "Para Tomás, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "viu os dois no casarão dos Valença",
+     "times": 1
+    },
+    {
+     "id": 6640,
+     "day": 5.62,
+     "kind": "soube",
+     "who": [
+      "vit.noa"
+     ],
+     "text": "Noa acreditou: Tomás anda de olho em Eva. Não tinha visto. Tinha ouvido com atenção.",
+     "act": "",
+     "cause": "Eva contou à irmã",
+     "times": 1
+    },
+    {
+     "id": 6655,
+     "day": 5.62,
+     "kind": "cena",
+     "who": [
+      "vit.eva",
+      "vit.noa"
+     ],
+     "text": "'E o que foi que você fez?', perguntou Noa. As duas ouviram a pergunta. Noa ouviu primeiro e não teve como buscá-la.",
+     "scene": "varanda_das_irmas",
+     "choice": "Perguntar o que Eva fez para ele aparecer",
+     "by": "vit.noa",
+     "why": [
+      "Reconhecimento",
+      "Ciúme: Tomás",
+      "Impulsividade"
+     ]
+    },
+    {
+     "id": 6753,
+     "day": 5.96,
+     "kind": "clima",
+     "who": [
+      "vit.noa",
+      "vit.tomas"
+     ],
+     "text": "Noa e Tomás continuaram dormindo do mesmo lado da cama. A dúvida ficou com o meio.",
+     "act": "",
+     "cause": "Noa começou a desconfiar",
+     "times": 2
+    },
+    {
+     "id": 7155,
+     "day": 6.19,
+     "kind": "contato",
+     "who": [
+      "vit.noa",
+      "vit.tomas"
+     ],
+     "text": "Noa perguntou. Tomás disse que não, e disse rápido. Para Tomás, era a prova de que ele importa.",
+     "act": "interrogar",
+     "cause": "interrogar",
+     "times": 1
+    },
+    {
+     "id": 13240,
+     "day": 11.55,
+     "kind": "cena",
+     "who": [
+      "vit.noa",
+      "vit.sol"
+     ],
+     "text": "'E o rádio, já pega a estação?', perguntou Noa. Sol explicou a antena inteira. Depois assinou o desenho com sete pontas e deixou um espaço.",
+     "scene": "oitava_ponta",
+     "choice": "Perguntar do rádio novo",
+     "by": "vit.noa",
+     "why": [
+      "O assunto muda. A pergunta fica embaixo da mesa",
+      "Honestidade",
+      "Conforto"
+     ]
+    },
+    {
+     "id": 15000,
+     "day": 13.16,
+     "kind": "clima",
+     "who": [
+      "vit.noa",
+      "vit.tomas"
+     ],
+     "text": "A briga entre Noa e Tomás começou por uma janela e terminou em outro ano.",
+     "act": "",
+     "cause": "uma discussão que Noa começou",
+     "times": 1
+    },
+    {
+     "id": 17894,
+     "day": 15.49,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'É a Noa, vovó. Minha contadora', disse Tomás. 'De novo?', perguntou Amália. Não ficou claro a quem.",
+     "scene": "cha_de_terca",
+     "choice": "Dizer que é a contadora",
+     "by": "vit.tomas",
+     "why": [
+      "Autonomia",
+      "Honestidade",
+      "Reconhecimento"
+     ]
+    },
+    {
+     "id": 17901,
+     "day": 15.5,
+     "kind": "cena",
+     "who": [
+      "vit.amalia",
+      "vit.beatriz",
+      "vit.ines",
+      "vit.noa",
+      "vit.otavio",
+      "vit.tomas"
+     ],
+     "text": "'Noa Varela', disse ela. 'Corretora. O seu neto me deve uma moeda e uma conversa.' Amália pousou o bule. 'Então a senhora fique para o jantar.'",
+     "scene": "cha_de_terca",
+     "choice": "Apresentar-se ela mesma",
+     "by": "vit.noa",
+     "why": [
+      "Reconhecimento",
+      "Assertividade",
+      "Autonomia"
+     ]
+    },
+    {
+     "id": 20302,
+     "day": 17.65,
+     "kind": "soube",
+     "who": [
+      "vit.tomas"
+     ],
+     "text": "Tomás começou a somar: Amália e Téo andam se encontrando. Faltavam parcelas. Continuou somando.",
+     "act": "",
+     "cause": "Luca contou",
+     "times": 2
+    },
+    {
+     "id": 21129,
+     "day": 18.49,
+     "kind": "cena",
+     "who": [
+      "vit.ines",
+      "vit.tomas"
+     ],
+     "text": "Tomás tirou o paletó, pendurou-o com cuidado, porque era do pai, e saiu. Inês guardou as cartas por data e deixou de fora as que tinham o nome dele.",
+     "scene": "contas_antigas",
+     "choice": "Sair para andar sem o paletó",
+     "by": "vit.tomas",
+     "why": [
+      "Autonomia",
+      "Medo de perder alguém",
+      "Impulsividade"
+     ]
+    },
+    {
+     "id": 27284,
+     "day": 23.97,
+     "kind": "soube",
+     "who": [
+      "vit.noa"
+     ],
+     "text": "Para Noa, estava decidido: Nina disse não ao pedido de Luca. Ninguém pediu o documento.",
+     "act": "",
+     "cause": "ouviu Cauê contar",
+     "times": 2
+    },
+    {
+     "id": 36363,
+     "day": 31.96,
+     "kind": "achou",
+     "who": [
+      "vit.tomas",
+      "vit.amalia"
+     ],
+     "text": "Uma carta para Amália, com letra de gente que aprendeu a escrever devagar. Foi Tomás quem viu.",
+     "act": "",
+     "cause": "estava à vista",
+     "times": 3
+    },
+    {
+     "id": 44287,
+     "day": 38.61,
+     "kind": "soube",
+     "who": [
+      "vit.noa"
+     ],
+     "text": "Uma frase entrou na cabeça de Noa e sentou: Ada e Íris andam se encontrando. Sem prova, sem pressa.",
+     "act": "",
+     "cause": "Cauê contou",
+     "times": 1
+    }
+   ],
+   "climates": {
+    "vit.noa|vit.tomas": [
+     [
+      5.96,
+      "clima",
+      "parceria",
+      "suspeita",
+      "Noa começou a desconfiar"
+     ],
+     [
+      13.16,
+      "clima",
+      "suspeita",
+      "conflito",
+      "uma discussão que Noa começou"
+     ],
+     [
+      17.96,
+      "clima",
+      "conflito",
+      "distancia",
+      "a briga cansou antes dos dois"
+     ],
+     [
+      18.96,
+      "clima",
+      "distancia",
+      "suspeita",
+      "Noa começou a desconfiar"
+     ]
+    ]
+   },
+   "open": [
+    "Entre Noa e Tomás continua um assunto: a palavra namorada, que ele treina e não usa.",
+    "Noa e Tomás ainda não deram um nome ao que têm.",
+    "Noa ainda desconfia de Tomás."
+   ],
+   "problems": []
+  }
+ ],
+ "storyline": "G",
+ "titles": [
+  "Cenário neutro",
+  "E se não houvesse dívida (CF-G1)"
+ ],
+ "scenarios": [
+  "v03",
+  "v03:CF-G1"
+ ]
+}
