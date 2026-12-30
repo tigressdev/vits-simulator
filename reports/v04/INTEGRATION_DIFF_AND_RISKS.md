@@ -31,3 +31,13 @@ Só achados, nenhum código: a necessidade de um caminho claro de desgaste do de
 - Vidas salvas antes da V0.4 abrem com o aviso de que o conteúdo mudou, porque há parâmetros e arquivos novos. A simulação delas segue igual.
 - Ligar uma chave no meio de uma vida salva vale dali em diante. O passado não é recalculado.
 - Se a branch `research/v031-human-relationships` for integrada um dia, os 13 relatórios de mesmo nome precisam ir para outra pasta.
+
+## Como voltar atrás
+
+Tudo da V0.4 nasce desligado, então há três níveis, do mais leve ao mais completo:
+
+1. **Desligar uma peça:** tirar o código dela da lista de cenários, por exemplo `V4-E`. As outras continuam.
+2. **Desligar a V0.4:** usar a cidade sem nenhum `V4-` nem `P4-`. As vidas da V0.2, da V0.3 e da V0.3.1 saem iguais às de antes. `tests/test_v04.py` confere a V0.3 e a V0.3.1 a cada rodada; a V0.2 foi conferida à parte, nesta máquina.
+3. **Desfazer a integração:** se a branch já tiver entrado, `git revert` do commit de integração. Nenhum arquivo de dados antigo foi removido ou renomeado, então não há migração para desfazer.
+
+Vidas salvas com a V0.4 ligada guardam a lista de cenários. Elas não abrem em uma versão sem esses cenários. Exporte antes o que quiser guardar.

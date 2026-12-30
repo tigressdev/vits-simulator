@@ -38,6 +38,21 @@ Nada desta lista virou cânone. Cada item diz o que existe no código e o que fa
 8. **Treze vínculos de mão única.** São intencionais? A lista está no fim deste arquivo.
 9. **Decisões no navegador.** O que você marcou na página de revisão fica salvo só no seu navegador. Exporte o arquivo para entrar no projeto.
 
+## Do dossiê e do addendum de Eva
+
+1. **Quem é Vera?** O dossiê a descreve como artista, dona de oficina e mãe de Nina. No jogo ela é bancária, e Nina é filha de Rosa. Vale só na novela, ou o cânone muda?
+2. **Beatriz e Otávio são irmãos no jogo.** Isso continua?
+3. **Otávio é rico?** No jogo a casa Valença está quebrada e hipotecada.
+4. **Beatriz atriz.** Soma-se a leiloeira, ou fica só na novela?
+5. **Nomes repetidos.** Cecília Amaral e Álvaro Ferraz têm xarás em ramos experimentais. Trocar qual?
+6. **Ficha de Eva.** Reconhecimento sobe de 0,46 para perto de 0,72, como no cenário `P4-PERFIL`? O medo de ser comprada continua?
+7. **Porto Vivo, Teatro Imperial, Fundação Marés e Helena Albuquerque.** Entram no mundo, viram cenário ou ficam na novela?
+8. **Os dois beijos da novela.** São só da novela, ou de uma linha do tempo própria? Nada foi escrito.
+9. **Confiança que passa para outras áreas da vida (`V4-R`).** Essa dimensão nova pode seguir?
+10. **Prestígio pesando na atração.** Deve ir a zero para todos?
+11. **Noa fora de cena.** Entendi que ela não aparece na história de Eva, e continua morando na casa. É isso?
+12. **O dilema do lote (`P4-LOTE`).** A gráfica de Célia serve como terceiro prejudicado, ou você prefere outro?
+
 ## Os treze vínculos de mão única
 
 Quem está à esquerda tem algo escrito sobre quem está à direita. O contrário não está escrito, e o motor começa do zero.

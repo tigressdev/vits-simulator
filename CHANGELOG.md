@@ -1,5 +1,11 @@
 # Mudanças
 
+## Em revisão: 0.4 (`feature/v04-relational-freedom`)
+
+- Química individual, ocasiões de convivência, limite para a insistência, lembranças diferentes da mesma cena, descoberta de atração, entendimento tácito e confiança que passa de uma área da vida para outra. Tudo desligado por padrão.
+- Correções de causa: prestígio e favores com limiares, e causa específica no lugar de "convívio".
+- Laboratório de Eva com dezenove perguntas, em `reports/v04/`.
+
 ## Em revisão: 0.3.1 (`experiment/v031-human-relationships`)
 
 - Atração aprendida, ambição sem supressão, papéis nas lembranças, dinheiro e prestígio, todos desligados por padrão.
