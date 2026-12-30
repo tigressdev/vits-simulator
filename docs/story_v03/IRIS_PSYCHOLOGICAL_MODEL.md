@@ -36,7 +36,7 @@ Um estado também pesa nos gestos, sempre multiplicado pelo que ela **já** sent
 
 A cada seis horas, cada um dos outros sete estados tem uma chance de começar. A chance depende de tensão, dias iguais, solidão, um não recente, confiança, cansaço, trabalho, atenção recebida, insistência, apoio, apego, atração, arrependimento e lembranças. Quem acabou de mudar tende a ficar. Não há ordem escrita: de qualquer estado se pode ir a qualquer outro (T15).
 
-Tempo típico entre mudanças: 6,5 dias. Esse valor foi ajustado olhando só a duração dos estados em três vidas de 30 dias, antes de ver qualquer resultado de romance.
+O parâmetro de permanência é de 6,5 dias. Somadas todas as chances, ela muda na prática a cada quatro dias, em média (100 vidas de 90 dias). O parâmetro foi ajustado olhando só a duração dos estados em três vidas de 30 dias, antes de ver qualquer resultado de romance.
 
 ## O que as lembranças fazem, e o que não fazem
 

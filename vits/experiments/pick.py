@@ -145,13 +145,14 @@ def save(path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")
 
 
-def execute(lines: str = "", jobs: int | None = None, days: int = 45) -> None:
+def execute(lines: str = "", jobs: int | None = None, days: int = 45, ways=(*WAYS, "contrafactual")) -> None:
     from .runner import Pool
     todo, t0 = [], time.time()
     for sid in lines or tr.LINES:
         chosen = choose(sid)
-        todo += [{"do": "tell", "sid": sid, **c} for c in chosen]
-        todo.append({"do": "fork", "sid": sid, "seed": chosen[0]["seed"], "days": days})
+        todo += [{"do": "tell", "sid": sid, **c} for c in chosen if c["way"] in ways]
+        if "contrafactual" in ways:
+            todo.append({"do": "fork", "sid": sid, "seed": chosen[0]["seed"], "days": days})
     with Pool(jobs) as pool:
         for i, out in pool.stream(work, todo):
             j = todo[i]
@@ -167,5 +168,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(prog="python -m vits.experiments.pick")
     ap.add_argument("lines", nargs="?", default="")
     ap.add_argument("--jobs", type=int, default=None)
+    ap.add_argument("--ways", nargs="+", default=(*WAYS, "contrafactual"), choices=(*WAYS, "contrafactual"), help="as duas primeiras só dependem do cenário neutro")
     got = ap.parse_args()
-    execute(got.lines.upper(), got.jobs)
+    execute(got.lines.upper(), got.jobs, ways=got.ways)
