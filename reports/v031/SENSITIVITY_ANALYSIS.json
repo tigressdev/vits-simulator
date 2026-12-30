@@ -1,0 +1,1044 @@
+{
+ "nota": "CALCULADO em laboratório com roteiro imposto: diz o que a regra consegue fazer, não o que acontece na cidade.",
+ "sementes": 10,
+ "perguntas": {
+  "fraca_boas": "0,10 e muitas experiências boas",
+  "fraca_amizade": "0,10 e só conversa boa, sem nada romântico",
+  "fraca_confidencias": "0,10, confidências e admiração",
+  "forte_ruins": "0,80 e experiências ruins repetidas",
+  "forte_uma_ruim": "0,80, uma experiência ruim e a vida segue bem",
+  "duas_noites": "0,20, duas noites ótimas e mais nada",
+  "trinta_e_ausencia": "0,20, um mês bom e depois sessenta dias sem contato"
+ },
+ "resultado": {
+  "referência": {
+   "valor": null,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "spark_step mínimo": {
+   "valor": 0.03,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.127,
+     0.209
+    ],
+    "fraca_confidencias": [
+     0.197,
+     0.277,
+     0.371
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "spark_step máximo": {
+   "valor": 0.25,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.13,
+     0.212
+    ],
+    "fraca_confidencias": [
+     0.203,
+     0.284,
+     0.377
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "spark_days mínimo": {
+   "valor": 2.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.219,
+     0.278,
+     0.337
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.122,
+     0.206
+    ],
+    "fraca_confidencias": [
+     0.197,
+     0.277,
+     0.371
+    ],
+    "forte_ruins": [
+     0.158,
+     0.158,
+     0.159
+    ],
+    "forte_uma_ruim": [
+     0.768,
+     0.768,
+     0.771
+    ],
+    "duas_noites": [
+     0.18,
+     0.18,
+     0.18
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.196,
+     0.245
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": false,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "spark_days máximo": {
+   "valor": 14.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.436,
+     0.48,
+     0.523
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.136,
+     0.216
+    ],
+    "fraca_confidencias": [
+     0.203,
+     0.284,
+     0.377
+    ],
+    "forte_ruins": [
+     0.115,
+     0.116,
+     0.116
+    ],
+    "forte_uma_ruim": [
+     0.808,
+     0.808,
+     0.81
+    ],
+    "duas_noites": [
+     0.183,
+     0.183,
+     0.183
+    ],
+    "trinta_e_ausencia": [
+     0.195,
+     0.201,
+     0.251
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "evidence_days mínimo": {
+   "valor": 7.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.306,
+     0.358,
+     0.409
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.114,
+     0.176
+    ],
+    "fraca_confidencias": [
+     0.186,
+     0.265,
+     0.356
+    ],
+    "forte_ruins": [
+     0.335,
+     0.335,
+     0.336
+    ],
+    "forte_uma_ruim": [
+     0.793,
+     0.793,
+     0.796
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.195,
+     0.243
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "evidence_days máximo": {
+   "valor": 60.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.308,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.211
+    ],
+    "fraca_confidencias": [
+     0.2,
+     0.28,
+     0.374
+    ],
+    "forte_ruins": [
+     0.056,
+     0.058,
+     0.065
+    ],
+    "forte_uma_ruim": [
+     0.776,
+     0.776,
+     0.779
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.198,
+     0.248
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_threshold mínimo": {
+   "valor": 0.02,
+   "dia_90": {
+    "fraca_boas": [
+     0.325,
+     0.377,
+     0.429
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.143,
+     0.226
+    ],
+    "fraca_confidencias": [
+     0.218,
+     0.299,
+     0.392
+    ],
+    "forte_ruins": [
+     0.094,
+     0.095,
+     0.096
+    ],
+    "forte_uma_ruim": [
+     0.765,
+     0.765,
+     0.768
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.192
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.216,
+     0.266
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_threshold máximo": {
+   "valor": 0.2,
+   "dia_90": {
+    "fraca_boas": [
+     0.233,
+     0.234,
+     0.276
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.114,
+     0.133
+    ],
+    "fraca_confidencias": [
+     0.109,
+     0.132,
+     0.221
+    ],
+    "forte_ruins": [
+     0.458,
+     0.458,
+     0.459
+    ],
+    "forte_uma_ruim": [
+     0.816,
+     0.816,
+     0.819
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.19,
+     0.191
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": false,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": false,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_reversal mínimo": {
+   "valor": 0.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_reversal máximo": {
+   "valor": 2.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_rate mínimo": {
+   "valor": 0.05,
+   "dia_90": {
+    "fraca_boas": [
+     0.297,
+     0.347,
+     0.396
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.124,
+     0.202
+    ],
+    "fraca_confidencias": [
+     0.187,
+     0.263,
+     0.352
+    ],
+    "forte_ruins": [
+     0.295,
+     0.295,
+     0.297
+    ],
+    "forte_uma_ruim": [
+     0.802,
+     0.802,
+     0.805
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.193,
+     0.227
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_rate máximo": {
+   "valor": 0.6,
+   "dia_90": {
+    "fraca_boas": [
+     0.309,
+     0.362,
+     0.414
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.129,
+     0.211
+    ],
+    "fraca_confidencias": [
+     0.201,
+     0.282,
+     0.376
+    ],
+    "forte_ruins": [
+     0.116,
+     0.116,
+     0.116
+    ],
+    "forte_uma_ruim": [
+     0.775,
+     0.775,
+     0.777
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.199,
+     0.249
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_line mínimo": {
+   "valor": -0.1,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.702,
+     0.702,
+     0.705
+    ],
+    "forte_uma_ruim": [
+     0.816,
+     0.816,
+     0.819
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": false,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_line máximo": {
+   "valor": 0.25,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.103,
+     0.104,
+     0.104
+    ],
+    "forte_uma_ruim": [
+     0.73,
+     0.73,
+     0.733
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_shock mínimo": {
+   "valor": 0.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_shock máximo": {
+   "valor": 1.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_forget_days mínimo": {
+   "valor": 90.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.14,
+     0.14,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.777,
+     0.777,
+     0.786
+    ],
+    "duas_noites": [
+     0.149,
+     0.15,
+     0.15
+    ],
+    "trinta_e_ausencia": [
+     0.171,
+     0.178,
+     0.222
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_forget_days máximo": {
+   "valor": 600.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.143,
+     0.143,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.785,
+     0.785,
+     0.786
+    ],
+    "duas_noites": [
+     0.19,
+     0.19,
+     0.19
+    ],
+    "trinta_e_ausencia": [
+     0.195,
+     0.201,
+     0.252
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_gain mínimo": {
+   "valor": 0.1,
+   "dia_90": {
+    "fraca_boas": [
+     0.283,
+     0.33,
+     0.377
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.114,
+     0.14
+    ],
+    "fraca_confidencias": [
+     0.145,
+     0.211,
+     0.29
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.181,
+     0.181
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.191,
+     0.2
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  },
+  "pull_gain máximo": {
+   "valor": 1.0,
+   "dia_90": {
+    "fraca_boas": [
+     0.307,
+     0.36,
+     0.412
+    ],
+    "fraca_amizade": [
+     0.1,
+     0.128,
+     0.21
+    ],
+    "fraca_confidencias": [
+     0.199,
+     0.279,
+     0.373
+    ],
+    "forte_ruins": [
+     0.142,
+     0.142,
+     0.143
+    ],
+    "forte_uma_ruim": [
+     0.784,
+     0.784,
+     0.786
+    ],
+    "duas_noites": [
+     0.181,
+     0.185,
+     0.216
+    ],
+    "trinta_e_ausencia": [
+     0.19,
+     0.197,
+     0.246
+    ]
+   },
+   "comportamento": {
+    "interesse pode nascer": true,
+    "amizade não vira paixão na maioria": true,
+    "experiências ruins encerram": true,
+    "uma noite ruim não encerra": true,
+    "duas noites passam": true,
+    "um mês deixa mais que duas noites": true,
+    "sem saltos": true
+   }
+  }
+ }
+}

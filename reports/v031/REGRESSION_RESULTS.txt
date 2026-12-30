@@ -1,0 +1,22 @@
+V0.3.1 - RESULTADOS DE REGRESSÃO
+
+Versão testada: commit 7bc9fb5 mais relatórios e módulos de análise. Nenhum arquivo do motor mudou depois dele.
+
+1. Suíte completa, um processo:
+........................................................................ [ 12%]
+........................................................................ [ 25%]
+........................................................................ [ 37%]
+........................................................................ [ 50%]
+........................................................................ [ 62%]
+........................................................................ [ 75%]
+........................................................................ [ 87%]
+.....................................................................    [100%]
+   573 testes, 0 falhas.
+
+2. Com as quatro chaves desligadas:
+   assinaturas da V0.2 iguais: 10 de 10
+   vidas da V0.3 de 90 dias, sementes 0 a 3, iguais número por número: 4 de 4
+
+3. Integridade dos experimentos: 200 vidas de 60 dias em 20 versões, 0 com problema.
+
+Limite: a compatibilidade de jogo salvo foi testada em trechos de dias, não em meses.
