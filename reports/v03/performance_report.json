@@ -1,0 +1,366 @@
+{
+ "o_que_e": "Custo medido da rodada de histórias. Tempo por vida em um processo, com três ou quatro processos ao mesmo tempo.",
+ "vidas": 2299,
+ "dias_de_cidade": 163440,
+ "horas_de_processador": 14.3,
+ "dias_por_segundo_por_processo": 3.18,
+ "problemas_de_integridade": 0,
+ "ramos": {
+  "base": {
+   "vidas": 100,
+   "dias": 90,
+   "segundos_por_vida": 30.1
+  },
+  "base180": {
+   "vidas": 30,
+   "dias": 180,
+   "segundos_por_vida": 61.6
+  },
+  "CF-A0": {
+   "vidas": 60,
+   "dias": 90,
+   "segundos_por_vida": 30.6
+  },
+  "YI-A": {
+   "vidas": 60,
+   "dias": 90,
+   "segundos_por_vida": 30.4
+  },
+  "YI-C": {
+   "vidas": 60,
+   "dias": 90,
+   "segundos_por_vida": 28.6
+  },
+  "CT-A2": {
+   "vidas": 60,
+   "dias": 90,
+   "segundos_por_vida": 28.4
+  },
+  "CT-A3": {
+   "vidas": 60,
+   "dias": 90,
+   "segundos_por_vida": 28.5
+  },
+  "CF-IR0": {
+   "vidas": 60,
+   "dias": 90,
+   "segundos_por_vida": 28.2
+  },
+  "CT-IR1": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.1
+  },
+  "CT-IR2": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.3
+  },
+  "IR-H": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.2
+  },
+  "YI-B": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.3
+  },
+  "CT-A1": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.2
+  },
+  "YI-C+CT-A2": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.4
+  },
+  "YI-C+CT-A3": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.3
+  },
+  "sem_apego": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.4
+  },
+  "sem_cicatriz": {
+   "vidas": 30,
+   "dias": 90,
+   "segundos_por_vida": 28.2
+  },
+  "CF-T1": {
+   "vidas": 60,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "CF-G1": {
+   "vidas": 60,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "CF-NG0": {
+   "vidas": 60,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "CF-G1+CF-NG0": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "CT-G3": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.2
+  },
+  "T-A": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 19.1
+  },
+  "T-B": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 19.5
+  },
+  "T-C": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.9
+  },
+  "N-A": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "N-B": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "N-C": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "N-D": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "N-E": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "N-F": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "N-G": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "CF-N0": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.5
+  },
+  "AT-A": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "AT-B": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "AT-C": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "AT-D": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "AT-E": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "AT-F": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "AT-G": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.1
+  },
+  "CF-AT0": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "L1": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "L2": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 19.1
+  },
+  "L3": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "O-B": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "O-C": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 19.1
+  },
+  "O-D": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "O-E": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "O-F": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 19.2
+  },
+  "K1": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.5
+  },
+  "K2": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 19.1
+  },
+  "K3": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "IR-A": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "IR-B": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.5
+  },
+  "IR-C": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "IR-D": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.5
+  },
+  "IR-E": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "IR-F": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "NG-A": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.3
+  },
+  "NG-B": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.5
+  },
+  "NG-C": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "NG-D": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "NG-E": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.4
+  },
+  "NG-F": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 18.7
+  },
+  "CT-R1": {
+   "vidas": 30,
+   "dias": 60,
+   "segundos_por_vida": 19.7
+  },
+  "YI-D": {
+   "vidas": 9,
+   "dias": 60,
+   "segundos_por_vida": 20.1
+  }
+ },
+ "faltando": [
+  "YI-D (9 de 30)",
+  "YI-E (0 de 30)",
+  "YI-F (0 de 30)",
+  "YI-G (0 de 30)",
+  "L1+O-A (0 de 30)",
+  "K1+K2+K3 (0 de 30)",
+  "forma_0.7 (0 de 30)",
+  "forma_1.0 (0 de 30)",
+  "forma_2.6 (0 de 30)",
+  "sem_distorcao (0 de 30)",
+  "muita_distorcao (0 de 30)",
+  "boato_forte (0 de 30)",
+  "sem_memoria (0 de 30)",
+  "tomas_traits_davi (0 de 30)",
+  "tomas_drives_davi (0 de 30)",
+  "tomas_image_davi (0 de 30)",
+  "tomas_fears_davi (0 de 30)",
+  "tomas_tudo_davi (0 de 30)",
+  "tomas_traits_nilo (0 de 30)",
+  "tomas_drives_nilo (0 de 30)",
+  "tomas_image_nilo (0 de 30)",
+  "tomas_fears_nilo (0 de 30)",
+  "tomas_tudo_nilo (0 de 30)"
+ ],
+ "placa_de_video": "não usada nesta rodada"
+}

@@ -1,0 +1,1474 @@
+{
+ "storyline": "K",
+ "scenario": "v03",
+ "seed": 88,
+ "mode": "deep",
+ "days": 60,
+ "people": [
+  "vit.beatriz",
+  "vit.otavio"
+ ],
+ "initial": {
+  "vit.beatriz|vit.otavio": {
+   "ab": [
+    0.44,
+    0.34,
+    0.0,
+    0.0,
+    0.22,
+    0.34,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.187,
+    0.252,
+    0.0
+   ],
+   "ba": [
+    0.48,
+    0.46,
+    0.0,
+    0.0,
+    0.36,
+    0.2,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.291,
+    0.289,
+    0.0
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": 1853,
+   "day": 1.42,
+   "kind": "lembranca",
+   "who": [
+    "vit.otavio",
+    "vit.ines"
+   ],
+   "text": "Otávio abriu a gaveta, não achou o que queria e lembrou do que não queria: “Repeti o prato e ninguém comentou.”",
+   "act": "",
+   "cause": "abriu a gaveta",
+   "times": 7
+  },
+  {
+   "id": 4109,
+   "day": 3.54,
+   "kind": "soube",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Beatriz acreditou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "viu os dois no casarão dos Valença",
+   "times": 1
+  },
+  {
+   "id": 4156,
+   "day": 3.56,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Para Otávio, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois no casarão dos Valença",
+   "times": 1
+  },
+  {
+   "id": 5997,
+   "day": 5.26,
+   "kind": "contato",
+   "who": [
+    "vit.otavio",
+    "vit.amalia"
+   ],
+   "text": "O assunto passou de Otávio para Amália junto com o açúcar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Inês viu.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 4
+  },
+  {
+   "id": 6920,
+   "day": 6.08,
+   "kind": "contato",
+   "who": [
+    "vit.tomas",
+    "vit.beatriz"
+   ],
+   "text": "Tomás jurou segredo e contou: Inês e Marta têm alguma coisa. Jurou depois, para dar tempo. Amália estava por perto e olhou para o outro lado, devagar.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 3
+  },
+  {
+   "id": 6922,
+   "day": 6.08,
+   "kind": "soube",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Uma frase entrou na cabeça de Beatriz e sentou: Inês e Marta têm alguma coisa. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "Tomás contou",
+   "times": 1
+  },
+  {
+   "id": 8390,
+   "day": 7.14,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Otávio não sabia. Agora também não sabia, mas de outro jeito: Davi e Inês andam se encontrando?",
+   "act": "",
+   "cause": "ouviu Tomás contar",
+   "times": 2
+  },
+  {
+   "id": 9592,
+   "day": 8.35,
+   "kind": "contato",
+   "who": [
+    "vit.tomas",
+    "vit.otavio"
+   ],
+   "text": "Tomás contou a Otávio, em voz de biblioteca: Davi e Inês andam se encontrando.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 1
+  },
+  {
+   "id": 9593,
+   "day": 8.35,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Otávio acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "Tomás contou",
+   "times": 2
+  },
+  {
+   "id": 11490,
+   "day": 10.08,
+   "kind": "lembranca",
+   "who": [
+    "vit.beatriz",
+    "vit.otavio"
+   ],
+   "text": "Beatriz ficou um minuto parada com a gaveta aberta. A lembrança veio inteira: “Otávio admitiu. Eu não esperava, e respeitei.”",
+   "act": "",
+   "cause": "abriu a gaveta",
+   "times": 5
+  },
+  {
+   "id": 14100,
+   "day": 12.32,
+   "kind": "contato",
+   "who": [
+    "vit.otavio",
+    "vit.amalia"
+   ],
+   "text": "Amália não perguntou. Otávio respondeu assim mesmo: Davi e Inês andam se encontrando. Cauê viu.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 4
+  },
+  {
+   "id": 22279,
+   "day": 19.45,
+   "kind": "soube",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Para Beatriz, estava decidido: Davi e Inês andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois no casarão dos Valença",
+   "times": 1
+  },
+  {
+   "id": 23429,
+   "day": 20.4,
+   "kind": "lembranca",
+   "who": [
+    "vit.beatriz",
+    "vit.otavio"
+   ],
+   "text": "Beatriz abriu a gaveta, não achou o que queria e lembrou do que não queria: “Bati boca com Otávio em casa. Ainda ouço a última frase.”",
+   "act": "",
+   "cause": "abriu a gaveta",
+   "times": 5
+  },
+  {
+   "id": 25047,
+   "day": 21.96,
+   "kind": "achou",
+   "who": [
+    "vit.ines",
+    "vit.otavio"
+   ],
+   "text": "Atrás das contas antigas de papai há um envelope com uma letra que eu conheço. Foi Inês quem viu.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 1
+  },
+  {
+   "id": 34000,
+   "day": 29.63,
+   "kind": "contato",
+   "who": [
+    "vit.otavio",
+    "vit.ines"
+   ],
+   "text": "Otávio contou a Inês, em voz de biblioteca: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 2
+  },
+  {
+   "id": 37520,
+   "day": 33.1,
+   "kind": "soube",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Beatriz começou a somar: Eva e Nilo andam se encontrando. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "Tomás contou",
+   "times": 1
+  },
+  {
+   "id": 42354,
+   "day": 36.96,
+   "kind": "achou",
+   "who": [
+    "vit.otavio",
+    "vit.amalia"
+   ],
+   "text": "Otávio não estava procurando. Estava ali: Uma carta para Amália, com letra de gente que aprendeu a escrever devagar.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 1
+  },
+  {
+   "id": 42356,
+   "day": 36.96,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Otávio não sabia. Agora também não sabia, mas de outro jeito: Amália e Téo andam se encontrando?",
+   "act": "",
+   "cause": "carta",
+   "times": 1
+  },
+  {
+   "id": 44012,
+   "day": 38.41,
+   "kind": "contato",
+   "who": [
+    "vit.celia",
+    "vit.otavio"
+   ],
+   "text": "Célia não conta fofoca. Célia publica sem papel. Edição de hoje, para Otávio: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Amália viu.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 3
+  },
+  {
+   "id": 46170,
+   "day": 40.25,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Uma frase entrou na cabeça de Otávio e sentou: Ada e Íris andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "ouviu Luca contar",
+   "times": 3
+  },
+  {
+   "id": 46979,
+   "day": 40.96,
+   "kind": "achou",
+   "who": [
+    "vit.beatriz",
+    "vit.amalia"
+   ],
+   "text": "Uma carta para Amália, com letra de gente que aprendeu a escrever devagar. Foi Beatriz quem viu.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 1
+  },
+  {
+   "id": 46981,
+   "day": 40.96,
+   "kind": "soube",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Beatriz começou a somar: Amália e Téo andam se encontrando. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "carta",
+   "times": 1
+  },
+  {
+   "id": 48915,
+   "day": 42.31,
+   "kind": "soube",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Beatriz não sabia. Agora também não sabia, mas de outro jeito: Ada e Íris andam se encontrando?",
+   "act": "",
+   "cause": "Tomás contou",
+   "times": 1
+  },
+  {
+   "id": 53825,
+   "day": 46.52,
+   "kind": "recusa",
+   "who": [
+    "vit.celia",
+    "vit.otavio"
+   ],
+   "text": "Não era um bom momento, disse Otávio. Célia teve a delicadeza de não perguntar pelo bom.",
+   "act": "contar_boato",
+   "cause": "vontade de companhia",
+   "times": 1
+  },
+  {
+   "id": 56483,
+   "day": 48.49,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Para Otávio, estava decidido: Ada e Íris andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois na Estação da Lua",
+   "times": 3
+  },
+  {
+   "id": 56494,
+   "day": 48.49,
+   "kind": "soube",
+   "who": [
+    "vit.otavio"
+   ],
+   "text": "Agora Otávio sabia: Ada e Íris andam se encontrando. Pôs a mão na parede, que continuava ali.",
+   "act": "",
+   "cause": "viu os dois na Estação da Lua",
+   "times": 3
+  },
+  {
+   "id": 57821,
+   "day": 49.55,
+   "kind": "recusa",
+   "who": [
+    "vit.raul",
+    "vit.beatriz"
+   ],
+   "text": "Beatriz agradeceu e recusou no mesmo tom com que encerra um lote sem lance.",
+   "act": "contar_boato",
+   "cause": "vontade de companhia",
+   "times": 1
+  },
+  {
+   "id": 58886,
+   "day": 50.54,
+   "kind": "soube",
+   "who": [
+    "vit.beatriz"
+   ],
+   "text": "Uma frase entrou na cabeça de Beatriz e sentou: Ivo e Íris têm alguma coisa. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "ouviu Otávio contar",
+   "times": 1
+  },
+  {
+   "id": 60000,
+   "day": 51.58,
+   "kind": "contato",
+   "who": [
+    "vit.otavio",
+    "vit.celia"
+   ],
+   "text": "Célia não perguntou. Otávio respondeu assim mesmo: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê.",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 1
+  },
+  {
+   "id": 62887,
+   "day": 54.21,
+   "kind": "contato",
+   "who": [
+    "vit.raul",
+    "vit.beatriz"
+   ],
+   "text": "O assunto passou de Raul para Beatriz junto com o açúcar: Eva e Nilo andam se encontrando. Veio à cabeça de Beatriz: “Raul reconheceu no leilão a prataria que vendi às escondidas.”",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 1
+  }
+ ],
+ "evolution": {
+  "vit.beatriz|vit.otavio": [
+   [
+    2,
+    0.252,
+    0.34,
+    0.0,
+    0.336,
+    0.289,
+    0.46,
+    0.0,
+    0.198,
+    "",
+    0.0,
+    0
+   ],
+   [
+    3,
+    0.254,
+    0.345,
+    0.0,
+    0.332,
+    0.289,
+    0.426,
+    0.0,
+    0.206,
+    "",
+    0.0,
+    0
+   ],
+   [
+    4,
+    0.254,
+    0.345,
+    0.0,
+    0.328,
+    0.289,
+    0.426,
+    0.0,
+    0.203,
+    "",
+    0.0,
+    0
+   ],
+   [
+    5,
+    0.254,
+    0.345,
+    0.0,
+    0.324,
+    0.289,
+    0.426,
+    0.0,
+    0.201,
+    "",
+    0.0,
+    0
+   ],
+   [
+    6,
+    0.254,
+    0.329,
+    0.0,
+    0.339,
+    0.293,
+    0.432,
+    0.0,
+    0.198,
+    "",
+    0.0,
+    0
+   ],
+   [
+    7,
+    0.258,
+    0.335,
+    0.0,
+    0.335,
+    0.301,
+    0.445,
+    0.0,
+    0.196,
+    "",
+    0.0,
+    0
+   ],
+   [
+    8,
+    0.258,
+    0.335,
+    0.0,
+    0.331,
+    0.301,
+    0.445,
+    0.0,
+    0.194,
+    "",
+    0.0,
+    0
+   ],
+   [
+    9,
+    0.225,
+    0.292,
+    0.0,
+    0.401,
+    0.254,
+    0.381,
+    0.0,
+    0.304,
+    "",
+    0.0,
+    0
+   ],
+   [
+    10,
+    0.23,
+    0.321,
+    0.0,
+    0.347,
+    0.222,
+    0.296,
+    0.0,
+    0.35,
+    "",
+    0.0,
+    0
+   ],
+   [
+    11,
+    0.201,
+    0.222,
+    0.0,
+    0.397,
+    0.154,
+    0.146,
+    0.0,
+    0.465,
+    "",
+    0.0,
+    0
+   ],
+   [
+    12,
+    0.258,
+    0.222,
+    0.0,
+    0.392,
+    0.154,
+    0.146,
+    0.0,
+    0.46,
+    "",
+    0.0,
+    0
+   ],
+   [
+    13,
+    0.211,
+    0.169,
+    0.0,
+    0.477,
+    0.143,
+    0.08,
+    0.0,
+    0.505,
+    "",
+    0.0,
+    0
+   ],
+   [
+    14,
+    0.145,
+    0.06,
+    0.0,
+    0.584,
+    0.104,
+    -0.096,
+    0.0,
+    0.653,
+    "",
+    0.0,
+    0
+   ],
+   [
+    15,
+    0.114,
+    -0.343,
+    0.0,
+    0.826,
+    0.084,
+    -0.397,
+    0.0,
+    0.814,
+    "",
+    0.0,
+    0
+   ],
+   [
+    16,
+    0.102,
+    -0.499,
+    0.0,
+    0.906,
+    0.073,
+    -0.526,
+    0.0,
+    0.887,
+    "",
+    0.0,
+    0
+   ],
+   [
+    17,
+    0.093,
+    -0.612,
+    0.0,
+    0.946,
+    0.06,
+    -0.67,
+    0.0,
+    0.946,
+    "",
+    0.0,
+    0
+   ],
+   [
+    18,
+    0.087,
+    -0.697,
+    0.0,
+    0.96,
+    0.051,
+    -0.793,
+    0.0,
+    0.968,
+    "",
+    0.0,
+    0
+   ],
+   [
+    19,
+    0.084,
+    -0.728,
+    0.0,
+    0.967,
+    0.047,
+    -0.818,
+    0.0,
+    0.974,
+    "",
+    0.0,
+    0
+   ],
+   [
+    20,
+    0.082,
+    -0.751,
+    0.0,
+    0.97,
+    0.047,
+    -0.811,
+    0.0,
+    0.97,
+    "",
+    0.0,
+    0
+   ],
+   [
+    21,
+    0.081,
+    -0.766,
+    0.0,
+    0.969,
+    0.043,
+    -0.861,
+    0.0,
+    0.978,
+    "",
+    0.0,
+    0
+   ],
+   [
+    22,
+    0.087,
+    -0.768,
+    0.0,
+    0.969,
+    0.042,
+    -0.852,
+    0.0,
+    0.975,
+    "",
+    0.0,
+    0
+   ],
+   [
+    23,
+    0.089,
+    -0.747,
+    0.0,
+    0.964,
+    0.042,
+    -0.845,
+    0.0,
+    0.973,
+    "",
+    0.0,
+    0
+   ],
+   [
+    24,
+    0.085,
+    -0.799,
+    0.0,
+    0.972,
+    0.041,
+    -0.863,
+    0.0,
+    0.974,
+    "",
+    0.0,
+    0
+   ],
+   [
+    25,
+    0.088,
+    -0.756,
+    0.0,
+    0.961,
+    0.044,
+    -0.826,
+    0.0,
+    0.963,
+    "",
+    0.0,
+    0
+   ],
+   [
+    26,
+    0.087,
+    -0.761,
+    0.0,
+    0.965,
+    0.044,
+    -0.818,
+    0.0,
+    0.962,
+    "",
+    0.0,
+    0
+   ],
+   [
+    27,
+    0.086,
+    -0.786,
+    0.0,
+    0.968,
+    0.044,
+    -0.832,
+    0.0,
+    0.963,
+    "",
+    0.0,
+    0
+   ],
+   [
+    28,
+    0.087,
+    -0.765,
+    0.0,
+    0.962,
+    0.044,
+    -0.82,
+    0.0,
+    0.961,
+    "",
+    0.0,
+    0
+   ],
+   [
+    29,
+    0.083,
+    -0.818,
+    0.0,
+    0.974,
+    0.042,
+    -0.844,
+    0.0,
+    0.97,
+    "",
+    0.0,
+    0
+   ],
+   [
+    30,
+    0.082,
+    -0.828,
+    0.0,
+    0.977,
+    0.04,
+    -0.859,
+    0.0,
+    0.975,
+    "",
+    0.0,
+    0
+   ],
+   [
+    31,
+    0.09,
+    -0.807,
+    0.0,
+    0.97,
+    0.041,
+    -0.844,
+    0.0,
+    0.97,
+    "",
+    0.0,
+    0
+   ],
+   [
+    32,
+    0.089,
+    -0.813,
+    0.0,
+    0.973,
+    0.04,
+    -0.846,
+    0.0,
+    0.971,
+    "",
+    0.0,
+    0
+   ],
+   [
+    33,
+    0.09,
+    -0.795,
+    0.0,
+    0.968,
+    0.04,
+    -0.842,
+    0.0,
+    0.969,
+    "",
+    0.0,
+    0
+   ],
+   [
+    34,
+    0.094,
+    -0.757,
+    0.0,
+    0.922,
+    0.043,
+    -0.811,
+    0.0,
+    0.941,
+    "",
+    0.0,
+    0
+   ],
+   [
+    35,
+    0.092,
+    -0.78,
+    0.0,
+    0.947,
+    0.042,
+    -0.819,
+    0.0,
+    0.952,
+    "",
+    0.0,
+    0
+   ],
+   [
+    36,
+    0.093,
+    -0.772,
+    0.0,
+    0.949,
+    0.043,
+    -0.818,
+    0.0,
+    0.941,
+    "",
+    0.0,
+    0
+   ],
+   [
+    37,
+    0.095,
+    -0.76,
+    0.0,
+    0.908,
+    0.043,
+    -0.814,
+    0.0,
+    0.944,
+    "",
+    0.0,
+    0
+   ],
+   [
+    38,
+    0.097,
+    -0.726,
+    0.0,
+    0.899,
+    0.045,
+    -0.786,
+    0.0,
+    0.933,
+    "",
+    0.0,
+    0
+   ],
+   [
+    39,
+    0.095,
+    -0.753,
+    0.0,
+    0.932,
+    0.042,
+    -0.823,
+    0.0,
+    0.958,
+    "",
+    0.0,
+    0
+   ],
+   [
+    40,
+    0.092,
+    -0.802,
+    0.0,
+    0.962,
+    0.039,
+    -0.858,
+    0.0,
+    0.972,
+    "",
+    0.0,
+    0
+   ],
+   [
+    41,
+    0.091,
+    -0.807,
+    0.0,
+    0.967,
+    0.039,
+    -0.858,
+    0.0,
+    0.971,
+    "",
+    0.0,
+    0
+   ],
+   [
+    42,
+    0.091,
+    -0.803,
+    0.0,
+    0.966,
+    0.04,
+    -0.846,
+    0.0,
+    0.966,
+    "",
+    0.0,
+    0
+   ],
+   [
+    43,
+    0.092,
+    -0.796,
+    0.0,
+    0.964,
+    0.039,
+    -0.852,
+    0.0,
+    0.969,
+    "",
+    0.0,
+    0
+   ],
+   [
+    44,
+    0.097,
+    -0.813,
+    0.0,
+    0.97,
+    0.038,
+    -0.864,
+    0.0,
+    0.972,
+    "",
+    0.0,
+    0
+   ],
+   [
+    45,
+    0.098,
+    -0.805,
+    0.0,
+    0.967,
+    0.038,
+    -0.864,
+    0.0,
+    0.971,
+    "",
+    0.0,
+    0
+   ],
+   [
+    46,
+    0.097,
+    -0.814,
+    0.0,
+    0.969,
+    0.038,
+    -0.865,
+    0.0,
+    0.971,
+    "",
+    0.0,
+    0
+   ],
+   [
+    47,
+    0.1,
+    -0.781,
+    0.0,
+    0.958,
+    0.04,
+    -0.839,
+    0.0,
+    0.959,
+    "",
+    0.0,
+    0
+   ],
+   [
+    48,
+    0.099,
+    -0.786,
+    0.0,
+    0.96,
+    0.041,
+    -0.83,
+    0.0,
+    0.956,
+    "",
+    0.0,
+    0
+   ],
+   [
+    49,
+    0.101,
+    -0.755,
+    0.0,
+    0.949,
+    0.043,
+    -0.806,
+    0.0,
+    0.944,
+    "",
+    0.0,
+    0
+   ],
+   [
+    50,
+    0.1,
+    -0.775,
+    0.0,
+    0.958,
+    0.04,
+    -0.844,
+    0.0,
+    0.964,
+    "",
+    0.0,
+    0
+   ],
+   [
+    51,
+    0.099,
+    -0.791,
+    0.0,
+    0.964,
+    0.039,
+    -0.847,
+    0.0,
+    0.965,
+    "",
+    0.0,
+    0
+   ],
+   [
+    52,
+    0.101,
+    -0.761,
+    0.0,
+    0.952,
+    0.041,
+    -0.823,
+    0.0,
+    0.953,
+    "",
+    0.0,
+    0
+   ],
+   [
+    53,
+    0.097,
+    -0.831,
+    0.0,
+    0.969,
+    0.038,
+    -0.872,
+    0.0,
+    0.971,
+    "",
+    0.0,
+    0
+   ],
+   [
+    54,
+    0.096,
+    -0.838,
+    0.0,
+    0.971,
+    0.037,
+    -0.878,
+    0.0,
+    0.972,
+    "",
+    0.0,
+    0
+   ],
+   [
+    55,
+    0.102,
+    -0.848,
+    0.0,
+    0.973,
+    0.036,
+    -0.89,
+    0.0,
+    0.975,
+    "",
+    0.0,
+    0
+   ],
+   [
+    56,
+    0.104,
+    -0.818,
+    0.0,
+    0.962,
+    0.038,
+    -0.866,
+    0.0,
+    0.964,
+    "",
+    0.0,
+    0
+   ],
+   [
+    57,
+    0.106,
+    -0.789,
+    0.0,
+    0.951,
+    0.04,
+    -0.844,
+    0.0,
+    0.953,
+    "",
+    0.0,
+    0
+   ],
+   [
+    58,
+    0.106,
+    -0.784,
+    0.0,
+    0.951,
+    0.039,
+    -0.856,
+    0.0,
+    0.961,
+    "",
+    0.0,
+    0
+   ],
+   [
+    59,
+    0.102,
+    -0.853,
+    0.0,
+    0.97,
+    0.035,
+    -0.903,
+    0.0,
+    0.975,
+    "",
+    0.0,
+    0
+   ],
+   [
+    60,
+    0.104,
+    -0.823,
+    0.0,
+    0.959,
+    0.037,
+    -0.879,
+    0.0,
+    0.964,
+    "",
+    0.0,
+    0
+   ],
+   [
+    61,
+    0.105,
+    -0.813,
+    0.0,
+    0.955,
+    0.037,
+    -0.874,
+    0.0,
+    0.962,
+    "",
+    0.0,
+    0
+   ]
+  ]
+ },
+ "climates": {},
+ "final": {
+  "vit.beatriz|vit.otavio": {
+   "ab": [
+    -0.836,
+    -0.813,
+    0.0,
+    0.0,
+    0.07,
+    0.955,
+    0.29,
+    0.0,
+    0.014,
+    0.0,
+    0.158,
+    0.0,
+    0.173,
+    0.0,
+    0.105,
+    0.193
+   ],
+   "ba": [
+    -0.908,
+    -0.874,
+    0.0,
+    0.0,
+    0.073,
+    0.962,
+    0.075,
+    0.0,
+    0.014,
+    0.0,
+    0.11,
+    0.0,
+    0.207,
+    0.0,
+    0.037,
+    0.065
+   ]
+  }
+ },
+ "minds": [
+  {
+   "who": "vit.beatriz",
+   "fact": "boato.ines.marta",
+   "says": "Inês e Marta têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.5,
+   "how": "contaram",
+   "from": "vit.tomas",
+   "true": false
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "boato.iris.ivo",
+   "says": "Ivo e Íris têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.38,
+   "how": "boato",
+   "from": "vit.otavio",
+   "true": false
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "caso.ada.iris",
+   "says": "alguém viu: Ada e Íris andam se encontrando",
+   "level": "suspeita",
+   "p": 0.22,
+   "how": "contaram",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "caso.amalia.teo",
+   "says": "Amália e Téo andam se encontrando",
+   "level": "suspeita",
+   "p": 0.41,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando, e tem carta no meio",
+   "level": "sabe",
+   "p": 0.97,
+   "how": "prova",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "versao.otavio",
+   "says": "a história que Otávio conta sobre a mãe dos meninos não é bem assim",
+   "level": "suspeita",
+   "p": 0.5,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.beatriz",
+   "fact": "volta.beatriz",
+   "says": "Beatriz voltou para casa porque o marido controlava até o troco do pão",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "caso.ada.iris",
+   "says": "Ada e Íris andam se encontrando",
+   "level": "sabe",
+   "p": 0.95,
+   "how": "testemunhou",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "caso.amalia.teo",
+   "says": "Amália e Téo andam se encontrando",
+   "level": "suspeita",
+   "p": 0.41,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "vit.tomas",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando",
+   "level": "sabe",
+   "p": 0.95,
+   "how": "prova",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "acredita",
+   "p": 0.62,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.otavio",
+   "fact": "versao.otavio",
+   "says": "a história que Otávio conta sobre a mãe dos meninos não é bem assim",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  }
+ ],
+ "open": [
+  "Beatriz e Otávio não têm uma relação amorosa neste ponto."
+ ],
+ "problems": [],
+ "entries": 2316,
+ "matches_stored_run": true,
+ "way": "frequente",
+ "chosen": "final mais comum, em 36 de 100 vidas do cenário neutro; a mais próxima de todas as que terminaram assim"
+}

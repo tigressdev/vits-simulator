@@ -1,0 +1,6018 @@
+{
+ "CF-A0": {
+  "titulo": "E se o caso nunca tivesse existido (CF-A0)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0025,
+    "lo": -0.0182,
+    "hi": 0.0244,
+    "sd": 0.085,
+    "n": 60,
+    "dz": 0.0299,
+    "up": 0.15,
+    "arm": "CF-A0",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.0373,
+    "lo": 0.0173,
+    "hi": 0.0568,
+    "sd": 0.0799,
+    "n": 60,
+    "dz": 0.4673,
+    "up": 0.7667,
+    "arm": "CF-A0",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.0833,
+    "hi": 0.35,
+    "sd": 0.853,
+    "n": 60,
+    "dz": 0.1563,
+    "up": 0.1833,
+    "arm": "CF-A0",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1167,
+    "lo": -0.4004,
+    "hi": 0.1667,
+    "sd": 1.1658,
+    "n": 60,
+    "dz": -0.1001,
+    "up": 0.1333,
+    "arm": "CF-A0",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0235,
+    "lo": -0.0425,
+    "hi": 0.0912,
+    "sd": 0.2698,
+    "n": 60,
+    "dz": 0.087,
+    "up": 0.5333,
+    "arm": "CF-A0",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.2,
+    "lo": -0.3667,
+    "hi": -0.0333,
+    "sd": 0.6587,
+    "n": 60,
+    "dz": -0.3036,
+    "up": 0.1333,
+    "arm": "CF-A0",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.1167,
+    "lo": -1.0167,
+    "hi": 0.7833,
+    "sd": 3.6317,
+    "n": 60,
+    "dz": -0.0321,
+    "up": 0.5167,
+    "arm": "CF-A0",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.0167,
+    "lo": -2.9333,
+    "hi": 3.0167,
+    "sd": 11.7639,
+    "n": 60,
+    "dz": 0.0014,
+    "up": 0.5,
+    "arm": "CF-A0",
+    "base": "base"
+   }
+  }
+ },
+ "YI-A": {
+  "titulo": "Raul sabe há muito tempo (YI-A)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.1166,
+    "lo": 0.0753,
+    "hi": 0.1638,
+    "sd": 0.1805,
+    "n": 60,
+    "dz": 0.6457,
+    "up": 0.5833,
+    "arm": "YI-A",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.11,
+    "lo": -0.1447,
+    "hi": -0.0743,
+    "sd": 0.1465,
+    "n": 60,
+    "dz": -0.751,
+    "up": 0.1833,
+    "arm": "YI-A",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3,
+    "lo": 0.0667,
+    "hi": 0.5333,
+    "sd": 0.9261,
+    "n": 60,
+    "dz": 0.3239,
+    "up": 0.25,
+    "arm": "YI-A",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1833,
+    "lo": -0.4667,
+    "hi": 0.1,
+    "sd": 1.0969,
+    "n": 60,
+    "dz": -0.1671,
+    "up": 0.1,
+    "arm": "YI-A",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0131,
+    "lo": -0.0479,
+    "hi": 0.0697,
+    "sd": 0.2332,
+    "n": 60,
+    "dz": 0.0562,
+    "up": 0.5333,
+    "arm": "YI-A",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.2167,
+    "hi": 0.1,
+    "sd": 0.6069,
+    "n": 60,
+    "dz": -0.1098,
+    "up": 0.15,
+    "arm": "YI-A",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.3833,
+    "lo": -1.3337,
+    "hi": 0.5167,
+    "sd": 3.7826,
+    "n": 60,
+    "dz": -0.1013,
+    "up": 0.4,
+    "arm": "YI-A",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -1.4,
+    "lo": -4.2833,
+    "hi": 1.6004,
+    "sd": 11.6724,
+    "n": 60,
+    "dz": -0.1199,
+    "up": 0.4333,
+    "arm": "YI-A",
+    "base": "base"
+   }
+  }
+ },
+ "YI-C": {
+  "titulo": "Raul descobre durante o jogo (YI-C)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.3187,
+    "lo": 0.2439,
+    "hi": 0.3951,
+    "sd": 0.3047,
+    "n": 60,
+    "dz": 1.046,
+    "up": 0.9333,
+    "arm": "YI-C",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0723,
+    "lo": -0.1057,
+    "hi": -0.0411,
+    "sd": 0.1296,
+    "n": 60,
+    "dz": -0.5583,
+    "up": 0.35,
+    "arm": "YI-C",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3667,
+    "lo": 0.1667,
+    "hi": 0.5667,
+    "sd": 0.8227,
+    "n": 60,
+    "dz": 0.4457,
+    "up": 0.2333,
+    "arm": "YI-C",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1,
+    "lo": -0.4,
+    "hi": 0.1833,
+    "sd": 1.1746,
+    "n": 60,
+    "dz": -0.0851,
+    "up": 0.1333,
+    "arm": "YI-C",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0248,
+    "lo": -0.0281,
+    "hi": 0.077,
+    "sd": 0.2112,
+    "n": 60,
+    "dz": 0.1176,
+    "up": 0.5167,
+    "arm": "YI-C",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.25,
+    "hi": 0.05,
+    "sd": 0.6023,
+    "n": 60,
+    "dz": -0.166,
+    "up": 0.1333,
+    "arm": "YI-C",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.2167,
+    "lo": -1.9004,
+    "hi": -0.5829,
+    "sd": 2.7745,
+    "n": 60,
+    "dz": -0.4385,
+    "up": 0.25,
+    "arm": "YI-C",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.8833,
+    "lo": -3.3333,
+    "hi": 1.5671,
+    "sd": 9.6728,
+    "n": 60,
+    "dz": -0.0913,
+    "up": 0.4667,
+    "arm": "YI-C",
+    "base": "base"
+   }
+  }
+ },
+ "CT-A2": {
+  "titulo": "Apego fraco (CT-A2)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.1146,
+    "lo": 0.0803,
+    "hi": 0.1526,
+    "sd": 0.148,
+    "n": 60,
+    "dz": 0.7745,
+    "up": 0.7167,
+    "arm": "CT-A2",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.246,
+    "lo": -0.2782,
+    "hi": -0.2148,
+    "sd": 0.1268,
+    "n": 60,
+    "dz": -1.9392,
+    "up": 0.0333,
+    "arm": "CT-A2",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.45,
+    "lo": 0.2,
+    "hi": 0.7167,
+    "sd": 0.9987,
+    "n": 60,
+    "dz": 0.4506,
+    "up": 0.2667,
+    "arm": "CT-A2",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.2,
+    "lo": -0.45,
+    "hi": 0.0333,
+    "sd": 0.9708,
+    "n": 60,
+    "dz": -0.206,
+    "up": 0.0667,
+    "arm": "CT-A2",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.032,
+    "lo": -0.024,
+    "hi": 0.0925,
+    "sd": 0.2357,
+    "n": 60,
+    "dz": 0.1357,
+    "up": 0.5667,
+    "arm": "CT-A2",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.25,
+    "hi": 0.0833,
+    "sd": 0.6604,
+    "n": 60,
+    "dz": -0.1009,
+    "up": 0.1833,
+    "arm": "CT-A2",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.4167,
+    "lo": -1.2833,
+    "hi": 0.45,
+    "sd": 3.3763,
+    "n": 60,
+    "dz": -0.1234,
+    "up": 0.35,
+    "arm": "CT-A2",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -1.3667,
+    "lo": -3.8333,
+    "hi": 1.0675,
+    "sd": 9.8065,
+    "n": 60,
+    "dz": -0.1394,
+    "up": 0.4167,
+    "arm": "CT-A2",
+    "base": "base"
+   }
+  }
+ },
+ "CT-A3": {
+  "titulo": "Casamento preservado por decisão autoral (CT-A3)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "sd": 0.0,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.0,
+    "arm": "CT-A3",
+    "base": "base"
+   }
+  }
+ },
+ "CF-IR0": {
+  "titulo": "Íris antes da correção (CF-IR0)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0068,
+    "lo": -0.0127,
+    "hi": 0.0275,
+    "sd": 0.0767,
+    "n": 60,
+    "dz": 0.089,
+    "up": 0.2167,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.024,
+    "lo": -0.0508,
+    "hi": -0.0008,
+    "sd": 0.0988,
+    "n": 60,
+    "dz": -0.2429,
+    "up": 0.4,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2167,
+    "lo": 0.0167,
+    "hi": 0.4333,
+    "sd": 0.8253,
+    "n": 60,
+    "dz": 0.2625,
+    "up": 0.2,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.5667,
+    "lo": -0.95,
+    "hi": -0.1833,
+    "sd": 1.4656,
+    "n": 60,
+    "dz": -0.3866,
+    "up": 0.15,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0128,
+    "lo": -0.0469,
+    "hi": 0.0694,
+    "sd": 0.2438,
+    "n": 60,
+    "dz": 0.0523,
+    "up": 0.5,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0,
+    "lo": -0.1833,
+    "hi": 0.1833,
+    "sd": 0.7365,
+    "n": 60,
+    "dz": 0.0,
+    "up": 0.2667,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.1167,
+    "lo": -1.95,
+    "hi": -0.2667,
+    "sd": 3.263,
+    "n": 60,
+    "dz": -0.3422,
+    "up": 0.2667,
+    "arm": "CF-IR0",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.1,
+    "lo": -2.9004,
+    "hi": 3.0512,
+    "sd": 12.0461,
+    "n": 60,
+    "dz": 0.0083,
+    "up": 0.3667,
+    "arm": "CF-IR0",
+    "base": "base"
+   }
+  }
+ },
+ "CT-IR1": {
+  "titulo": "A mesma Íris, sem estados (CT-IR1)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0119,
+    "lo": -0.0093,
+    "hi": 0.0321,
+    "sd": 0.0577,
+    "n": 30,
+    "dz": 0.2066,
+    "up": 0.3333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0341,
+    "lo": -0.0679,
+    "hi": -0.0022,
+    "sd": 0.0943,
+    "n": 30,
+    "dz": -0.361,
+    "up": 0.4667,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2333,
+    "lo": -0.0333,
+    "hi": 0.5333,
+    "sd": 0.8584,
+    "n": 30,
+    "dz": 0.2718,
+    "up": 0.2,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1,
+    "lo": -0.5667,
+    "hi": 0.3667,
+    "sd": 1.3222,
+    "n": 30,
+    "dz": -0.0756,
+    "up": 0.1667,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0869,
+    "lo": 0.0105,
+    "hi": 0.1712,
+    "sd": 0.2288,
+    "n": 30,
+    "dz": 0.38,
+    "up": 0.6333,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.3333,
+    "hi": 0.2333,
+    "sd": 0.7849,
+    "n": 30,
+    "dz": -0.0849,
+    "up": 0.2667,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8,
+    "lo": -1.6675,
+    "hi": 0.0667,
+    "sd": 2.5107,
+    "n": 30,
+    "dz": -0.3186,
+    "up": 0.2667,
+    "arm": "CT-IR1",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.4333,
+    "lo": -1.0333,
+    "hi": 5.8333,
+    "sd": 9.4748,
+    "n": 30,
+    "dz": 0.2568,
+    "up": 0.6333,
+    "arm": "CT-IR1",
+    "base": "base"
+   }
+  }
+ },
+ "CT-IR2": {
+  "titulo": "A mesma Íris, sem aquelas lembranças (CT-IR2)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0133,
+    "lo": -0.0164,
+    "hi": 0.0458,
+    "sd": 0.0891,
+    "n": 30,
+    "dz": 0.1488,
+    "up": 0.3667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0113,
+    "lo": -0.0453,
+    "hi": 0.0203,
+    "sd": 0.0941,
+    "n": 30,
+    "dz": -0.1201,
+    "up": 0.5333,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1,
+    "lo": -0.2,
+    "hi": 0.4,
+    "sd": 0.8847,
+    "n": 30,
+    "dz": 0.113,
+    "up": 0.1667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.4,
+    "hi": 0.2667,
+    "sd": 0.9803,
+    "n": 30,
+    "dz": -0.068,
+    "up": 0.1,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0065,
+    "lo": -0.08,
+    "hi": 0.1056,
+    "sd": 0.2625,
+    "n": 30,
+    "dz": 0.0249,
+    "up": 0.4667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.2333,
+    "hi": 0.1667,
+    "sd": 0.5561,
+    "n": 30,
+    "dz": -0.0599,
+    "up": 0.1333,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8333,
+    "lo": -1.9,
+    "hi": 0.2667,
+    "sd": 3.0409,
+    "n": 30,
+    "dz": -0.274,
+    "up": 0.2667,
+    "arm": "CT-IR2",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.5667,
+    "lo": -2.2017,
+    "hi": 8.0667,
+    "sd": 14.4191,
+    "n": 30,
+    "dz": 0.178,
+    "up": 0.4667,
+    "arm": "CT-IR2",
+    "base": "base"
+   }
+  }
+ },
+ "IR-H": {
+  "titulo": "Quando a lembrança acorda a pressa (IR-H)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0033,
+    "lo": -0.0187,
+    "hi": 0.0279,
+    "sd": 0.0665,
+    "n": 30,
+    "dz": 0.0503,
+    "up": 0.1667,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0179,
+    "lo": -0.043,
+    "hi": 0.0067,
+    "sd": 0.0715,
+    "n": 30,
+    "dz": -0.2501,
+    "up": 0.4667,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3667,
+    "lo": -0.0667,
+    "hi": 0.8,
+    "sd": 1.2452,
+    "n": 30,
+    "dz": 0.2945,
+    "up": 0.3,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.2,
+    "lo": -0.5333,
+    "hi": 0.1333,
+    "sd": 0.9613,
+    "n": 30,
+    "dz": -0.208,
+    "up": 0.0667,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0769,
+    "lo": -0.0092,
+    "hi": 0.163,
+    "sd": 0.235,
+    "n": 30,
+    "dz": 0.3274,
+    "up": 0.6333,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.3,
+    "hi": 0.1667,
+    "sd": 0.6397,
+    "n": 30,
+    "dz": -0.1042,
+    "up": 0.1667,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.6667,
+    "lo": -2.0,
+    "hi": 0.5667,
+    "sd": 3.7539,
+    "n": 30,
+    "dz": -0.1776,
+    "up": 0.4333,
+    "arm": "IR-H",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.8333,
+    "lo": -3.2333,
+    "hi": 4.7675,
+    "sd": 11.3201,
+    "n": 30,
+    "dz": 0.0736,
+    "up": 0.5333,
+    "arm": "IR-H",
+    "base": "base"
+   }
+  }
+ },
+ "YI-B": {
+  "titulo": "Raul desconfia (YI-B)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.5672,
+    "lo": 0.454,
+    "hi": 0.6811,
+    "sd": 0.3176,
+    "n": 30,
+    "dz": 1.786,
+    "up": 1.0,
+    "arm": "YI-B",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0784,
+    "lo": -0.1254,
+    "hi": -0.0336,
+    "sd": 0.1337,
+    "n": 30,
+    "dz": -0.586,
+    "up": 0.3,
+    "arm": "YI-B",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.1667,
+    "hi": 0.5333,
+    "sd": 0.9855,
+    "n": 30,
+    "dz": 0.1691,
+    "up": 0.1667,
+    "arm": "YI-B",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.1667,
+    "hi": 0.5333,
+    "sd": 0.9855,
+    "n": 30,
+    "dz": 0.1691,
+    "up": 0.1667,
+    "arm": "YI-B",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0492,
+    "lo": -0.0242,
+    "hi": 0.1271,
+    "sd": 0.2093,
+    "n": 30,
+    "dz": 0.2351,
+    "up": 0.5333,
+    "arm": "YI-B",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0333,
+    "lo": -0.2333,
+    "hi": 0.3,
+    "sd": 0.7184,
+    "n": 30,
+    "dz": 0.0464,
+    "up": 0.2667,
+    "arm": "YI-B",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.6333,
+    "lo": -1.9,
+    "hi": 0.6,
+    "sd": 3.4986,
+    "n": 30,
+    "dz": -0.181,
+    "up": 0.4,
+    "arm": "YI-B",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.6,
+    "lo": -2.2,
+    "hi": 5.6008,
+    "sd": 10.7658,
+    "n": 30,
+    "dz": 0.1486,
+    "up": 0.4667,
+    "arm": "YI-B",
+    "base": "base"
+   }
+  }
+ },
+ "CT-A1": {
+  "titulo": "Apego forte (CT-A1)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0151,
+    "lo": -0.0194,
+    "hi": 0.0533,
+    "sd": 0.1059,
+    "n": 30,
+    "dz": 0.1421,
+    "up": 0.2667,
+    "arm": "CT-A1",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.009,
+    "lo": -0.0203,
+    "hi": 0.0379,
+    "sd": 0.0832,
+    "n": 30,
+    "dz": 0.1083,
+    "up": 0.5667,
+    "arm": "CT-A1",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2667,
+    "lo": -0.0667,
+    "hi": 0.6,
+    "sd": 0.9444,
+    "n": 30,
+    "dz": 0.2824,
+    "up": 0.2,
+    "arm": "CT-A1",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.2667,
+    "hi": 0.4,
+    "sd": 0.9803,
+    "n": 30,
+    "dz": 0.068,
+    "up": 0.1333,
+    "arm": "CT-A1",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0496,
+    "lo": -0.0263,
+    "hi": 0.1217,
+    "sd": 0.207,
+    "n": 30,
+    "dz": 0.2395,
+    "up": 0.6667,
+    "arm": "CT-A1",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0,
+    "lo": -0.2333,
+    "hi": 0.2333,
+    "sd": 0.6948,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.2333,
+    "arm": "CT-A1",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.5,
+    "lo": -2.6,
+    "hi": -0.4667,
+    "sd": 3.071,
+    "n": 30,
+    "dz": -0.4884,
+    "up": 0.3,
+    "arm": "CT-A1",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.8,
+    "lo": -4.8,
+    "hi": 2.9,
+    "sd": 10.8831,
+    "n": 30,
+    "dz": -0.0735,
+    "up": 0.6,
+    "arm": "CT-A1",
+    "base": "base"
+   }
+  }
+ },
+ "YI-C+CT-A2": {
+  "titulo": "Raul descobre durante o jogo (YI-C) + Apego fraco (CT-A2)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.6033,
+    "lo": 0.5004,
+    "hi": 0.7033,
+    "sd": 0.2944,
+    "n": 30,
+    "dz": 2.0494,
+    "up": 1.0,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.4186,
+    "lo": -0.472,
+    "hi": -0.3648,
+    "sd": 0.1584,
+    "n": 30,
+    "dz": -2.6432,
+    "up": 0.0,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.7333,
+    "lo": 0.3658,
+    "hi": 1.1,
+    "sd": 1.0807,
+    "n": 30,
+    "dz": 0.6786,
+    "up": 0.4333,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.2,
+    "lo": -0.6,
+    "hi": 0.2,
+    "sd": 1.0954,
+    "n": 30,
+    "dz": -0.1826,
+    "up": 0.1,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.125,
+    "lo": 0.0523,
+    "hi": 0.1966,
+    "sd": 0.2058,
+    "n": 30,
+    "dz": 0.6073,
+    "up": 0.7,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0667,
+    "lo": -0.1667,
+    "hi": 0.3,
+    "sd": 0.6915,
+    "n": 30,
+    "dz": 0.0964,
+    "up": 0.2667,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.6333,
+    "lo": -1.7,
+    "hi": 0.4342,
+    "sd": 3.1237,
+    "n": 30,
+    "dz": -0.2028,
+    "up": 0.4,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.3667,
+    "lo": -4.0342,
+    "hi": 3.1675,
+    "sd": 10.2368,
+    "n": 30,
+    "dz": -0.0358,
+    "up": 0.5,
+    "arm": "YI-C+CT-A2",
+    "base": "base"
+   }
+  }
+ },
+ "YI-C+CT-A3": {
+  "titulo": "Raul descobre durante o jogo (YI-C) + Casamento preservado por decisão autoral (CT-A3)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.316,
+    "lo": 0.2101,
+    "hi": 0.4292,
+    "sd": 0.3146,
+    "n": 30,
+    "dz": 1.0047,
+    "up": 0.9333,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0693,
+    "lo": -0.1138,
+    "hi": -0.0265,
+    "sd": 0.1254,
+    "n": 30,
+    "dz": -0.5522,
+    "up": 0.3667,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.1,
+    "hi": 0.4333,
+    "sd": 0.7466,
+    "n": 30,
+    "dz": 0.2232,
+    "up": 0.1333,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.5,
+    "hi": 0.5008,
+    "sd": 1.3646,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.2,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0636,
+    "lo": -0.0024,
+    "hi": 0.1334,
+    "sd": 0.2008,
+    "n": 30,
+    "dz": 0.3167,
+    "up": 0.6,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1333,
+    "lo": -0.3333,
+    "hi": 0.0667,
+    "sd": 0.5713,
+    "n": 30,
+    "dz": -0.2334,
+    "up": 0.1,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.7667,
+    "lo": -1.7675,
+    "hi": 0.2,
+    "sd": 2.8,
+    "n": 30,
+    "dz": -0.2738,
+    "up": 0.3,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.2667,
+    "lo": -3.7333,
+    "hi": 3.0342,
+    "sd": 9.5698,
+    "n": 30,
+    "dz": -0.0279,
+    "up": 0.5,
+    "arm": "YI-C+CT-A3",
+    "base": "base"
+   }
+  }
+ },
+ "sem_apego": {
+  "titulo": "apego sem peso",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.1379,
+    "lo": 0.0695,
+    "hi": 0.2148,
+    "sd": 0.2112,
+    "n": 30,
+    "dz": 0.6528,
+    "up": 0.5,
+    "arm": "sem_apego",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.25,
+    "lo": -0.3123,
+    "hi": -0.1903,
+    "sd": 0.1796,
+    "n": 30,
+    "dz": -1.3921,
+    "up": 0.0667,
+    "arm": "sem_apego",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2333,
+    "lo": -0.1,
+    "hi": 0.5667,
+    "sd": 0.9353,
+    "n": 30,
+    "dz": 0.2495,
+    "up": 0.2333,
+    "arm": "sem_apego",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.4667,
+    "hi": 0.3333,
+    "sd": 1.1121,
+    "n": 30,
+    "dz": -0.0599,
+    "up": 0.1333,
+    "arm": "sem_apego",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.1319,
+    "lo": -0.2329,
+    "hi": -0.0237,
+    "sd": 0.2996,
+    "n": 30,
+    "dz": -0.4404,
+    "up": 0.3333,
+    "arm": "sem_apego",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.3,
+    "hi": 0.1667,
+    "sd": 0.6397,
+    "n": 30,
+    "dz": -0.1042,
+    "up": 0.1667,
+    "arm": "sem_apego",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.1,
+    "lo": -2.3667,
+    "hi": 0.1675,
+    "sd": 3.6611,
+    "n": 30,
+    "dz": -0.3005,
+    "up": 0.3,
+    "arm": "sem_apego",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.8333,
+    "lo": -1.5008,
+    "hi": 5.3667,
+    "sd": 9.8264,
+    "n": 30,
+    "dz": 0.1866,
+    "up": 0.5333,
+    "arm": "sem_apego",
+    "base": "base"
+   }
+  }
+ },
+ "sem_cicatriz": {
+  "titulo": "sem cicatriz nem histerese",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.3511,
+    "lo": 0.2475,
+    "hi": 0.467,
+    "sd": 0.3203,
+    "n": 30,
+    "dz": 1.096,
+    "up": 0.9,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0871,
+    "lo": -0.1499,
+    "hi": -0.0285,
+    "sd": 0.1714,
+    "n": 30,
+    "dz": -0.508,
+    "up": 0.3,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2333,
+    "lo": -0.0667,
+    "hi": 0.5667,
+    "sd": 0.8976,
+    "n": 30,
+    "dz": 0.2599,
+    "up": 0.1333,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2667,
+    "hi": 0.5333,
+    "sd": 1.1666,
+    "n": 30,
+    "dz": 0.1143,
+    "up": 0.2,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.1017,
+    "lo": 0.0453,
+    "hi": 0.1636,
+    "sd": 0.1754,
+    "n": 30,
+    "dz": 0.5799,
+    "up": 0.6667,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1333,
+    "lo": -0.4,
+    "hi": 0.1333,
+    "sd": 0.7303,
+    "n": 30,
+    "dz": -0.1826,
+    "up": 0.2,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.7333,
+    "lo": -1.7667,
+    "hi": 0.3333,
+    "sd": 3.0618,
+    "n": 30,
+    "dz": -0.2395,
+    "up": 0.3333,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.0333,
+    "lo": -1.3333,
+    "hi": 5.5,
+    "sd": 9.8977,
+    "n": 30,
+    "dz": 0.2054,
+    "up": 0.5,
+    "arm": "sem_cicatriz",
+    "base": "base"
+   }
+  }
+ },
+ "CF-T1": {
+  "titulo": "E se ele admirasse mais e procurasse menos (CF-T1)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0053,
+    "lo": -0.0167,
+    "hi": 0.0285,
+    "sd": 0.0935,
+    "n": 60,
+    "dz": 0.0562,
+    "up": 0.1833,
+    "arm": "CF-T1",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0103,
+    "lo": -0.0338,
+    "hi": 0.0119,
+    "sd": 0.0912,
+    "n": 60,
+    "dz": -0.1135,
+    "up": 0.3667,
+    "arm": "CF-T1",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.45,
+    "lo": 0.2333,
+    "hi": 0.7,
+    "sd": 0.9284,
+    "n": 60,
+    "dz": 0.4847,
+    "up": 0.2667,
+    "arm": "CF-T1",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1167,
+    "lo": -0.4167,
+    "hi": 0.1667,
+    "sd": 1.1802,
+    "n": 60,
+    "dz": -0.0989,
+    "up": 0.1333,
+    "arm": "CF-T1",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0709,
+    "lo": -0.0002,
+    "hi": 0.1383,
+    "sd": 0.2768,
+    "n": 60,
+    "dz": 0.2563,
+    "up": 0.65,
+    "arm": "CF-T1",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0833,
+    "lo": -0.0833,
+    "hi": 0.25,
+    "sd": 0.696,
+    "n": 60,
+    "dz": 0.1197,
+    "up": 0.2833,
+    "arm": "CF-T1",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -3.65,
+    "lo": -4.45,
+    "hi": -2.9,
+    "sd": 3.1073,
+    "n": 60,
+    "dz": -1.1747,
+    "up": 0.0833,
+    "arm": "CF-T1",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.75,
+    "lo": -3.9004,
+    "hi": 2.2671,
+    "sd": 12.1914,
+    "n": 60,
+    "dz": -0.0615,
+    "up": 0.4333,
+    "arm": "CF-T1",
+    "base": "base"
+   }
+  }
+ },
+ "CF-G1": {
+  "titulo": "E se não houvesse dívida (CF-G1)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0214,
+    "lo": -0.0045,
+    "hi": 0.0522,
+    "sd": 0.1154,
+    "n": 60,
+    "dz": 0.1854,
+    "up": 0.3,
+    "arm": "CF-G1",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0325,
+    "lo": -0.0576,
+    "hi": -0.0081,
+    "sd": 0.1,
+    "n": 60,
+    "dz": -0.3256,
+    "up": 0.4333,
+    "arm": "CF-G1",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.0667,
+    "hi": 0.35,
+    "sd": 0.8329,
+    "n": 60,
+    "dz": 0.1601,
+    "up": 0.1667,
+    "arm": "CF-G1",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.2667,
+    "lo": -0.5,
+    "hi": -0.0333,
+    "sd": 1.0062,
+    "n": 60,
+    "dz": -0.265,
+    "up": 0.0667,
+    "arm": "CF-G1",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.2668,
+    "lo": 0.2099,
+    "hi": 0.3237,
+    "sd": 0.2169,
+    "n": 60,
+    "dz": 1.2301,
+    "up": 0.9167,
+    "arm": "CF-G1",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.05,
+    "lo": -0.2167,
+    "hi": 0.1167,
+    "sd": 0.649,
+    "n": 60,
+    "dz": -0.077,
+    "up": 0.1833,
+    "arm": "CF-G1",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.4667,
+    "lo": -1.3333,
+    "hi": 0.4,
+    "sd": 3.4171,
+    "n": 60,
+    "dz": -0.1366,
+    "up": 0.4,
+    "arm": "CF-G1",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.4833,
+    "lo": -2.3504,
+    "hi": 3.1667,
+    "sd": 10.7617,
+    "n": 60,
+    "dz": 0.0449,
+    "up": 0.5167,
+    "arm": "CF-G1",
+    "base": "base"
+   }
+  }
+ },
+ "CF-NG0": {
+  "titulo": "E se Noa e Gael nunca tivessem se envolvido (CF-NG0)",
+  "vidas": 60,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0245,
+    "lo": 0.0004,
+    "hi": 0.052,
+    "sd": 0.1021,
+    "n": 60,
+    "dz": 0.2399,
+    "up": 0.3167,
+    "arm": "CF-NG0",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0098,
+    "lo": -0.0415,
+    "hi": 0.0187,
+    "sd": 0.1194,
+    "n": 60,
+    "dz": -0.0825,
+    "up": 0.4833,
+    "arm": "CF-NG0",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.35,
+    "lo": 0.1,
+    "hi": 0.6167,
+    "sd": 0.9885,
+    "n": 60,
+    "dz": 0.3541,
+    "up": 0.25,
+    "arm": "CF-NG0",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0833,
+    "lo": -0.35,
+    "hi": 0.1667,
+    "sd": 1.0133,
+    "n": 60,
+    "dz": -0.0822,
+    "up": 0.1,
+    "arm": "CF-NG0",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.2854,
+    "lo": 0.2249,
+    "hi": 0.3466,
+    "sd": 0.2318,
+    "n": 60,
+    "dz": 1.231,
+    "up": 0.8833,
+    "arm": "CF-NG0",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.05,
+    "lo": -0.2167,
+    "hi": 0.1167,
+    "sd": 0.6993,
+    "n": 60,
+    "dz": -0.0715,
+    "up": 0.2167,
+    "arm": "CF-NG0",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": 0.75,
+    "lo": -0.1333,
+    "hi": 1.7,
+    "sd": 3.4964,
+    "n": 60,
+    "dz": 0.2145,
+    "up": 0.5333,
+    "arm": "CF-NG0",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.6667,
+    "lo": -3.35,
+    "hi": 2.2,
+    "sd": 11.011,
+    "n": 60,
+    "dz": -0.0605,
+    "up": 0.4667,
+    "arm": "CF-NG0",
+    "base": "base"
+   }
+  }
+ },
+ "CF-G1+CF-NG0": {
+  "titulo": "E se não houvesse dívida (CF-G1) + E se Noa e Gael nunca tivessem se envolvido (CF-NG0)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0265,
+    "lo": -0.0153,
+    "hi": 0.0668,
+    "sd": 0.1189,
+    "n": 30,
+    "dz": 0.2226,
+    "up": 0.4,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.01,
+    "lo": -0.0499,
+    "hi": 0.0298,
+    "sd": 0.1138,
+    "n": 30,
+    "dz": -0.0878,
+    "up": 0.4333,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.2333,
+    "hi": 0.4,
+    "sd": 0.9072,
+    "n": 30,
+    "dz": 0.0735,
+    "up": 0.1667,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.2667,
+    "lo": -0.0667,
+    "hi": 0.6,
+    "sd": 1.0148,
+    "n": 30,
+    "dz": 0.2628,
+    "up": 0.2,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.3086,
+    "lo": 0.2331,
+    "hi": 0.388,
+    "sd": 0.2223,
+    "n": 30,
+    "dz": 1.3882,
+    "up": 0.9333,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.3,
+    "hi": 0.2333,
+    "sd": 0.7649,
+    "n": 30,
+    "dz": -0.0436,
+    "up": 0.2667,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": 0.6667,
+    "lo": -0.6675,
+    "hi": 1.9667,
+    "sd": 3.9246,
+    "n": 30,
+    "dz": 0.1699,
+    "up": 0.5333,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.8,
+    "lo": -3.8675,
+    "hi": 5.3333,
+    "sd": 13.1291,
+    "n": 30,
+    "dz": 0.0609,
+    "up": 0.5,
+    "arm": "CF-G1+CF-NG0",
+    "base": "base"
+   }
+  }
+ },
+ "CT-G3": {
+  "titulo": "Apresentada pelo nome (CT-G3)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0223,
+    "lo": 0.0033,
+    "hi": 0.0409,
+    "sd": 0.053,
+    "n": 30,
+    "dz": 0.4219,
+    "up": 0.4,
+    "arm": "CT-G3",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0147,
+    "lo": -0.043,
+    "hi": 0.0132,
+    "sd": 0.0818,
+    "n": 30,
+    "dz": -0.1798,
+    "up": 0.4333,
+    "arm": "CT-G3",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3333,
+    "lo": -0.0333,
+    "hi": 0.7333,
+    "sd": 1.0933,
+    "n": 30,
+    "dz": 0.3049,
+    "up": 0.2333,
+    "arm": "CT-G3",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1667,
+    "lo": -0.5333,
+    "hi": 0.2,
+    "sd": 1.0532,
+    "n": 30,
+    "dz": -0.1583,
+    "up": 0.1,
+    "arm": "CT-G3",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.324,
+    "lo": 0.2345,
+    "hi": 0.4085,
+    "sd": 0.2506,
+    "n": 30,
+    "dz": 1.2931,
+    "up": 0.9667,
+    "arm": "CT-G3",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3333,
+    "hi": 0.1333,
+    "sd": 0.6618,
+    "n": 30,
+    "dz": -0.1511,
+    "up": 0.1667,
+    "arm": "CT-G3",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -6.9667,
+    "lo": -7.9667,
+    "hi": -5.9333,
+    "sd": 2.9651,
+    "n": 30,
+    "dz": -2.3495,
+    "up": 0.0,
+    "arm": "CT-G3",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.6667,
+    "lo": -1.8,
+    "hi": 3.5667,
+    "sd": 7.9061,
+    "n": 30,
+    "dz": 0.0843,
+    "up": 0.4,
+    "arm": "CT-G3",
+    "base": "base"
+   }
+  }
+ },
+ "T-A": {
+  "titulo": "Dora volta (T-A)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": -0.0098,
+    "lo": -0.0379,
+    "hi": 0.0151,
+    "sd": 0.078,
+    "n": 30,
+    "dz": -0.126,
+    "up": 0.2,
+    "arm": "T-A",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.0126,
+    "lo": -0.0186,
+    "hi": 0.0448,
+    "sd": 0.0894,
+    "n": 30,
+    "dz": 0.1405,
+    "up": 0.5,
+    "arm": "T-A",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0333,
+    "lo": -0.3333,
+    "hi": 0.4,
+    "sd": 0.9994,
+    "n": 30,
+    "dz": 0.0334,
+    "up": 0.1333,
+    "arm": "T-A",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.3333,
+    "hi": 0.4667,
+    "sd": 1.1121,
+    "n": 30,
+    "dz": 0.0599,
+    "up": 0.1667,
+    "arm": "T-A",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0036,
+    "lo": -0.0582,
+    "hi": 0.0717,
+    "sd": 0.1867,
+    "n": 30,
+    "dz": 0.0191,
+    "up": 0.3667,
+    "arm": "T-A",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0667,
+    "lo": -0.1667,
+    "hi": 0.3,
+    "sd": 0.6915,
+    "n": 30,
+    "dz": 0.0964,
+    "up": 0.2667,
+    "arm": "T-A",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": 0.1333,
+    "lo": -1.3008,
+    "hi": 1.5333,
+    "sd": 4.0491,
+    "n": 30,
+    "dz": 0.0329,
+    "up": 0.4667,
+    "arm": "T-A",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.7,
+    "lo": -4.6333,
+    "hi": 3.1683,
+    "sd": 10.5345,
+    "n": 30,
+    "dz": -0.0664,
+    "up": 0.5,
+    "arm": "T-A",
+    "base": "base"
+   }
+  }
+ },
+ "T-B": {
+  "titulo": "Sílvia e o elevador (T-B)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0093,
+    "lo": -0.0116,
+    "hi": 0.032,
+    "sd": 0.06,
+    "n": 30,
+    "dz": 0.1548,
+    "up": 0.2,
+    "arm": "T-B",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0055,
+    "lo": -0.0308,
+    "hi": 0.0192,
+    "sd": 0.0715,
+    "n": 30,
+    "dz": -0.0764,
+    "up": 0.5667,
+    "arm": "T-B",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2333,
+    "lo": -0.1333,
+    "hi": 0.6,
+    "sd": 0.9714,
+    "n": 30,
+    "dz": 0.2402,
+    "up": 0.2,
+    "arm": "T-B",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.4667,
+    "hi": 0.3333,
+    "sd": 1.1121,
+    "n": 30,
+    "dz": -0.0599,
+    "up": 0.1333,
+    "arm": "T-B",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.0663,
+    "lo": -0.1373,
+    "hi": 0.006,
+    "sd": 0.2071,
+    "n": 30,
+    "dz": -0.3203,
+    "up": 0.3333,
+    "arm": "T-B",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3333,
+    "hi": 0.1667,
+    "sd": 0.712,
+    "n": 30,
+    "dz": -0.1405,
+    "up": 0.2,
+    "arm": "T-B",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": 1.2,
+    "lo": -0.3667,
+    "hi": 2.7667,
+    "sd": 4.2459,
+    "n": 30,
+    "dz": 0.2826,
+    "up": 0.5,
+    "arm": "T-B",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 3.1667,
+    "lo": -1.9342,
+    "hi": 8.2675,
+    "sd": 14.432,
+    "n": 30,
+    "dz": 0.2194,
+    "up": 0.6333,
+    "arm": "T-B",
+    "base": "base"
+   }
+  }
+ },
+ "T-C": {
+  "titulo": "Olga diz não (T-C)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0083,
+    "lo": -0.0108,
+    "hi": 0.0282,
+    "sd": 0.0576,
+    "n": 30,
+    "dz": 0.1442,
+    "up": 0.2667,
+    "arm": "T-C",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.026,
+    "lo": -0.0539,
+    "hi": 0.0012,
+    "sd": 0.0802,
+    "n": 30,
+    "dz": -0.3235,
+    "up": 0.4333,
+    "arm": "T-C",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2,
+    "hi": 0.4667,
+    "sd": 0.9732,
+    "n": 30,
+    "dz": 0.137,
+    "up": 0.2,
+    "arm": "T-C",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.5333,
+    "hi": 0.4,
+    "sd": 1.3374,
+    "n": 30,
+    "dz": -0.0498,
+    "up": 0.2,
+    "arm": "T-C",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.0261,
+    "lo": -0.091,
+    "hi": 0.0446,
+    "sd": 0.1902,
+    "n": 30,
+    "dz": -0.137,
+    "up": 0.4333,
+    "arm": "T-C",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0333,
+    "lo": -0.2,
+    "hi": 0.3,
+    "sd": 0.7184,
+    "n": 30,
+    "dz": 0.0464,
+    "up": 0.2667,
+    "arm": "T-C",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": 3.4333,
+    "lo": 1.8,
+    "hi": 5.2,
+    "sd": 5.144,
+    "n": 30,
+    "dz": 0.6674,
+    "up": 0.6667,
+    "arm": "T-C",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.8667,
+    "lo": -1.1008,
+    "hi": 7.3342,
+    "sd": 11.982,
+    "n": 30,
+    "dz": 0.2392,
+    "up": 0.5667,
+    "arm": "T-C",
+    "base": "base"
+   }
+  }
+ },
+ "N-A": {
+  "titulo": "Gael veio antes do não (N-A)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.008,
+    "lo": -0.011,
+    "hi": 0.0277,
+    "sd": 0.0549,
+    "n": 30,
+    "dz": 0.1455,
+    "up": 0.2333,
+    "arm": "N-A",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0096,
+    "lo": -0.038,
+    "hi": 0.0183,
+    "sd": 0.0802,
+    "n": 30,
+    "dz": -0.1199,
+    "up": 0.6,
+    "arm": "N-A",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.4,
+    "lo": 0.1,
+    "hi": 0.7,
+    "sd": 0.9322,
+    "n": 30,
+    "dz": 0.4291,
+    "up": 0.2667,
+    "arm": "N-A",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.3333,
+    "hi": 0.4667,
+    "sd": 1.1121,
+    "n": 30,
+    "dz": 0.0599,
+    "up": 0.1667,
+    "arm": "N-A",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0296,
+    "lo": -0.049,
+    "hi": 0.1115,
+    "sd": 0.2211,
+    "n": 30,
+    "dz": 0.1339,
+    "up": 0.5667,
+    "arm": "N-A",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.3,
+    "lo": -0.5,
+    "hi": -0.1333,
+    "sd": 0.535,
+    "n": 30,
+    "dz": -0.5608,
+    "up": 0.0333,
+    "arm": "N-A",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.2,
+    "lo": -2.2667,
+    "hi": -0.1,
+    "sd": 3.1883,
+    "n": 30,
+    "dz": -0.3764,
+    "up": 0.3667,
+    "arm": "N-A",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.6,
+    "lo": -2.3342,
+    "hi": 5.4342,
+    "sd": 11.0597,
+    "n": 30,
+    "dz": 0.1447,
+    "up": 0.6667,
+    "arm": "N-A",
+    "base": "base"
+   }
+  }
+ },
+ "N-B": {
+  "titulo": "Gael veio depois (N-B)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0331,
+    "lo": -0.0201,
+    "hi": 0.1027,
+    "sd": 0.1733,
+    "n": 30,
+    "dz": 0.1911,
+    "up": 0.4,
+    "arm": "N-B",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0347,
+    "lo": -0.0801,
+    "hi": 0.012,
+    "sd": 0.1328,
+    "n": 30,
+    "dz": -0.2615,
+    "up": 0.4333,
+    "arm": "N-B",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2667,
+    "lo": -0.1333,
+    "hi": 0.6333,
+    "sd": 1.1427,
+    "n": 30,
+    "dz": 0.2334,
+    "up": 0.2667,
+    "arm": "N-B",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.2,
+    "lo": -0.1333,
+    "hi": 0.5333,
+    "sd": 0.9613,
+    "n": 30,
+    "dz": 0.208,
+    "up": 0.1667,
+    "arm": "N-B",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0584,
+    "lo": -0.0284,
+    "hi": 0.1422,
+    "sd": 0.2515,
+    "n": 30,
+    "dz": 0.2323,
+    "up": 0.6667,
+    "arm": "N-B",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1333,
+    "lo": -0.3667,
+    "hi": 0.1,
+    "sd": 0.6814,
+    "n": 30,
+    "dz": -0.1957,
+    "up": 0.1667,
+    "arm": "N-B",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.2,
+    "lo": -1.5,
+    "hi": 1.1,
+    "sd": 3.7637,
+    "n": 30,
+    "dz": -0.0531,
+    "up": 0.4333,
+    "arm": "N-B",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.1667,
+    "lo": -2.7342,
+    "hi": 5.1008,
+    "sd": 11.3261,
+    "n": 30,
+    "dz": 0.103,
+    "up": 0.6333,
+    "arm": "N-B",
+    "base": "base"
+   }
+  }
+ },
+ "N-C": {
+  "titulo": "Cauê, aos poucos (N-C)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0331,
+    "lo": -0.0064,
+    "hi": 0.0796,
+    "sd": 0.1242,
+    "n": 30,
+    "dz": 0.2664,
+    "up": 0.2667,
+    "arm": "N-C",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0277,
+    "lo": -0.0647,
+    "hi": 0.006,
+    "sd": 0.1031,
+    "n": 30,
+    "dz": -0.2688,
+    "up": 0.5333,
+    "arm": "N-C",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2,
+    "hi": 0.4667,
+    "sd": 0.9732,
+    "n": 30,
+    "dz": 0.137,
+    "up": 0.2,
+    "arm": "N-C",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0333,
+    "lo": -0.4,
+    "hi": 0.3667,
+    "sd": 1.129,
+    "n": 30,
+    "dz": -0.0295,
+    "up": 0.1333,
+    "arm": "N-C",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0739,
+    "lo": -0.0028,
+    "hi": 0.1511,
+    "sd": 0.2205,
+    "n": 30,
+    "dz": 0.3353,
+    "up": 0.6667,
+    "arm": "N-C",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1333,
+    "lo": -0.3667,
+    "hi": 0.1,
+    "sd": 0.6814,
+    "n": 30,
+    "dz": -0.1957,
+    "up": 0.1667,
+    "arm": "N-C",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.1333,
+    "lo": -2.2667,
+    "hi": 0.0667,
+    "sd": 3.319,
+    "n": 30,
+    "dz": -0.3415,
+    "up": 0.2333,
+    "arm": "N-C",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 3.1333,
+    "lo": -1.1667,
+    "hi": 7.7667,
+    "sd": 12.5855,
+    "n": 30,
+    "dz": 0.249,
+    "up": 0.6,
+    "arm": "N-C",
+    "base": "base"
+   }
+  }
+ },
+ "N-D": {
+  "titulo": "Luca aprende a perguntar (N-D)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0225,
+    "lo": -0.0087,
+    "hi": 0.0572,
+    "sd": 0.0927,
+    "n": 30,
+    "dz": 0.2422,
+    "up": 0.3333,
+    "arm": "N-D",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0354,
+    "lo": -0.0702,
+    "hi": -0.0023,
+    "sd": 0.0965,
+    "n": 30,
+    "dz": -0.3665,
+    "up": 0.3333,
+    "arm": "N-D",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2,
+    "lo": -0.0667,
+    "hi": 0.5333,
+    "sd": 0.8469,
+    "n": 30,
+    "dz": 0.2362,
+    "up": 0.1333,
+    "arm": "N-D",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.4,
+    "hi": 0.4,
+    "sd": 1.1744,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.1667,
+    "arm": "N-D",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0124,
+    "lo": -0.0898,
+    "hi": 0.1144,
+    "sd": 0.3,
+    "n": 30,
+    "dz": 0.0414,
+    "up": 0.4,
+    "arm": "N-D",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.4667,
+    "lo": 0.2667,
+    "hi": 0.6667,
+    "sd": 0.5713,
+    "n": 30,
+    "dz": 0.8168,
+    "up": 0.5,
+    "arm": "N-D",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8667,
+    "lo": -2.1,
+    "hi": 0.4333,
+    "sd": 3.6928,
+    "n": 30,
+    "dz": -0.2347,
+    "up": 0.3667,
+    "arm": "N-D",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.3333,
+    "lo": -1.8,
+    "hi": 6.8,
+    "sd": 11.6658,
+    "n": 30,
+    "dz": 0.2,
+    "up": 0.5333,
+    "arm": "N-D",
+    "base": "base"
+   }
+  }
+ },
+ "N-E": {
+  "titulo": "Nenhum dos três (N-E)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0257,
+    "lo": -0.0026,
+    "hi": 0.0575,
+    "sd": 0.0854,
+    "n": 30,
+    "dz": 0.3012,
+    "up": 0.3333,
+    "arm": "N-E",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0434,
+    "lo": -0.0745,
+    "hi": -0.012,
+    "sd": 0.0889,
+    "n": 30,
+    "dz": -0.4878,
+    "up": 0.2667,
+    "arm": "N-E",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.7667,
+    "lo": 0.3667,
+    "hi": 1.1667,
+    "sd": 1.1943,
+    "n": 30,
+    "dz": 0.6419,
+    "up": 0.4333,
+    "arm": "N-E",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.2,
+    "lo": -0.6667,
+    "hi": 0.2667,
+    "sd": 1.3235,
+    "n": 30,
+    "dz": -0.1511,
+    "up": 0.1667,
+    "arm": "N-E",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0613,
+    "lo": -0.0246,
+    "hi": 0.1487,
+    "sd": 0.2454,
+    "n": 30,
+    "dz": 0.2498,
+    "up": 0.6667,
+    "arm": "N-E",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3333,
+    "hi": 0.1667,
+    "sd": 0.712,
+    "n": 30,
+    "dz": -0.1405,
+    "up": 0.2,
+    "arm": "N-E",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.5,
+    "lo": -1.5667,
+    "hi": 0.5333,
+    "sd": 3.1045,
+    "n": 30,
+    "dz": -0.1611,
+    "up": 0.3333,
+    "arm": "N-E",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.3667,
+    "lo": -1.6342,
+    "hi": 6.3667,
+    "sd": 11.4786,
+    "n": 30,
+    "dz": 0.2062,
+    "up": 0.6333,
+    "arm": "N-E",
+    "base": "base"
+   }
+  }
+ },
+ "N-F": {
+  "titulo": "O dinheiro chega antes (N-F)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0031,
+    "lo": -0.0242,
+    "hi": 0.0307,
+    "sd": 0.0787,
+    "n": 30,
+    "dz": 0.039,
+    "up": 0.2,
+    "arm": "N-F",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0192,
+    "lo": -0.0486,
+    "hi": 0.0085,
+    "sd": 0.0807,
+    "n": 30,
+    "dz": -0.2374,
+    "up": 0.4667,
+    "arm": "N-F",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3667,
+    "lo": -0.0333,
+    "hi": 0.7667,
+    "sd": 1.1592,
+    "n": 30,
+    "dz": 0.3163,
+    "up": 0.2667,
+    "arm": "N-F",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2667,
+    "hi": 0.6,
+    "sd": 1.1666,
+    "n": 30,
+    "dz": 0.1143,
+    "up": 0.2,
+    "arm": "N-F",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0268,
+    "lo": -0.0712,
+    "hi": 0.1263,
+    "sd": 0.2728,
+    "n": 30,
+    "dz": 0.0983,
+    "up": 0.5333,
+    "arm": "N-F",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3333,
+    "hi": 0.1333,
+    "sd": 0.6618,
+    "n": 30,
+    "dz": -0.1511,
+    "up": 0.1667,
+    "arm": "N-F",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.9667,
+    "lo": -2.1,
+    "hi": 0.1333,
+    "sd": 3.3165,
+    "n": 30,
+    "dz": -0.2915,
+    "up": 0.2667,
+    "arm": "N-F",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.6667,
+    "lo": -4.7342,
+    "hi": 3.6008,
+    "sd": 11.7923,
+    "n": 30,
+    "dz": -0.0565,
+    "up": 0.4333,
+    "arm": "N-F",
+    "base": "base"
+   }
+  }
+ },
+ "N-G": {
+  "titulo": "Nina e Íris (N-G)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": -0.0041,
+    "lo": -0.0302,
+    "hi": 0.0175,
+    "sd": 0.0685,
+    "n": 30,
+    "dz": -0.0592,
+    "up": 0.2,
+    "arm": "N-G",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0355,
+    "lo": -0.0703,
+    "hi": -0.0011,
+    "sd": 0.098,
+    "n": 30,
+    "dz": -0.3618,
+    "up": 0.3667,
+    "arm": "N-G",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0333,
+    "lo": -0.2667,
+    "hi": 0.3333,
+    "sd": 0.8087,
+    "n": 30,
+    "dz": 0.0412,
+    "up": 0.1333,
+    "arm": "N-G",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.3333,
+    "hi": 0.335,
+    "sd": 1.0505,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.1333,
+    "arm": "N-G",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0834,
+    "lo": 0.0139,
+    "hi": 0.1536,
+    "sd": 0.1962,
+    "n": 30,
+    "dz": 0.4249,
+    "up": 0.6667,
+    "arm": "N-G",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.3333,
+    "hi": 0.2333,
+    "sd": 0.8087,
+    "n": 30,
+    "dz": -0.0412,
+    "up": 0.3,
+    "arm": "N-G",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.7,
+    "lo": -2.8333,
+    "hi": -0.5333,
+    "sd": 3.313,
+    "n": 30,
+    "dz": -0.5131,
+    "up": 0.2667,
+    "arm": "N-G",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.4667,
+    "lo": -3.1333,
+    "hi": 3.9008,
+    "sd": 9.9715,
+    "n": 30,
+    "dz": 0.0468,
+    "up": 0.6,
+    "arm": "N-G",
+    "base": "base"
+   }
+  }
+ },
+ "CF-N0": {
+  "titulo": "E se ela já tivesse a loja (CF-N0)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0271,
+    "lo": -0.0198,
+    "hi": 0.075,
+    "sd": 0.1338,
+    "n": 30,
+    "dz": 0.2027,
+    "up": 0.3,
+    "arm": "CF-N0",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0062,
+    "lo": -0.0435,
+    "hi": 0.0337,
+    "sd": 0.11,
+    "n": 30,
+    "dz": -0.0564,
+    "up": 0.4667,
+    "arm": "CF-N0",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.1667,
+    "hi": 0.5333,
+    "sd": 0.9499,
+    "n": 30,
+    "dz": 0.1755,
+    "up": 0.2,
+    "arm": "CF-N0",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.4667,
+    "hi": 0.4667,
+    "sd": 1.2865,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.2,
+    "arm": "CF-N0",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.0076,
+    "lo": -0.0881,
+    "hi": 0.0674,
+    "sd": 0.2227,
+    "n": 30,
+    "dz": -0.0341,
+    "up": 0.5,
+    "arm": "CF-N0",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.4667,
+    "lo": 0.2333,
+    "hi": 0.6667,
+    "sd": 0.6288,
+    "n": 30,
+    "dz": 0.7421,
+    "up": 0.5333,
+    "arm": "CF-N0",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.0667,
+    "lo": -2.0,
+    "hi": -0.0333,
+    "sd": 2.8031,
+    "n": 30,
+    "dz": -0.3805,
+    "up": 0.3333,
+    "arm": "CF-N0",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.9667,
+    "lo": -2.7,
+    "hi": 7.1,
+    "sd": 13.4817,
+    "n": 30,
+    "dz": 0.1459,
+    "up": 0.5333,
+    "arm": "CF-N0",
+    "base": "base"
+   }
+  }
+ },
+ "AT-A": {
+  "titulo": "Presos um ao outro, cada um na sua calçada (AT-A)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": -0.0059,
+    "lo": -0.0382,
+    "hi": 0.0206,
+    "sd": 0.082,
+    "n": 30,
+    "dz": -0.0716,
+    "up": 0.1333,
+    "arm": "AT-A",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.0103,
+    "lo": -0.0175,
+    "hi": 0.0413,
+    "sd": 0.0848,
+    "n": 30,
+    "dz": 0.1219,
+    "up": 0.4667,
+    "arm": "AT-A",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0333,
+    "lo": -0.2333,
+    "hi": 0.3,
+    "sd": 0.7649,
+    "n": 30,
+    "dz": 0.0436,
+    "up": 0.1333,
+    "arm": "AT-A",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1333,
+    "lo": -0.5333,
+    "hi": 0.2667,
+    "sd": 1.1666,
+    "n": 30,
+    "dz": -0.1143,
+    "up": 0.1333,
+    "arm": "AT-A",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.047,
+    "lo": -0.0273,
+    "hi": 0.1206,
+    "sd": 0.2127,
+    "n": 30,
+    "dz": 0.2212,
+    "up": 0.6333,
+    "arm": "AT-A",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0667,
+    "lo": -0.2,
+    "hi": 0.3333,
+    "sd": 0.7397,
+    "n": 30,
+    "dz": 0.0901,
+    "up": 0.3,
+    "arm": "AT-A",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8,
+    "lo": -1.8667,
+    "hi": 0.2675,
+    "sd": 3.0332,
+    "n": 30,
+    "dz": -0.2638,
+    "up": 0.3333,
+    "arm": "AT-A",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 4.7333,
+    "lo": -0.2667,
+    "hi": 10.0667,
+    "sd": 14.8671,
+    "n": 30,
+    "dz": 0.3184,
+    "up": 0.6,
+    "arm": "AT-A",
+    "base": "base"
+   }
+  }
+ },
+ "AT-B": {
+  "titulo": "Cartas durante décadas (AT-B)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0064,
+    "lo": -0.0206,
+    "hi": 0.0323,
+    "sd": 0.0733,
+    "n": 30,
+    "dz": 0.0873,
+    "up": 0.2667,
+    "arm": "AT-B",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0043,
+    "lo": -0.0375,
+    "hi": 0.0321,
+    "sd": 0.0997,
+    "n": 30,
+    "dz": -0.0435,
+    "up": 0.4667,
+    "arm": "AT-B",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.1667,
+    "hi": 0.4667,
+    "sd": 0.9499,
+    "n": 30,
+    "dz": 0.1755,
+    "up": 0.2,
+    "arm": "AT-B",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.3333,
+    "hi": 0.4667,
+    "sd": 1.1121,
+    "n": 30,
+    "dz": 0.0599,
+    "up": 0.1667,
+    "arm": "AT-B",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0036,
+    "lo": -0.1028,
+    "hi": 0.1046,
+    "sd": 0.291,
+    "n": 30,
+    "dz": 0.0123,
+    "up": 0.4333,
+    "arm": "AT-B",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.2667,
+    "hi": 0.2333,
+    "sd": 0.7184,
+    "n": 30,
+    "dz": -0.0464,
+    "up": 0.2333,
+    "arm": "AT-B",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.4667,
+    "lo": -2.5667,
+    "hi": -0.3,
+    "sd": 3.2242,
+    "n": 30,
+    "dz": -0.4549,
+    "up": 0.2,
+    "arm": "AT-B",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.8,
+    "lo": -4.2358,
+    "hi": 2.2667,
+    "sd": 9.5571,
+    "n": 30,
+    "dz": -0.0837,
+    "up": 0.5333,
+    "arm": "AT-B",
+    "base": "base"
+   }
+  }
+ },
+ "AT-C": {
+  "titulo": "Alguém de casa sabia (AT-C)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0257,
+    "lo": 0.0014,
+    "hi": 0.049,
+    "sd": 0.0679,
+    "n": 30,
+    "dz": 0.3781,
+    "up": 0.4,
+    "arm": "AT-C",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0495,
+    "lo": -0.0863,
+    "hi": -0.0189,
+    "sd": 0.0958,
+    "n": 30,
+    "dz": -0.5173,
+    "up": 0.4,
+    "arm": "AT-C",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.4667,
+    "lo": 0.1992,
+    "hi": 0.7675,
+    "sd": 0.8604,
+    "n": 30,
+    "dz": 0.5424,
+    "up": 0.3,
+    "arm": "AT-C",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0333,
+    "lo": -0.3,
+    "hi": 0.3667,
+    "sd": 0.9279,
+    "n": 30,
+    "dz": 0.0359,
+    "up": 0.1,
+    "arm": "AT-C",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.088,
+    "lo": 0.0183,
+    "hi": 0.1601,
+    "sd": 0.1956,
+    "n": 30,
+    "dz": 0.45,
+    "up": 0.6667,
+    "arm": "AT-C",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.2333,
+    "hi": 0.1667,
+    "sd": 0.5561,
+    "n": 30,
+    "dz": -0.0599,
+    "up": 0.1333,
+    "arm": "AT-C",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.3333,
+    "lo": -1.5008,
+    "hi": 0.9,
+    "sd": 3.4773,
+    "n": 30,
+    "dz": -0.0959,
+    "up": 0.3667,
+    "arm": "AT-C",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.6333,
+    "lo": -2.5333,
+    "hi": 3.6008,
+    "sd": 8.7867,
+    "n": 30,
+    "dz": 0.0721,
+    "up": 0.5,
+    "arm": "AT-C",
+    "base": "base"
+   }
+  }
+ },
+ "AT-D": {
+  "titulo": "A chave foi guardada de propósito (AT-D)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0056,
+    "lo": -0.033,
+    "hi": 0.0571,
+    "sd": 0.1271,
+    "n": 30,
+    "dz": 0.0444,
+    "up": 0.1333,
+    "arm": "AT-D",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0242,
+    "lo": -0.0632,
+    "hi": 0.0123,
+    "sd": 0.1075,
+    "n": 30,
+    "dz": -0.225,
+    "up": 0.3667,
+    "arm": "AT-D",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3,
+    "lo": -0.0333,
+    "hi": 0.6667,
+    "sd": 0.9879,
+    "n": 30,
+    "dz": 0.3037,
+    "up": 0.2333,
+    "arm": "AT-D",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2667,
+    "hi": 0.5333,
+    "sd": 1.1666,
+    "n": 30,
+    "dz": 0.1143,
+    "up": 0.2,
+    "arm": "AT-D",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0886,
+    "lo": 0.0173,
+    "hi": 0.168,
+    "sd": 0.2145,
+    "n": 30,
+    "dz": 0.4131,
+    "up": 0.5333,
+    "arm": "AT-D",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1667,
+    "lo": -0.4,
+    "hi": 0.0667,
+    "sd": 0.6477,
+    "n": 30,
+    "dz": -0.2573,
+    "up": 0.1333,
+    "arm": "AT-D",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.0,
+    "lo": -2.1667,
+    "hi": 0.0667,
+    "sd": 3.1514,
+    "n": 30,
+    "dz": -0.3173,
+    "up": 0.3,
+    "arm": "AT-D",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.8667,
+    "lo": -3.0333,
+    "hi": 4.7667,
+    "sd": 10.9379,
+    "n": 30,
+    "dz": 0.0792,
+    "up": 0.5667,
+    "arm": "AT-D",
+    "base": "base"
+   }
+  }
+ },
+ "AT-E": {
+  "titulo": "Uma segunda estação (AT-E)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0147,
+    "lo": -0.0183,
+    "hi": 0.0486,
+    "sd": 0.0976,
+    "n": 30,
+    "dz": 0.1501,
+    "up": 0.3333,
+    "arm": "AT-E",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0299,
+    "lo": -0.066,
+    "hi": 0.0005,
+    "sd": 0.0962,
+    "n": 30,
+    "dz": -0.311,
+    "up": 0.3667,
+    "arm": "AT-E",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2333,
+    "lo": -0.1333,
+    "hi": 0.6,
+    "sd": 1.0726,
+    "n": 30,
+    "dz": 0.2175,
+    "up": 0.2,
+    "arm": "AT-E",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.2,
+    "hi": 0.5333,
+    "sd": 1.0532,
+    "n": 30,
+    "dz": 0.1583,
+    "up": 0.1667,
+    "arm": "AT-E",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0769,
+    "lo": -0.0139,
+    "hi": 0.1603,
+    "sd": 0.248,
+    "n": 30,
+    "dz": 0.3099,
+    "up": 0.6667,
+    "arm": "AT-E",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3333,
+    "hi": 0.1333,
+    "sd": 0.712,
+    "n": 30,
+    "dz": -0.1405,
+    "up": 0.2,
+    "arm": "AT-E",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8,
+    "lo": -2.0,
+    "hi": 0.3008,
+    "sd": 3.3363,
+    "n": 30,
+    "dz": -0.2398,
+    "up": 0.4,
+    "arm": "AT-E",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 3.2333,
+    "lo": 0.1992,
+    "hi": 6.6,
+    "sd": 9.0237,
+    "n": 30,
+    "dz": 0.3583,
+    "up": 0.5333,
+    "arm": "AT-E",
+    "base": "base"
+   }
+  }
+ },
+ "AT-F": {
+  "titulo": "Amigos, enfim (AT-F)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0272,
+    "lo": -0.0144,
+    "hi": 0.0649,
+    "sd": 0.1118,
+    "n": 30,
+    "dz": 0.2432,
+    "up": 0.4333,
+    "arm": "AT-F",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0316,
+    "lo": -0.0649,
+    "hi": 0.0012,
+    "sd": 0.0932,
+    "n": 30,
+    "dz": -0.3395,
+    "up": 0.3667,
+    "arm": "AT-F",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3667,
+    "lo": 0.0333,
+    "hi": 0.7,
+    "sd": 0.9643,
+    "n": 30,
+    "dz": 0.3802,
+    "up": 0.2667,
+    "arm": "AT-F",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.3333,
+    "lo": -0.7333,
+    "hi": 0.1333,
+    "sd": 1.1842,
+    "n": 30,
+    "dz": -0.2815,
+    "up": 0.1,
+    "arm": "AT-F",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0163,
+    "lo": -0.0678,
+    "hi": 0.1011,
+    "sd": 0.2472,
+    "n": 30,
+    "dz": 0.0661,
+    "up": 0.5667,
+    "arm": "AT-F",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1667,
+    "lo": -0.4,
+    "hi": 0.0667,
+    "sd": 0.6989,
+    "n": 30,
+    "dz": -0.2385,
+    "up": 0.1667,
+    "arm": "AT-F",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.1667,
+    "lo": -2.4667,
+    "hi": 0.1675,
+    "sd": 3.7882,
+    "n": 30,
+    "dz": -0.308,
+    "up": 0.3333,
+    "arm": "AT-F",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -1.1667,
+    "lo": -4.8008,
+    "hi": 2.2,
+    "sd": 9.8404,
+    "n": 30,
+    "dz": -0.1186,
+    "up": 0.4667,
+    "arm": "AT-F",
+    "base": "base"
+   }
+  }
+ },
+ "AT-G": {
+  "titulo": "Um dos dois não chega a contar (AT-G)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": -0.0046,
+    "lo": -0.0202,
+    "hi": 0.0095,
+    "sd": 0.0424,
+    "n": 30,
+    "dz": -0.1078,
+    "up": 0.1,
+    "arm": "AT-G",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.0044,
+    "lo": -0.0109,
+    "hi": 0.0193,
+    "sd": 0.044,
+    "n": 30,
+    "dz": 0.0997,
+    "up": 0.4667,
+    "arm": "AT-G",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.1333,
+    "hi": 0.4,
+    "sd": 0.7303,
+    "n": 30,
+    "dz": 0.1826,
+    "up": 0.1,
+    "arm": "AT-G",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.2,
+    "hi": 0.2,
+    "sd": 0.5252,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.0333,
+    "arm": "AT-G",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0337,
+    "lo": -0.0188,
+    "hi": 0.0829,
+    "sd": 0.1471,
+    "n": 30,
+    "dz": 0.2289,
+    "up": 0.6333,
+    "arm": "AT-G",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.2667,
+    "hi": 0.0667,
+    "sd": 0.4807,
+    "n": 30,
+    "dz": -0.208,
+    "up": 0.0667,
+    "arm": "AT-G",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.3333,
+    "lo": -0.8667,
+    "hi": 0.2,
+    "sd": 1.5162,
+    "n": 30,
+    "dz": -0.2198,
+    "up": 0.2333,
+    "arm": "AT-G",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.1667,
+    "lo": -2.3,
+    "hi": 2.6333,
+    "sd": 7.0617,
+    "n": 30,
+    "dz": 0.0236,
+    "up": 0.4333,
+    "arm": "AT-G",
+    "base": "base"
+   }
+  }
+ },
+ "CF-AT0": {
+  "titulo": "E se Téo achasse as cartas dela (CF-AT0)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0082,
+    "lo": -0.025,
+    "hi": 0.0356,
+    "sd": 0.0881,
+    "n": 30,
+    "dz": 0.0931,
+    "up": 0.3667,
+    "arm": "CF-AT0",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.0085,
+    "lo": -0.0252,
+    "hi": 0.0422,
+    "sd": 0.101,
+    "n": 30,
+    "dz": 0.084,
+    "up": 0.6333,
+    "arm": "CF-AT0",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3,
+    "lo": -0.0333,
+    "hi": 0.6333,
+    "sd": 0.9523,
+    "n": 30,
+    "dz": 0.315,
+    "up": 0.2,
+    "arm": "CF-AT0",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.2,
+    "lo": -0.0667,
+    "hi": 0.4667,
+    "sd": 0.8052,
+    "n": 30,
+    "dz": 0.2484,
+    "up": 0.1333,
+    "arm": "CF-AT0",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0972,
+    "lo": 0.0112,
+    "hi": 0.1891,
+    "sd": 0.2525,
+    "n": 30,
+    "dz": 0.3849,
+    "up": 0.5667,
+    "arm": "CF-AT0",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0,
+    "lo": -0.2667,
+    "hi": 0.2667,
+    "sd": 0.7428,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.2667,
+    "arm": "CF-AT0",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.7,
+    "lo": -2.1,
+    "hi": 0.6342,
+    "sd": 3.8876,
+    "n": 30,
+    "dz": -0.1801,
+    "up": 0.3667,
+    "arm": "CF-AT0",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.1333,
+    "lo": -3.8,
+    "hi": 3.5333,
+    "sd": 10.2679,
+    "n": 30,
+    "dz": -0.013,
+    "up": 0.4667,
+    "arm": "CF-AT0",
+    "base": "base"
+   }
+  }
+ },
+ "L1": {
+  "titulo": "Era Otávio (L1)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0228,
+    "lo": -0.0025,
+    "hi": 0.049,
+    "sd": 0.0735,
+    "n": 30,
+    "dz": 0.3102,
+    "up": 0.3333,
+    "arm": "L1",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0185,
+    "lo": -0.0498,
+    "hi": 0.0112,
+    "sd": 0.0888,
+    "n": 30,
+    "dz": -0.2085,
+    "up": 0.5,
+    "arm": "L1",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2667,
+    "lo": -0.1333,
+    "hi": 0.6342,
+    "sd": 1.1427,
+    "n": 30,
+    "dz": 0.2334,
+    "up": 0.2667,
+    "arm": "L1",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2,
+    "hi": 0.5333,
+    "sd": 1.0417,
+    "n": 30,
+    "dz": 0.128,
+    "up": 0.1667,
+    "arm": "L1",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.038,
+    "lo": -0.0296,
+    "hi": 0.1119,
+    "sd": 0.2037,
+    "n": 30,
+    "dz": 0.1867,
+    "up": 0.6333,
+    "arm": "L1",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3,
+    "hi": 0.1,
+    "sd": 0.6074,
+    "n": 30,
+    "dz": -0.1646,
+    "up": 0.1333,
+    "arm": "L1",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.6333,
+    "lo": -2.5667,
+    "hi": -0.7325,
+    "sd": 2.7604,
+    "n": 30,
+    "dz": -0.5917,
+    "up": 0.1667,
+    "arm": "L1",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.9667,
+    "lo": -0.7,
+    "hi": 6.5667,
+    "sd": 10.493,
+    "n": 30,
+    "dz": 0.2827,
+    "up": 0.6333,
+    "arm": "L1",
+    "base": "base"
+   }
+  }
+ },
+ "L2": {
+  "titulo": "Era alguém de fora (L2)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0077,
+    "lo": -0.0213,
+    "hi": 0.0336,
+    "sd": 0.0761,
+    "n": 30,
+    "dz": 0.1015,
+    "up": 0.2667,
+    "arm": "L2",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0177,
+    "lo": -0.0432,
+    "hi": 0.0039,
+    "sd": 0.0666,
+    "n": 30,
+    "dz": -0.2661,
+    "up": 0.4,
+    "arm": "L2",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2333,
+    "lo": -0.1667,
+    "hi": 0.6333,
+    "sd": 1.1651,
+    "n": 30,
+    "dz": 0.2003,
+    "up": 0.2333,
+    "arm": "L2",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.4333,
+    "hi": 0.4333,
+    "sd": 1.2034,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.1667,
+    "arm": "L2",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.0039,
+    "lo": -0.0901,
+    "hi": 0.0837,
+    "sd": 0.2451,
+    "n": 30,
+    "dz": -0.016,
+    "up": 0.3667,
+    "arm": "L2",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1333,
+    "lo": -0.3667,
+    "hi": 0.1,
+    "sd": 0.6814,
+    "n": 30,
+    "dz": -0.1957,
+    "up": 0.1667,
+    "arm": "L2",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.2,
+    "lo": -2.2008,
+    "hi": -0.2667,
+    "sd": 2.7718,
+    "n": 30,
+    "dz": -0.4329,
+    "up": 0.2667,
+    "arm": "L2",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.3667,
+    "lo": -3.3675,
+    "hi": 4.2675,
+    "sd": 10.9623,
+    "n": 30,
+    "dz": 0.0334,
+    "up": 0.5,
+    "arm": "L2",
+    "base": "base"
+   }
+  }
+ },
+ "L3": {
+  "titulo": "Uma das certezas está errada (L3)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0232,
+    "lo": -0.0103,
+    "hi": 0.0593,
+    "sd": 0.0997,
+    "n": 30,
+    "dz": 0.2327,
+    "up": 0.3,
+    "arm": "L3",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0014,
+    "lo": -0.0332,
+    "hi": 0.0347,
+    "sd": 0.097,
+    "n": 30,
+    "dz": -0.0144,
+    "up": 0.5,
+    "arm": "L3",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2667,
+    "lo": 0.0,
+    "hi": 0.5667,
+    "sd": 0.7849,
+    "n": 30,
+    "dz": 0.3397,
+    "up": 0.2,
+    "arm": "L3",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.4667,
+    "hi": 0.4,
+    "sd": 1.2299,
+    "n": 30,
+    "dz": -0.0542,
+    "up": 0.1667,
+    "arm": "L3",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.01,
+    "lo": -0.1005,
+    "hi": 0.0893,
+    "sd": 0.2768,
+    "n": 30,
+    "dz": -0.0361,
+    "up": 0.5,
+    "arm": "L3",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.3,
+    "hi": 0.2,
+    "sd": 0.6915,
+    "n": 30,
+    "dz": -0.0964,
+    "up": 0.2,
+    "arm": "L3",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8333,
+    "lo": -2.0,
+    "hi": 0.3333,
+    "sd": 3.3537,
+    "n": 30,
+    "dz": -0.2485,
+    "up": 0.3333,
+    "arm": "L3",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.4333,
+    "lo": -4.3342,
+    "hi": 3.4675,
+    "sd": 10.8745,
+    "n": 30,
+    "dz": -0.0398,
+    "up": 0.5333,
+    "arm": "L3",
+    "base": "base"
+   }
+  }
+ },
+ "O-B": {
+  "titulo": "A assinatura dela (O-B)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0256,
+    "lo": -0.0035,
+    "hi": 0.059,
+    "sd": 0.0868,
+    "n": 30,
+    "dz": 0.2944,
+    "up": 0.3333,
+    "arm": "O-B",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0407,
+    "lo": -0.0783,
+    "hi": -0.0071,
+    "sd": 0.1015,
+    "n": 30,
+    "dz": -0.4015,
+    "up": 0.4,
+    "arm": "O-B",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.3,
+    "hi": 0.3,
+    "sd": 0.8305,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.1333,
+    "arm": "O-B",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1,
+    "lo": -0.3,
+    "hi": 0.5,
+    "sd": 1.125,
+    "n": 30,
+    "dz": 0.0889,
+    "up": 0.1667,
+    "arm": "O-B",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.0006,
+    "lo": -0.0941,
+    "hi": 0.0862,
+    "sd": 0.2448,
+    "n": 30,
+    "dz": -0.0026,
+    "up": 0.4333,
+    "arm": "O-B",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0333,
+    "lo": -0.2333,
+    "hi": 0.2667,
+    "sd": 0.7184,
+    "n": 30,
+    "dz": 0.0464,
+    "up": 0.2667,
+    "arm": "O-B",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.4,
+    "lo": -2.7333,
+    "hi": -0.1667,
+    "sd": 3.6256,
+    "n": 30,
+    "dz": -0.3861,
+    "up": 0.2667,
+    "arm": "O-B",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.6,
+    "lo": -2.3675,
+    "hi": 5.6008,
+    "sd": 11.3612,
+    "n": 30,
+    "dz": 0.1408,
+    "up": 0.6333,
+    "arm": "O-B",
+    "base": "base"
+   }
+  }
+ },
+ "O-C": {
+  "titulo": "Cecília volta (O-C)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.01,
+    "lo": -0.0117,
+    "hi": 0.0318,
+    "sd": 0.0619,
+    "n": 30,
+    "dz": 0.1615,
+    "up": 0.2667,
+    "arm": "O-C",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0267,
+    "lo": -0.0544,
+    "hi": -0.0012,
+    "sd": 0.0765,
+    "n": 30,
+    "dz": -0.3484,
+    "up": 0.4,
+    "arm": "O-C",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.2667,
+    "hi": 0.4333,
+    "sd": 0.9803,
+    "n": 30,
+    "dz": 0.068,
+    "up": 0.1667,
+    "arm": "O-C",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.2,
+    "lo": -0.1333,
+    "hi": 0.5333,
+    "sd": 0.9613,
+    "n": 30,
+    "dz": 0.208,
+    "up": 0.1667,
+    "arm": "O-C",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0757,
+    "lo": -0.0029,
+    "hi": 0.1539,
+    "sd": 0.2277,
+    "n": 30,
+    "dz": 0.3327,
+    "up": 0.6333,
+    "arm": "O-C",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.2667,
+    "hi": 0.1667,
+    "sd": 0.6397,
+    "n": 30,
+    "dz": -0.1042,
+    "up": 0.1667,
+    "arm": "O-C",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.9,
+    "lo": -2.1,
+    "hi": 0.2333,
+    "sd": 3.4576,
+    "n": 30,
+    "dz": -0.2603,
+    "up": 0.3667,
+    "arm": "O-C",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -1.4667,
+    "lo": -5.1675,
+    "hi": 2.0008,
+    "sd": 10.3115,
+    "n": 30,
+    "dz": -0.1422,
+    "up": 0.4333,
+    "arm": "O-C",
+    "base": "base"
+   }
+  }
+ },
+ "O-D": {
+  "titulo": "O professor de cadeiras (O-D)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0089,
+    "lo": -0.0236,
+    "hi": 0.0493,
+    "sd": 0.102,
+    "n": 30,
+    "dz": 0.0869,
+    "up": 0.1667,
+    "arm": "O-D",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0071,
+    "lo": -0.0458,
+    "hi": 0.028,
+    "sd": 0.1071,
+    "n": 30,
+    "dz": -0.0658,
+    "up": 0.5,
+    "arm": "O-D",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2,
+    "lo": -0.1667,
+    "hi": 0.5333,
+    "sd": 1.0306,
+    "n": 30,
+    "dz": 0.1941,
+    "up": 0.2333,
+    "arm": "O-D",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2667,
+    "hi": 0.5333,
+    "sd": 1.1666,
+    "n": 30,
+    "dz": 0.1143,
+    "up": 0.2,
+    "arm": "O-D",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0767,
+    "lo": 0.0003,
+    "hi": 0.1477,
+    "sd": 0.2056,
+    "n": 30,
+    "dz": 0.3729,
+    "up": 0.7,
+    "arm": "O-D",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.2,
+    "lo": -0.4,
+    "hi": 0.0,
+    "sd": 0.6103,
+    "n": 30,
+    "dz": -0.3277,
+    "up": 0.1,
+    "arm": "O-D",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.7333,
+    "lo": -1.9333,
+    "hi": 0.4333,
+    "sd": 3.4334,
+    "n": 30,
+    "dz": -0.2136,
+    "up": 0.2667,
+    "arm": "O-D",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.8333,
+    "lo": -3.5008,
+    "hi": 5.3333,
+    "sd": 12.2251,
+    "n": 30,
+    "dz": 0.0682,
+    "up": 0.5333,
+    "arm": "O-D",
+    "base": "base"
+   }
+  }
+ },
+ "O-E": {
+  "titulo": "O verniz e a outra garrafa (O-E)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.017,
+    "lo": -0.0058,
+    "hi": 0.0427,
+    "sd": 0.0691,
+    "n": 30,
+    "dz": 0.2461,
+    "up": 0.2333,
+    "arm": "O-E",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.051,
+    "lo": -0.0872,
+    "hi": -0.0149,
+    "sd": 0.1056,
+    "n": 30,
+    "dz": -0.4826,
+    "up": 0.3,
+    "arm": "O-E",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3,
+    "lo": -0.0667,
+    "hi": 0.7,
+    "sd": 1.0554,
+    "n": 30,
+    "dz": 0.2843,
+    "up": 0.3,
+    "arm": "O-E",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.2,
+    "lo": -0.1333,
+    "hi": 0.5333,
+    "sd": 0.9613,
+    "n": 30,
+    "dz": 0.208,
+    "up": 0.1667,
+    "arm": "O-E",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0339,
+    "lo": -0.073,
+    "hi": 0.1327,
+    "sd": 0.2905,
+    "n": 30,
+    "dz": 0.1167,
+    "up": 0.6,
+    "arm": "O-E",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3333,
+    "hi": 0.1333,
+    "sd": 0.712,
+    "n": 30,
+    "dz": -0.1405,
+    "up": 0.2,
+    "arm": "O-E",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.2,
+    "lo": -2.2333,
+    "hi": -0.2,
+    "sd": 3.0103,
+    "n": 30,
+    "dz": -0.3986,
+    "up": 0.2,
+    "arm": "O-E",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.5667,
+    "lo": -2.5008,
+    "hi": 6.0667,
+    "sd": 12.4199,
+    "n": 30,
+    "dz": 0.1261,
+    "up": 0.4333,
+    "arm": "O-E",
+    "base": "base"
+   }
+  }
+ },
+ "O-F": {
+  "titulo": "Um amigo de ateliê (O-F)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0178,
+    "lo": -0.0261,
+    "hi": 0.0628,
+    "sd": 0.1288,
+    "n": 30,
+    "dz": 0.1382,
+    "up": 0.2333,
+    "arm": "O-F",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0151,
+    "lo": -0.0557,
+    "hi": 0.0283,
+    "sd": 0.1187,
+    "n": 30,
+    "dz": -0.1272,
+    "up": 0.4333,
+    "arm": "O-F",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2667,
+    "lo": -0.1,
+    "hi": 0.6667,
+    "sd": 1.0807,
+    "n": 30,
+    "dz": 0.2468,
+    "up": 0.2667,
+    "arm": "O-F",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2,
+    "hi": 0.5333,
+    "sd": 1.0417,
+    "n": 30,
+    "dz": 0.128,
+    "up": 0.1667,
+    "arm": "O-F",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0495,
+    "lo": -0.0348,
+    "hi": 0.1371,
+    "sd": 0.2462,
+    "n": 30,
+    "dz": 0.2009,
+    "up": 0.5667,
+    "arm": "O-F",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.2,
+    "lo": -0.4,
+    "hi": 0.0,
+    "sd": 0.5509,
+    "n": 30,
+    "dz": -0.3631,
+    "up": 0.0667,
+    "arm": "O-F",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.4333,
+    "lo": -1.4,
+    "hi": 0.5333,
+    "sd": 2.7251,
+    "n": 30,
+    "dz": -0.159,
+    "up": 0.3667,
+    "arm": "O-F",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.3667,
+    "lo": -1.8667,
+    "hi": 4.7333,
+    "sd": 9.4777,
+    "n": 30,
+    "dz": 0.1442,
+    "up": 0.5333,
+    "arm": "O-F",
+    "base": "base"
+   }
+  }
+ },
+ "K1": {
+  "titulo": "A reserva secreta (K1)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": -0.0015,
+    "lo": -0.0158,
+    "hi": 0.0109,
+    "sd": 0.0376,
+    "n": 30,
+    "dz": -0.041,
+    "up": 0.1667,
+    "arm": "K1",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": 0.013,
+    "lo": -0.0124,
+    "hi": 0.0382,
+    "sd": 0.0727,
+    "n": 30,
+    "dz": 0.1792,
+    "up": 0.5,
+    "arm": "K1",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.2,
+    "hi": 0.3667,
+    "sd": 0.8277,
+    "n": 30,
+    "dz": 0.0805,
+    "up": 0.1333,
+    "arm": "K1",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.4333,
+    "hi": 0.3333,
+    "sd": 1.1427,
+    "n": 30,
+    "dz": -0.0583,
+    "up": 0.1333,
+    "arm": "K1",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0095,
+    "lo": -0.0784,
+    "hi": 0.0964,
+    "sd": 0.2449,
+    "n": 30,
+    "dz": 0.0388,
+    "up": 0.5667,
+    "arm": "K1",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0333,
+    "lo": -0.2333,
+    "hi": 0.2667,
+    "sd": 0.7184,
+    "n": 30,
+    "dz": 0.0464,
+    "up": 0.2667,
+    "arm": "K1",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8667,
+    "lo": -1.7333,
+    "hi": 0.1,
+    "sd": 2.5829,
+    "n": 30,
+    "dz": -0.3355,
+    "up": 0.2,
+    "arm": "K1",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.1,
+    "lo": -3.8008,
+    "hi": 3.8667,
+    "sd": 10.5482,
+    "n": 30,
+    "dz": -0.0095,
+    "up": 0.5333,
+    "arm": "K1",
+    "base": "base"
+   }
+  }
+ },
+ "K2": {
+  "titulo": "O homem que ela não escolheu (K2)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0007,
+    "lo": -0.033,
+    "hi": 0.028,
+    "sd": 0.0887,
+    "n": 30,
+    "dz": 0.0082,
+    "up": 0.2667,
+    "arm": "K2",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0143,
+    "lo": -0.0431,
+    "hi": 0.0158,
+    "sd": 0.0858,
+    "n": 30,
+    "dz": -0.1665,
+    "up": 0.4667,
+    "arm": "K2",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2667,
+    "lo": -0.0333,
+    "hi": 0.6,
+    "sd": 0.9072,
+    "n": 30,
+    "dz": 0.2939,
+    "up": 0.2,
+    "arm": "K2",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1333,
+    "lo": -0.4667,
+    "hi": 0.2,
+    "sd": 0.8996,
+    "n": 30,
+    "dz": -0.1482,
+    "up": 0.0667,
+    "arm": "K2",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.007,
+    "lo": -0.1059,
+    "hi": 0.0899,
+    "sd": 0.2777,
+    "n": 30,
+    "dz": -0.0252,
+    "up": 0.5,
+    "arm": "K2",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.3,
+    "hi": 0.2,
+    "sd": 0.7184,
+    "n": 30,
+    "dz": -0.0464,
+    "up": 0.2333,
+    "arm": "K2",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.9,
+    "lo": -1.9,
+    "hi": 0.1,
+    "sd": 2.8929,
+    "n": 30,
+    "dz": -0.3111,
+    "up": 0.3,
+    "arm": "K2",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.8667,
+    "lo": -3.0,
+    "hi": 4.6667,
+    "sd": 11.1378,
+    "n": 30,
+    "dz": 0.0778,
+    "up": 0.5,
+    "arm": "K2",
+    "base": "base"
+   }
+  }
+ },
+ "K3": {
+  "titulo": "Orgulho e coisa mais feia (K3)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0107,
+    "lo": -0.0288,
+    "hi": 0.0479,
+    "sd": 0.109,
+    "n": 30,
+    "dz": 0.0977,
+    "up": 0.2333,
+    "arm": "K3",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0203,
+    "lo": -0.0513,
+    "hi": 0.0045,
+    "sd": 0.0768,
+    "n": 30,
+    "dz": -0.2649,
+    "up": 0.4,
+    "arm": "K3",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.2667,
+    "hi": 0.2667,
+    "sd": 0.7878,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.1,
+    "arm": "K3",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.3333,
+    "hi": 0.3333,
+    "sd": 0.9097,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.1,
+    "arm": "K3",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0788,
+    "lo": 0.0056,
+    "hi": 0.1496,
+    "sd": 0.2062,
+    "n": 30,
+    "dz": 0.3822,
+    "up": 0.6667,
+    "arm": "K3",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0,
+    "lo": -0.3,
+    "hi": 0.2667,
+    "sd": 0.7878,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.3,
+    "arm": "K3",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.1,
+    "lo": -2.4333,
+    "hi": 0.1675,
+    "sd": 3.6799,
+    "n": 30,
+    "dz": -0.2989,
+    "up": 0.3333,
+    "arm": "K3",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.7333,
+    "lo": -5.1342,
+    "hi": 3.6333,
+    "sd": 12.44,
+    "n": 30,
+    "dz": -0.0589,
+    "up": 0.4333,
+    "arm": "K3",
+    "base": "base"
+   }
+  }
+ },
+ "IR-A": {
+  "titulo": "Mais controle (IR-A)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0336,
+    "lo": 0.0048,
+    "hi": 0.0687,
+    "sd": 0.0909,
+    "n": 30,
+    "dz": 0.3697,
+    "up": 0.3,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0127,
+    "lo": -0.0497,
+    "hi": 0.019,
+    "sd": 0.0982,
+    "n": 30,
+    "dz": -0.1297,
+    "up": 0.6,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": -0.1333,
+    "lo": -0.4333,
+    "hi": 0.1667,
+    "sd": 0.8604,
+    "n": 30,
+    "dz": -0.155,
+    "up": 0.1,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.5333,
+    "hi": 0.4,
+    "sd": 1.3113,
+    "n": 30,
+    "dz": -0.0508,
+    "up": 0.1667,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0762,
+    "lo": -0.0107,
+    "hi": 0.1618,
+    "sd": 0.2456,
+    "n": 30,
+    "dz": 0.3102,
+    "up": 0.7,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.1333,
+    "lo": -0.1,
+    "hi": 0.3667,
+    "sd": 0.6814,
+    "n": 30,
+    "dz": 0.1957,
+    "up": 0.3,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.9667,
+    "lo": -1.8333,
+    "hi": -0.1,
+    "sd": 2.4138,
+    "n": 30,
+    "dz": -0.4005,
+    "up": 0.2333,
+    "arm": "IR-A",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.3,
+    "lo": -1.9667,
+    "hi": 4.2667,
+    "sd": 9.1469,
+    "n": 30,
+    "dz": 0.1421,
+    "up": 0.6,
+    "arm": "IR-A",
+    "base": "base"
+   }
+  }
+ },
+ "IR-B": {
+  "titulo": "Risco e validação (IR-B)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0646,
+    "lo": 0.0126,
+    "hi": 0.123,
+    "sd": 0.1633,
+    "n": 30,
+    "dz": 0.3955,
+    "up": 0.4,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0587,
+    "lo": -0.1041,
+    "hi": -0.0189,
+    "sd": 0.1209,
+    "n": 30,
+    "dz": -0.4856,
+    "up": 0.3333,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.9667,
+    "lo": 0.5,
+    "hi": 1.4,
+    "sd": 1.2994,
+    "n": 30,
+    "dz": 0.7439,
+    "up": 0.4667,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.3333,
+    "lo": -0.8,
+    "hi": 0.1333,
+    "sd": 1.2954,
+    "n": 30,
+    "dz": -0.2573,
+    "up": 0.1333,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0419,
+    "lo": -0.0397,
+    "hi": 0.1298,
+    "sd": 0.2383,
+    "n": 30,
+    "dz": 0.176,
+    "up": 0.5667,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.2667,
+    "hi": 0.2,
+    "sd": 0.6687,
+    "n": 30,
+    "dz": -0.0498,
+    "up": 0.2,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.4,
+    "lo": -1.2333,
+    "hi": 0.5008,
+    "sd": 2.634,
+    "n": 30,
+    "dz": -0.1519,
+    "up": 0.3667,
+    "arm": "IR-B",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.4,
+    "lo": -3.0342,
+    "hi": 5.9,
+    "sd": 12.7917,
+    "n": 30,
+    "dz": 0.1094,
+    "up": 0.5,
+    "arm": "IR-B",
+    "base": "base"
+   }
+  }
+ },
+ "IR-C": {
+  "titulo": "Apego crescente a Raul (IR-C)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0697,
+    "lo": 0.0125,
+    "hi": 0.1321,
+    "sd": 0.1725,
+    "n": 30,
+    "dz": 0.4038,
+    "up": 0.5,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0362,
+    "lo": -0.0817,
+    "hi": 0.0094,
+    "sd": 0.1303,
+    "n": 30,
+    "dz": -0.2776,
+    "up": 0.3667,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 1.6667,
+    "lo": 1.4333,
+    "hi": 1.9,
+    "sd": 0.6609,
+    "n": 30,
+    "dz": 2.5218,
+    "up": 0.9667,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.0667,
+    "lo": -0.4667,
+    "hi": 0.335,
+    "sd": 1.2299,
+    "n": 30,
+    "dz": -0.0542,
+    "up": 0.1667,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.0136,
+    "lo": -0.1073,
+    "hi": 0.0815,
+    "sd": 0.2652,
+    "n": 30,
+    "dz": -0.0514,
+    "up": 0.5333,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1333,
+    "lo": -0.3667,
+    "hi": 0.0667,
+    "sd": 0.6288,
+    "n": 30,
+    "dz": -0.212,
+    "up": 0.1333,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.6667,
+    "lo": -1.7667,
+    "hi": 0.4,
+    "sd": 3.1876,
+    "n": 30,
+    "dz": -0.2091,
+    "up": 0.3667,
+    "arm": "IR-C",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.1333,
+    "lo": -2.2008,
+    "hi": 6.7683,
+    "sd": 12.6783,
+    "n": 30,
+    "dz": 0.1683,
+    "up": 0.5,
+    "arm": "IR-C",
+    "base": "base"
+   }
+  }
+ },
+ "IR-D": {
+  "titulo": "Íris e Ada (IR-D)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0172,
+    "lo": -0.017,
+    "hi": 0.0529,
+    "sd": 0.0994,
+    "n": 30,
+    "dz": 0.1726,
+    "up": 0.3,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0101,
+    "lo": -0.0354,
+    "hi": 0.015,
+    "sd": 0.0736,
+    "n": 30,
+    "dz": -0.1372,
+    "up": 0.5,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.2333,
+    "hi": 0.4,
+    "sd": 0.8683,
+    "n": 30,
+    "dz": 0.0768,
+    "up": 0.1667,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.2667,
+    "lo": -0.0667,
+    "hi": 0.6017,
+    "sd": 1.0148,
+    "n": 30,
+    "dz": 0.2628,
+    "up": 0.2,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0386,
+    "lo": -0.0399,
+    "hi": 0.1282,
+    "sd": 0.2369,
+    "n": 30,
+    "dz": 0.1631,
+    "up": 0.5333,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1333,
+    "lo": -0.3333,
+    "hi": 0.1,
+    "sd": 0.6288,
+    "n": 30,
+    "dz": -0.212,
+    "up": 0.1333,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8333,
+    "lo": -1.9,
+    "hi": 0.2675,
+    "sd": 3.1082,
+    "n": 30,
+    "dz": -0.2681,
+    "up": 0.2667,
+    "arm": "IR-D",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.5,
+    "lo": -1.6675,
+    "hi": 7.0667,
+    "sd": 12.0937,
+    "n": 30,
+    "dz": 0.2067,
+    "up": 0.4667,
+    "arm": "IR-D",
+    "base": "base"
+   }
+  }
+ },
+ "IR-E": {
+  "titulo": "Recolhimento (IR-E)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0098,
+    "lo": -0.0119,
+    "hi": 0.0355,
+    "sd": 0.0691,
+    "n": 30,
+    "dz": 0.1421,
+    "up": 0.1333,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0253,
+    "lo": -0.0557,
+    "hi": 0.0009,
+    "sd": 0.0779,
+    "n": 30,
+    "dz": -0.3243,
+    "up": 0.5,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.1333,
+    "hi": 0.4333,
+    "sd": 0.7761,
+    "n": 30,
+    "dz": 0.1718,
+    "up": 0.1333,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1,
+    "lo": -0.6,
+    "hi": 0.4,
+    "sd": 1.3983,
+    "n": 30,
+    "dz": -0.0715,
+    "up": 0.2,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0544,
+    "lo": -0.0153,
+    "hi": 0.1213,
+    "sd": 0.1992,
+    "n": 30,
+    "dz": 0.2729,
+    "up": 0.6667,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0333,
+    "lo": -0.3333,
+    "hi": 0.2667,
+    "sd": 0.8503,
+    "n": 30,
+    "dz": -0.0392,
+    "up": 0.3333,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.0333,
+    "lo": -2.2667,
+    "hi": 0.1,
+    "sd": 3.439,
+    "n": 30,
+    "dz": -0.3005,
+    "up": 0.3667,
+    "arm": "IR-E",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.7333,
+    "lo": -4.7333,
+    "hi": 3.1667,
+    "sd": 11.6291,
+    "n": 30,
+    "dz": -0.0631,
+    "up": 0.5333,
+    "arm": "IR-E",
+    "base": "base"
+   }
+  }
+ },
+ "IR-F": {
+  "titulo": "Limites e recuperação (IR-F)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0302,
+    "lo": -0.0166,
+    "hi": 0.0853,
+    "sd": 0.1458,
+    "n": 30,
+    "dz": 0.2068,
+    "up": 0.2333,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0181,
+    "lo": -0.0506,
+    "hi": 0.0125,
+    "sd": 0.0923,
+    "n": 30,
+    "dz": -0.1956,
+    "up": 0.4667,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3333,
+    "lo": 0.0,
+    "hi": 0.7,
+    "sd": 0.9942,
+    "n": 30,
+    "dz": 0.3353,
+    "up": 0.2667,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": -0.1667,
+    "lo": -0.6333,
+    "hi": 0.3333,
+    "sd": 1.3412,
+    "n": 30,
+    "dz": -0.1243,
+    "up": 0.1667,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0026,
+    "lo": -0.0866,
+    "hi": 0.0962,
+    "sd": 0.2612,
+    "n": 30,
+    "dz": 0.0098,
+    "up": 0.5,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0,
+    "lo": -0.2333,
+    "hi": 0.2333,
+    "sd": 0.6948,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.2333,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.2667,
+    "lo": -1.4333,
+    "hi": 0.7667,
+    "sd": 2.9819,
+    "n": 30,
+    "dz": -0.0894,
+    "up": 0.4,
+    "arm": "IR-F",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.1,
+    "lo": -1.4,
+    "hi": 5.5333,
+    "sd": 9.8448,
+    "n": 30,
+    "dz": 0.2133,
+    "up": 0.7333,
+    "arm": "IR-F",
+    "base": "base"
+   }
+  }
+ },
+ "NG-A": {
+  "titulo": "Havia outra pessoa (NG-A)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.001,
+    "lo": -0.0344,
+    "hi": 0.0327,
+    "sd": 0.097,
+    "n": 30,
+    "dz": 0.0108,
+    "up": 0.2667,
+    "arm": "NG-A",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0192,
+    "lo": -0.0514,
+    "hi": 0.009,
+    "sd": 0.0885,
+    "n": 30,
+    "dz": -0.217,
+    "up": 0.5,
+    "arm": "NG-A",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3667,
+    "lo": -0.0333,
+    "hi": 0.7667,
+    "sd": 1.0981,
+    "n": 30,
+    "dz": 0.3339,
+    "up": 0.3,
+    "arm": "NG-A",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0,
+    "lo": -0.4,
+    "hi": 0.4,
+    "sd": 1.1744,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.1667,
+    "arm": "NG-A",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0802,
+    "lo": 0.0115,
+    "hi": 0.1506,
+    "sd": 0.1978,
+    "n": 30,
+    "dz": 0.4053,
+    "up": 0.6,
+    "arm": "NG-A",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1667,
+    "lo": -0.3667,
+    "hi": 0.0333,
+    "sd": 0.5307,
+    "n": 30,
+    "dz": -0.3141,
+    "up": 0.0667,
+    "arm": "NG-A",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8333,
+    "lo": -2.0008,
+    "hi": 0.2667,
+    "sd": 3.4047,
+    "n": 30,
+    "dz": -0.2448,
+    "up": 0.4,
+    "arm": "NG-A",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.7667,
+    "lo": -3.3333,
+    "hi": 5.1,
+    "sd": 11.7405,
+    "n": 30,
+    "dz": 0.0653,
+    "up": 0.5,
+    "arm": "NG-A",
+    "base": "base"
+   }
+  }
+ },
+ "NG-B": {
+  "titulo": "Ele já tinha dado a palavra à mãe de Lua (NG-B)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0364,
+    "lo": -0.0072,
+    "hi": 0.0862,
+    "sd": 0.1348,
+    "n": 30,
+    "dz": 0.27,
+    "up": 0.4,
+    "arm": "NG-B",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0333,
+    "lo": -0.0744,
+    "hi": 0.0087,
+    "sd": 0.1211,
+    "n": 30,
+    "dz": -0.2752,
+    "up": 0.4333,
+    "arm": "NG-B",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3333,
+    "lo": -0.0333,
+    "hi": 0.7,
+    "sd": 0.9942,
+    "n": 30,
+    "dz": 0.3353,
+    "up": 0.2667,
+    "arm": "NG-B",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2,
+    "hi": 0.4667,
+    "sd": 1.0417,
+    "n": 30,
+    "dz": 0.128,
+    "up": 0.1667,
+    "arm": "NG-B",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0511,
+    "lo": -0.0292,
+    "hi": 0.1333,
+    "sd": 0.2286,
+    "n": 30,
+    "dz": 0.2234,
+    "up": 0.5667,
+    "arm": "NG-B",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.2,
+    "lo": -0.4333,
+    "hi": 0.0333,
+    "sd": 0.6644,
+    "n": 30,
+    "dz": -0.301,
+    "up": 0.1333,
+    "arm": "NG-B",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.4333,
+    "lo": -1.4675,
+    "hi": 0.6342,
+    "sd": 3.0364,
+    "n": 30,
+    "dz": -0.1427,
+    "up": 0.3667,
+    "arm": "NG-B",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.5667,
+    "lo": -4.1,
+    "hi": 2.9008,
+    "sd": 9.9401,
+    "n": 30,
+    "dz": -0.057,
+    "up": 0.5333,
+    "arm": "NG-B",
+    "base": "base"
+   }
+  }
+ },
+ "NG-C": {
+  "titulo": "Raul sabe tudo (NG-C)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0044,
+    "lo": -0.0272,
+    "hi": 0.0376,
+    "sd": 0.096,
+    "n": 30,
+    "dz": 0.0457,
+    "up": 0.2667,
+    "arm": "NG-C",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0387,
+    "lo": -0.0751,
+    "hi": -0.0011,
+    "sd": 0.106,
+    "n": 30,
+    "dz": -0.3655,
+    "up": 0.3667,
+    "arm": "NG-C",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2,
+    "hi": 0.4667,
+    "sd": 0.9371,
+    "n": 30,
+    "dz": 0.1423,
+    "up": 0.2,
+    "arm": "NG-C",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.2667,
+    "hi": 0.4,
+    "sd": 0.9803,
+    "n": 30,
+    "dz": 0.068,
+    "up": 0.1333,
+    "arm": "NG-C",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0381,
+    "lo": -0.0587,
+    "hi": 0.1336,
+    "sd": 0.2726,
+    "n": 30,
+    "dz": 0.1397,
+    "up": 0.5333,
+    "arm": "NG-C",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1667,
+    "lo": -0.4,
+    "hi": 0.0675,
+    "sd": 0.6989,
+    "n": 30,
+    "dz": -0.2385,
+    "up": 0.1667,
+    "arm": "NG-C",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.1667,
+    "lo": -2.3667,
+    "hi": 0.0,
+    "sd": 3.3844,
+    "n": 30,
+    "dz": -0.3447,
+    "up": 0.2,
+    "arm": "NG-C",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.6667,
+    "lo": -1.8008,
+    "hi": 5.5342,
+    "sd": 10.1313,
+    "n": 30,
+    "dz": 0.1645,
+    "up": 0.5,
+    "arm": "NG-C",
+    "base": "base"
+   }
+  }
+ },
+ "NG-D": {
+  "titulo": "Raul sabe uma parte (NG-D)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": -0.0069,
+    "lo": -0.0355,
+    "hi": 0.0162,
+    "sd": 0.0745,
+    "n": 30,
+    "dz": -0.093,
+    "up": 0.2667,
+    "arm": "NG-D",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0171,
+    "lo": -0.0468,
+    "hi": 0.0109,
+    "sd": 0.0826,
+    "n": 30,
+    "dz": -0.2072,
+    "up": 0.5,
+    "arm": "NG-D",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2333,
+    "hi": 0.5008,
+    "sd": 1.0417,
+    "n": 30,
+    "dz": 0.128,
+    "up": 0.1667,
+    "arm": "NG-D",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.2,
+    "hi": 0.5333,
+    "sd": 1.0417,
+    "n": 30,
+    "dz": 0.128,
+    "up": 0.1667,
+    "arm": "NG-D",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0405,
+    "lo": -0.0234,
+    "hi": 0.1071,
+    "sd": 0.1839,
+    "n": 30,
+    "dz": 0.2201,
+    "up": 0.6,
+    "arm": "NG-D",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1,
+    "lo": -0.3667,
+    "hi": 0.1333,
+    "sd": 0.712,
+    "n": 30,
+    "dz": -0.1405,
+    "up": 0.2,
+    "arm": "NG-D",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.6333,
+    "lo": -1.7333,
+    "hi": 0.5667,
+    "sd": 3.2956,
+    "n": 30,
+    "dz": -0.1922,
+    "up": 0.3333,
+    "arm": "NG-D",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -0.2667,
+    "lo": -3.6333,
+    "hi": 3.2333,
+    "sd": 9.2212,
+    "n": 30,
+    "dz": -0.0289,
+    "up": 0.4667,
+    "arm": "NG-D",
+    "base": "base"
+   }
+  }
+ },
+ "NG-E": {
+  "titulo": "Vera viu nos registros (NG-E)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0133,
+    "lo": -0.013,
+    "hi": 0.0455,
+    "sd": 0.0838,
+    "n": 30,
+    "dz": 0.1588,
+    "up": 0.2,
+    "arm": "NG-E",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0099,
+    "lo": -0.0351,
+    "hi": 0.0142,
+    "sd": 0.0703,
+    "n": 30,
+    "dz": -0.1405,
+    "up": 0.5333,
+    "arm": "NG-E",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1333,
+    "lo": -0.1675,
+    "hi": 0.4667,
+    "sd": 0.9371,
+    "n": 30,
+    "dz": 0.1423,
+    "up": 0.2,
+    "arm": "NG-E",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1,
+    "lo": -0.1667,
+    "hi": 0.3667,
+    "sd": 0.7589,
+    "n": 30,
+    "dz": 0.1318,
+    "up": 0.1,
+    "arm": "NG-E",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0508,
+    "lo": -0.0267,
+    "hi": 0.1201,
+    "sd": 0.2141,
+    "n": 30,
+    "dz": 0.2374,
+    "up": 0.6333,
+    "arm": "NG-E",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.0667,
+    "lo": -0.3,
+    "hi": 0.1667,
+    "sd": 0.6915,
+    "n": 30,
+    "dz": -0.0964,
+    "up": 0.2,
+    "arm": "NG-E",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -1.0,
+    "lo": -2.1333,
+    "hi": 0.1667,
+    "sd": 3.227,
+    "n": 30,
+    "dz": -0.3099,
+    "up": 0.3333,
+    "arm": "NG-E",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 0.0,
+    "lo": -4.0,
+    "hi": 4.4683,
+    "sd": 11.8322,
+    "n": 30,
+    "dz": 0.0,
+    "up": 0.5,
+    "arm": "NG-E",
+    "base": "base"
+   }
+  }
+ },
+ "NG-F": {
+  "titulo": "O depósito do dia cinco (NG-F)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.043,
+    "lo": -0.0184,
+    "hi": 0.124,
+    "sd": 0.203,
+    "n": 30,
+    "dz": 0.212,
+    "up": 0.2667,
+    "arm": "NG-F",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0277,
+    "lo": -0.0741,
+    "hi": 0.012,
+    "sd": 0.1238,
+    "n": 30,
+    "dz": -0.2233,
+    "up": 0.4333,
+    "arm": "NG-F",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.1,
+    "hi": 0.4333,
+    "sd": 0.7915,
+    "n": 30,
+    "dz": 0.2106,
+    "up": 0.1667,
+    "arm": "NG-F",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.0667,
+    "lo": -0.2667,
+    "hi": 0.4,
+    "sd": 0.9803,
+    "n": 30,
+    "dz": 0.068,
+    "up": 0.1333,
+    "arm": "NG-F",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0284,
+    "lo": -0.0506,
+    "hi": 0.1116,
+    "sd": 0.233,
+    "n": 30,
+    "dz": 0.1218,
+    "up": 0.6,
+    "arm": "NG-F",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.0333,
+    "lo": -0.2333,
+    "hi": 0.3,
+    "sd": 0.7649,
+    "n": 30,
+    "dz": 0.0436,
+    "up": 0.3,
+    "arm": "NG-F",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.8333,
+    "lo": -2.0,
+    "hi": 0.2333,
+    "sd": 3.2065,
+    "n": 30,
+    "dz": -0.2599,
+    "up": 0.4,
+    "arm": "NG-F",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 1.2667,
+    "lo": -2.5342,
+    "hi": 5.2675,
+    "sd": 11.1136,
+    "n": 30,
+    "dz": 0.114,
+    "up": 0.4,
+    "arm": "NG-F",
+    "base": "base"
+   }
+  }
+ },
+ "CT-R1": {
+  "titulo": "Inês e Davi às claras (CT-R1)",
+  "vidas": 30,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": -0.0135,
+    "lo": -0.0413,
+    "hi": 0.0093,
+    "sd": 0.0741,
+    "n": 30,
+    "dz": -0.1821,
+    "up": 0.2333,
+    "arm": "CT-R1",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0143,
+    "lo": -0.0466,
+    "hi": 0.0156,
+    "sd": 0.0918,
+    "n": 30,
+    "dz": -0.1554,
+    "up": 0.5333,
+    "arm": "CT-R1",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.3333,
+    "lo": 0.0333,
+    "hi": 0.6333,
+    "sd": 0.8841,
+    "n": 30,
+    "dz": 0.377,
+    "up": 0.2333,
+    "arm": "CT-R1",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.1667,
+    "lo": -0.2333,
+    "hi": 0.6,
+    "sd": 1.1769,
+    "n": 30,
+    "dz": 0.1416,
+    "up": 0.2,
+    "arm": "CT-R1",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": 0.0515,
+    "lo": -0.0451,
+    "hi": 0.1505,
+    "sd": 0.2754,
+    "n": 30,
+    "dz": 0.1871,
+    "up": 0.5333,
+    "arm": "CT-R1",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": -0.1667,
+    "lo": -0.4333,
+    "hi": 0.1333,
+    "sd": 0.8339,
+    "n": 30,
+    "dz": -0.1999,
+    "up": 0.2667,
+    "arm": "CT-R1",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.3667,
+    "lo": -1.4333,
+    "hi": 0.7333,
+    "sd": 3.2215,
+    "n": 30,
+    "dz": -0.1138,
+    "up": 0.3,
+    "arm": "CT-R1",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": -1.9,
+    "lo": -5.0333,
+    "hi": 1.6,
+    "sd": 9.312,
+    "n": 30,
+    "dz": -0.204,
+    "up": 0.3667,
+    "arm": "CT-R1",
+    "base": "base"
+   }
+  }
+ },
+ "YI-D": {
+  "titulo": "Marta sabe e escolheu calar (YI-D)",
+  "vidas": 9,
+  "contra_o_neutro_no_dia_60": {
+   "Raul e Yara: tempo em crise": {
+    "value": 0.0328,
+    "lo": -0.0404,
+    "hi": 0.121,
+    "sd": 0.1317,
+    "n": 9,
+    "dz": 0.2492,
+    "up": 0.5556,
+    "arm": "YI-D",
+    "base": "base"
+   },
+   "Raul e Yara: satisfação": {
+    "value": -0.0357,
+    "lo": -0.0996,
+    "hi": 0.0282,
+    "sd": 0.1062,
+    "n": 9,
+    "dz": -0.3358,
+    "up": 0.4444,
+    "arm": "YI-D",
+    "base": "base"
+   },
+   "Raul e Íris: degrau": {
+    "value": 0.2222,
+    "lo": -0.4444,
+    "hi": 0.8889,
+    "sd": 1.2019,
+    "n": 9,
+    "dz": 0.1849,
+    "up": 0.2222,
+    "arm": "YI-D",
+    "base": "base"
+   },
+   "Ada e Íris: degrau": {
+    "value": 0.2222,
+    "lo": -0.4444,
+    "hi": 0.8889,
+    "sd": 1.2019,
+    "n": 9,
+    "dz": 0.1849,
+    "up": 0.2222,
+    "arm": "YI-D",
+    "base": "base"
+   },
+   "Noa: confiança em Tomás": {
+    "value": -0.0186,
+    "lo": -0.1746,
+    "hi": 0.1195,
+    "sd": 0.244,
+    "n": 9,
+    "dz": -0.0761,
+    "up": 0.6667,
+    "arm": "YI-D",
+    "base": "base"
+   },
+   "Nina e Luca juntos": {
+    "value": 0.1111,
+    "lo": -0.3333,
+    "hi": 0.5556,
+    "sd": 0.7817,
+    "n": 9,
+    "dz": 0.1421,
+    "up": 0.3333,
+    "arm": "YI-D",
+    "base": "base"
+   },
+   "Impulsos de Tomás": {
+    "value": -0.4444,
+    "lo": -2.1111,
+    "hi": 1.3333,
+    "sd": 2.9627,
+    "n": 9,
+    "dz": -0.15,
+    "up": 0.3333,
+    "arm": "YI-D",
+    "base": "base"
+   },
+   "Crenças falsas": {
+    "value": 2.3333,
+    "lo": -0.5556,
+    "hi": 6.1111,
+    "sd": 5.3852,
+    "n": 9,
+    "dz": 0.4333,
+    "up": 0.7778,
+    "arm": "YI-D",
+    "base": "base"
+   }
+  }
+ }
+}

@@ -1,0 +1,1518 @@
+{
+ "storyline": "A",
+ "scenario": "v03",
+ "seed": 9,
+ "mode": "deep",
+ "days": 60,
+ "people": [
+  "vit.raul",
+  "vit.yara"
+ ],
+ "initial": {
+  "vit.raul|vit.yara": {
+   "ab": [
+    0.7,
+    0.72,
+    0.48,
+    0.72,
+    0.78,
+    0.42,
+    0.92,
+    0.86,
+    0.05,
+    0.24,
+    0.56,
+    0.04,
+    0.22,
+    0.529,
+    0.794,
+    0.752
+   ],
+   "ba": [
+    0.68,
+    0.56,
+    0.44,
+    0.42,
+    0.54,
+    0.34,
+    0.9,
+    0.84,
+    0.05,
+    0.18,
+    0.46,
+    0.03,
+    0.36,
+    0.42,
+    0.708,
+    0.733
+   ],
+   "kind": "casamento",
+   "climate": "equilibrio_inquieto",
+   "rung": 7,
+   "tension": 0.0,
+   "apart": 0,
+   "repairs": 0
+  }
+ },
+ "events": [
+  {
+   "id": 2373,
+   "day": 1.96,
+   "kind": "achou",
+   "who": [
+    "vit.yara",
+    "vit.noa"
+   ],
+   "text": "Yara não estava procurando. Estava ali: Noa plastificou um recibo. Ninguém plastifica recibo.",
+   "act": "",
+   "cause": "estava à vista",
+   "times": 1
+  },
+  {
+   "id": 2375,
+   "day": 1.96,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara começou a somar: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "recibo",
+   "times": 3
+  },
+  {
+   "id": 4356,
+   "day": 3.56,
+   "kind": "contato",
+   "who": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "text": "Yara disse: a cidade inteira cabe na agenda de Raul, e o jantar não. Raul abriu a boca, fechou e puxou a cadeira. Ela considerou a cadeira um argumento. Para Yara, era descanso e castigo no mesmo copo.",
+   "act": "conversa_franca",
+   "cause": "conversa_franca",
+   "times": 9
+  },
+  {
+   "id": 5968,
+   "day": 5.13,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: Nina disse não ao pedido de Luca?",
+   "act": "",
+   "cause": "ouviu Eva contar",
+   "times": 1
+  },
+  {
+   "id": 10313,
+   "day": 8.45,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Para Yara, estava decidido: O que Raul reparou. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "a resposta de Íris sobre o guarda-chuva",
+   "times": 1
+  },
+  {
+   "id": 10658,
+   "day": 8.64,
+   "kind": "encontro",
+   "who": [
+    "vit.yara",
+    "vit.raul"
+   ],
+   "text": "Raul e Yara jantaram fora como quem visita a cidade. Ele não atendeu o telefone. Ela contou as vezes que tocou: quatro.",
+   "act": "",
+   "cause": "os dois foram",
+   "times": 5
+  },
+  {
+   "id": 16064,
+   "day": 13.39,
+   "kind": "contato",
+   "who": [
+    "vit.yara",
+    "vit.raul"
+   ],
+   "text": "Raul ouviu sem olhar o telefone, que estava na outra sala. Ele mesmo tinha posto lá.",
+   "act": "conversa_franca",
+   "cause": "conversa_franca",
+   "times": 4
+  },
+  {
+   "id": 17197,
+   "day": 14.41,
+   "kind": "soube",
+   "who": [
+    "vit.raul"
+   ],
+   "text": "Uma frase entrou na cabeça de Raul e sentou: dona Amália e seu Téo já foram outra coisa um para o outro. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "Gael contou",
+   "times": 1
+  },
+  {
+   "id": 17199,
+   "day": 14.41,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara começou a somar: dona Amália e seu Téo já foram outra coisa um para o outro. Faltavam parcelas. Continuou somando.",
+   "act": "",
+   "cause": "ouviu Gael contar",
+   "times": 1
+  },
+  {
+   "id": 21588,
+   "day": 18.49,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: Amália e Raul têm alguma coisa?",
+   "act": "",
+   "cause": "Eva contou",
+   "times": 1
+  },
+  {
+   "id": 23708,
+   "day": 20.23,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara acreditou: Davi e Inês andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "viu os dois na orla",
+   "times": 2
+  },
+  {
+   "id": 28512,
+   "day": 24.47,
+   "kind": "soube",
+   "who": [
+    "vit.raul"
+   ],
+   "text": "Uma frase entrou na cabeça de Raul e sentou: Davi e Inês andam se encontrando. Sem prova, sem pressa.",
+   "act": "",
+   "cause": "Gael contou",
+   "times": 2
+  },
+  {
+   "id": 28803,
+   "day": 24.6,
+   "kind": "passo",
+   "who": [
+    "vit.raul",
+    "vit.iris"
+   ],
+   "text": "Raul e Íris falaram, pela primeira vez, de uma coisa que importava.",
+   "act": "",
+   "cause": "Raul trocou mensagens com Íris",
+   "times": 1
+  },
+  {
+   "id": 29919,
+   "day": 25.64,
+   "kind": "encontro",
+   "who": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "text": "Yara pediu vinho. Raul pediu que ela escolhesse. Trinta e quatro anos e ele ainda não sabia o nome da uva.",
+   "act": "",
+   "cause": "os dois foram",
+   "times": 2
+  },
+  {
+   "id": 33602,
+   "day": 28.64,
+   "kind": "soube",
+   "who": [
+    "vit.raul"
+   ],
+   "text": "Para Raul, estava decidido: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois no Café Dois Relógios",
+   "times": 1
+  },
+  {
+   "id": 33603,
+   "day": 28.64,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara acreditou: Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "viu os dois no Café Dois Relógios",
+   "times": 3
+  },
+  {
+   "id": 35406,
+   "day": 30.44,
+   "kind": "cena",
+   "who": [
+    "vit.iris",
+    "vit.raul"
+   ],
+   "text": "Duas saídas. Raul chegou no fim do expediente com uma desculpa muito bem passada. Íris puxou a cadeira dela para o lado da porta, à vista dele.",
+   "scene": "duas_saidas",
+   "choice": "",
+   "by": "",
+   "why": []
+  },
+  {
+   "id": 35413,
+   "day": 30.44,
+   "kind": "cena",
+   "who": [
+    "vit.iris",
+    "vit.raul"
+   ],
+   "text": "'Eu não quero que o senhor venha aqui sem ser por trabalho', disse Íris. Não explicou, não pediu desculpa e não sorriu para amaciar.",
+   "scene": "duas_saidas",
+   "choice": "Dizer não com a frase inteira",
+   "by": "vit.iris",
+   "why": [
+    "Autonomia",
+    "Segurança",
+    "Esperança no vínculo: Raul"
+   ]
+  },
+  {
+   "id": 35414,
+   "day": 30.44,
+   "kind": "limite",
+   "who": [
+    "vit.iris",
+    "vit.raul"
+   ],
+   "text": "Íris pôs um limite. Raul ficou do lado de fora dele, como deve ser.",
+   "act": "",
+   "cause": "Íris pediu distância",
+   "times": 1
+  },
+  {
+   "id": 35421,
+   "day": 30.44,
+   "kind": "cena",
+   "who": [
+    "vit.iris",
+    "vit.raul"
+   ],
+   "text": "'Entendi', disse Raul. Era uma palavra que ele usava pouco e saiu enferrujada, mas saiu.",
+   "scene": "duas_saidas",
+   "choice": "Agradecer a clareza e fazer o que ela disse",
+   "by": "vit.raul",
+   "why": [
+    "A frase dela não deixou dúvida",
+    "O que viveu com Íris",
+    "Respeito por Íris"
+   ]
+  },
+  {
+   "id": 38058,
+   "day": 33.02,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara não sabia. Agora também não sabia, mas de outro jeito: Cauê e Nina andam se encontrando?",
+   "act": "",
+   "cause": "Eva contou",
+   "times": 2
+  },
+  {
+   "id": 42832,
+   "day": 36.64,
+   "kind": "soube",
+   "who": [
+    "vit.raul"
+   ],
+   "text": "Para Raul, estava decidido: Eva e Nilo andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois no Café Dois Relógios",
+   "times": 2
+  },
+  {
+   "id": 42833,
+   "day": 36.64,
+   "kind": "soube",
+   "who": [
+    "vit.yara"
+   ],
+   "text": "Yara acreditou: Eva e Nilo andam se encontrando. Não tinha visto. Tinha ouvido com atenção.",
+   "act": "",
+   "cause": "viu os dois no Café Dois Relógios",
+   "times": 2
+  },
+  {
+   "id": 42839,
+   "day": 36.64,
+   "kind": "soube",
+   "who": [
+    "vit.raul"
+   ],
+   "text": "Raul soube: Eva e Nilo andam se encontrando. Pela primeira vez em anos não ligou para ninguém.",
+   "act": "",
+   "cause": "viu os dois no Café Dois Relógios",
+   "times": 2
+  },
+  {
+   "id": 47351,
+   "day": 40.58,
+   "kind": "contato",
+   "who": [
+    "vit.noa",
+    "vit.raul"
+   ],
+   "text": "Raul não perguntou. Noa respondeu assim mesmo: Eva e Nilo andam se encontrando. Raul pensou numa coisa antiga. “Ensinei a Noa o que me ensinaram. Mudou de mão direito.”",
+   "act": "contar_boato",
+   "cause": "contar_boato",
+   "times": 1
+  },
+  {
+   "id": 47517,
+   "day": 40.93,
+   "kind": "recusa",
+   "who": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "text": "Yara disse que estava cansada. Raul disse que ela sempre estava. Ela disse “desde quando?”, e não era sobre o sono.",
+   "act": "elogiar",
+   "cause": "isso são horas",
+   "times": 2
+  },
+  {
+   "id": 52128,
+   "day": 44.96,
+   "kind": "atrito",
+   "who": [
+    "vit.raul",
+    "vit.yara"
+   ],
+   "text": "Raul esperou que Yara dissesse alguma coisa sobre o prédio novo. Ela disse: “Está no prumo.” Ele não dormiu bem.",
+   "act": "",
+   "cause": "Yara elogia o concreto e nunca o homem que o pagou",
+   "times": 2
+  },
+  {
+   "id": 61041,
+   "day": 52.55,
+   "kind": "soube",
+   "who": [
+    "vit.raul"
+   ],
+   "text": "Raul soube: Davi e Inês andam se encontrando. Não havia mais o que perguntar, e foi pior.",
+   "act": "",
+   "cause": "viu os dois na orla",
+   "times": 2
+  },
+  {
+   "id": 64875,
+   "day": 55.55,
+   "kind": "soube",
+   "who": [
+    "vit.raul"
+   ],
+   "text": "Para Raul, estava decidido: Cauê e Nina andam se encontrando. Ninguém pediu o documento.",
+   "act": "",
+   "cause": "viu os dois no Café Dois Relógios",
+   "times": 1
+  },
+  {
+   "id": 67362,
+   "day": 57.92,
+   "kind": "contato",
+   "who": [
+    "vit.noa",
+    "vit.yara"
+   ],
+   "text": "“Não conta para ninguém”, disse Noa. Yara já estava procurando onde guardar. Yara pensou numa coisa antiga. “Rimos da mesma coisa, Noa e eu, sem precisar explicar.”",
+   "act": "confidenciar",
+   "cause": "confidenciar",
+   "times": 1
+  }
+ ],
+ "evolution": {
+  "vit.raul|vit.yara": [
+   [
+    2,
+    0.804,
+    0.734,
+    0.476,
+    0.415,
+    0.72,
+    0.585,
+    0.437,
+    0.338,
+    "equilibrio_inquieto",
+    0.346,
+    7
+   ],
+   [
+    3,
+    0.812,
+    0.748,
+    0.472,
+    0.398,
+    0.724,
+    0.579,
+    0.434,
+    0.332,
+    "equilibrio_inquieto",
+    0.339,
+    7
+   ],
+   [
+    4,
+    0.815,
+    0.754,
+    0.475,
+    0.398,
+    0.725,
+    0.578,
+    0.442,
+    0.362,
+    "equilibrio_inquieto",
+    0.35,
+    7
+   ],
+   [
+    5,
+    0.819,
+    0.751,
+    0.472,
+    0.384,
+    0.737,
+    0.589,
+    0.438,
+    0.338,
+    "equilibrio_inquieto",
+    0.326,
+    7
+   ],
+   [
+    6,
+    0.814,
+    0.751,
+    0.468,
+    0.402,
+    0.737,
+    0.591,
+    0.436,
+    0.336,
+    "equilibrio_inquieto",
+    0.328,
+    7
+   ],
+   [
+    7,
+    0.815,
+    0.753,
+    0.472,
+    0.418,
+    0.741,
+    0.603,
+    0.441,
+    0.331,
+    "equilibrio_inquieto",
+    0.333,
+    7
+   ],
+   [
+    8,
+    0.813,
+    0.748,
+    0.468,
+    0.422,
+    0.742,
+    0.607,
+    0.438,
+    0.326,
+    "equilibrio_inquieto",
+    0.332,
+    7
+   ],
+   [
+    9,
+    0.813,
+    0.751,
+    0.465,
+    0.41,
+    0.744,
+    0.616,
+    0.435,
+    0.315,
+    "equilibrio_inquieto",
+    0.318,
+    7
+   ],
+   [
+    10,
+    0.818,
+    0.76,
+    0.49,
+    0.416,
+    0.748,
+    0.626,
+    0.462,
+    0.339,
+    "equilibrio_inquieto",
+    0.327,
+    7
+   ],
+   [
+    11,
+    0.812,
+    0.763,
+    0.485,
+    0.444,
+    0.756,
+    0.641,
+    0.458,
+    0.314,
+    "equilibrio_inquieto",
+    0.313,
+    7
+   ],
+   [
+    12,
+    0.813,
+    0.763,
+    0.48,
+    0.437,
+    0.757,
+    0.647,
+    0.454,
+    0.307,
+    "equilibrio_inquieto",
+    0.309,
+    7
+   ],
+   [
+    13,
+    0.816,
+    0.766,
+    0.476,
+    0.428,
+    0.759,
+    0.652,
+    0.45,
+    0.303,
+    "equilibrio_inquieto",
+    0.305,
+    7
+   ],
+   [
+    14,
+    0.818,
+    0.762,
+    0.472,
+    0.431,
+    0.757,
+    0.633,
+    0.446,
+    0.341,
+    "equilibrio_inquieto",
+    0.321,
+    7
+   ],
+   [
+    15,
+    0.82,
+    0.756,
+    0.475,
+    0.416,
+    0.754,
+    0.622,
+    0.45,
+    0.372,
+    "equilibrio_inquieto",
+    0.319,
+    7
+   ],
+   [
+    16,
+    0.822,
+    0.757,
+    0.471,
+    0.407,
+    0.75,
+    0.582,
+    0.446,
+    0.368,
+    "equilibrio_inquieto",
+    0.319,
+    7
+   ],
+   [
+    17,
+    0.823,
+    0.758,
+    0.473,
+    0.398,
+    0.752,
+    0.591,
+    0.446,
+    0.359,
+    "equilibrio_inquieto",
+    0.314,
+    7
+   ],
+   [
+    18,
+    0.822,
+    0.762,
+    0.469,
+    0.4,
+    0.753,
+    0.602,
+    0.442,
+    0.347,
+    "equilibrio_inquieto",
+    0.301,
+    7
+   ],
+   [
+    19,
+    0.822,
+    0.749,
+    0.466,
+    0.391,
+    0.751,
+    0.607,
+    0.439,
+    0.342,
+    "equilibrio_inquieto",
+    0.298,
+    7
+   ],
+   [
+    20,
+    0.823,
+    0.752,
+    0.463,
+    0.382,
+    0.751,
+    0.607,
+    0.436,
+    0.338,
+    "equilibrio_inquieto",
+    0.32,
+    7
+   ],
+   [
+    21,
+    0.824,
+    0.756,
+    0.46,
+    0.368,
+    0.75,
+    0.617,
+    0.433,
+    0.324,
+    "equilibrio_inquieto",
+    0.302,
+    7
+   ],
+   [
+    22,
+    0.817,
+    0.756,
+    0.458,
+    0.398,
+    0.748,
+    0.617,
+    0.432,
+    0.33,
+    "equilibrio_inquieto",
+    0.305,
+    7
+   ],
+   [
+    23,
+    0.814,
+    0.756,
+    0.455,
+    0.402,
+    0.744,
+    0.617,
+    0.429,
+    0.339,
+    "equilibrio_inquieto",
+    0.306,
+    7
+   ],
+   [
+    24,
+    0.814,
+    0.755,
+    0.453,
+    0.396,
+    0.743,
+    0.616,
+    0.427,
+    0.335,
+    "equilibrio_inquieto",
+    0.303,
+    7
+   ],
+   [
+    25,
+    0.799,
+    0.732,
+    0.45,
+    0.425,
+    0.744,
+    0.618,
+    0.424,
+    0.33,
+    "equilibrio_inquieto",
+    0.306,
+    7
+   ],
+   [
+    26,
+    0.798,
+    0.737,
+    0.447,
+    0.424,
+    0.744,
+    0.628,
+    0.422,
+    0.33,
+    "equilibrio_inquieto",
+    0.303,
+    7
+   ],
+   [
+    27,
+    0.806,
+    0.745,
+    0.464,
+    0.416,
+    0.746,
+    0.634,
+    0.436,
+    0.326,
+    "equilibrio_inquieto",
+    0.299,
+    7
+   ],
+   [
+    28,
+    0.808,
+    0.749,
+    0.461,
+    0.398,
+    0.747,
+    0.639,
+    0.433,
+    0.312,
+    "equilibrio_inquieto",
+    0.291,
+    7
+   ],
+   [
+    29,
+    0.806,
+    0.743,
+    0.459,
+    0.406,
+    0.751,
+    0.645,
+    0.433,
+    0.306,
+    "equilibrio_inquieto",
+    0.291,
+    7
+   ],
+   [
+    30,
+    0.811,
+    0.75,
+    0.467,
+    0.4,
+    0.756,
+    0.655,
+    0.452,
+    0.301,
+    "equilibrio_inquieto",
+    0.287,
+    7
+   ],
+   [
+    31,
+    0.811,
+    0.754,
+    0.464,
+    0.402,
+    0.755,
+    0.653,
+    0.448,
+    0.319,
+    "equilibrio_inquieto",
+    0.296,
+    7
+   ],
+   [
+    32,
+    0.813,
+    0.755,
+    0.467,
+    0.39,
+    0.754,
+    0.652,
+    0.447,
+    0.313,
+    "equilibrio_inquieto",
+    0.286,
+    7
+   ],
+   [
+    33,
+    0.81,
+    0.755,
+    0.464,
+    0.384,
+    0.752,
+    0.649,
+    0.444,
+    0.308,
+    "equilibrio_inquieto",
+    0.284,
+    7
+   ],
+   [
+    34,
+    0.813,
+    0.757,
+    0.463,
+    0.377,
+    0.75,
+    0.646,
+    0.443,
+    0.328,
+    "equilibrio_inquieto",
+    0.294,
+    7
+   ],
+   [
+    35,
+    0.815,
+    0.76,
+    0.466,
+    0.377,
+    0.754,
+    0.652,
+    0.447,
+    0.322,
+    "equilibrio_inquieto",
+    0.291,
+    7
+   ],
+   [
+    36,
+    0.818,
+    0.763,
+    0.463,
+    0.372,
+    0.755,
+    0.656,
+    0.444,
+    0.335,
+    "equilibrio_inquieto",
+    0.292,
+    7
+   ],
+   [
+    37,
+    0.819,
+    0.763,
+    0.463,
+    0.362,
+    0.755,
+    0.656,
+    0.444,
+    0.327,
+    "equilibrio_inquieto",
+    0.28,
+    7
+   ],
+   [
+    38,
+    0.825,
+    0.77,
+    0.477,
+    0.356,
+    0.759,
+    0.665,
+    0.462,
+    0.323,
+    "equilibrio_inquieto",
+    0.276,
+    7
+   ],
+   [
+    39,
+    0.822,
+    0.77,
+    0.474,
+    0.362,
+    0.758,
+    0.662,
+    0.458,
+    0.319,
+    "equilibrio_inquieto",
+    0.277,
+    7
+   ],
+   [
+    40,
+    0.822,
+    0.77,
+    0.475,
+    0.365,
+    0.759,
+    0.66,
+    0.459,
+    0.314,
+    "equilibrio_inquieto",
+    0.276,
+    7
+   ],
+   [
+    41,
+    0.822,
+    0.769,
+    0.472,
+    0.358,
+    0.756,
+    0.656,
+    0.455,
+    0.31,
+    "equilibrio_inquieto",
+    0.275,
+    7
+   ],
+   [
+    42,
+    0.824,
+    0.776,
+    0.469,
+    0.358,
+    0.759,
+    0.662,
+    0.451,
+    0.303,
+    "equilibrio_inquieto",
+    0.27,
+    7
+   ],
+   [
+    43,
+    0.832,
+    0.784,
+    0.493,
+    0.352,
+    0.764,
+    0.672,
+    0.469,
+    0.298,
+    "equilibrio_inquieto",
+    0.267,
+    7
+   ],
+   [
+    44,
+    0.831,
+    0.782,
+    0.49,
+    0.346,
+    0.765,
+    0.672,
+    0.467,
+    0.291,
+    "equilibrio_inquieto",
+    0.264,
+    7
+   ],
+   [
+    45,
+    0.83,
+    0.781,
+    0.485,
+    0.34,
+    0.761,
+    0.668,
+    0.463,
+    0.288,
+    "equilibrio_inquieto",
+    0.264,
+    7
+   ],
+   [
+    46,
+    0.829,
+    0.775,
+    0.481,
+    0.363,
+    0.763,
+    0.669,
+    0.459,
+    0.282,
+    "equilibrio_inquieto",
+    0.276,
+    7
+   ],
+   [
+    47,
+    0.826,
+    0.775,
+    0.477,
+    0.374,
+    0.762,
+    0.669,
+    0.455,
+    0.278,
+    "equilibrio_inquieto",
+    0.278,
+    7
+   ],
+   [
+    48,
+    0.824,
+    0.763,
+    0.474,
+    0.384,
+    0.756,
+    0.64,
+    0.451,
+    0.32,
+    "equilibrio_inquieto",
+    0.3,
+    7
+   ],
+   [
+    49,
+    0.823,
+    0.769,
+    0.472,
+    0.381,
+    0.759,
+    0.647,
+    0.451,
+    0.312,
+    "equilibrio_inquieto",
+    0.282,
+    7
+   ],
+   [
+    50,
+    0.824,
+    0.773,
+    0.48,
+    0.387,
+    0.764,
+    0.659,
+    0.473,
+    0.308,
+    "equilibrio_inquieto",
+    0.282,
+    7
+   ],
+   [
+    51,
+    0.826,
+    0.774,
+    0.476,
+    0.378,
+    0.765,
+    0.661,
+    0.468,
+    0.302,
+    "equilibrio_inquieto",
+    0.278,
+    7
+   ],
+   [
+    52,
+    0.828,
+    0.775,
+    0.473,
+    0.371,
+    0.766,
+    0.664,
+    0.463,
+    0.295,
+    "equilibrio_inquieto",
+    0.274,
+    7
+   ],
+   [
+    53,
+    0.829,
+    0.776,
+    0.469,
+    0.363,
+    0.766,
+    0.664,
+    0.459,
+    0.291,
+    "equilibrio_inquieto",
+    0.271,
+    7
+   ],
+   [
+    54,
+    0.827,
+    0.775,
+    0.47,
+    0.358,
+    0.758,
+    0.657,
+    0.457,
+    0.311,
+    "equilibrio_inquieto",
+    0.28,
+    7
+   ],
+   [
+    55,
+    0.827,
+    0.775,
+    0.469,
+    0.35,
+    0.76,
+    0.657,
+    0.459,
+    0.306,
+    "equilibrio_inquieto",
+    0.277,
+    7
+   ],
+   [
+    56,
+    0.829,
+    0.77,
+    0.466,
+    0.343,
+    0.763,
+    0.663,
+    0.455,
+    0.3,
+    "equilibrio_inquieto",
+    0.272,
+    7
+   ],
+   [
+    57,
+    0.832,
+    0.778,
+    0.488,
+    0.348,
+    0.766,
+    0.659,
+    0.474,
+    0.322,
+    "equilibrio_inquieto",
+    0.277,
+    7
+   ],
+   [
+    58,
+    0.834,
+    0.78,
+    0.491,
+    0.34,
+    0.763,
+    0.655,
+    0.473,
+    0.341,
+    "equilibrio_inquieto",
+    0.288,
+    7
+   ],
+   [
+    59,
+    0.833,
+    0.783,
+    0.487,
+    0.341,
+    0.765,
+    0.664,
+    0.468,
+    0.326,
+    "equilibrio_inquieto",
+    0.271,
+    7
+   ],
+   [
+    60,
+    0.834,
+    0.784,
+    0.483,
+    0.334,
+    0.765,
+    0.664,
+    0.463,
+    0.322,
+    "equilibrio_inquieto",
+    0.269,
+    7
+   ],
+   [
+    61,
+    0.834,
+    0.783,
+    0.479,
+    0.328,
+    0.764,
+    0.662,
+    0.459,
+    0.318,
+    "equilibrio_inquieto",
+    0.267,
+    7
+   ]
+  ]
+ },
+ "climates": {
+  "vit.raul|vit.yara": []
+ },
+ "final": {
+  "vit.raul|vit.yara": {
+   "ab": [
+    0.783,
+    0.783,
+    0.479,
+    0.723,
+    0.78,
+    0.328,
+    0.944,
+    0.788,
+    0.0,
+    0.214,
+    0.697,
+    0.0,
+    0.202,
+    0.636,
+    0.834,
+    0.745
+   ],
+   "ba": [
+    0.792,
+    0.662,
+    0.459,
+    0.427,
+    0.567,
+    0.318,
+    0.921,
+    0.844,
+    0.0,
+    0.149,
+    0.655,
+    0.0,
+    0.29,
+    0.555,
+    0.764,
+    0.748
+   ],
+   "kind": "casamento",
+   "climate": "equilibrio_inquieto",
+   "rung": 7,
+   "tension": 0.267,
+   "apart": 0,
+   "repairs": 0
+  }
+ },
+ "minds": [
+  {
+   "who": "vit.raul",
+   "fact": "amor.amalia_teo",
+   "says": "dona Amália e seu Téo já foram outra coisa um para o outro",
+   "level": "suspeita",
+   "p": 0.4,
+   "how": "contaram",
+   "from": "vit.gael",
+   "true": true
+  },
+  {
+   "who": "vit.raul",
+   "fact": "caso.caue.nina",
+   "says": "Cauê e Nina andam se encontrando",
+   "level": "acredita",
+   "p": 0.83,
+   "how": "testemunhou",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.raul",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "sabe",
+   "p": 0.91,
+   "how": "testemunhou",
+   "from": "vit.gael",
+   "true": true
+  },
+  {
+   "who": "vit.raul",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "prova",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.raul",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "acredita",
+   "p": 0.82,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.raul",
+   "fact": "silencio.raul_sol",
+   "says": "A parte de Raul no silêncio",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.raul",
+   "fact": "vezes.raul_yara",
+   "says": "As vezes em que quase acabou",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "amor.amalia_teo",
+   "says": "dona Amália e seu Téo já foram outra coisa um para o outro",
+   "level": "suspeita",
+   "p": 0.24,
+   "how": "boato",
+   "from": "vit.gael",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "boato.amalia.raul",
+   "says": "Amália e Raul têm alguma coisa",
+   "level": "suspeita",
+   "p": 0.15,
+   "how": "contaram",
+   "from": "vit.eva",
+   "true": false
+  },
+  {
+   "who": "vit.yara",
+   "fact": "caso.caue.nina",
+   "says": "Cauê e Nina andam se encontrando, e parece que a família já sabe",
+   "level": "sabe",
+   "p": 0.89,
+   "how": "testemunhou",
+   "from": "vit.eva",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "caso.davi.ines",
+   "says": "Davi e Inês andam se encontrando",
+   "level": "sabe",
+   "p": 0.97,
+   "how": "testemunhou",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "caso.eva.nilo",
+   "says": "Eva e Nilo andam se encontrando",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "prova",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "caso.ivo.yara",
+   "says": "Yara e Ivo tiveram um caso na época da obra da passarela",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "caso.noa.tomas",
+   "says": "Noa e Tomás têm alguma coisa e nenhum dos dois diz o quê",
+   "level": "sabe",
+   "p": 0.99,
+   "how": "confissao",
+   "from": "vit.noa",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "recusa.nina",
+   "says": "Nina disse não ao pedido de Luca",
+   "level": "suspeita",
+   "p": 0.37,
+   "how": "contaram",
+   "from": "vit.eva",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "silencio.raul_sol",
+   "says": "A parte de Raul no silêncio",
+   "level": "suspeita",
+   "p": 0.36,
+   "how": "indicio",
+   "from": "",
+   "true": true
+  },
+  {
+   "who": "vit.yara",
+   "fact": "vezes.raul_yara",
+   "says": "As vezes em que quase acabou",
+   "level": "sabe",
+   "p": 1.0,
+   "how": "viveu",
+   "from": "",
+   "true": true
+  }
+ ],
+ "open": [
+  "Entre Raul e Yara continua um assunto: Yara elogia o concreto e nunca o homem que o pagou.",
+  "Yara ainda desconfia de Raul."
+ ],
+ "problems": [],
+ "entries": 2444,
+ "matches_stored_run": true,
+ "way": "frequente",
+ "chosen": "final mais comum, em 92 de 100 vidas do cenário neutro; a mais próxima de todas as que terminaram assim"
+}

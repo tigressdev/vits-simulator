@@ -98,8 +98,8 @@ def branch(x: dict, samples: dict) -> str:
     quote = "".join(f'<blockquote>{e(q["text"])}{" " + e("Escolha: " + q["choice"] + ".") if q["choice"] else ""}<cite>dia {int(q["day"]) + 1}, registro {q["id"]}</cite></blockquote>' for q in s.get("lines", ()))
     mem = "".join(f'<blockquote>{e(m["text"])}<cite>{e(people([m["who"]]))}, {ago(m)}{", inventada pela equipe" if m.get("invented") else ""}</cite></blockquote>' for m in x.get("memory", ())[:3])
     new = [f"{people([v])} entra na cidade só neste ramo" for v in x.get("external", ())] + [f"fato provisório: {f['title']}" for f in x.get("fact", ()) if f.get("title")]
-    return item(x["id"], f'{x["id"]} · {KIND[x["kind"]]}', x["title"], field("Muda", x["changes"]) + field("Acrescenta", "; ".join(new)) + field("Lembranças", mem) + field("O que move", x["drivers"]) + field("Contradição", x["clash"])
-                + field("Resultado", outcome(x["id"])) + field("Trecho do motor", quote) + field("Risco de previsibilidade", x["sameness"]) + field("Risco de coincidência", x["chance"]), x["question"])
+    return item(x["id"], f'{x["id"]} · {KIND[x["kind"]]}', x["title"], field("Muda", x.get("changes", "")) + field("Acrescenta", "; ".join(new)) + field("Lembranças", mem) + field("O que move", x.get("drivers", "")) + field("Contradição", x.get("clash", ""))
+                + field("Resultado", outcome(x["id"])) + field("Trecho do motor", quote) + field("Risco de previsibilidade", x.get("sameness", "")) + field("Risco de coincidência", x.get("chance", "")), x.get("question", ""))
 
 
 def page() -> str:

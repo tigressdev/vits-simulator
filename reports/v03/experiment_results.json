@@ -1,0 +1,3396 @@
+{
+ "EXP-R01": {
+  "title": "Resistência do casamento",
+  "question": "O que mantém Raul e Yara juntos depois de trinta e quatro anos, e o que os separa?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "CF-A0": {
+    "seeds": 60,
+    "days": 90
+   },
+   "YI-A": {
+    "seeds": 60,
+    "days": 90
+   },
+   "YI-B": {
+    "seeds": 30,
+    "days": 90
+   },
+   "YI-C": {
+    "seeds": 60,
+    "days": 90
+   },
+   "CT-A1": {
+    "seeds": 30,
+    "days": 90
+   },
+   "CT-A2": {
+    "seeds": 60,
+    "days": 90
+   },
+   "CT-A3": {
+    "seeds": 60,
+    "days": 90
+   },
+   "YI-C+CT-A2": {
+    "seeds": 30,
+    "days": 90
+   },
+   "YI-C+CT-A3": {
+    "seeds": 30,
+    "days": 90
+   },
+   "sem_cicatriz": {
+    "seeds": 30,
+    "days": 90
+   }
+  },
+  "runs": 550,
+  "integrity": 0,
+  "findings": [
+   "No cenário neutro, a satisfação média do casal aos 90 dias é 0,53 [0,51; 0,55]; o casal passa 3% [2; 4] do tempo em crise.",
+   "Separações no cenário neutro: 0% (0 de 100; intervalo de 0% a 4%). Reconciliações: 6% (6 de 100; intervalo de 3% a 12%).",
+   "E se o caso nunca tivesse existido (CF-A0): satisfação +0,04 [+0,01; +0,07]; separação em 0% (0 de 60; intervalo de 0% a 6%).",
+   "Raul sabe há muito tempo (YI-A): satisfação −0,14 [−0,18; −0,09]; separação em 0% (0 de 60; intervalo de 0% a 6%).",
+   "Raul desconfia (YI-B): satisfação −0,11 [−0,19; −0,05]; separação em 0% (0 de 30; intervalo de 0% a 11%).",
+   "Raul descobre durante o jogo (YI-C): satisfação −0,08 [−0,13; −0,04]; separação em 0% (0 de 60; intervalo de 0% a 6%).",
+   "Apego forte (CT-A1): satisfação +0,03 [−0,02; +0,08], compatível com nenhuma diferença; separação em 0% (0 de 30; intervalo de 0% a 11%).",
+   "Apego fraco (CT-A2): satisfação −0,32 [−0,36; −0,27]; separação em 0% (0 de 60; intervalo de 0% a 6%).",
+   "Casamento preservado por decisão autoral (CT-A3): satisfação 0,00 [0,00; 0,00], compatível com nenhuma diferença; separação em 0% (0 de 60; intervalo de 0% a 6%).",
+   "Raul descobre durante o jogo (YI-C) + Apego fraco (CT-A2): satisfação −0,38 [−0,46; −0,30] em relação à descoberta durante o jogo; separação em 37% (11 de 30; intervalo de 22% a 54%).",
+   "Raul descobre durante o jogo (YI-C) + Casamento preservado por decisão autoral (CT-A3): satisfação 0,00 [0,00; 0,00], compatível com nenhuma diferença em relação à descoberta durante o jogo; separação em 0% (0 de 30; intervalo de 0% a 11%).",
+   "sem cicatriz nem histerese: satisfação −0,04 [−0,14; +0,06], compatível com nenhuma diferença em relação à descoberta durante o jogo; separação em 0% (0 de 30; intervalo de 0% a 11%)."
+  ],
+  "data": {
+   "base": {
+    "satisfação": {
+     "value": 0.5298,
+     "lo": 0.5055,
+     "hi": 0.5509,
+     "sd": 0.1152,
+     "n": 100,
+     "arm": "base"
+    },
+    "tempo em crise": {
+     "value": 0.0292,
+     "lo": 0.0183,
+     "hi": 0.0415,
+     "sd": 0.0598,
+     "n": 100,
+     "arm": "base"
+    },
+    "separação": {
+     "arm": "base",
+     "k": 0,
+     "n": 100,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.037
+    },
+    "reconciliação": {
+     "arm": "base",
+     "k": 6,
+     "n": 100,
+     "value": 0.06,
+     "lo": 0.0278,
+     "hi": 0.1248
+    },
+    "amor": {
+     "value": 0.7778,
+     "lo": 0.7659,
+     "hi": 0.7874,
+     "sd": 0.0544,
+     "n": 100,
+     "arm": "base"
+    },
+    "diferença de satisfação": null
+   },
+   "CF-A0": {
+    "satisfação": {
+     "value": 0.5681,
+     "lo": 0.541,
+     "hi": 0.5932,
+     "sd": 0.104,
+     "n": 60,
+     "arm": "CF-A0"
+    },
+    "tempo em crise": {
+     "value": 0.0343,
+     "lo": 0.0187,
+     "hi": 0.0543,
+     "sd": 0.0709,
+     "n": 60,
+     "arm": "CF-A0"
+    },
+    "separação": {
+     "arm": "CF-A0",
+     "k": 0,
+     "n": 60,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0602
+    },
+    "reconciliação": {
+     "arm": "CF-A0",
+     "k": 1,
+     "n": 60,
+     "value": 0.0167,
+     "lo": 0.0029,
+     "hi": 0.0886
+    },
+    "amor": {
+     "value": 0.7895,
+     "lo": 0.778,
+     "hi": 0.8002,
+     "sd": 0.045,
+     "n": 60,
+     "arm": "CF-A0"
+    },
+    "diferença de satisfação": {
+     "value": 0.0411,
+     "lo": 0.0113,
+     "hi": 0.0705,
+     "sd": 0.1195,
+     "n": 60,
+     "dz": 0.3435,
+     "up": 0.7167,
+     "arm": "CF-A0",
+     "base": "base"
+    }
+   },
+   "YI-A": {
+    "satisfação": {
+     "value": 0.3917,
+     "lo": 0.3435,
+     "hi": 0.4383,
+     "sd": 0.1939,
+     "n": 60,
+     "arm": "YI-A"
+    },
+    "tempo em crise": {
+     "value": 0.1753,
+     "lo": 0.1226,
+     "hi": 0.2332,
+     "sd": 0.2236,
+     "n": 60,
+     "arm": "YI-A"
+    },
+    "separação": {
+     "arm": "YI-A",
+     "k": 0,
+     "n": 60,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0602
+    },
+    "reconciliação": {
+     "arm": "YI-A",
+     "k": 5,
+     "n": 60,
+     "value": 0.0833,
+     "lo": 0.0361,
+     "hi": 0.1807
+    },
+    "amor": {
+     "value": 0.7035,
+     "lo": 0.6759,
+     "hi": 0.7295,
+     "sd": 0.11,
+     "n": 60,
+     "arm": "YI-A"
+    },
+    "diferença de satisfação": {
+     "value": -0.1353,
+     "lo": -0.1828,
+     "hi": -0.0868,
+     "sd": 0.2025,
+     "n": 60,
+     "dz": -0.6683,
+     "up": 0.2667,
+     "arm": "YI-A",
+     "base": "base"
+    }
+   },
+   "YI-B": {
+    "satisfação": {
+     "value": 0.4069,
+     "lo": 0.3441,
+     "hi": 0.4675,
+     "sd": 0.1729,
+     "n": 30,
+     "arm": "YI-B"
+    },
+    "tempo em crise": {
+     "value": 0.4936,
+     "lo": 0.3884,
+     "hi": 0.6018,
+     "sd": 0.2993,
+     "n": 30,
+     "arm": "YI-B"
+    },
+    "separação": {
+     "arm": "YI-B",
+     "k": 0,
+     "n": 30,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.1135
+    },
+    "reconciliação": {
+     "arm": "YI-B",
+     "k": 0,
+     "n": 30,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.1135
+    },
+    "amor": {
+     "value": 0.7105,
+     "lo": 0.6718,
+     "hi": 0.7442,
+     "sd": 0.1013,
+     "n": 30,
+     "arm": "YI-B"
+    },
+    "diferença de satisfação": {
+     "value": -0.1128,
+     "lo": -0.1854,
+     "hi": -0.0454,
+     "sd": 0.2022,
+     "n": 30,
+     "dz": -0.5575,
+     "up": 0.3333,
+     "arm": "YI-B",
+     "base": "base"
+    }
+   },
+   "YI-C": {
+    "satisfação": {
+     "value": 0.4432,
+     "lo": 0.3905,
+     "hi": 0.4904,
+     "sd": 0.1936,
+     "n": 60,
+     "arm": "YI-C"
+    },
+    "tempo em crise": {
+     "value": 0.3292,
+     "lo": 0.2547,
+     "hi": 0.4046,
+     "sd": 0.3037,
+     "n": 60,
+     "arm": "YI-C"
+    },
+    "separação": {
+     "arm": "YI-C",
+     "k": 0,
+     "n": 60,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0602
+    },
+    "reconciliação": {
+     "arm": "YI-C",
+     "k": 9,
+     "n": 60,
+     "value": 0.15,
+     "lo": 0.081,
+     "hi": 0.2611
+    },
+    "amor": {
+     "value": 0.7228,
+     "lo": 0.6932,
+     "hi": 0.7484,
+     "sd": 0.1072,
+     "n": 60,
+     "arm": "YI-C"
+    },
+    "diferença de satisfação": {
+     "value": -0.0839,
+     "lo": -0.1307,
+     "hi": -0.0409,
+     "sd": 0.1812,
+     "n": 60,
+     "dz": -0.4629,
+     "up": 0.3333,
+     "arm": "YI-C",
+     "base": "base"
+    }
+   },
+   "CT-A1": {
+    "satisfação": {
+     "value": 0.549,
+     "lo": 0.5133,
+     "hi": 0.5808,
+     "sd": 0.096,
+     "n": 30,
+     "arm": "CT-A1"
+    },
+    "tempo em crise": {
+     "value": 0.0433,
+     "lo": 0.0153,
+     "hi": 0.0798,
+     "sd": 0.093,
+     "n": 30,
+     "arm": "CT-A1"
+    },
+    "separação": {
+     "arm": "CT-A1",
+     "k": 0,
+     "n": 30,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.1135
+    },
+    "reconciliação": {
+     "arm": "CT-A1",
+     "k": 3,
+     "n": 30,
+     "value": 0.1,
+     "lo": 0.0346,
+     "hi": 0.2562
+    },
+    "amor": {
+     "value": 0.7982,
+     "lo": 0.7827,
+     "hi": 0.8115,
+     "sd": 0.0407,
+     "n": 30,
+     "arm": "CT-A1"
+    },
+    "diferença de satisfação": {
+     "value": 0.0294,
+     "lo": -0.0193,
+     "hi": 0.0794,
+     "sd": 0.1378,
+     "n": 30,
+     "dz": 0.2134,
+     "up": 0.6667,
+     "arm": "CT-A1",
+     "base": "base"
+    }
+   },
+   "CT-A2": {
+    "satisfação": {
+     "value": 0.2098,
+     "lo": 0.1653,
+     "hi": 0.2575,
+     "sd": 0.1849,
+     "n": 60,
+     "arm": "CT-A2"
+    },
+    "tempo em crise": {
+     "value": 0.2403,
+     "lo": 0.1902,
+     "hi": 0.2917,
+     "sd": 0.2082,
+     "n": 60,
+     "arm": "CT-A2"
+    },
+    "separação": {
+     "arm": "CT-A2",
+     "k": 0,
+     "n": 60,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0602
+    },
+    "reconciliação": {
+     "arm": "CT-A2",
+     "k": 1,
+     "n": 60,
+     "value": 0.0167,
+     "lo": 0.0029,
+     "hi": 0.0886
+    },
+    "amor": {
+     "value": 0.5029,
+     "lo": 0.4713,
+     "hi": 0.535,
+     "sd": 0.1309,
+     "n": 60,
+     "arm": "CT-A2"
+    },
+    "diferença de satisfação": {
+     "value": -0.3173,
+     "lo": -0.361,
+     "hi": -0.2725,
+     "sd": 0.1734,
+     "n": 60,
+     "dz": -1.8302,
+     "up": 0.0167,
+     "arm": "CT-A2",
+     "base": "base"
+    }
+   },
+   "CT-A3": {
+    "satisfação": {
+     "value": 0.5271,
+     "lo": 0.4973,
+     "hi": 0.5541,
+     "sd": 0.1148,
+     "n": 60,
+     "arm": "CT-A3"
+    },
+    "tempo em crise": {
+     "value": 0.0317,
+     "lo": 0.0165,
+     "hi": 0.0501,
+     "sd": 0.0672,
+     "n": 60,
+     "arm": "CT-A3"
+    },
+    "separação": {
+     "arm": "CT-A3",
+     "k": 0,
+     "n": 60,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0602
+    },
+    "reconciliação": {
+     "arm": "CT-A3",
+     "k": 3,
+     "n": 60,
+     "value": 0.05,
+     "lo": 0.0171,
+     "hi": 0.137
+    },
+    "amor": {
+     "value": 0.7759,
+     "lo": 0.7611,
+     "hi": 0.7886,
+     "sd": 0.055,
+     "n": 60,
+     "arm": "CT-A3"
+    },
+    "diferença de satisfação": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 60,
+     "dz": 0.0,
+     "up": 0.0,
+     "arm": "CT-A3",
+     "base": "base"
+    }
+   },
+   "YI-C+CT-A2": {
+    "satisfação": {
+     "value": 0.0528,
+     "lo": 0.0203,
+     "hi": 0.0914,
+     "sd": 0.1074,
+     "n": 30,
+     "arm": "YI-C+CT-A2"
+    },
+    "tempo em crise": {
+     "value": 0.6845,
+     "lo": 0.5944,
+     "hi": 0.7705,
+     "sd": 0.2516,
+     "n": 30,
+     "arm": "YI-C+CT-A2"
+    },
+    "separação": {
+     "arm": "YI-C+CT-A2",
+     "k": 11,
+     "n": 30,
+     "value": 0.3667,
+     "lo": 0.2187,
+     "hi": 0.5449
+    },
+    "reconciliação": {
+     "arm": "YI-C+CT-A2",
+     "k": 1,
+     "n": 30,
+     "value": 0.0333,
+     "lo": 0.0059,
+     "hi": 0.1667
+    },
+    "amor": {
+     "value": 0.3432,
+     "lo": 0.303,
+     "hi": 0.3877,
+     "sd": 0.1241,
+     "n": 30,
+     "arm": "YI-C+CT-A2"
+    },
+    "diferença de satisfação": {
+     "value": -0.3828,
+     "lo": -0.459,
+     "hi": -0.2977,
+     "sd": 0.2252,
+     "n": 30,
+     "dz": -1.6995,
+     "up": 0.0,
+     "arm": "YI-C+CT-A2",
+     "base": "YI-C"
+    }
+   },
+   "YI-C+CT-A3": {
+    "satisfação": {
+     "value": 0.4356,
+     "lo": 0.3587,
+     "hi": 0.5106,
+     "sd": 0.2125,
+     "n": 30,
+     "arm": "YI-C+CT-A3"
+    },
+    "tempo em crise": {
+     "value": 0.3431,
+     "lo": 0.2288,
+     "hi": 0.4586,
+     "sd": 0.3308,
+     "n": 30,
+     "arm": "YI-C+CT-A3"
+    },
+    "separação": {
+     "arm": "YI-C+CT-A3",
+     "k": 0,
+     "n": 30,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.1135
+    },
+    "reconciliação": {
+     "arm": "YI-C+CT-A3",
+     "k": 2,
+     "n": 30,
+     "value": 0.0667,
+     "lo": 0.0185,
+     "hi": 0.2132
+    },
+    "amor": {
+     "value": 0.7141,
+     "lo": 0.6693,
+     "hi": 0.7539,
+     "sd": 0.1198,
+     "n": 30,
+     "arm": "YI-C+CT-A3"
+    },
+    "diferença de satisfação": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "dz": 0.0,
+     "up": 0.0,
+     "arm": "YI-C+CT-A3",
+     "base": "YI-C"
+    }
+   },
+   "sem_cicatriz": {
+    "satisfação": {
+     "value": 0.3967,
+     "lo": 0.3134,
+     "hi": 0.4789,
+     "sd": 0.2435,
+     "n": 30,
+     "arm": "sem_cicatriz"
+    },
+    "tempo em crise": {
+     "value": 0.3665,
+     "lo": 0.2585,
+     "hi": 0.4848,
+     "sd": 0.3282,
+     "n": 30,
+     "arm": "sem_cicatriz"
+    },
+    "separação": {
+     "arm": "sem_cicatriz",
+     "k": 0,
+     "n": 30,
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.1135
+    },
+    "reconciliação": {
+     "arm": "sem_cicatriz",
+     "k": 4,
+     "n": 30,
+     "value": 0.1333,
+     "lo": 0.0531,
+     "hi": 0.2968
+    },
+    "amor": {
+     "value": 0.6888,
+     "lo": 0.6364,
+     "hi": 0.7375,
+     "sd": 0.1508,
+     "n": 30,
+     "arm": "sem_cicatriz"
+    },
+    "diferença de satisfação": {
+     "value": -0.0389,
+     "lo": -0.1412,
+     "hi": 0.0648,
+     "sd": 0.2909,
+     "n": 30,
+     "dz": -0.1337,
+     "up": 0.4,
+     "arm": "sem_cicatriz",
+     "base": "YI-C"
+    }
+   }
+  }
+ },
+ "EXP-R02": {
+  "title": "Atração não é apego",
+  "question": "O que Raul sente por Íris e por Yara é a mesma coisa em quantidades diferentes?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "sem_apego": {
+    "seeds": 30,
+    "days": 90
+   }
+  },
+  "runs": 130,
+  "integrity": 0,
+  "findings": [
+   "Aos 90 dias, Raul sente por Íris atração 0,85 e apego 0,24. Por Yara, atração 0,46 e apego 0,94.",
+   "Em 90 dias ele procura Íris 9 [9; 10] vezes, contando mensagens e cafés. Gestos claramente românticos são 0,0 [0,0; 0,1]. Ele cuida de Yara 67 [66; 69] vezes.",
+   "Íris aceitou ou respondeu 33% das 762 mensagens e convites dele, somando todas as vidas.",
+   "Os dois chegaram a um beijo em 1% (1 de 100; intervalo de 0% a 5%).",
+   "Quando o apego deixa de pesar nas decisões, o tempo do casamento em crise muda +25 pontos [+17; +34]."
+  ],
+  "data": {
+   "Atração por Íris": [
+    {
+     "value": 0.88099,
+     "lo": 0.88054,
+     "hi": 0.88144,
+     "sd": 0.002303,
+     "n": 100
+    },
+    {
+     "value": 0.87554,
+     "lo": 0.87376,
+     "hi": 0.87735,
+     "sd": 0.009021,
+     "n": 100
+    },
+    {
+     "value": 0.86221,
+     "lo": 0.85909,
+     "hi": 0.86537,
+     "sd": 0.01633,
+     "n": 100
+    },
+    {
+     "value": 0.84927,
+     "lo": 0.845039,
+     "hi": 0.853591,
+     "sd": 0.022181,
+     "n": 100
+    }
+   ],
+   "Apego a Íris": [
+    {
+     "value": 0.18208,
+     "lo": 0.18079,
+     "hi": 0.18343,
+     "sd": 0.006637,
+     "n": 100
+    },
+    {
+     "value": 0.1992,
+     "lo": 0.195309,
+     "hi": 0.20293,
+     "sd": 0.019996,
+     "n": 100
+    },
+    {
+     "value": 0.21984,
+     "lo": 0.213229,
+     "hi": 0.226212,
+     "sd": 0.0345,
+     "n": 100
+    },
+    {
+     "value": 0.24418,
+     "lo": 0.235569,
+     "hi": 0.253081,
+     "sd": 0.046985,
+     "n": 100
+    }
+   ],
+   "Atração por Yara": [
+    {
+     "value": 0.47605,
+     "lo": 0.472639,
+     "hi": 0.479601,
+     "sd": 0.017454,
+     "n": 100
+    },
+    {
+     "value": 0.46519,
+     "lo": 0.458589,
+     "hi": 0.472471,
+     "sd": 0.034908,
+     "n": 100
+    },
+    {
+     "value": 0.46089,
+     "lo": 0.45243,
+     "hi": 0.46943,
+     "sd": 0.043672,
+     "n": 100
+    },
+    {
+     "value": 0.45705,
+     "lo": 0.446359,
+     "hi": 0.46743,
+     "sd": 0.056147,
+     "n": 100
+    }
+   ],
+   "Apego a Yara": [
+    {
+     "value": 0.92659,
+     "lo": 0.92618,
+     "hi": 0.92699,
+     "sd": 0.002016,
+     "n": 100
+    },
+    {
+     "value": 0.93372,
+     "lo": 0.93273,
+     "hi": 0.93463,
+     "sd": 0.004897,
+     "n": 100
+    },
+    {
+     "value": 0.9393,
+     "lo": 0.9375,
+     "hi": 0.94096,
+     "sd": 0.009146,
+     "n": 100
+    },
+    {
+     "value": 0.94263,
+     "lo": 0.93988,
+     "hi": 0.94509,
+     "sd": 0.013844,
+     "n": 100
+    }
+   ],
+   "gestos para Íris": {
+    "value": 9.43,
+    "lo": 8.6598,
+    "hi": 10.2002,
+    "sd": 3.9855,
+    "n": 100,
+    "arm": "base"
+   },
+   "gestos românticos para Íris": {
+    "value": 0.02,
+    "lo": 0.0,
+    "hi": 0.05,
+    "sd": 0.1407,
+    "n": 100,
+    "arm": "base"
+   },
+   "cuidados com Yara": {
+    "value": 67.17,
+    "lo": 65.6398,
+    "hi": 68.6402,
+    "sd": 7.7134,
+    "n": 100,
+    "arm": "base"
+   },
+   "respostas": [
+    250,
+    762
+   ],
+   "sem apego: tempo em crise": {
+    "value": 0.2488,
+    "lo": 0.1689,
+    "hi": 0.3363,
+    "sd": 0.2382,
+    "n": 30,
+    "dz": 1.0445,
+    "up": 0.7333,
+    "arm": "sem_apego",
+    "base": "base"
+   }
+  }
+ },
+ "EXP-R03": {
+  "title": "Impulsos que voltam",
+  "question": "Que forma tem a recorrência de Tomás, e o que acontece quando ninguém responde?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   }
+  },
+  "runs": 100,
+  "integrity": 0,
+  "findings": [
+   "Com o mesmo intervalo médio de 5,6 dias, a chance de dois impulsos em 48 horas vai de 44% (risco caindo) a 5% (risco subindo muito).",
+   "Com risco caindo, os impulsos vêm em rajadas (dispersão 2,12); com risco subindo, ficam quase regulares (0,17). Um processo de Poisson teria 1.",
+   "No motor completo, onde o estado de espírito também conta: forma 1,7 (padrão), coeficiente de variação 0,84 e 6,4 [6,0; 6,8] impulsos em 30 dias.",
+   "Diante de quem não responde, as primeiras saídas mais comuns foram frustração (34%), deslocamento para outra (34%), afastamento (11%). Reflexão sobre si veio primeiro em 1,0%.",
+   "Ele procurou de novo, em média, 1,8 vezes, sempre depois da pausa que a recusa impõe. Nenhuma saída o transforma em parceiro fiel: isso não existe no modelo.",
+   "A suposição que mais move esse resultado: todos os riscos constantes no tempo (k = 1) (desloca 14 pontos)."
+  ],
+  "data": {
+   "engine": {
+    "base": {
+     "intervals": 1069,
+     "mean_days": 5.03,
+     "cv": 0.845,
+     "events_30d": {
+      "value": 6.39,
+      "lo": 6.0,
+      "hi": 6.78,
+      "sd": 2.054288,
+      "n": 100
+     },
+     "whom": [
+      [
+       "Eva",
+       842
+      ],
+      [
+       "Noa",
+       682
+      ]
+     ]
+    }
+   },
+   "math": "reports/v03/tomas_math.json"
+  }
+ },
+ "EXP-R04": {
+  "title": "Atração sem confiança",
+  "question": "Quanto da desconfiança de Noa vem da dívida, e quanto foi escrito antes, por outra pessoa?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "CF-G1": {
+    "seeds": 60,
+    "days": 60
+   },
+   "CF-NG0": {
+    "seeds": 60,
+    "days": 60
+   },
+   "CF-G1+CF-NG0": {
+    "seeds": 30,
+    "days": 60
+   },
+   "CT-G3": {
+    "seeds": 30,
+    "days": 60
+   }
+  },
+  "runs": 280,
+  "integrity": 0,
+  "findings": [
+   "No cenário neutro, aos 60 dias, Noa sente por Tomás atração 0,54 [0,52; 0,56] e confiança 0,09 [0,05; 0,13]. As duas coisas convivem.",
+   "E se não houvesse dívida (CF-G1): confiança +0,27 [+0,21; +0,32]; atração +0,09 [+0,06; +0,12]; ressentimento −0,09 [−0,12; −0,06].",
+   "E se Noa e Gael nunca tivessem se envolvido (CF-NG0): confiança +0,29 [+0,22; +0,35]; atração +0,09 [+0,06; +0,12]; ressentimento −0,08 [−0,11; −0,05].",
+   "E se não houvesse dívida (CF-G1) + E se Noa e Gael nunca tivessem se envolvido (CF-NG0): confiança +0,31 [+0,23; +0,39]; atração +0,11 [+0,07; +0,15]; ressentimento −0,12 [−0,15; −0,08].",
+   "Apresentada pelo nome (CT-G3): confiança +0,32 [+0,23; +0,41]; atração +0,10 [+0,07; +0,14]; ressentimento −0,09 [−0,14; −0,04].",
+   "A dívida e o abandono anterior somam ou se multiplicam? Interação na confiança: −0,28 [−0,38; −0,18]."
+  ],
+  "data": {
+   "levels": {
+    "base": {
+     "confiança": {
+      "value": 0.0919,
+      "lo": 0.0495,
+      "hi": 0.1324,
+      "sd": 0.2113,
+      "n": 100,
+      "arm": "base"
+     },
+     "atração": {
+      "value": 0.5393,
+      "lo": 0.5224,
+      "hi": 0.5557,
+      "sd": 0.0884,
+      "n": 100,
+      "arm": "base"
+     },
+     "ressentimento": {
+      "value": 0.3968,
+      "lo": 0.3801,
+      "hi": 0.4144,
+      "sd": 0.0875,
+      "n": 100,
+      "arm": "base"
+     },
+     "satisfação": {
+      "value": 0.1597,
+      "lo": 0.1337,
+      "hi": 0.1856,
+      "sd": 0.1318,
+      "n": 100,
+      "arm": "base"
+     },
+     "tempo em suspeita": {
+      "value": 0.4453,
+      "lo": 0.3854,
+      "hi": 0.5052,
+      "sd": 0.3133,
+      "n": 100,
+      "arm": "base"
+     }
+    },
+    "CF-G1": {
+     "confiança": {
+      "value": 0.3816,
+      "lo": 0.3491,
+      "hi": 0.4131,
+      "sd": 0.1281,
+      "n": 60,
+      "arm": "CF-G1"
+     },
+     "atração": {
+      "value": 0.6397,
+      "lo": 0.6204,
+      "hi": 0.6588,
+      "sd": 0.0749,
+      "n": 60,
+      "arm": "CF-G1"
+     },
+     "ressentimento": {
+      "value": 0.3116,
+      "lo": 0.2875,
+      "hi": 0.3342,
+      "sd": 0.0922,
+      "n": 60,
+      "arm": "CF-G1"
+     },
+     "satisfação": {
+      "value": 0.3256,
+      "lo": 0.296,
+      "hi": 0.3559,
+      "sd": 0.1186,
+      "n": 60,
+      "arm": "CF-G1"
+     },
+     "tempo em suspeita": {
+      "value": 0.5107,
+      "lo": 0.4268,
+      "hi": 0.5939,
+      "sd": 0.3324,
+      "n": 60,
+      "arm": "CF-G1"
+     }
+    },
+    "CF-NG0": {
+     "confiança": {
+      "value": 0.4002,
+      "lo": 0.3653,
+      "hi": 0.4322,
+      "sd": 0.139,
+      "n": 60,
+      "arm": "CF-NG0"
+     },
+     "atração": {
+      "value": 0.6381,
+      "lo": 0.6154,
+      "hi": 0.6589,
+      "sd": 0.0889,
+      "n": 60,
+      "arm": "CF-NG0"
+     },
+     "ressentimento": {
+      "value": 0.321,
+      "lo": 0.2971,
+      "hi": 0.3452,
+      "sd": 0.0988,
+      "n": 60,
+      "arm": "CF-NG0"
+     },
+     "satisfação": {
+      "value": 0.3394,
+      "lo": 0.3072,
+      "hi": 0.3713,
+      "sd": 0.1329,
+      "n": 60,
+      "arm": "CF-NG0"
+     },
+     "tempo em suspeita": {
+      "value": 0.3841,
+      "lo": 0.3072,
+      "hi": 0.4601,
+      "sd": 0.3071,
+      "n": 60,
+      "arm": "CF-NG0"
+     }
+    },
+    "CF-G1+CF-NG0": {
+     "confiança": {
+      "value": 0.389,
+      "lo": 0.3507,
+      "hi": 0.4272,
+      "sd": 0.1125,
+      "n": 30,
+      "arm": "CF-G1+CF-NG0"
+     },
+     "atração": {
+      "value": 0.6562,
+      "lo": 0.6278,
+      "hi": 0.6838,
+      "sd": 0.0827,
+      "n": 30,
+      "arm": "CF-G1+CF-NG0"
+     },
+     "ressentimento": {
+      "value": 0.3024,
+      "lo": 0.275,
+      "hi": 0.3304,
+      "sd": 0.0812,
+      "n": 30,
+      "arm": "CF-G1+CF-NG0"
+     },
+     "satisfação": {
+      "value": 0.3577,
+      "lo": 0.3189,
+      "hi": 0.3976,
+      "sd": 0.1129,
+      "n": 30,
+      "arm": "CF-G1+CF-NG0"
+     },
+     "tempo em suspeita": {
+      "value": 0.439,
+      "lo": 0.3153,
+      "hi": 0.5633,
+      "sd": 0.353,
+      "n": 30,
+      "arm": "CF-G1+CF-NG0"
+     }
+    },
+    "CT-G3": {
+     "confiança": {
+      "value": 0.4043,
+      "lo": 0.3321,
+      "hi": 0.4624,
+      "sd": 0.1833,
+      "n": 30,
+      "arm": "CT-G3"
+     },
+     "atração": {
+      "value": 0.6445,
+      "lo": 0.6155,
+      "hi": 0.6725,
+      "sd": 0.0829,
+      "n": 30,
+      "arm": "CT-G3"
+     },
+     "ressentimento": {
+      "value": 0.3252,
+      "lo": 0.288,
+      "hi": 0.365,
+      "sd": 0.1066,
+      "n": 30,
+      "arm": "CT-G3"
+     },
+     "satisfação": {
+      "value": 0.3523,
+      "lo": 0.2994,
+      "hi": 0.4016,
+      "sd": 0.1447,
+      "n": 30,
+      "arm": "CT-G3"
+     },
+     "tempo em suspeita": {
+      "value": 0.1324,
+      "lo": 0.0493,
+      "hi": 0.2235,
+      "sd": 0.2522,
+      "n": 30,
+      "arm": "CT-G3"
+     }
+    }
+   },
+   "differences": {
+    "CF-G1": {
+     "confiança": {
+      "value": 0.2668,
+      "lo": 0.2099,
+      "hi": 0.3237,
+      "sd": 0.2169,
+      "n": 60,
+      "dz": 1.2301,
+      "up": 0.9167,
+      "arm": "CF-G1",
+      "base": "base"
+     },
+     "atração": {
+      "value": 0.0922,
+      "lo": 0.0631,
+      "hi": 0.1199,
+      "sd": 0.1146,
+      "n": 60,
+      "dz": 0.8049,
+      "up": 0.8,
+      "arm": "CF-G1",
+      "base": "base"
+     },
+     "ressentimento": {
+      "value": -0.0866,
+      "lo": -0.1155,
+      "hi": -0.0578,
+      "sd": 0.114,
+      "n": 60,
+      "dz": -0.7595,
+      "up": 0.2667,
+      "arm": "CF-G1",
+      "base": "base"
+     },
+     "satisfação": {
+      "value": 0.1564,
+      "lo": 0.1146,
+      "hi": 0.197,
+      "sd": 0.1593,
+      "n": 60,
+      "dz": 0.9815,
+      "up": 0.85,
+      "arm": "CF-G1",
+      "base": "base"
+     },
+     "tempo em suspeita": {
+      "value": 0.1011,
+      "lo": -0.0054,
+      "hi": 0.2072,
+      "sd": 0.4101,
+      "n": 60,
+      "dz": 0.2466,
+      "up": 0.6,
+      "arm": "CF-G1",
+      "base": "base"
+     }
+    },
+    "CF-NG0": {
+     "confiança": {
+      "value": 0.2854,
+      "lo": 0.2249,
+      "hi": 0.3466,
+      "sd": 0.2318,
+      "n": 60,
+      "dz": 1.231,
+      "up": 0.8833,
+      "arm": "CF-NG0",
+      "base": "base"
+     },
+     "atração": {
+      "value": 0.0905,
+      "lo": 0.0611,
+      "hi": 0.1202,
+      "sd": 0.1168,
+      "n": 60,
+      "dz": 0.7754,
+      "up": 0.8167,
+      "arm": "CF-NG0",
+      "base": "base"
+     },
+     "ressentimento": {
+      "value": -0.0772,
+      "lo": -0.1059,
+      "hi": -0.0469,
+      "sd": 0.112,
+      "n": 60,
+      "dz": -0.6895,
+      "up": 0.2,
+      "arm": "CF-NG0",
+      "base": "base"
+     },
+     "satisfação": {
+      "value": 0.1702,
+      "lo": 0.1272,
+      "hi": 0.2137,
+      "sd": 0.1721,
+      "n": 60,
+      "dz": 0.9891,
+      "up": 0.8333,
+      "arm": "CF-NG0",
+      "base": "base"
+     },
+     "tempo em suspeita": {
+      "value": -0.0255,
+      "lo": -0.1289,
+      "hi": 0.0754,
+      "sd": 0.4196,
+      "n": 60,
+      "dz": -0.0607,
+      "up": 0.4833,
+      "arm": "CF-NG0",
+      "base": "base"
+     }
+    },
+    "CF-G1+CF-NG0": {
+     "confiança": {
+      "value": 0.3086,
+      "lo": 0.2331,
+      "hi": 0.388,
+      "sd": 0.2223,
+      "n": 30,
+      "dz": 1.3882,
+      "up": 0.9333,
+      "arm": "CF-G1+CF-NG0",
+      "base": "base"
+     },
+     "atração": {
+      "value": 0.1126,
+      "lo": 0.0726,
+      "hi": 0.1521,
+      "sd": 0.1172,
+      "n": 30,
+      "dz": 0.9605,
+      "up": 0.8333,
+      "arm": "CF-G1+CF-NG0",
+      "base": "base"
+     },
+     "ressentimento": {
+      "value": -0.1166,
+      "lo": -0.1525,
+      "hi": -0.0819,
+      "sd": 0.099,
+      "n": 30,
+      "dz": -1.1781,
+      "up": 0.1667,
+      "arm": "CF-G1+CF-NG0",
+      "base": "base"
+     },
+     "satisfação": {
+      "value": 0.2111,
+      "lo": 0.1582,
+      "hi": 0.2639,
+      "sd": 0.1531,
+      "n": 30,
+      "dz": 1.3785,
+      "up": 0.9333,
+      "arm": "CF-G1+CF-NG0",
+      "base": "base"
+     },
+     "tempo em suspeita": {
+      "value": 0.0481,
+      "lo": -0.1196,
+      "hi": 0.2166,
+      "sd": 0.4856,
+      "n": 30,
+      "dz": 0.0991,
+      "up": 0.5333,
+      "arm": "CF-G1+CF-NG0",
+      "base": "base"
+     }
+    },
+    "CT-G3": {
+     "confiança": {
+      "value": 0.324,
+      "lo": 0.2345,
+      "hi": 0.4085,
+      "sd": 0.2506,
+      "n": 30,
+      "dz": 1.2931,
+      "up": 0.9667,
+      "arm": "CT-G3",
+      "base": "base"
+     },
+     "atração": {
+      "value": 0.1009,
+      "lo": 0.0656,
+      "hi": 0.1352,
+      "sd": 0.1007,
+      "n": 30,
+      "dz": 1.0014,
+      "up": 0.8667,
+      "arm": "CT-G3",
+      "base": "base"
+     },
+     "ressentimento": {
+      "value": -0.0938,
+      "lo": -0.1432,
+      "hi": -0.0445,
+      "sd": 0.1396,
+      "n": 30,
+      "dz": -0.6718,
+      "up": 0.1667,
+      "arm": "CT-G3",
+      "base": "base"
+     },
+     "satisfação": {
+      "value": 0.2057,
+      "lo": 0.1395,
+      "hi": 0.2659,
+      "sd": 0.18,
+      "n": 30,
+      "dz": 1.143,
+      "up": 0.8667,
+      "arm": "CT-G3",
+      "base": "base"
+     },
+     "tempo em suspeita": {
+      "value": -0.2585,
+      "lo": -0.3673,
+      "hi": -0.1553,
+      "sd": 0.3027,
+      "n": 30,
+      "dz": -0.854,
+      "up": 0.1333,
+      "arm": "CT-G3",
+      "base": "base"
+     }
+    },
+    "interação na confiança": {
+     "value": -0.2789,
+     "lo": -0.382,
+     "hi": -0.177
+    }
+   }
+  }
+ },
+ "EXP-R05": {
+  "title": "A escolha de Nina",
+  "question": "Quem Nina escolhe, e quantas vezes a resposta é ninguém?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "N-A": {
+    "seeds": 30,
+    "days": 60
+   },
+   "N-B": {
+    "seeds": 30,
+    "days": 60
+   },
+   "N-C": {
+    "seeds": 30,
+    "days": 60
+   },
+   "N-D": {
+    "seeds": 30,
+    "days": 60
+   },
+   "N-E": {
+    "seeds": 30,
+    "days": 60
+   },
+   "N-F": {
+    "seeds": 30,
+    "days": 60
+   },
+   "N-G": {
+    "seeds": 30,
+    "days": 60
+   },
+   "CF-N0": {
+    "seeds": 30,
+    "days": 60
+   }
+  },
+  "runs": 340,
+  "integrity": 0,
+  "findings": [
+   "No cenário neutro, aos 60 dias, Nina não está com ninguém em 21% (21 de 100; intervalo de 14% a 30%).",
+   "Gael veio antes do não (N-A): Cauê 14, ninguém 11, mais de uma pessoa 3, Luca 2 (de 30 vidas).",
+   "Gael veio depois (N-B): Cauê 13, ninguém 7, mais de uma pessoa 5, Luca 5 (de 30 vidas).",
+   "Cauê, aos poucos (N-C): Cauê 20, mais de uma pessoa 10 (de 30 vidas).",
+   "Luca aprende a perguntar (N-D): Luca 20, mais de uma pessoa 8, Cauê 1, ninguém 1 (de 30 vidas).",
+   "Nenhum dos três (N-E): ninguém 12, Luca 7, Cauê 7, mais de uma pessoa 4 (de 30 vidas).",
+   "O dinheiro chega antes (N-F): Cauê 11, ninguém 8, mais de uma pessoa 8, Luca 3 (de 30 vidas).",
+   "Nina e Íris (N-G): mais de uma pessoa 11, Cauê 6, ninguém 6, Luca 4, Íris 3 (de 30 vidas).",
+   "E se ela já tivesse a loja (CF-N0): Luca 20, mais de uma pessoa 8, Cauê 2 (de 30 vidas).",
+   "Ela disse não, em todas as vidas do cenário neutro somadas: Luca 12 vezes em 694 propostas, Cauê 4 vezes em 626 propostas, Gael 67 vezes em 126 propostas.",
+   "O projeto da loja chega em média a 0,44 [0,39; 0,50] do caminho, com ou sem romance."
+  ],
+  "data": {
+   "lives": {
+    "base": {
+     "ninguém": 21,
+     "mais de uma pessoa": 21,
+     "Cauê": 39,
+     "Luca": 19
+    },
+    "N-A": {
+     "ninguém": 11,
+     "Cauê": 14,
+     "Luca": 2,
+     "mais de uma pessoa": 3
+    },
+    "N-B": {
+     "mais de uma pessoa": 5,
+     "Cauê": 13,
+     "ninguém": 7,
+     "Luca": 5
+    },
+    "N-C": {
+     "Cauê": 20,
+     "mais de uma pessoa": 10
+    },
+    "N-D": {
+     "Luca": 20,
+     "mais de uma pessoa": 8,
+     "Cauê": 1,
+     "ninguém": 1
+    },
+    "N-E": {
+     "Luca": 7,
+     "Cauê": 7,
+     "ninguém": 12,
+     "mais de uma pessoa": 4
+    },
+    "N-F": {
+     "Cauê": 11,
+     "ninguém": 8,
+     "mais de uma pessoa": 8,
+     "Luca": 3
+    },
+    "N-G": {
+     "Cauê": 6,
+     "ninguém": 6,
+     "mais de uma pessoa": 11,
+     "Luca": 4,
+     "Íris": 3
+    },
+    "CF-N0": {
+     "mais de uma pessoa": 8,
+     "Luca": 20,
+     "Cauê": 2
+    }
+   },
+   "answers": {
+    "Cauê/sim": 536,
+    "Luca/sim": 614,
+    "Luca/não": 12,
+    "Luca/sem resposta": 68,
+    "Gael/não": 67,
+    "Gael/sem resposta": 37,
+    "Gael/sim": 22,
+    "Cauê/sem resposta": 86,
+    "Cauê/não": 4
+   }
+  }
+ },
+ "EXP-R06": {
+  "title": "Uma segunda estação",
+  "question": "O que reaproxima duas pessoas de setenta e tantos anos, e o que mantém cada uma na sua calçada?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "AT-A": {
+    "seeds": 30,
+    "days": 60
+   },
+   "AT-B": {
+    "seeds": 30,
+    "days": 60
+   },
+   "AT-C": {
+    "seeds": 30,
+    "days": 60
+   },
+   "AT-D": {
+    "seeds": 30,
+    "days": 60
+   },
+   "AT-E": {
+    "seeds": 30,
+    "days": 60
+   },
+   "AT-F": {
+    "seeds": 30,
+    "days": 60
+   },
+   "AT-G": {
+    "seeds": 30,
+    "days": 60
+   },
+   "CF-AT0": {
+    "seeds": 30,
+    "days": 60
+   }
+  },
+  "runs": 340,
+  "integrity": 0,
+  "findings": [
+   "No cenário neutro, a história recomeça de algum modo em 43% (43 de 100; intervalo de 34% a 53%) até o dia 60.",
+   "Presos um ao outro, cada um na sua calçada (AT-A): recomeça em 0% (0 de 30; intervalo de 0% a 11%).",
+   "Cartas durante décadas (AT-B): recomeça em 100% (30 de 30; intervalo de 89% a 100%).",
+   "Alguém de casa sabia (AT-C): recomeça em 50% (15 de 30; intervalo de 33% a 67%).",
+   "A chave foi guardada de propósito (AT-D): recomeça em 23% (7 de 30; intervalo de 12% a 41%).",
+   "Uma segunda estação (AT-E): recomeça em 97% (29 de 30; intervalo de 83% a 99%).",
+   "Amigos, enfim (AT-F): recomeça em 40% (12 de 30; intervalo de 25% a 58%).",
+   "Um dos dois não chega a contar (AT-G): recomeça em 17% (5 de 30; intervalo de 7% a 34%).",
+   "E se Téo achasse as cartas dela (CF-AT0): recomeça em 80% (24 de 30; intervalo de 63% a 90%).",
+   "O apego de Téo aos 60 dias é 0,84 [0,84; 0,84]; o de Amália, 0,80 [0,80; 0,80]. Mais de meio século não o apagou, por hipótese do modelo.",
+   "O que aconteceu na noite da queda e como a chave foi parar no piano não foi simulado nem respondido."
+  ],
+  "data": {
+   "lives": {
+    "base": {
+     "encontram-se": 43,
+     "continua no passado": 57
+    },
+    "AT-A": {
+     "continua no passado": 30
+    },
+    "AT-B": {
+     "encontram-se": 30
+    },
+    "AT-C": {
+     "encontram-se": 15,
+     "continua no passado": 15
+    },
+    "AT-D": {
+     "encontram-se": 7,
+     "continua no passado": 23
+    },
+    "AT-E": {
+     "encontram-se": 29,
+     "continua no passado": 1
+    },
+    "AT-F": {
+     "encontram-se": 12,
+     "continua no passado": 18
+    },
+    "AT-G": {
+     "encontram-se": 5,
+     "continua no passado": 25
+    },
+    "CF-AT0": {
+     "encontram-se": 24,
+     "continua no passado": 6
+    }
+   }
+  }
+ },
+ "EXP-R07": {
+  "title": "Íris, de sete maneiras",
+  "question": "A história do pai determina o que Íris faz com a própria vida?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "IR-A": {
+    "seeds": 30,
+    "days": 60
+   },
+   "IR-B": {
+    "seeds": 30,
+    "days": 60
+   },
+   "IR-C": {
+    "seeds": 30,
+    "days": 60
+   },
+   "IR-D": {
+    "seeds": 30,
+    "days": 60
+   },
+   "IR-E": {
+    "seeds": 30,
+    "days": 60
+   },
+   "IR-F": {
+    "seeds": 30,
+    "days": 60
+   }
+  },
+  "runs": 280,
+  "integrity": 0,
+  "findings": [
+   "A mesma lembrança do pai existe em todas as vidas deste experimento. O que muda é como ela lida com isso, e nem isso decide sozinho o que acontece.",
+   "Cenário neutro: Ada 100 (de 100); satisfação 0,55 [0,54; 0,55].",
+   "Mais controle (IR-A): Ada 28, nenhum dos dois 2 (de 30); satisfação 0,55 [0,54; 0,57].",
+   "Risco e validação (IR-B): Ada 27, Ada e Raul 3 (de 30); satisfação 0,55 [0,54; 0,56].",
+   "Apego crescente a Raul (IR-C): Ada 28, Ada e Raul 2 (de 30); satisfação 0,55 [0,54; 0,57].",
+   "Íris e Ada (IR-D): Ada 30 (de 30); satisfação 0,55 [0,53; 0,56].",
+   "Recolhimento (IR-E): Ada 29, nenhum dos dois 1 (de 30); satisfação 0,55 [0,53; 0,56].",
+   "Limites e recuperação (IR-F): Ada 29, nenhum dos dois 1 (de 30); satisfação 0,56 [0,54; 0,57].",
+   "O modelo não tem nenhuma ligação direta entre o episódio do pai e orientação, desejo ou risco: cada ramo declara suas próprias mudanças, listadas na revisão autoral."
+  ],
+  "data": {
+   "lives": {
+    "base": {
+     "Ada": 100
+    },
+    "IR-A": {
+     "Ada": 28,
+     "nenhum dos dois": 2
+    },
+    "IR-B": {
+     "Ada": 27,
+     "Ada e Raul": 3
+    },
+    "IR-C": {
+     "Ada": 28,
+     "Ada e Raul": 2
+    },
+    "IR-D": {
+     "Ada": 30
+    },
+    "IR-E": {
+     "Ada": 29,
+     "nenhum dos dois": 1
+    },
+    "IR-F": {
+     "Ada": 29,
+     "nenhum dos dois": 1
+    }
+   },
+   "mood": {
+    "base": {
+     "satisfaction": {
+      "value": 0.5462,
+      "lo": 0.5388,
+      "hi": 0.5543,
+      "sd": 0.0392,
+      "n": 100,
+      "arm": "base"
+     },
+     "stress": {
+      "value": 0.2743,
+      "lo": 0.2708,
+      "hi": 0.2778,
+      "sd": 0.0178,
+      "n": 100,
+      "arm": "base"
+     },
+     "loneliness": {
+      "value": 0.0869,
+      "lo": 0.083,
+      "hi": 0.0915,
+      "sd": 0.0219,
+      "n": 100,
+      "arm": "base"
+     }
+    },
+    "IR-A": {
+     "satisfaction": {
+      "value": 0.5533,
+      "lo": 0.54,
+      "hi": 0.5662,
+      "sd": 0.0364,
+      "n": 30,
+      "arm": "IR-A"
+     },
+     "stress": {
+      "value": 0.2757,
+      "lo": 0.2673,
+      "hi": 0.2842,
+      "sd": 0.0248,
+      "n": 30,
+      "arm": "IR-A"
+     },
+     "loneliness": {
+      "value": 0.0827,
+      "lo": 0.0714,
+      "hi": 0.0965,
+      "sd": 0.0371,
+      "n": 30,
+      "arm": "IR-A"
+     }
+    },
+    "IR-B": {
+     "satisfaction": {
+      "value": 0.5496,
+      "lo": 0.5386,
+      "hi": 0.5605,
+      "sd": 0.0303,
+      "n": 30,
+      "arm": "IR-B"
+     },
+     "stress": {
+      "value": 0.2738,
+      "lo": 0.2657,
+      "hi": 0.2817,
+      "sd": 0.0234,
+      "n": 30,
+      "arm": "IR-B"
+     },
+     "loneliness": {
+      "value": 0.0901,
+      "lo": 0.0808,
+      "hi": 0.1013,
+      "sd": 0.0296,
+      "n": 30,
+      "arm": "IR-B"
+     }
+    },
+    "IR-C": {
+     "satisfaction": {
+      "value": 0.551,
+      "lo": 0.5361,
+      "hi": 0.5654,
+      "sd": 0.0433,
+      "n": 30,
+      "arm": "IR-C"
+     },
+     "stress": {
+      "value": 0.2799,
+      "lo": 0.2721,
+      "hi": 0.2895,
+      "sd": 0.0236,
+      "n": 30,
+      "arm": "IR-C"
+     },
+     "loneliness": {
+      "value": 0.0881,
+      "lo": 0.0812,
+      "hi": 0.0963,
+      "sd": 0.0215,
+      "n": 30,
+      "arm": "IR-C"
+     }
+    },
+    "IR-D": {
+     "satisfaction": {
+      "value": 0.5486,
+      "lo": 0.5332,
+      "hi": 0.5639,
+      "sd": 0.0442,
+      "n": 30,
+      "arm": "IR-D"
+     },
+     "stress": {
+      "value": 0.2809,
+      "lo": 0.2749,
+      "hi": 0.2866,
+      "sd": 0.0165,
+      "n": 30,
+      "arm": "IR-D"
+     },
+     "loneliness": {
+      "value": 0.0855,
+      "lo": 0.0792,
+      "hi": 0.0928,
+      "sd": 0.0194,
+      "n": 30,
+      "arm": "IR-D"
+     }
+    },
+    "IR-E": {
+     "satisfaction": {
+      "value": 0.5468,
+      "lo": 0.5348,
+      "hi": 0.5598,
+      "sd": 0.0361,
+      "n": 30,
+      "arm": "IR-E"
+     },
+     "stress": {
+      "value": 0.2651,
+      "lo": 0.2592,
+      "hi": 0.2707,
+      "sd": 0.0167,
+      "n": 30,
+      "arm": "IR-E"
+     },
+     "loneliness": {
+      "value": 0.0763,
+      "lo": 0.0704,
+      "hi": 0.0822,
+      "sd": 0.0167,
+      "n": 30,
+      "arm": "IR-E"
+     }
+    },
+    "IR-F": {
+     "satisfaction": {
+      "value": 0.5569,
+      "lo": 0.544,
+      "hi": 0.5693,
+      "sd": 0.0357,
+      "n": 30,
+      "arm": "IR-F"
+     },
+     "stress": {
+      "value": 0.2463,
+      "lo": 0.2394,
+      "hi": 0.2541,
+      "sd": 0.0211,
+      "n": 30,
+      "arm": "IR-F"
+     },
+     "loneliness": {
+      "value": 0.085,
+      "lo": 0.0788,
+      "hi": 0.0917,
+      "sd": 0.0182,
+      "n": 30,
+      "arm": "IR-F"
+     }
+    }
+   }
+  }
+ },
+ "EXP-R08": {
+  "title": "A oitava ponta",
+  "question": "Como circula a informação sobre quem é o pai de Sol, e o que ela muda?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "NG-A": {
+    "seeds": 30,
+    "days": 60
+   },
+   "NG-B": {
+    "seeds": 30,
+    "days": 60
+   },
+   "NG-C": {
+    "seeds": 30,
+    "days": 60
+   },
+   "NG-D": {
+    "seeds": 30,
+    "days": 60
+   },
+   "NG-E": {
+    "seeds": 30,
+    "days": 60
+   },
+   "NG-F": {
+    "seeds": 30,
+    "days": 60
+   },
+   "CF-NG0": {
+    "seeds": 60,
+    "days": 60
+   }
+  },
+  "runs": 340,
+  "integrity": 0,
+  "findings": [
+   "No cenário neutro, em 60 dias, 0,0 [0,0; 0,0] pessoas a mais passam a suspeitar ou saber quem é o pai de Sol.",
+   "Havia outra pessoa (NG-A): 0,0 [0,0; 0,0] pessoas a mais; ressentimento de Noa por Gael 0,56 [0,50; 0,61].",
+   "Ele já tinha dado a palavra à mãe de Lua (NG-B): 0,0 [0,0; 0,0] pessoas a mais; ressentimento de Noa por Gael 0,51 [0,45; 0,58].",
+   "Raul sabe tudo (NG-C): 0,0 [0,0; 0,0] pessoas a mais; ressentimento de Noa por Gael 0,48 [0,43; 0,53].",
+   "Raul sabe uma parte (NG-D): 0,3 [0,1; 0,4] pessoas a mais; ressentimento de Noa por Gael 0,49 [0,44; 0,55].",
+   "Vera viu nos registros (NG-E): 0,1 [0,0; 0,3] pessoas a mais; ressentimento de Noa por Gael 0,52 [0,47; 0,57].",
+   "O depósito do dia cinco (NG-F): 0,0 [0,0; 0,0] pessoas a mais; ressentimento de Noa por Gael 0,46 [0,40; 0,52].",
+   "Quem mais descobriu, somando as vidas: Raul (8), Inês (2), Marta (2).",
+   "Sol e Lua são irmãs por parte de pai mesmo quando ninguém sabe. A regra que impede romance entre parentes lê a genealogia verdadeira, não a pública. As crianças nunca entram em nenhuma medida amorosa."
+  ],
+  "data": {
+   "reach": {
+    "base": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 100,
+     "arm": "base"
+    },
+    "NG-A": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "arm": "NG-A"
+    },
+    "NG-B": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "arm": "NG-B"
+    },
+    "NG-C": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "arm": "NG-C"
+    },
+    "NG-D": {
+     "value": 0.2667,
+     "lo": 0.1333,
+     "hi": 0.4333,
+     "sd": 0.4498,
+     "n": 30,
+     "arm": "NG-D"
+    },
+    "NG-E": {
+     "value": 0.1333,
+     "lo": 0.0,
+     "hi": 0.3333,
+     "sd": 0.5074,
+     "n": 30,
+     "arm": "NG-E"
+    },
+    "NG-F": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "sd": 0.0,
+     "n": 30,
+     "arm": "NG-F"
+    }
+   },
+   "resentment": {
+    "base": {
+     "value": 0.4852,
+     "lo": 0.4576,
+     "hi": 0.5148,
+     "sd": 0.1444,
+     "n": 100,
+     "arm": "base"
+    },
+    "NG-A": {
+     "value": 0.5577,
+     "lo": 0.5029,
+     "hi": 0.6105,
+     "sd": 0.1525,
+     "n": 30,
+     "arm": "NG-A"
+    },
+    "NG-B": {
+     "value": 0.5145,
+     "lo": 0.4499,
+     "hi": 0.5817,
+     "sd": 0.186,
+     "n": 30,
+     "arm": "NG-B"
+    },
+    "NG-C": {
+     "value": 0.4799,
+     "lo": 0.433,
+     "hi": 0.5315,
+     "sd": 0.1394,
+     "n": 30,
+     "arm": "NG-C"
+    },
+    "NG-D": {
+     "value": 0.4919,
+     "lo": 0.4382,
+     "hi": 0.5516,
+     "sd": 0.1589,
+     "n": 30,
+     "arm": "NG-D"
+    },
+    "NG-E": {
+     "value": 0.5183,
+     "lo": 0.4655,
+     "hi": 0.5737,
+     "sd": 0.1573,
+     "n": 30,
+     "arm": "NG-E"
+    },
+    "NG-F": {
+     "value": 0.4576,
+     "lo": 0.4018,
+     "hi": 0.5176,
+     "sd": 0.1635,
+     "n": 30,
+     "arm": "NG-F"
+    },
+    "CF-NG0": {
+     "value": 0.1268,
+     "lo": 0.114,
+     "hi": 0.1407,
+     "sd": 0.0534,
+     "n": 60,
+     "arm": "CF-NG0"
+    }
+   },
+   "who": {
+    "Raul": 8,
+    "Inês": 2,
+    "Marta": 2
+   }
+  }
+ },
+ "EXP-R09": {
+  "title": "As três gavetas de Beatriz",
+  "question": "A reserva secreta, o homem que ela não escolheu e a relação com a filha enriquecem ou sobrecarregam a personagem?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "K1": {
+    "seeds": 30,
+    "days": 60
+   },
+   "K2": {
+    "seeds": 30,
+    "days": 60
+   },
+   "K3": {
+    "seeds": 30,
+    "days": 60
+   }
+  },
+  "runs": 190,
+  "integrity": 0,
+  "findings": [
+   "Cenário neutro: estresse 0,45 [0,43; 0,46], 18 [17; 19] acontecimentos registrados sobre ela e 1,6 [1,5; 1,7] escolhas em cena.",
+   "A reserva secreta (K1): estresse 0,28 [0,26; 0,29], 14 [13; 15] acontecimentos registrados sobre ela e 2,6 [2,4; 2,7] escolhas em cena.",
+   "O homem que ela não escolheu (K2): estresse 0,46 [0,44; 0,48], 14 [13; 15] acontecimentos registrados sobre ela e 2,6 [2,4; 2,7] escolhas em cena.",
+   "Orgulho e coisa mais feia (K3): estresse 0,44 [0,43; 0,46], 14 [13; 15] acontecimentos registrados sobre ela e 2,6 [2,4; 2,7] escolhas em cena."
+  ],
+  "data": {
+   "mood": {
+    "base": {
+     "satisfaction": {
+      "value": 0.5414,
+      "lo": 0.5323,
+      "hi": 0.5502,
+      "sd": 0.0455,
+      "n": 100,
+      "arm": "base"
+     },
+     "stress": {
+      "value": 0.4464,
+      "lo": 0.4335,
+      "hi": 0.4595,
+      "sd": 0.0681,
+      "n": 100,
+      "arm": "base"
+     },
+     "confidence": {
+      "value": 0.6529,
+      "lo": 0.6478,
+      "hi": 0.658,
+      "sd": 0.0265,
+      "n": 100,
+      "arm": "base"
+     },
+     "loneliness": {
+      "value": 0.0996,
+      "lo": 0.0975,
+      "hi": 0.102,
+      "sd": 0.0118,
+      "n": 100,
+      "arm": "base"
+     }
+    },
+    "K1": {
+     "satisfaction": {
+      "value": 0.5353,
+      "lo": 0.5123,
+      "hi": 0.5573,
+      "sd": 0.0644,
+      "n": 30,
+      "arm": "K1"
+     },
+     "stress": {
+      "value": 0.2765,
+      "lo": 0.2591,
+      "hi": 0.2941,
+      "sd": 0.0509,
+      "n": 30,
+      "arm": "K1"
+     },
+     "confidence": {
+      "value": 0.6121,
+      "lo": 0.6001,
+      "hi": 0.6232,
+      "sd": 0.0342,
+      "n": 30,
+      "arm": "K1"
+     },
+     "loneliness": {
+      "value": 0.0964,
+      "lo": 0.0919,
+      "hi": 0.1011,
+      "sd": 0.0126,
+      "n": 30,
+      "arm": "K1"
+     }
+    },
+    "K2": {
+     "satisfaction": {
+      "value": 0.5272,
+      "lo": 0.5128,
+      "hi": 0.5414,
+      "sd": 0.0407,
+      "n": 30,
+      "arm": "K2"
+     },
+     "stress": {
+      "value": 0.4586,
+      "lo": 0.4414,
+      "hi": 0.4758,
+      "sd": 0.0473,
+      "n": 30,
+      "arm": "K2"
+     },
+     "confidence": {
+      "value": 0.6477,
+      "lo": 0.6388,
+      "hi": 0.656,
+      "sd": 0.0252,
+      "n": 30,
+      "arm": "K2"
+     },
+     "loneliness": {
+      "value": 0.1003,
+      "lo": 0.0978,
+      "hi": 0.1031,
+      "sd": 0.0075,
+      "n": 30,
+      "arm": "K2"
+     }
+    },
+    "K3": {
+     "satisfaction": {
+      "value": 0.5448,
+      "lo": 0.5309,
+      "hi": 0.5575,
+      "sd": 0.0389,
+      "n": 30,
+      "arm": "K3"
+     },
+     "stress": {
+      "value": 0.4445,
+      "lo": 0.4267,
+      "hi": 0.4623,
+      "sd": 0.0504,
+      "n": 30,
+      "arm": "K3"
+     },
+     "confidence": {
+      "value": 0.6462,
+      "lo": 0.6345,
+      "hi": 0.6578,
+      "sd": 0.0341,
+      "n": 30,
+      "arm": "K3"
+     },
+     "loneliness": {
+      "value": 0.0985,
+      "lo": 0.0958,
+      "hi": 0.1013,
+      "sd": 0.0079,
+      "n": 30,
+      "arm": "K3"
+     }
+    }
+   },
+   "events": {
+    "base": {
+     "value": 18.07,
+     "lo": 17.4997,
+     "hi": 18.6902,
+     "sd": 3.0953,
+     "n": 100,
+     "arm": "base"
+    },
+    "K1": {
+     "value": 13.8333,
+     "lo": 12.9333,
+     "hi": 14.8,
+     "sd": 2.6403,
+     "n": 30,
+     "arm": "K1"
+    },
+    "K2": {
+     "value": 14.1667,
+     "lo": 13.2333,
+     "hi": 15.1333,
+     "sd": 2.6141,
+     "n": 30,
+     "arm": "K2"
+    },
+    "K3": {
+     "value": 13.6667,
+     "lo": 12.7667,
+     "hi": 14.6,
+     "sd": 2.5506,
+     "n": 30,
+     "arm": "K3"
+    }
+   },
+   "scenes": {
+    "base": {
+     "value": 1.56,
+     "lo": 1.46,
+     "hi": 1.66,
+     "sd": 0.4989,
+     "n": 100,
+     "arm": "base"
+    },
+    "K1": {
+     "value": 2.5667,
+     "lo": 2.4,
+     "hi": 2.7333,
+     "sd": 0.504,
+     "n": 30,
+     "arm": "K1"
+    },
+    "K2": {
+     "value": 2.5667,
+     "lo": 2.4,
+     "hi": 2.7333,
+     "sd": 0.504,
+     "n": 30,
+     "arm": "K2"
+    },
+    "K3": {
+     "value": 2.5667,
+     "lo": 2.3667,
+     "hi": 2.7333,
+     "sd": 0.504,
+     "n": 30,
+     "arm": "K3"
+    }
+   }
+  }
+ },
+ "EXP-R10": {
+  "title": "O que passa de pais para filhos",
+  "question": "As histórias de Otávio e de Vera mudam a vida amorosa dos mais novos?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "L1": {
+    "seeds": 30,
+    "days": 60
+   },
+   "L2": {
+    "seeds": 30,
+    "days": 60
+   },
+   "L3": {
+    "seeds": 30,
+    "days": 60
+   },
+   "O-B": {
+    "seeds": 30,
+    "days": 60
+   },
+   "O-C": {
+    "seeds": 30,
+    "days": 60
+   },
+   "O-D": {
+    "seeds": 30,
+    "days": 60
+   },
+   "O-E": {
+    "seeds": 30,
+    "days": 60
+   },
+   "O-F": {
+    "seeds": 30,
+    "days": 60
+   }
+  },
+  "runs": 340,
+  "integrity": 0,
+  "findings": [
+   "Foram 40 comparações; 4 têm intervalo que exclui o zero, e cerca de 2 seriam esperadas por acaso.",
+   "O professor de cadeiras (O-D), noa e tomás: compromisso dele: +0,03 [+0,01; +0,05].",
+   "Cecília volta (O-C), noa e tomás: compromisso dele: +0,02 [0,00; +0,04].",
+   "Era alguém de fora (L2), estresse de vera: −0,01 [−0,03; 0,00].",
+   "Era alguém de fora (L2), estresse de inês: +0,02 [0,00; +0,04].",
+   "O modelo não transmite comportamento de pai para filho. O que passa de uma geração a outra são lembranças, versões da história e situações que se parecem."
+  ],
+  "data": {
+   "L1": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0035,
+     "lo": -0.0117,
+     "hi": 0.0212,
+     "sd": 0.049,
+     "n": 30,
+     "dz": 0.072,
+     "up": 0.4333,
+     "arm": "L1",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.023,
+     "lo": -0.0021,
+     "hi": 0.052,
+     "sd": 0.0776,
+     "n": 30,
+     "dz": 0.296,
+     "up": 0.5333,
+     "arm": "L1",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": -0.0088,
+     "lo": -0.0398,
+     "hi": 0.0209,
+     "sd": 0.0858,
+     "n": 30,
+     "dz": -0.1021,
+     "up": 0.5,
+     "arm": "L1",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": -0.0029,
+     "lo": -0.0136,
+     "hi": 0.0066,
+     "sd": 0.0276,
+     "n": 30,
+     "dz": -0.1061,
+     "up": 0.5667,
+     "arm": "L1",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": -0.0096,
+     "lo": -0.0308,
+     "hi": 0.0108,
+     "sd": 0.0612,
+     "n": 30,
+     "dz": -0.157,
+     "up": 0.3333,
+     "arm": "L1",
+     "base": "base"
+    }
+   },
+   "L2": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0095,
+     "lo": -0.0058,
+     "hi": 0.0286,
+     "sd": 0.0508,
+     "n": 30,
+     "dz": 0.1864,
+     "up": 0.6,
+     "arm": "L2",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.0031,
+     "lo": -0.0212,
+     "hi": 0.0289,
+     "sd": 0.0721,
+     "n": 30,
+     "dz": 0.0435,
+     "up": 0.4667,
+     "arm": "L2",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": 0.0191,
+     "lo": -0.0054,
+     "hi": 0.0452,
+     "sd": 0.0718,
+     "n": 30,
+     "dz": 0.2659,
+     "up": 0.6,
+     "arm": "L2",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": -0.0143,
+     "lo": -0.0272,
+     "hi": -0.0025,
+     "sd": 0.0366,
+     "n": 30,
+     "dz": -0.3895,
+     "up": 0.3,
+     "arm": "L2",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": 0.0189,
+     "lo": 0.0002,
+     "hi": 0.0372,
+     "sd": 0.0533,
+     "n": 30,
+     "dz": 0.3551,
+     "up": 0.7,
+     "arm": "L2",
+     "base": "base"
+    }
+   },
+   "L3": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0118,
+     "lo": -0.0015,
+     "hi": 0.0281,
+     "sd": 0.0434,
+     "n": 30,
+     "dz": 0.2728,
+     "up": 0.5333,
+     "arm": "L3",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.0103,
+     "lo": -0.0137,
+     "hi": 0.036,
+     "sd": 0.0708,
+     "n": 30,
+     "dz": 0.1459,
+     "up": 0.5667,
+     "arm": "L3",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": -0.0243,
+     "lo": -0.0501,
+     "hi": 0.0032,
+     "sd": 0.0734,
+     "n": 30,
+     "dz": -0.3307,
+     "up": 0.4,
+     "arm": "L3",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": -0.0066,
+     "lo": -0.0163,
+     "hi": 0.0033,
+     "sd": 0.0274,
+     "n": 30,
+     "dz": -0.2397,
+     "up": 0.3,
+     "arm": "L3",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": -0.0148,
+     "lo": -0.0315,
+     "hi": 0.0016,
+     "sd": 0.0467,
+     "n": 30,
+     "dz": -0.3177,
+     "up": 0.3333,
+     "arm": "L3",
+     "base": "base"
+    }
+   },
+   "O-B": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0074,
+     "lo": -0.0075,
+     "hi": 0.0243,
+     "sd": 0.0464,
+     "n": 30,
+     "dz": 0.1595,
+     "up": 0.5333,
+     "arm": "O-B",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.0117,
+     "lo": -0.0133,
+     "hi": 0.0392,
+     "sd": 0.0737,
+     "n": 30,
+     "dz": 0.1587,
+     "up": 0.6333,
+     "arm": "O-B",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": -0.0103,
+     "lo": -0.0378,
+     "hi": 0.0191,
+     "sd": 0.0799,
+     "n": 30,
+     "dz": -0.1285,
+     "up": 0.3667,
+     "arm": "O-B",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": -0.0076,
+     "lo": -0.0183,
+     "hi": 0.0025,
+     "sd": 0.0303,
+     "n": 30,
+     "dz": -0.2509,
+     "up": 0.3667,
+     "arm": "O-B",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": 0.0067,
+     "lo": -0.0177,
+     "hi": 0.0309,
+     "sd": 0.0685,
+     "n": 30,
+     "dz": 0.0973,
+     "up": 0.4667,
+     "arm": "O-B",
+     "base": "base"
+    }
+   },
+   "O-C": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0035,
+     "lo": -0.0209,
+     "hi": 0.0277,
+     "sd": 0.0714,
+     "n": 30,
+     "dz": 0.049,
+     "up": 0.5,
+     "arm": "O-C",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.0217,
+     "lo": 0.0034,
+     "hi": 0.0412,
+     "sd": 0.0547,
+     "n": 30,
+     "dz": 0.3964,
+     "up": 0.5,
+     "arm": "O-C",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": 0.0204,
+     "lo": -0.0111,
+     "hi": 0.0578,
+     "sd": 0.0935,
+     "n": 30,
+     "dz": 0.2181,
+     "up": 0.6,
+     "arm": "O-C",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": -0.0067,
+     "lo": -0.0153,
+     "hi": 0.0014,
+     "sd": 0.0245,
+     "n": 30,
+     "dz": -0.2719,
+     "up": 0.4333,
+     "arm": "O-C",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": 0.0126,
+     "lo": -0.0069,
+     "hi": 0.0338,
+     "sd": 0.0574,
+     "n": 30,
+     "dz": 0.2188,
+     "up": 0.5667,
+     "arm": "O-C",
+     "base": "base"
+    }
+   },
+   "O-D": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0119,
+     "lo": -0.0035,
+     "hi": 0.0307,
+     "sd": 0.0478,
+     "n": 30,
+     "dz": 0.2492,
+     "up": 0.5333,
+     "arm": "O-D",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.0267,
+     "lo": 0.0065,
+     "hi": 0.0485,
+     "sd": 0.0593,
+     "n": 30,
+     "dz": 0.4496,
+     "up": 0.7,
+     "arm": "O-D",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": -0.0064,
+     "lo": -0.0373,
+     "hi": 0.0261,
+     "sd": 0.0906,
+     "n": 30,
+     "dz": -0.0703,
+     "up": 0.3667,
+     "arm": "O-D",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": -0.0054,
+     "lo": -0.0161,
+     "hi": 0.0051,
+     "sd": 0.0295,
+     "n": 30,
+     "dz": -0.1829,
+     "up": 0.5,
+     "arm": "O-D",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": -0.0032,
+     "lo": -0.0248,
+     "hi": 0.0196,
+     "sd": 0.065,
+     "n": 30,
+     "dz": -0.0498,
+     "up": 0.3667,
+     "arm": "O-D",
+     "base": "base"
+    }
+   },
+   "O-E": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0032,
+     "lo": -0.0122,
+     "hi": 0.0215,
+     "sd": 0.0496,
+     "n": 30,
+     "dz": 0.0645,
+     "up": 0.5,
+     "arm": "O-E",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.0037,
+     "lo": -0.0219,
+     "hi": 0.0299,
+     "sd": 0.0739,
+     "n": 30,
+     "dz": 0.0496,
+     "up": 0.5333,
+     "arm": "O-E",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": 0.0025,
+     "lo": -0.0235,
+     "hi": 0.0287,
+     "sd": 0.0731,
+     "n": 30,
+     "dz": 0.0342,
+     "up": 0.4,
+     "arm": "O-E",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": 0.0019,
+     "lo": -0.0129,
+     "hi": 0.0199,
+     "sd": 0.0464,
+     "n": 30,
+     "dz": 0.0409,
+     "up": 0.4667,
+     "arm": "O-E",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": -0.0094,
+     "lo": -0.0269,
+     "hi": 0.0067,
+     "sd": 0.0479,
+     "n": 30,
+     "dz": -0.1968,
+     "up": 0.5333,
+     "arm": "O-E",
+     "base": "base"
+    }
+   },
+   "O-F": {
+    "Inês e Davi: confiança dela": {
+     "value": 0.0138,
+     "lo": -0.001,
+     "hi": 0.0331,
+     "sd": 0.049,
+     "n": 30,
+     "dz": 0.2812,
+     "up": 0.7,
+     "arm": "O-F",
+     "base": "base"
+    },
+    "Noa e Tomás: compromisso dele": {
+     "value": 0.0091,
+     "lo": -0.0148,
+     "hi": 0.0356,
+     "sd": 0.071,
+     "n": 30,
+     "dz": 0.1278,
+     "up": 0.5333,
+     "arm": "O-F",
+     "base": "base"
+    },
+    "Estresse de Otávio": {
+     "value": 0.0068,
+     "lo": -0.0156,
+     "hi": 0.0325,
+     "sd": 0.0673,
+     "n": 30,
+     "dz": 0.1005,
+     "up": 0.5333,
+     "arm": "O-F",
+     "base": "base"
+    },
+    "Estresse de Vera": {
+     "value": -0.0022,
+     "lo": -0.0102,
+     "hi": 0.0052,
+     "sd": 0.0215,
+     "n": 30,
+     "dz": -0.1007,
+     "up": 0.5333,
+     "arm": "O-F",
+     "base": "base"
+    },
+    "Estresse de Inês": {
+     "value": -0.0007,
+     "lo": -0.0184,
+     "hi": 0.0179,
+     "sd": 0.0535,
+     "n": 30,
+     "dz": -0.0125,
+     "up": 0.4667,
+     "arm": "O-F",
+     "base": "base"
+    }
+   }
+  }
+ },
+ "EXP-R11": {
+  "title": "Como uma história anda",
+  "question": "Quanto tempo um segredo leva para sair de casa, e quanto dele chega inteiro?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   }
+  },
+  "runs": 100,
+  "integrity": 0,
+  "findings": [
+   "A história que mais anda no cenário neutro é “Noa e Tomás”: 18,8 [18,2; 19,4] pessoas novas em 60 dias.",
+   "Entre as notícias que mudaram a cabeça de alguém, 46% vieram de uma conversa, 12% de ouvir de passagem e 42% de ver, achar ou deduzir. Nenhuma apareceu sem origem.",
+   "No cenário neutro surgem 3,8 [3,5; 4,2] histórias falsas por vida em 60 dias, que viram 10,9 [9,3; 12,7] crenças falsas e 0,2 [0,1; 0,2] acusações injustas."
+  ],
+  "data": {
+   "reach": {
+    "caso.noa.tomas": {
+     "people": {
+      "value": 18.84,
+      "lo": 18.20975,
+      "hi": 19.45,
+      "sd": 3.170954,
+      "n": 100
+     },
+     "curve": [
+      0.0,
+      6.03,
+      10.12,
+      12.23,
+      13.32,
+      14.5,
+      15.73,
+      16.57,
+      17.01,
+      17.57,
+      18.03,
+      18.34,
+      18.84
+     ]
+    },
+    "recusa.nina": {
+     "people": {
+      "value": 12.26,
+      "lo": 11.47,
+      "hi": 13.05025,
+      "sd": 4.13563,
+      "n": 100
+     },
+     "curve": [
+      0.0,
+      2.2,
+      4.03,
+      5.3,
+      6.2,
+      6.97,
+      7.78,
+      8.86,
+      9.46,
+      10.18,
+      11.01,
+      11.61,
+      12.26
+     ]
+    },
+    "amor.amalia_teo": {
+     "people": {
+      "value": 5.46,
+      "lo": 4.17,
+      "hi": 6.8,
+      "sd": 6.565013,
+      "n": 100
+     },
+     "curve": [
+      0.0,
+      0.4,
+      1.16,
+      1.89,
+      2.32,
+      2.87,
+      3.2,
+      3.36,
+      3.87,
+      4.21,
+      4.44,
+      5.01,
+      5.46
+     ]
+    },
+    "caso.ivo.yara": {
+     "people": {
+      "value": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "sd": 0.0,
+      "n": 100
+     },
+     "curve": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "interesse.eva.tomas": {
+     "people": {
+      "value": 2.46,
+      "lo": 2.13,
+      "hi": 2.84,
+      "sd": 1.805827,
+      "n": 100
+     },
+     "curve": [
+      0.0,
+      0.78,
+      1.12,
+      1.21,
+      1.29,
+      1.47,
+      1.58,
+      1.77,
+      1.99,
+      2.16,
+      2.34,
+      2.4,
+      2.46
+     ]
+    }
+   },
+   "falsehood": {
+    "base": {
+     "histórias falsas": {
+      "value": 3.82,
+      "lo": 3.45,
+      "hi": 4.17,
+      "sd": 1.7019,
+      "n": 100,
+      "arm": "base"
+     },
+     "acusações falsas": {
+      "value": 0.16,
+      "lo": 0.08,
+      "hi": 0.25,
+      "sd": 0.4197,
+      "n": 100,
+      "arm": "base"
+     },
+     "crenças falsas": {
+      "value": 10.95,
+      "lo": 9.31,
+      "hi": 12.65,
+      "sd": 8.4583,
+      "n": 100,
+      "arm": "base"
+     },
+     "descobertas": {
+      "value": 88.03,
+      "lo": 84.289,
+      "hi": 91.5108,
+      "sd": 18.6181,
+      "n": 100,
+      "arm": "base"
+     }
+    }
+   },
+   "how": {
+    "contaram": 7289,
+    "indicio": 4672,
+    "confissao": 323,
+    "boato": 1929,
+    "testemunhou": 1572,
+    "deduziu": 4,
+    "prova": 190
+   },
+   "entropy_of_sources": 1.925
+  }
+ },
+ "EXP-R12": {
+  "title": "Quem se ama não diz como se é",
+  "question": "Gênero e orientação mudam o caráter ou o comportamento de alguém neste modelo?",
+  "arms": {},
+  "runs": 0,
+  "integrity": 0,
+  "findings": [
+   "Trocamos o gênero e a orientação de toda a cidade ao mesmo tempo, de modo que quem podia se atrair por quem continuasse igual. 10 de 10 cidades espelhadas viveram exatamente os mesmos 10 dias, acontecimento por acontecimento.",
+   "Foram comparados 3.037 registros.",
+   "Isso é uma prova por construção: orientação só abre ou fecha a possibilidade de atração. Ela não entra em nenhuma conta de honestidade, impulso, fidelidade, fé, álcool ou estabilidade.",
+   "O que este teste não mostra: se o texto escrito trata os casais com a mesma riqueza. Isso é leitura, e cabe a Helen."
+  ],
+  "data": {
+   "days": 10,
+   "runs": 10,
+   "identical": 10,
+   "entries": 3037,
+   "rows": [
+    {
+     "seed": 0,
+     "scenario": "v03",
+     "entries": 257,
+     "same": true
+    },
+    {
+     "seed": 1,
+     "scenario": "v03",
+     "entries": 377,
+     "same": true
+    },
+    {
+     "seed": 0,
+     "scenario": "v03:IR-D",
+     "entries": 291,
+     "same": true
+    },
+    {
+     "seed": 1,
+     "scenario": "v03:IR-D",
+     "entries": 311,
+     "same": true
+    },
+    {
+     "seed": 0,
+     "scenario": "v03:N-G",
+     "entries": 325,
+     "same": true
+    },
+    {
+     "seed": 1,
+     "scenario": "v03:N-G",
+     "entries": 280,
+     "same": true
+    },
+    {
+     "seed": 0,
+     "scenario": "v03:L1+O-C",
+     "entries": 302,
+     "same": true
+    },
+    {
+     "seed": 1,
+     "scenario": "v03:L1+O-C",
+     "entries": 292,
+     "same": true
+    },
+    {
+     "seed": 0,
+     "scenario": "v03:T-A",
+     "entries": 307,
+     "same": true
+    },
+    {
+     "seed": 1,
+     "scenario": "v03:T-A",
+     "entries": 295,
+     "same": true
+    }
+   ],
+   "seconds": 71.7
+  }
+ },
+ "EXP-R13": {
+  "title": "De que é feito Dom Otário",
+  "question": "O jeito de Tomás vem dos traços, das motivações, da autoimagem, dos medos ou da vida em volta?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   }
+  },
+  "runs": 100,
+  "integrity": 0,
+  "findings": [
+   "Cada peça foi trocada sozinha, na vida de Tomás, com as mesmas lembranças, dívidas, amigos e acasos. Chamar o pacote inteiro de “personalidade” esconderia de onde vem o efeito."
+  ],
+  "data": {
+   "impulses": {},
+   "relation": {},
+   "unused": 19
+  }
+ },
+ "EXP-R14": {
+  "title": "Previsível demais?",
+  "question": "Dá para adivinhar o final sabendo quem são os personagens?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   }
+  },
+  "runs": 100,
+  "integrity": 0,
+  "findings": [
+   "O final mais comum de cada par aparece, em média, em 73% das 100 vidas.",
+   "Previsíveis demais (o mesmo final em 90% ou mais): Ivo e Yara, Gael e Noa, Ivo e Marta.",
+   "Mais abertos: Gael e Nina (5 finais diferentes), Eva e Tomás (6 finais diferentes), Luca e Nina (5 finais diferentes).",
+   "Nas cenas com escolha, 0 de 76 momentos têm a mesma resposta em 90% das vidas ou mais."
+  ],
+  "data": {
+   "pairs": {
+    "vit.raul|vit.yara": {
+     "modal": 0.88,
+     "kinds": 6,
+     "entropy": 0.743,
+     "most": "casamento/equilibrio_inquieto/7"
+    },
+    "vit.iris|vit.raul": {
+     "modal": 0.77,
+     "kinds": 4,
+     "entropy": 0.934,
+     "most": "aproximacao/parceria/2"
+    },
+    "vit.ivo|vit.yara": {
+     "modal": 1.0,
+     "kinds": 1,
+     "entropy": -0.0,
+     "most": "passado/fim/6"
+    },
+    "vit.ada|vit.iris": {
+     "modal": 0.8,
+     "kinds": 5,
+     "entropy": 1.059,
+     "most": "namoro/parceria/7"
+    },
+    "vit.noa|vit.tomas": {
+     "modal": 0.66,
+     "kinds": 10,
+     "entropy": 1.855,
+     "most": "aproximacao/suspeita/6"
+    },
+    "vit.eva|vit.tomas": {
+     "modal": 0.52,
+     "kinds": 6,
+     "entropy": 1.827,
+     "most": "aproximacao/parceria/2"
+    },
+    "vit.gael|vit.noa": {
+     "modal": 1.0,
+     "kinds": 1,
+     "entropy": -0.0,
+     "most": "passado/fim/6"
+    },
+    "vit.luca|vit.nina": {
+     "modal": 0.54,
+     "kinds": 5,
+     "entropy": 1.695,
+     "most": "aproximacao/equilibrio_inquieto/7"
+    },
+    "vit.caue|vit.nina": {
+     "modal": 0.68,
+     "kinds": 6,
+     "entropy": 1.493,
+     "most": "aproximacao/parceria/5"
+    },
+    "vit.gael|vit.nina": {
+     "modal": 0.47,
+     "kinds": 5,
+     "entropy": 1.858,
+     "most": "nada//0"
+    },
+    "vit.amalia|vit.teo": {
+     "modal": 0.59,
+     "kinds": 4,
+     "entropy": 1.482,
+     "most": "aproximacao/parceria/2"
+    },
+    "vit.ivo|vit.marta": {
+     "modal": 1.0,
+     "kinds": 1,
+     "entropy": -0.0,
+     "most": "casamento/parceria/7"
+    },
+    "vit.davi|vit.ines": {
+     "modal": 0.65,
+     "kinds": 6,
+     "entropy": 1.573,
+     "most": "namoro/parceria/7"
+    },
+    "vit.eva|vit.nilo": {
+     "modal": 0.71,
+     "kinds": 8,
+     "entropy": 1.576,
+     "most": "namoro/parceria/7"
+    }
+   },
+   "scenes": {
+    "guarda_chuva/chuva": 0.56,
+    "guarda_chuva/iris_recebe": 0.667,
+    "programa_seis/botao": 0.84,
+    "duas_escrituras/envelope": 0.667,
+    "laudo_grafica/publicar": 0.53,
+    "protesto_varela/porta": 0.74,
+    "protesto_varela/resposta": 0.57,
+    "protesto_varela/camera": 0.696,
+    "margem_laudo/regua": 0.77,
+    "margem_laudo/ivo_responde": 0.57,
+    "envelope_pai/conversa": 0.844,
+    "chave_arquivo/porta": 0.63,
+    "chave_arquivo/livro": 0.762,
+    "fila_do_pao/fila": 0.845,
+    "forma_para_lavar/pia": 0.76,
+    "forma_para_lavar/nina_conta": 0.848,
+    "banca_nina/oferta": 0.69,
+    "recibo_noa/cobranca": 0.396,
+    "recibo_noa/resposta_tomas": 0.676,
+    "fragata/projecao": 0.741,
+    "fragata/tomas_le": 0.481,
+    "prata_jantar/garfo": 0.41,
+    "prata_jantar/reacao_amalia": 0.611,
+    "cola_de_cartaz/balde": 0.71,
+    "cola_de_cartaz/eva_olha": 0.64,
+    "valsa_nina/nome": 0.83,
+    "valsa_nina/resposta_nina": 0.867,
+    "terreo/chaves": 0.8,
+    "varanda_das_irmas/manta": 0.786,
+    "varanda_das_irmas/noa_manta": 0.573,
+    "salao_duplo/chave": 0.63,
+    "segundo_sobrenome/papel": 0.5,
+    "contas_antigas/caixa": 0.52,
+    "vagao_aceso/painel": 0.46,
+    "vagao_aceso/iris_no_vagao": 0.72,
+    "copo_agua/copo": 0.69,
+    "copo_agua/cabeceira": 0.65,
+    "guarda_chuva_no_canto/rachadura": 0.721,
+    "guarda_chuva_no_canto/iris_medica": 0.548,
+    "oitava_ponta/lapis": 0.74,
+    "oitava_ponta/sol_pensa": 0.644,
+    "duas_mesas/vela": 0.6,
+    "bilhete_de_volta/plataforma": 0.58,
+    "bilhete_de_volta/amalia_bilhete": 0.62,
+    "duas_saidas/cadeira": 0.511,
+    "duas_saidas/raul_porta": 0.764,
+    "cha_de_terca/quem_e": 0.57,
+    "cha_de_terca/noa_xicara": 0.53,
+    "peca_do_radio/alicate": 0.41,
+    "peca_do_radio/sol_cobra": 0.512,
+    "voz_em_la_menor/coreto": 0.53,
+    "voz_em_la_menor/luca_ouve": 0.547,
+    "pauta_do_almoco/quarto_item": 0.53,
+    "mapa_com_linha_solta/linha": 0.89,
+    "mapa_com_linha_solta/sol_confere": 0.81,
+    "a_parte_que_cabe/quanto": 0.87,
+    "quando_nunca_se/palavra": 0.47,
+    "quando_nunca_se/davi_ouve": 0.523,
+    "porta_de_vidro/contrato": 0.81,
+    "caixa_do_violao/alianca": 0.51,
+    "caixa_do_violao/nina_alianca": 0.684,
+    "mais_um_prato/apresentar": 0.79,
+    "mais_um_prato/bia_prato": 0.72,
+    "nome_na_lista_do_sino/letra_p": 0.79,
+    "nome_na_lista_do_sino/bia_responde": 0.747,
+    "trinta_e_cinco/brinde": 0.69,
+    "trinta_e_cinco/resposta": 0.89,
+    "vespera_urna/guardanapo": 0.641,
+    "contas_antigas/tomas_letra": 0.621,
+    "sem_aspas/caderno": 0.695,
+    "sem_aspas/ines_caderno": 0.758,
+    "prata_inventario/conta": 0.714,
+    "duas_mesas/gael_escolhe": 0.787,
+    "fila_do_pao/celia_fila": 0.706,
+    "envelope_bege/envelope": 0.45,
+    "envelope_bege/raul_ouve": 0.65
+   }
+  }
+ },
+ "EXP-R15": {
+  "title": "Gente que se dá bem",
+  "question": "O modelo sabe contar um amor tranquilo, ou só funciona com desastre?",
+  "arms": {
+   "base": {
+    "seeds": 100,
+    "days": 90
+   },
+   "CT-R1": {
+    "seeds": 30,
+    "days": 60
+   }
+  },
+  "runs": 130,
+  "integrity": 0,
+  "findings": [
+   "Ivo e Marta: satisfação 0,72 [0,71; 0,73], 0% [0; 0] do tempo em crise e 0,1 [0,0; 0,1] mudanças de fase em 90 dias.",
+   "Davi e Inês: satisfação 0,77 [0,77; 0,78], 6% [3; 9] do tempo em crise e 3,9 [3,7; 4,2] mudanças de fase em 90 dias.",
+   "Eva e Nilo: satisfação 0,80 [0,77; 0,81], 3% [1; 5] do tempo em crise e 6,6 [6,3; 7,0] mudanças de fase em 90 dias.",
+   "Raul e Yara: satisfação 0,53 [0,51; 0,55], 3% [2; 4] do tempo em crise e 1,4 [0,9; 1,9] mudanças de fase em 90 dias.",
+   "Noa e Tomás: satisfação 0,30 [0,27; 0,33], 62% [56; 67] do tempo em crise e 6,3 [5,4; 7,1] mudanças de fase em 90 dias.",
+   "Um casal que se dá bem também tem história, mas ela é feita de passos e hábitos, não de crises. É preciso escrever mais cenas para eles, não mais problemas.",
+   "Quando Inês e Davi se mostram às claras (CT-R1), a satisfação deles muda +0,11 [+0,09; +0,13] aos 60 dias."
+  ],
+  "data": {
+   "trouble": {
+    "vit.ivo|vit.marta": {
+     "value": 0.0001,
+     "lo": 0.0,
+     "hi": 0.0002,
+     "sd": 0.0007,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.davi|vit.ines": {
+     "value": 0.0581,
+     "lo": 0.0336,
+     "hi": 0.0867,
+     "sd": 0.1359,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.eva|vit.nilo": {
+     "value": 0.0275,
+     "lo": 0.0107,
+     "hi": 0.0483,
+     "sd": 0.0945,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.raul|vit.yara": {
+     "value": 0.0292,
+     "lo": 0.0183,
+     "hi": 0.0415,
+     "sd": 0.0598,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.noa|vit.tomas": {
+     "value": 0.6186,
+     "lo": 0.562,
+     "hi": 0.6724,
+     "sd": 0.2932,
+     "n": 100,
+     "arm": "base"
+    }
+   },
+   "satisfaction": {
+    "vit.ivo|vit.marta": {
+     "value": 0.7177,
+     "lo": 0.7101,
+     "hi": 0.7251,
+     "sd": 0.0373,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.davi|vit.ines": {
+     "value": 0.7732,
+     "lo": 0.7654,
+     "hi": 0.7807,
+     "sd": 0.041,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.eva|vit.nilo": {
+     "value": 0.7956,
+     "lo": 0.774,
+     "hi": 0.8139,
+     "sd": 0.1029,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.raul|vit.yara": {
+     "value": 0.5298,
+     "lo": 0.5055,
+     "hi": 0.5509,
+     "sd": 0.1152,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.noa|vit.tomas": {
+     "value": 0.2978,
+     "lo": 0.2693,
+     "hi": 0.3278,
+     "sd": 0.1513,
+     "n": 100,
+     "arm": "base"
+    }
+   },
+   "turns": {
+    "vit.ivo|vit.marta": {
+     "value": 0.06,
+     "lo": 0.0,
+     "hi": 0.15,
+     "sd": 0.4221,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.davi|vit.ines": {
+     "value": 3.9,
+     "lo": 3.66,
+     "hi": 4.15,
+     "sd": 1.2513,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.eva|vit.nilo": {
+     "value": 6.63,
+     "lo": 6.3,
+     "hi": 6.95,
+     "sd": 1.7271,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.raul|vit.yara": {
+     "value": 1.37,
+     "lo": 0.94,
+     "hi": 1.87,
+     "sd": 2.3297,
+     "n": 100,
+     "arm": "base"
+    },
+    "vit.noa|vit.tomas": {
+     "value": 6.27,
+     "lo": 5.44,
+     "hi": 7.1302,
+     "sd": 4.2684,
+     "n": 100,
+     "arm": "base"
+    }
+   },
+   "n": 100
+  }
+ }
+}
