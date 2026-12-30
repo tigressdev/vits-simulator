@@ -35,6 +35,10 @@ WHY_PT = {"convivio": "a convivência", "admiracao": "admiração", "respeito": 
           "novidade": "novidade", "valores": "valores em comum ou em choque", "magoa": "mágoa", "prestigio": "prestígio", "abalo": "uma quebra de confiança", "recusa": "recusas", "distancia": "distância"}
 
 
+#: A thing of value changed hands. Accepting it teaches nothing about wanting the giver; feeling bought still can put somebody off.
+MATERIAL = frozenset(("dar_dinheiro", "pedir_emprestimo", "oferecer_presente"))
+
+
 def on(w) -> bool:
     return w.story is not None and w.p.plastic_attraction >= 0.5
 
@@ -94,7 +98,7 @@ def appraise(w, me, o, q: float, attention: float) -> tuple[float, dict[str, flo
     return sum(share.values()), share
 
 
-def lived(w, me, o, q: float, done: float, romantic: float, attention: float = 0.0) -> None:
+def lived(w, me, o, q: float, done: float, romantic: float, attention: float = 0.0, act: str = "") -> None:
     """One contact, seen from me. ``romantic`` 0..1 is how private it was; ``attention`` is what o showed."""
     if not on(w) or done < 0.4:
         return
@@ -107,6 +111,8 @@ def lived(w, me, o, q: float, done: float, romantic: float, attention: float = 0
     weight = done * (0.30 + 0.70 * romantic) * (fresh(w, me.id, o.id) if good > 0 else 1.0)
     s["n"] += 1
     line = min(p.pull_line, s["x"] - 0.08)        # an old flaw is not news: only worse than expected disappoints
+    if act in MATERIAL and good >= line:
+        return
     s["x"] += 0.03 * weight * (good - s["x"])
     if good >= line:                              # worth something: can only bring closer to what it is worth
         # good company is not courtship: without romance in the hour, what it teaches depends on chemistry

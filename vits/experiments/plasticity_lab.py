@@ -30,6 +30,8 @@ CASES = {
     "admira_sem_atracao": ("0,05 e muita admiração, contato raro", {"attraction": 0.05, "admiration": 0.85, "respect": 0.8, "affection": 0.4, "trust": 0.5}, [(90, 1, "debater", 0.4)]),
     "duas_noites": ("0,20, duas noites ótimas e mais nada", {"attraction": 0.20}, [(7, 2, "sair_juntos", 0.8), (83, 0, "", 0)]),
     "trinta_e_ausencia": ("0,20, um mês bom e depois sessenta dias sem contato", {"attraction": 0.20}, [(30, 3, "sair_juntos", 0.6), (60, 0, "", 0)]),
+    "so_dinheiro": ("0,10, dinheiro duas vezes por semana e mais nada", {"attraction": 0.10}, [(90, 2, "dar_dinheiro", 0.5)]),
+    "sem_valor": ("0,10, os mesmos contatos sem nada de bom neles", {"attraction": 0.10}, [(90, 2, "dar_dinheiro", 0.0)]),
     "vai_e_volta": ("0,40, um encontro bom e um ruim, alternados", {"attraction": 0.40}, [(90, 3, "sair_juntos", "alterna")]),
 }
 
@@ -59,7 +61,7 @@ def one(case: str, seed: int, overrides: dict | None = None, pair=("vit.eva", "v
                 romantic = 1.0 if a.adult else 0.0
                 bonds.meet(w, v.id, x.id, z, 1.0, romantic)
                 from ..story.moves import INNER
-                plastic.lived(w, v, x, z, 1.0, max(romantic * 0.8, INNER.get(act, 0.0)), 0.5 * romantic)
+                plastic.lived(w, v, x, z, 1.0, max(romantic * 0.8, INNER.get(act, 0.0)), 0.5 * romantic, act)
             w.time += DAY
             bonds.daily(w)
             relations.drift(w, v)

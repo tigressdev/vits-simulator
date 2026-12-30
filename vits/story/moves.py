@@ -561,7 +561,7 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     phases.awaken(w, v, x, a, s, q, done)
     if a.id not in ENDING:
         for me, o in ((v, x), (x, v)):
-            plastic.lived(w, me, o, q[me.id], done, max(INNER.get(a.id, 0.0), warm, 0.35 if a.adult else 0.0), 0.8 if me is x and s.get("theme") in phases.ATTENTIVE else 0.0)
+            plastic.lived(w, me, o, q[me.id], done, max(INNER.get(a.id, 0.0), warm, 0.35 if a.adult else 0.0), 0.8 if me is x and s.get("theme") in phases.ATTENTIVE else 0.0, a.id)
     standing.lived(w, v, x, a, q, done)
     remember_contact(w, v, x, a, s, q, e, act)
     couples.after_contact(w, v.id, x.id, a.id, q[x.id], act.id)

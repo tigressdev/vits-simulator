@@ -180,6 +180,21 @@ def test_money_never_moves_attraction_and_debt_never_helps_a_romantic_request():
             assert all(z < 0 for _, z in standing.answer(w, x, v, a))
 
 
+def test_accepted_money_and_presents_teach_no_attraction_and_can_put_somebody_off():
+    """Found by review: the first version let an accepted gift count as a good hour, and 0.10 became 0.23."""
+    for seed in range(6):
+        paid, plain = lab.one("so_dinheiro", seed, ON), lab.one("sem_valor", seed, ON)
+        assert max(x - y for x, y in zip(paid, plain)) < 0.003      # what is left is the old drift of chemistry, equal in both
+    w = build(0, "deep", ALL)
+    x, v = w.vits[EVA], w.vits[TOMAS]
+    for act in sorted(plastic.MATERIAL):
+        plastic.lived(w, x, v, 0.6, 1.0, 0.8, 0.8, act)
+        assert plastic.of(w, EVA, TOMAS)["e"] == 0.0
+    x.bond(TOMAS)[V.RESENTMENT] = 0.8
+    plastic.lived(w, x, v, -0.8, 1.0, 0.8, 0.0, "dar_dinheiro")
+    assert plastic.of(w, EVA, TOMAS)["e"] < 0
+
+
 def test_wealth_prestige_and_security_are_different_numbers():
     w = build(0, "deep", ALL)
     house = {h: standing.prestige(w, h) for h in (BEATRIZ, RAUL)}
