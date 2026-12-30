@@ -64,6 +64,20 @@ Dinheiro, empréstimo e presente não ensinam atração. Podem afastar, se a pes
 4. Dinheiro aceito contava como uma boa hora: 0,10 virava 0,23. O teste antigo não pegava, porque examinava outra função. Há teste novo, e a rodada foi refeita.
 5. O prestígio era somado em ordem diferente depois de carregar um jogo salvo, o que mudava a última casa decimal.
 
+## Persistência sem contato [calculado]
+
+Roteiro imposto: atração inicial de 0,20, um mês de encontros bons e depois nenhum contato. Mediana de 30 químicas.
+
+| Dias sem contato | Atual | Nova |
+|---|---|---|
+| 0 | 0,44 | 0,33 |
+| 7 | 0,36 | 0,26 |
+| 14 | 0,31 | 0,24 |
+| 30 | 0,27 | 0,22 |
+| 60 | 0,26 | 0,22 |
+
+**Este critério não foi atingido.** A regra nova guarda menos do que a atual: sessenta dias depois, sobra 0,02 do que o mês ensinou, contra 0,06. Ela ensina a perder melhor do que a consolidar. Antes de ligar, convém calibrar quanto um mês bom deixa no nível habitual.
+
 ## Sensibilidade [calculado]
 
 Cada coeficiente foi levado ao mínimo e ao máximo da faixa, um por vez, em sete roteiros. Dezessete dos vinte extremos mantêm todos os comportamentos esperados.

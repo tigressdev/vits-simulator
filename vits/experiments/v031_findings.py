@@ -23,12 +23,13 @@ HYPOTHESES = [
 ]
 DECISIONS = [
     ("prop", "Papéis nas lembranças: recomendo ligar", "Corrige um defeito que já existe no cânone e quase não mexeu no resto. Pede sua leitura dos papéis."),
-    ("prop", "Atração aprendida: recomendo esperar a rodada maior", "Faz o que você pediu, em dez vidas. Antes de adotar, vale confirmar com trinta vidas de noventa dias."),
+    ("prop", "Atração aprendida: recomendo não ligar ainda", "Ela nasce e acaba com motivo, mas consolida pouco. Precisa de calibração e de uma confirmação com trinta vidas de noventa dias."),
     ("prop", "Ambição sem supressão: ligar inteira ou pela metade?", "Inteira, a pessoa ambiciosa não perde nada, mas ganha um terço a mais de vontade de agir. Pela metade, perde 14% e ganha 14%."),
     ("prop", "Dinheiro e prestígio: recomendo não ligar ainda", "Os limites funcionam, mas o motor nota interesse demais e abre obrigação por qualquer favor. Precisa de calibração."),
     ("prop", "Orientação de Bia, Célia, Lídia e Rosa", "Sem ela, essas quatro nunca começam um romance."),
 ]
 LIMITS = [
+    ("calc", "O sentimento novo guarda pouco", "No laboratório, um mês bom seguido de sessenta dias sem contato deixa 2 pontos de atração a mais. Na regra atual, deixa 6. A persistência pedida ainda não foi atingida."),
     ("calc", "Dez vidas são poucas", "Servem para achar defeitos e efeitos grandes. Diferença pequena aqui não prova nada."),
     ("prog", "Os ritmos são desenho", "Quanto tempo leva para aprender ou esquecer foi escolhido por nós. Não vem de medida de pessoas reais."),
     ("obs", "As explicações são repetitivas", "Quando a atração sobe, a primeira causa é quase sempre a convivência. Admiração, respeito e confidências aparecem como segunda causa."),
