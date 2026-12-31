@@ -28,7 +28,7 @@ Origem dos números: **observado** é o que aconteceu em vidas inteiras; **contr
 ## 2. Inventário da arquitetura real
 
 - **Repositório:** branch `feature/v04-relational-freedom`, a partir de `main` em `8361f46`. O motor auditado é o do commit `d786de2`. Os commits seguintes só acrescentam laboratório, testes e textos.
-- **Estado:** os commits são locais. Nada foi enviado, e `main`, `develop` e a branch de romance não foram tocadas.
+- **Estado:** nenhum PR foi aberto e nada foi integrado. `main`, `develop` e a branch de romance não foram tocadas.
 - **Chaves:** todas as da V0.4 vêm desligadas. O laboratório liga V31-P, V31-N, V31-M, V31-S e V4-L, C, Q, E, I, M, A, O, S, T, F, R. Os ramos do dossiê (`P4-…`) só existem no laboratório.
 - **Fichas:** Eva 19, Beatriz 49, Otávio 52. Eva e Beatriz têm orientação declarada para homens, com espaço para descoberta de 0,45 e 0,35. Otávio tem orientação declarada para mulheres. Beatriz e Otávio são irmãos.
 
@@ -384,7 +384,7 @@ São 105 comparações no total, e 24 têm intervalo longe de zero; por acaso, s
 
 Com as fichas do jogo, sem o dossiê (12 sementes), o pacote 7 repete o padrão: 12,7 pares a mais com apego, 6,7 pontos a menos de admiração e os mesmos quatro pares.
 
-**Conferência dos diffs.** Cada diff foi aplicado em uma cópia separada. Ligado, produz exatamente o mundo medido no laboratório. Desligado, exatamente o motor de hoje, nos seis que têm chave. O da porta foi conferido em duas vidas em que ele age.
+**Conferência dos diffs.** Cada diff foi aplicado em uma cópia separada. Ligado, produz exatamente o mundo medido no laboratório. Desligado, exatamente o motor de hoje em cinco deles. A pergunta pessoal (5) não tem chave, e o pacote (7) a inclui: esses dois mudam o jogo assim que entram. O da porta foi conferido em duas vidas em que ele age.
 
 **Custo.** Processador por vida de 30 dias, em 9 sementes, com motor e propostas alternados na mesma janela:
 
@@ -444,7 +444,7 @@ Na quinta linha, cinco vidas tiveram ao menos um encontro marcado. Zero beijos e
 | Admiração no interesse | amizades antigas | reforça quem já é próximo | conversas entre quem admira e não é amigo |
 | As quatro juntas | toda a cidade | soma a perda de admiração e a falha com limites | os testes acima |
 
-- **Versões antigas:** seis dos sete diffs têm chave desligada, e o mundo fica idêntico ao de hoje. O da pergunta não tem.
+- **Versões antigas:** com as chaves desligadas, cinco dos sete diffs deixam o mundo idêntico ao de hoje. O da pergunta (5) não tem chave, e o pacote (7) a inclui.
 - **Arquivos salvos:** nenhum diff muda o formato. Com cada mudança ligada, uma vida salva e reaberta a cada 15 dias termina idêntica à que nunca foi salva, em duas sementes de 60 dias.
 - **Menores, parentes e orientação:** nenhum diff toca essas regras. Em todas as condições, nenhuma vida teve atração onde não podia.
 

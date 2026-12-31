@@ -1,6 +1,6 @@
 # Registro de branches
 
-Atualize ao abrir, pausar ou encerrar uma frente. Situação em 30 de dezembro de 2026.
+Atualize ao abrir, pausar ou encerrar uma frente. Situação em 31 de dezembro de 2026.
 
 | Branch | Papel | Estado |
 |---|---|---|
@@ -8,7 +8,8 @@ Atualize ao abrir, pausar ou encerrar uma frente. Situação em 30 de dezembro d
 | `develop` | Integração | Aberta para novas frentes |
 | `feature/v03-romance-story-lab` | Romance, relações, memória e histórias | Integrada na `main` |
 | `experiment/v031-human-relationships` | Revisão V0.3.1: atração, dinheiro, prestígio e memória. Contém a branch acima | Integrada na `main` |
-| `feature/v04-relational-freedom` | V0.4: química, ocasiões, iniciativa, memória subjetiva, idade adulta, status | Ativa, saiu da `main` |
+| `feature/v04-relational-freedom` | V0.4: química, ocasiões, iniciativa, memória subjetiva, idade adulta, status | Linha de base da auditoria, parada em `c739bf2`. Saiu da `main` |
+| `audit/v04-eva-storyline-reachability` | Auditoria de alcançabilidade de Eva e sete propostas, sem mudar o motor. Contém a branch acima | Ativa. Ver `docs/CONTINUIDADE_AUDITORIA_V04.md` |
 
 ## Reservado por `feature/v03-romance-story-lab`
 
@@ -32,7 +33,7 @@ Arquivos compartilhados que esta branch já alterou. Mexer neles em outra frente
 
 Ainda serão alterados por ela: `vits/__main__.py`, `vits/api/` e o laboratório em `frontend/src/pages/`.
 
-## Reservado por `feature/v04-relational-freedom`
+## Reservado por `feature/v04-relational-freedom` e `audit/v04-eva-storyline-reachability`
 
 Pastas e arquivos exclusivos: `vits/story/{carry,chances,chemistry,openness,pursuit,tacit,views}.py`, `vits/experiments/{v04,eva,reach}_*.py`, `vits/experiments/{v04,eva_v04,persistence_v04,pending_v03}.py`, `data/story_v03/**/v04*.toml`, `reports/v04/`, `tests/test_v04*.py`, `VITS_V04_*`, `tests/data/story_digests.json`.
 

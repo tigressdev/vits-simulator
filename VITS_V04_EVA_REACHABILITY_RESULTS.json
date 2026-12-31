@@ -42,7 +42,7 @@
   },
   {
    "origem": "prog",
-   "achado": "Nenhum teste mudou a orientação de ninguém. Os sete diffs propostos foram conferidos: desligados, o mundo é idêntico ao de hoje. O da pergunta não tem chave e muda o jogo assim que entra."
+   "achado": "Nenhum teste mudou a orientação de ninguém. Desligados, cinco dos sete diffs propostos deixam o mundo idêntico ao de hoje. O da pergunta não tem chave, e o pacote com quatro mudanças a inclui: esses dois mudam o jogo assim que entram."
   }
  ],
  "hipoteses_abertas": [

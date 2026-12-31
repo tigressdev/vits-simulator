@@ -1,6 +1,6 @@
 # V0.4: relatório final
 
-30 de dezembro de 2026. Branch `feature/v04-relational-freedom`, base `8361f46` da `main`. O motor é o mesmo desde o commit `d786de2`. Os 713 testes rodaram no `ff51a6c`; o `9a68f38`, que veio depois, só muda o gerador do relatório e da página da auditoria. Nada foi enviado ao GitHub, nenhum PR foi aberto e nada foi integrado.
+30 de dezembro de 2026. Branch `feature/v04-relational-freedom`, base `8361f46` da `main`. O motor é o mesmo desde o commit `d786de2`. Os 713 testes rodaram no `ff51a6c`; o `9a68f38`, que veio depois, só muda o gerador do relatório e da página da auditoria. Nenhum PR foi aberto e nada foi integrado. A auditoria continua na branch `audit/v04-eva-storyline-reachability`; ver [CONTINUIDADE_AUDITORIA_V04.md](../../docs/CONTINUIDADE_AUDITORIA_V04.md) e [REGRESSION_AUDIT.md](REGRESSION_AUDIT.md).
 
 Cada afirmação leva uma marca: **observado** (contado em vidas simuladas), **programado** (regra escrita no código), **inferido** (explicação provável) ou **proposto** (espera a autora).
 
@@ -98,7 +98,7 @@ Ver [a auditoria](../../VITS_V04_EVA_STORYLINE_REACHABILITY_AUDIT.md), a página
 - **713 testes, 713 aprovados**, nenhum pulado. Rodados em quatro partes ao mesmo tempo. A `main` tinha 573.
 - **Versões antigas:** 18 de 18 vidas idênticas às da `main`.
 - **Salvar e reabrir:** com cada uma das sete mudanças propostas ligada, duas vidas de 60 dias reabertas a cada 15 dias terminam idênticas às que nunca foram salvas.
-- **Sete diffs:** ligados, dão o mundo medido no laboratório. Desligados, dão o motor de hoje, nos seis que têm chave.
+- **Sete diffs:** ligados, dão o mundo medido no laboratório. Desligados, cinco dão o motor de hoje. O da pergunta (5) não tem chave, e o pacote (7) a inclui, então esses dois mudam o jogo assim que entram.
 - **Páginas:** a da auditoria foi aberta em tela larga e em 375 pixels, sem erro no console e sem texto cortado.
 
 Reproduzir:

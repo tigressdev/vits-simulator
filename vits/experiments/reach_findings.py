@@ -95,7 +95,7 @@ CONFIRMED = [
     ("ctl", "Recuar não traz punição automática, e um limite fecha os passos amorosos."),
     ("calc", "A assimetria de influência existe só de um lado. Quem deve um favor aceita menos um passo amoroso. Quem ensinou ou ajudou não hesita mais por ter essa vantagem."),
     ("obs", "Beatriz e Otávio têm projetos e amizades que não dependem de Eva."),
-    ("prog", "Nenhum teste mudou a orientação de ninguém. Os sete diffs propostos foram conferidos: desligados, o mundo é idêntico ao de hoje. O da pergunta não tem chave e muda o jogo assim que entra."),
+    ("prog", "Nenhum teste mudou a orientação de ninguém. Desligados, cinco dos sete diffs propostos deixam o mundo idêntico ao de hoje. O da pergunta não tem chave, e o pacote com quatro mudanças a inclui: esses dois mudam o jogo assim que entram."),
 ]
 OPEN = [
     "Desconhecidos talvez virem casal em um ano de jogo. As vidas testadas têm 60 dias.",
