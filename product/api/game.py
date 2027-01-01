@@ -137,6 +137,15 @@ def answer(w, meta, option: str = "", **_) -> None:
     control.command(w, "answer", option=option)
     meta["choices"].append({"t": t, "person": q["person"], "title": q["title"], "label": chosen["label"] if chosen else "Left to them", "when": P.stamp(t)})
     del meta["choices"][:-400]
+    name = W.PEOPLE[q["person"]]
+    if not chosen:
+        meta["said"] = f"You left the decision to {name}."
+    elif q["kind"] == "voto":
+        meta["said"] = f"{name} put a folded paper in the ballot box."
+    elif q["kind"] == "resposta":
+        meta["said"] = f"{name} said {'yes' if option == 'sim' else 'no'}."
+    else:
+        meta["said"] = f"{name}’s decision: {chosen['label'][0].lower()}{chosen['label'][1:]}."
     if w.time < end(meta) and not w.pending:
         civic.run(w, min(w.time + 5, end(meta)))
 

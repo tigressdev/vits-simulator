@@ -167,5 +167,6 @@ export async function draw(quiet = false) {
     trouble(e)
   }
 }
-window.addEventListener('hashchange', () => draw())
-get('/api/session').then(s => { S.signedIn = s.signedIn; S.lab = s.authorLab; draw() }).catch(e => { draw(); trouble(e) })
+const known = get('/api/session').then(s => { S.signedIn = s.signedIn; S.lab = s.authorLab }).catch(trouble)      // nothing is drawn before the door knows who is there
+window.addEventListener('hashchange', () => known.then(() => draw()))
+known.then(() => draw())
