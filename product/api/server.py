@@ -407,6 +407,7 @@ def create() -> App:
     """The application as configured by the environment. Used by gunicorn: product.api.server:create()"""
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     app = App(os.environ.get("GAME_KEY", ""), os.environ.get("SAVE_DIR", ".cache/port-lune"), os.environ.get("AUTHOR_LAB", "on").lower() not in ("off", "0", "false", "no"))
+    X.catalogue(G.content())     # an incomplete installation must fail here, not at somebody's first game
     if not app.guard.ready:
         log.warning("GAME_KEY is missing or shorter than %d characters: the game stays closed", MINIMUM)
     return app

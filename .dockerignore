@@ -1,0 +1,11 @@
+*
+!pyproject.toml
+!data
+!vits
+!product
+!deployment/start.sh
+**/__pycache__
+**/*.pyc
+product/tests
+product/heredity/draw.cjs
+**/node_modules
