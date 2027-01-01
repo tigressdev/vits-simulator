@@ -47,6 +47,6 @@ Informe branch, objetivo, pastas reservadas, arquivos compartilhados que pretend
 
 Objetivo: primeira versão jogável internacional, em inglês, para celular. Saiu da `main` em `31daacc`. Estado: ativa.
 
-Pastas e arquivos exclusivos: `product/`, `docs/v05/`, `reports/v05/`, `VITS_V05_*`, `Dockerfile`, `.dockerignore`, `railway.toml`, `render.yaml`, `.env.example`.
+Pastas e arquivos exclusivos: `product/`, `docs/v05/`, `reports/v05/`, `VITS_V05_*`, `deployment/`, `.railway/`, `Dockerfile`, `.dockerignore`, `railway.toml`, `render.yaml`, `.env.example`.
 
 Compartilhados que toca: `BRANCH_REGISTRY.md` e `pyproject.toml` (dependências do servidor e pasta de testes). Não altera `vits/`, `data/`, `stories/` nem `frontend/`.
