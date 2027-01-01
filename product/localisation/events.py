@@ -88,7 +88,7 @@ def compose(en: English, w, e: dict) -> dict:
         text = ", ".join(f"{W.VOTES[k]} {n}" for k, n in votes.items() if k in W.VOTES) + f". Turnout {pol.get('turnout', 0):.0%}."
     elif kind == "campanha":
         n = re.search(r"(\d+)", e["text"])
-        text = f"{a} campaigned {where}" + (f" in front of {n.group(1)} people." if n else ".")
+        text = f"{a} campaigned {where}" + ((" to one listener." if n.group(1) == "1" else f" in front of {n.group(1)} people.") if n else ".")
     elif kind == "protesto":
         text = f"{a} protested {where}."
     elif kind in ("convivio", "ritual"):

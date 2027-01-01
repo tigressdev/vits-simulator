@@ -64,7 +64,7 @@ ACTIONS = {
     "ritual": ("Attend the rite", "at a community rite", "attended a community rite"), "assembleia": ("Join the assembly", "at the assembly", "joined the assembly"), "votar": ("Vote", "voting", "voted"),
     "cena": ("Be present", "in the middle of something", "was there"), "turno_estacao": ("Work a station shift", "on a station shift", "worked a station shift"), "refeicao_em_familia": ("Eat with the family", "at the family table", "ate with the family"),
     "insone": ("Lie awake", "lying awake", "lay awake"), "encontro": ("Keep an appointment", "out with {b}", "kept an appointment with {b}"), "verificar": ("Look for an answer", "looking for an answer", "went looking for an answer"),
-    "rever_lembranca": ("Look back", "going through old memories", "went through old memories"), "escolher_a_si": ("Choose yourself", "taking time alone", "chose some time alone"), "carta": ("Read a letter", "reading a letter", "read a letter"),
+    "rever_lembranca": ("Look back", "going through old memories", "went through old memories"), "escolher_a_si": ("Choose yourself", "taking time alone", "chose some time alone"), "carta": ("Write a letter to {b}", "writing a letter to {b}", "wrote a letter to {b}"),
     "convivio": ("Spend time with others", "spending time with others", "spent time with others"),
     "conversar": ("Talk to {b}", "talking with {b}", "talked with {b}"), "telefonar": ("Call {b}", "on the phone with {b}", "called {b}"), "desabafar": ("Confide in {b}", "confiding in {b}", "confided in {b}"),
     "brincar": ("Play with {b}", "playing with {b}", "played with {b}"), "ajudar": ("Help {b}", "helping {b}", "helped {b}"), "ensinar": ("Teach {b} something", "teaching {b}", "taught {b} something"),
@@ -111,7 +111,6 @@ CLIMATES = {
 }
 RUNGS = ("Acquaintances", "One has noticed the other", "Personal conversation", "Flirting", "A date", "A kiss", "Intimacy", "An open relationship")
 CLOCKS = {"corte": "Seeking someone attractive", "vinculo": "Caring for someone close", "saudade": "Missing someone", "ciume": "A doubt to settle", "segredo": "Something to confess", "decisao": "Deciding what the two of them are"}
-IMPULSES = {}
 KIN = {  # filled by relation, neutral when the exact word is unknown
     "parent": ("mother", "father"), "child": ("daughter", "son"), "sibling": ("sister", "brother"), "grandparent": ("grandmother", "grandfather"), "grandchild": ("granddaughter", "grandson"),
     "pibling": ("aunt", "uncle"), "nibling": ("niece", "nephew"), "cousin": ("cousin", "cousin"), "spouse": ("wife", "husband"),
@@ -123,6 +122,7 @@ REASONS = {
     "alguém já está cozinhando": "Somebody is already cooking.", "não sobrou comida": "There is no food left.", "fora do horário": "It is outside opening hours.", "ainda não começou": "It has not started yet.", "o turno acabou": "The shift is over.",
     "não precisa": "There is no need for it now.", "despensa cheia": "The pantry is full.", "sem dinheiro para a feira": "There is no money for the market.", "nada que caiba no bolso": "Nothing for sale fits your budget.",
     "sem dinheiro para as peças": "You cannot afford the parts.", "sem celular": "You need a phone for this.", "nada a fazer na bolsa": "There is nothing to do on the exchange.", "sem dinheiro para pagar": "There is not enough money to pay.",
+    "não precisa agora": "There is no need for it now.", "não é possível agora": "This is not possible right now.",
     "a casa está em ordem": "The house is already in order.", "ninguém veria": "Nobody would be there to see it.", "ocupado": "Somebody is using it.", "quebrado": "It is broken.", "não tem": "Your house does not have one.",
 }
 LABELS = {  # fixed reasons of the decision record, for the Author Lab

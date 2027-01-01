@@ -69,6 +69,12 @@ def cards() -> dict[str, dict]:
 
 
 @lru_cache(maxsize=1)
+def dossiers() -> dict[str, dict]:
+    """Volume I of the Family Story Bible: epithet, dossier and open question of each person; motto and crest of each house."""
+    return _toml("dossiers.toml")
+
+
+@lru_cache(maxsize=1)
 def scenes() -> dict[str, dict]:
     """Full text of the situations of the first week."""
     out, one, stage, choice = {}, {}, {}, {}
@@ -266,7 +272,7 @@ class English:
     def card(self, vid: str) -> dict:
         """Public face of a character. Secrets and private memories are not part of it."""
         hook = _rows("cast.txt").get(vid[4:], ["", "", ""])[2]
-        return {"id": vid, "name": W.PEOPLE[vid], "house": self.content.vits[vid]["house"], "fullName": full(vid, self.content), "role": W.ROLES[vid], "hook": hook,
+        return {"id": vid, "name": W.PEOPLE[vid], "house": self.content.vits[vid]["house"], "fullName": full(vid, self.content), "role": W.ROLES[vid], "hook": hook, **dossiers()[vid],
                 **{k: self.key(f"card/{vid}/{k}") for k in ("bio", "voice")}}
 
     def memory(self, m: dict) -> str:

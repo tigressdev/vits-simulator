@@ -34,6 +34,7 @@ SCENARIOS = {
 PLANS = {"court": (1600, 600, 600), "private": (2200, 800, 0), "council": (1800, 1400, 0)}   # cents a day: proceeds, wages, rent
 SHARES = (("casa.monteiro", 2), ("casa.prado", 4), ("casa.salles", 4))                       # wages // n
 HOUR = 18 * 60
+SIGNED = {"otavio": COURT, "raul": PRIVATE, "davi": COUNCIL}
 STANCE = (2, 1, 0)                                                                            # movement -> station option of the reference model
 
 
@@ -54,6 +55,8 @@ class Model:
     vote_link: str = "fixed"         # "fixed": movement -> option | "values": the option closest to one's own values
     legitimacy: str = "raw"          # "raw": largest score | "relative": compared with the rest of the city
     nudge: float = .045
+    rent_paid: bool = True           # False: the lease is signed but its rent never reaches the de Valence household
+    signature: str = "route"         # whose name is on the scheme: "route" (the movement that proposed it), "otavio", "raul", "davi" or "nobody"
 
 
 REFERENCE = Model()
@@ -99,8 +102,11 @@ def _person(w, v, m: Model, s: dict, rent: int) -> dict:
 def settle(w, s: dict) -> None:
     m = Model(**s["model"]) if "model" in s else REFERENCE
     n, route, ledger = len(s["records"]) + 1, s["route"], w.ledger
-    here, seed = ROUTES.index(route), w.origin["seed"]
+    seed = w.origin["seed"]
+    here = ROUTES.index(route) if m.signature == "route" else SIGNED.get(m.signature, NONE)
     gross, wage, rent = PLANS[route] if m.income else (0, 0, 0)
+    if not m.rent_paid:
+        rent = 0
     strike = False
     if m.strikes and m.strike_rule == "threshold":
         strike = len(s["active"]) >= 3 and route != "council"
