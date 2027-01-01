@@ -323,6 +323,10 @@ class English:
         m = re.fullmatch(r"Custa ([\d,]+) coroas", source)
         if m:
             return f"Costs {m.group(1).replace(',', '.')} crowns"
+        for pattern, text in ((r"(\d+) com fome em casa", "{} hungry at home"), (r"Preço: (\d+) coroas", "Price: {} crowns"), (r"Dívida: .+", "A household debt"), (r"O que (\w+) pode abrir: .+", "What {} could open")):
+            m = re.fullmatch(pattern, source)
+            if m:
+                return text.format(*(self.people.get(x, x) for x in m.groups()))
         from vits.behavior.utility import FEAR_PT
         from vits.story import terms as T
         for k, x in FEAR_PT.items():

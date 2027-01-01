@@ -70,6 +70,16 @@ def test_author_pages_are_english(week):
     clean(A.archive(), "archive")
 
 
+def test_reasons_behind_decisions_have_words(week):
+    from vits.behavior import deciding
+    w, _ = week
+    en = english(w.content)
+    labels = [r["label"] for v in w.vits.values() for o in deciding.menu(w, v)["options"] for r in o["why"] if r["label"]]
+    lost = {x for x in labels if en.label(x) == "Another consideration"}
+    assert labels and not lost
+    clean([en.label(x) for x in labels], "reasons")
+
+
 def test_every_scene_and_choice_is_translated(week):
     from product.localisation import choices, scenes
     w, _ = week

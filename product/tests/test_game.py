@@ -209,3 +209,17 @@ def test_a_no_is_possible_and_respected():
         else:
             G.command(w, meta, {"type": "advance", "minutes": 180})
     assert found or w.time >= G.end(meta)
+
+
+def test_watching_closely_changes_nothing():
+    """The trace that feeds the Author Lab is kept without touching a decision."""
+    from product.research.playable import bare
+    from vits.experiments.v04 import build
+    from vits.simulation import control
+    lives = []
+    for trace, who in ((0, "vit.eva"), (1, "vit.eva"), (1, "vit.iris")):
+        w = build(42, "deep", G.scenario(False), trace=trace)
+        control.command(w, "autonomy", autonomy="autonomous", vit=who)
+        engine.advance(w, 1800)
+        lives.append(bare(w))
+    assert lives[0] == lives[1] == lives[2]
