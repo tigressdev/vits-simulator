@@ -4,7 +4,7 @@
 
 1. Read `VITS_V05_AUTHORIAL_REVIEW.html` and decide the open points of canon (`CHARACTER_CANON.md`, last table).
 2. Choose the political model for the public edition: `reference` or `balanced` (`POLITICAL_MODEL_REVIEW.md`).
-3. Review the draft pull request. It must not be merged automatically.
+3. Publish the branch with an account that can write (`SESSION_HANDOFF.md`), then review the draft pull request. It must not be merged automatically.
 4. Approve and make the first deployment (`DEPLOY_RAILWAY.md`).
 5. Decide about the seven reachability proposals of V0.4. None is active here.
 

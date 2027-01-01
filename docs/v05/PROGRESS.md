@@ -12,7 +12,8 @@
 | Deployment files | done; image not built (no Docker daemon here) |
 | Experiments EXP-P01 to P11 | done |
 | Reports in Portuguese | done |
-| Pull request and package | see the pull request |
+| Push and pull request | refused by GitHub (403): the connected account has read access only. See `SESSION_HANDOFF.md` |
+| Package | `VITS_V05_PLAYABLE_COMPLETE.zip`, made from the committed files |
 
 ## Evidence
 
