@@ -1,0 +1,977 @@
+[
+ {
+  "a": "vit.beatriz",
+  "b": "vit.eva",
+  "seed": 1,
+  "met": {
+   "t": 2351,
+   "day": 2,
+   "weekday": "Tuesday",
+   "time": "15:11"
+  },
+  "asked": 31,
+  "results": {
+   "refused": 11,
+   "done": 17,
+   "missed": 3
+  },
+  "feels": {
+   "vit.beatriz": {
+    "affection": -0.72,
+    "trust": -0.39,
+    "attraction": 0.0,
+    "admiration": 0.04,
+    "respect": 0.12,
+    "resentment": 0.68,
+    "familiarity": 0.26
+   },
+   "vit.eva": {
+    "affection": -0.32,
+    "trust": -0.21,
+    "attraction": 0.0,
+    "admiration": 0.03,
+    "respect": 0.13,
+    "resentment": 0.47,
+    "familiarity": 0.34
+   }
+  },
+  "memories": {
+   "vit.beatriz": 5,
+   "vit.eva": 1
+  },
+  "self": {
+   "vit.beatriz": {
+    "f": 0.081
+   }
+  },
+  "tie": null,
+  "log": [
+   {
+    "when": "Tuesday 10:17",
+    "day": 2,
+    "asked": "Introduce yourself to Eva",
+    "result": "refused",
+    "text": "Eva did not want to talk just then. Eva is working."
+   },
+   {
+    "when": "Tuesday 11:11",
+    "day": 2,
+    "asked": "Ask Tommaso for an introduction to Eva",
+    "result": "done",
+    "text": "Tommaso will speak to Eva."
+   },
+   {
+    "when": "Tuesday 15:54",
+    "day": 2,
+    "asked": "Start a conversation with Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation."
+   },
+   {
+    "when": "Wednesday 10:07",
+    "day": 3,
+    "asked": "Offer Eva mentorship",
+    "result": "refused",
+    "text": "Eva said no."
+   },
+   {
+    "when": "Wednesday 15:22",
+    "day": 3,
+    "asked": "Arrange to meet Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Wednesday at 17:00, on the promenade."
+   },
+   {
+    "when": "Wednesday 17:37",
+    "day": 3,
+    "asked": "A walk with Eva",
+    "result": "done",
+    "text": "Eva came, and it was not a good hour."
+   },
+   {
+    "when": "Thursday 14:54",
+    "day": 4,
+    "asked": "Ask Eva about interests",
+    "result": "missed",
+    "text": "Eva did not pick up. Béatrice tried 6 times."
+   },
+   {
+    "when": "Thursday 17:57",
+    "day": 4,
+    "asked": "Invite Eva to an event",
+    "result": "missed",
+    "text": "Eva did not pick up. Béatrice tried 6 times."
+   },
+   {
+    "when": "Thursday 20:45",
+    "day": 4,
+    "asked": "The Lighthouse circle",
+    "result": "done",
+    "text": "Béatrice was at the Lighthouse circle."
+   },
+   {
+    "when": "Friday 11:14",
+    "day": 5,
+    "asked": "Get to know Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva works at the community kitchen, Tuesday, Thursday and Saturday, 10:00 to 14:00."
+   },
+   {
+    "when": "Friday 17:56",
+    "day": 5,
+    "asked": "Invite Eva for coffee",
+    "result": "missed",
+    "text": "Eva did not pick up. Béatrice tried 6 times."
+   },
+   {
+    "when": "Saturday 10:22",
+    "day": 6,
+    "asked": "Ask Eva for advice",
+    "result": "done",
+    "text": "Eva was pleased to be asked."
+   },
+   {
+    "when": "Saturday 16:48",
+    "day": 6,
+    "asked": "Talk about Eva’s ambitions",
+    "result": "done",
+    "text": "The conversation with Eva did not go well."
+   },
+   {
+    "when": "Sunday 09:55",
+    "day": 7,
+    "asked": "Invite Eva home",
+    "result": "refused",
+    "text": "Eva seemed glad of the conversation. Eva declined a visit."
+   },
+   {
+    "when": "Sunday 15:58",
+    "day": 7,
+    "asked": "Ask Eva about the past",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva told Béatrice: “Mum left a sandwich without cheese outside my bedroom door and did not knock.”"
+   },
+   {
+    "when": "Monday 11:50",
+    "day": 8,
+    "asked": "Offer Eva a helping hand",
+    "result": "done",
+    "text": "Eva was grateful for the help."
+   },
+   {
+    "when": "Monday 17:17",
+    "day": 8,
+    "asked": "Express attraction to Eva",
+    "result": "refused",
+    "text": "Eva was uncomfortable, and said so."
+   },
+   {
+    "when": "Tuesday 09:12",
+    "day": 9,
+    "asked": "Invite Eva to dinner",
+    "result": "refused",
+    "text": "The conversation with Eva did not go well. Eva declined dinner."
+   },
+   {
+    "when": "Tuesday 15:46",
+    "day": 9,
+    "asked": "Invite Eva to an auction",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Auction at the de Valence mansion, Saturday at 16:00."
+   },
+   {
+    "when": "Wednesday 12:00",
+    "day": 10,
+    "asked": "Compliment Eva’s appearance",
+    "result": "done",
+    "text": "Eva liked hearing it."
+   },
+   {
+    "when": "Wednesday 16:17",
+    "day": 10,
+    "asked": "Start a conversation with Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation."
+   },
+   {
+    "when": "Thursday 10:08",
+    "day": 11,
+    "asked": "Offer Eva mentorship",
+    "result": "refused",
+    "text": "Eva said no. Eva is working."
+   },
+   {
+    "when": "Thursday 17:52",
+    "day": 11,
+    "asked": "Arrange to meet Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Friday at 17:00, on the promenade."
+   },
+   {
+    "when": "Friday 11:22",
+    "day": 12,
+    "asked": "Ask Eva about interests",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva is happiest exploring or out walking."
+   },
+   {
+    "when": "Friday 16:33",
+    "day": 12,
+    "asked": "Invite Eva to an event",
+    "result": "refused",
+    "text": "Eva did not want to talk just then. Eva has to be somewhere soon."
+   },
+   {
+    "when": "Friday 17:49",
+    "day": 12,
+    "asked": "A walk with Eva",
+    "result": "done",
+    "text": "Eva came, and it was not a good hour."
+   },
+   {
+    "when": "Saturday 10:24",
+    "day": 13,
+    "asked": "Get to know Eva",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Saturday 18:30",
+    "day": 13,
+    "asked": "Auction at the de Valence mansion",
+    "result": "done",
+    "text": "Béatrice was at Auction at the de Valence mansion."
+   },
+   {
+    "when": "Saturday 18:33",
+    "day": 13,
+    "asked": "Invite Eva for coffee",
+    "result": "refused",
+    "text": "Eva declined coffee."
+   },
+   {
+    "when": "Sunday 10:15",
+    "day": 14,
+    "asked": "Ask Eva for advice",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Sunday 19:01",
+    "day": 14,
+    "asked": "Talk about Eva’s ambitions",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   }
+  ]
+ },
+ {
+  "a": "vit.beatriz",
+  "b": "vit.eva",
+  "seed": 2,
+  "met": {
+   "t": 5024,
+   "day": 4,
+   "weekday": "Thursday",
+   "time": "11:44"
+  },
+  "asked": 29,
+  "results": {
+   "done": 20,
+   "refused": 7,
+   "missed": 2
+  },
+  "feels": {
+   "vit.beatriz": {
+    "affection": 0.23,
+    "trust": 0.29,
+    "attraction": 0.0,
+    "admiration": 0.06,
+    "respect": 0.13,
+    "resentment": 0.17,
+    "familiarity": 0.52
+   },
+   "vit.eva": {
+    "affection": 0.52,
+    "trust": 0.46,
+    "attraction": 0.0,
+    "admiration": 0.08,
+    "respect": 0.18,
+    "resentment": 0.08,
+    "familiarity": 0.64
+   }
+  },
+  "memories": {
+   "vit.beatriz": 2,
+   "vit.eva": 5
+  },
+  "self": {
+   "vit.beatriz": {
+    "f": 0.049
+   },
+   "vit.eva": {
+    "f": 0.201
+   }
+  },
+  "tie": null,
+  "log": [
+   {
+    "when": "Monday 16:07",
+    "day": 1,
+    "asked": "Ask Tommaso for an introduction to Eva",
+    "result": "done",
+    "text": "Tommaso will speak to Eva."
+   },
+   {
+    "when": "Thursday 10:47",
+    "day": 4,
+    "asked": "Introduce yourself to Eva",
+    "result": "done",
+    "text": "Eva was glad to meet Béatrice."
+   },
+   {
+    "when": "Thursday 11:57",
+    "day": 4,
+    "asked": "Exchange contact details with Eva",
+    "result": "done",
+    "text": "Béatrice and Eva exchanged numbers."
+   },
+   {
+    "when": "Thursday 18:19",
+    "day": 4,
+    "asked": "Start a conversation with Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation."
+   },
+   {
+    "when": "Thursday 20:45",
+    "day": 4,
+    "asked": "The Lighthouse circle",
+    "result": "done",
+    "text": "Béatrice was at the Lighthouse circle."
+   },
+   {
+    "when": "Friday 10:47",
+    "day": 5,
+    "asked": "Offer Eva mentorship",
+    "result": "refused",
+    "text": "Eva said no."
+   },
+   {
+    "when": "Friday 16:12",
+    "day": 5,
+    "asked": "Arrange to meet Eva",
+    "result": "refused",
+    "text": "Eva seemed glad of the conversation. Eva declined a walk."
+   },
+   {
+    "when": "Saturday 10:43",
+    "day": 6,
+    "asked": "Ask Eva about interests",
+    "result": "done",
+    "text": "The conversation with Eva did not go well."
+   },
+   {
+    "when": "Saturday 15:57",
+    "day": 6,
+    "asked": "Invite Eva to an event",
+    "result": "refused",
+    "text": "Eva seemed glad of the conversation. Eva declined the invitation."
+   },
+   {
+    "when": "Saturday 19:15",
+    "day": 6,
+    "asked": "The vigil of the Bell",
+    "result": "done",
+    "text": "Béatrice was at the vigil of the Bell."
+   },
+   {
+    "when": "Sunday 12:34",
+    "day": 7,
+    "asked": "Get to know Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva works at the community kitchen, Tuesday, Thursday and Saturday, 10:00 to 14:00."
+   },
+   {
+    "when": "Sunday 16:51",
+    "day": 7,
+    "asked": "Invite Eva for coffee",
+    "result": "refused",
+    "text": "Eva seemed glad of the conversation. Eva declined coffee."
+   },
+   {
+    "when": "Monday 10:03",
+    "day": 8,
+    "asked": "Ask Eva for advice",
+    "result": "done",
+    "text": "Eva was pleased to be asked."
+   },
+   {
+    "when": "Monday 15:33",
+    "day": 8,
+    "asked": "Talk about Eva’s ambitions",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. What moves Eva most: justice. There is a project, too: the station dossier."
+   },
+   {
+    "when": "Tuesday 11:11",
+    "day": 9,
+    "asked": "Invite Eva home",
+    "result": "refused",
+    "text": "Eva seemed glad of the conversation. Eva declined a visit."
+   },
+   {
+    "when": "Tuesday 15:46",
+    "day": 9,
+    "asked": "Ask Eva about the past",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva told Béatrice: “Mum left a sandwich without cheese outside my bedroom door and did not knock.”"
+   },
+   {
+    "when": "Wednesday 12:35",
+    "day": 10,
+    "asked": "Offer Eva a helping hand",
+    "result": "done",
+    "text": "Eva was grateful for the help."
+   },
+   {
+    "when": "Wednesday 17:21",
+    "day": 10,
+    "asked": "Express attraction to Eva",
+    "result": "refused",
+    "text": "Eva was kind about it, and does not see Béatrice that way."
+   },
+   {
+    "when": "Thursday 11:01",
+    "day": 11,
+    "asked": "Invite Eva to dinner",
+    "result": "done",
+    "text": "The conversation with Eva did not go well. All the same, Eva accepted: Friday at 19:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Thursday 16:05",
+    "day": 11,
+    "asked": "Invite Eva to an auction",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Auction at the de Valence mansion, Saturday at 16:00."
+   },
+   {
+    "when": "Friday 10:27",
+    "day": 12,
+    "asked": "Compliment Eva’s appearance",
+    "result": "missed",
+    "text": "Eva was no longer free when Béatrice arrived."
+   },
+   {
+    "when": "Friday 15:52",
+    "day": 12,
+    "asked": "Start a conversation with Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation."
+   },
+   {
+    "when": "Friday 21:13",
+    "day": 12,
+    "asked": "Dinner with Eva",
+    "result": "done",
+    "text": "Eva came, and it was a good hour."
+   },
+   {
+    "when": "Saturday 10:02",
+    "day": 13,
+    "asked": "Offer Eva mentorship",
+    "result": "refused",
+    "text": "Eva said no. Eva is working."
+   },
+   {
+    "when": "Saturday 18:30",
+    "day": 13,
+    "asked": "Auction at the de Valence mansion",
+    "result": "done",
+    "text": "Béatrice was at Auction at the de Valence mansion."
+   },
+   {
+    "when": "Saturday 18:33",
+    "day": 13,
+    "asked": "Arrange to meet Eva",
+    "result": "done",
+    "text": "Eva accepted: Sunday at 17:00, on the promenade."
+   },
+   {
+    "when": "Sunday 11:10",
+    "day": 14,
+    "asked": "Ask Eva about interests",
+    "result": "missed",
+    "text": "Eva did not pick up. Béatrice tried 6 times."
+   },
+   {
+    "when": "Sunday 16:09",
+    "day": 14,
+    "asked": "Get to know Eva",
+    "result": "done",
+    "text": "Béatrice and Eva talked about this and that. Eva works at the community kitchen, Tuesday, Thursday and Saturday, 10:00 to 14:00."
+   },
+   {
+    "when": "Sunday 17:37",
+    "day": 14,
+    "asked": "A walk with Eva",
+    "result": "done",
+    "text": "Eva came, and it was not a good hour."
+   }
+  ]
+ },
+ {
+  "a": "vit.beatriz",
+  "b": "vit.eva",
+  "seed": 3,
+  "met": {
+   "t": 2107,
+   "day": 2,
+   "weekday": "Tuesday",
+   "time": "11:07"
+  },
+  "asked": 17,
+  "results": {
+   "done": 8,
+   "refused": 9
+  },
+  "feels": {
+   "vit.beatriz": {
+    "affection": -0.07,
+    "trust": 0.17,
+    "attraction": 0.0,
+    "admiration": 0.04,
+    "respect": 0.12,
+    "resentment": 0.24,
+    "familiarity": 0.28
+   },
+   "vit.eva": {
+    "affection": 0.07,
+    "trust": 0.17,
+    "attraction": 0.0,
+    "admiration": 0.08,
+    "respect": 0.15,
+    "resentment": 0.13,
+    "familiarity": 0.28
+   }
+  },
+  "memories": {
+   "vit.beatriz": 1,
+   "vit.eva": 1
+  },
+  "self": {
+   "vit.beatriz": {
+    "f": 0.034
+   },
+   "vit.eva": {
+    "f": 0.043
+   }
+  },
+  "tie": null,
+  "log": [
+   {
+    "when": "Tuesday 10:23",
+    "day": 2,
+    "asked": "Introduce yourself to Eva",
+    "result": "done",
+    "text": "Béatrice and Eva met, and it did not go well."
+   },
+   {
+    "when": "Tuesday 11:43",
+    "day": 2,
+    "asked": "Exchange contact details with Eva",
+    "result": "refused",
+    "text": "Eva would rather not, for now."
+   },
+   {
+    "when": "Thursday 10:08",
+    "day": 4,
+    "asked": "Start a conversation with Eva",
+    "result": "refused",
+    "text": "Eva did not want to talk just then. Eva is working."
+   },
+   {
+    "when": "Thursday 12:30",
+    "day": 4,
+    "asked": "Offer Eva mentorship",
+    "result": "done",
+    "text": "Eva appreciated the guidance."
+   },
+   {
+    "when": "Saturday 10:01",
+    "day": 6,
+    "asked": "Arrange to meet Eva",
+    "result": "refused",
+    "text": "Eva did not want to talk just then. Eva is working."
+   },
+   {
+    "when": "Saturday 10:35",
+    "day": 6,
+    "asked": "Ask Eva about interests",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva is happiest exploring or out walking."
+   },
+   {
+    "when": "Tuesday 10:03",
+    "day": 9,
+    "asked": "Invite Eva to an event",
+    "result": "refused",
+    "text": "Eva did not want to talk just then. Eva is working."
+   },
+   {
+    "when": "Tuesday 11:01",
+    "day": 9,
+    "asked": "Get to know Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva works at the community kitchen, Tuesday, Thursday and Saturday, 10:00 to 14:00."
+   },
+   {
+    "when": "Thursday 10:38",
+    "day": 11,
+    "asked": "Invite Eva for coffee",
+    "result": "refused",
+    "text": "Eva seemed glad of the conversation. Eva declined coffee."
+   },
+   {
+    "when": "Thursday 11:59",
+    "day": 11,
+    "asked": "Ask Eva for advice",
+    "result": "done",
+    "text": "Eva found the question out of place."
+   },
+   {
+    "when": "Thursday 17:04",
+    "day": 11,
+    "asked": "Talk about Eva’s ambitions",
+    "result": "done",
+    "text": "The conversation with Eva did not go well."
+   },
+   {
+    "when": "Friday 09:58",
+    "day": 12,
+    "asked": "Invite Eva home",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Friday 15:47",
+    "day": 12,
+    "asked": "Ask Eva about the past",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Saturday 09:57",
+    "day": 13,
+    "asked": "Offer Eva a helping hand",
+    "result": "refused",
+    "text": "Eva said no. Eva is working."
+   },
+   {
+    "when": "Saturday 15:57",
+    "day": 13,
+    "asked": "Express attraction to Eva",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Sunday 10:07",
+    "day": 14,
+    "asked": "Invite Eva to dinner",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Monday at 19:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Sunday 15:25",
+    "day": 14,
+    "asked": "Invite Eva to an auction",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Auction at the de Valence mansion, Saturday at 16:00."
+   }
+  ]
+ },
+ {
+  "a": "vit.beatriz",
+  "b": "vit.eva",
+  "seed": 4,
+  "met": {
+   "t": 938,
+   "day": 1,
+   "weekday": "Monday",
+   "time": "15:38"
+  },
+  "asked": 33,
+  "results": {
+   "done": 23,
+   "refused": 6,
+   "missed": 3,
+   "interrupted": 1
+  },
+  "feels": {
+   "vit.beatriz": {
+    "affection": -0.87,
+    "trust": -0.41,
+    "attraction": 0.0,
+    "admiration": 0.07,
+    "respect": 0.13,
+    "resentment": 0.81,
+    "familiarity": 0.48
+   },
+   "vit.eva": {
+    "affection": 0.01,
+    "trust": 0.22,
+    "attraction": 0.0,
+    "admiration": 0.36,
+    "respect": 0.33,
+    "resentment": 0.44,
+    "familiarity": 0.65
+   }
+  },
+  "memories": {
+   "vit.beatriz": 9,
+   "vit.eva": 4
+  },
+  "self": {
+   "vit.beatriz": {
+    "f": 0.013
+   },
+   "vit.eva": {
+    "f": 0.007
+   }
+  },
+  "tie": null,
+  "log": [
+   {
+    "when": "Monday 09:38",
+    "day": 1,
+    "asked": "Ask Tommaso for an introduction to Eva",
+    "result": "done",
+    "text": "Tommaso will speak to Eva."
+   },
+   {
+    "when": "Monday 17:55",
+    "day": 1,
+    "asked": "Start a conversation with Eva",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Tuesday 10:56",
+    "day": 2,
+    "asked": "Offer Eva mentorship",
+    "result": "done",
+    "text": "Eva appreciated the guidance."
+   },
+   {
+    "when": "Tuesday 18:06",
+    "day": 2,
+    "asked": "Arrange to meet Eva",
+    "result": "missed",
+    "text": "Eva did not pick up. Béatrice tried 6 times."
+   },
+   {
+    "when": "Wednesday 10:11",
+    "day": 3,
+    "asked": "Ask Eva about interests",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva is happiest exploring or out walking."
+   },
+   {
+    "when": "Wednesday 17:25",
+    "day": 3,
+    "asked": "Invite Eva to an event",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Thursday 10:21",
+    "day": 4,
+    "asked": "Get to know Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva works at the community kitchen, Tuesday, Thursday and Saturday, 10:00 to 14:00."
+   },
+   {
+    "when": "Thursday 16:29",
+    "day": 4,
+    "asked": "Invite Eva for coffee",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Friday 11:50",
+    "day": 5,
+    "asked": "Ask Eva for advice",
+    "result": "missed",
+    "text": "Eva did not pick up. Béatrice tried 6 times."
+   },
+   {
+    "when": "Friday 16:10",
+    "day": 5,
+    "asked": "Talk about Eva’s ambitions",
+    "result": "refused",
+    "text": "Eva did not want to talk just then."
+   },
+   {
+    "when": "Saturday 09:35",
+    "day": 6,
+    "asked": "Invite Eva home",
+    "result": "interrupted",
+    "text": "Interrupted after 8 minutes: Béatrice had to leave for an appointment."
+   },
+   {
+    "when": "Saturday 16:45",
+    "day": 6,
+    "asked": "Ask Eva about the past",
+    "result": "missed",
+    "text": "Eva had no moment to spare. Béatrice waited 45 minutes."
+   },
+   {
+    "when": "Sunday 11:53",
+    "day": 7,
+    "asked": "Offer Eva a helping hand",
+    "result": "done",
+    "text": "Eva was grateful for the help."
+   },
+   {
+    "when": "Sunday 17:44",
+    "day": 7,
+    "asked": "Express attraction to Eva",
+    "result": "refused",
+    "text": "Eva was kind about it, and does not see Béatrice that way."
+   },
+   {
+    "when": "Monday 09:20",
+    "day": 8,
+    "asked": "Invite Eva to dinner",
+    "result": "refused",
+    "text": "Eva seemed glad of the conversation. Eva declined dinner."
+   },
+   {
+    "when": "Monday 15:34",
+    "day": 8,
+    "asked": "Invite Eva to an auction",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Auction at the de Valence mansion, Saturday at 16:00."
+   },
+   {
+    "when": "Tuesday 10:38",
+    "day": 9,
+    "asked": "Compliment Eva’s appearance",
+    "result": "done",
+    "text": "Eva liked hearing it."
+   },
+   {
+    "when": "Tuesday 17:03",
+    "day": 9,
+    "asked": "Start a conversation with Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation."
+   },
+   {
+    "when": "Wednesday 10:37",
+    "day": 10,
+    "asked": "Offer Eva mentorship",
+    "result": "done",
+    "text": "Eva appreciated the guidance."
+   },
+   {
+    "when": "Wednesday 17:24",
+    "day": 10,
+    "asked": "Arrange to meet Eva",
+    "result": "done",
+    "text": "The conversation with Eva did not go well. All the same, Eva accepted: Thursday at 17:00, on the promenade."
+   },
+   {
+    "when": "Thursday 10:21",
+    "day": 11,
+    "asked": "Ask Eva about interests",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva is happiest exploring or out walking."
+   },
+   {
+    "when": "Thursday 15:48",
+    "day": 11,
+    "asked": "Invite Eva to an event",
+    "result": "done",
+    "text": "The conversation with Eva did not go well. All the same, Eva accepted: Rain and a late train at the station, Thursday at 17:48."
+   },
+   {
+    "when": "Thursday 17:40",
+    "day": 11,
+    "asked": "A walk with Eva",
+    "result": "done",
+    "text": "Eva came, and it was a good hour."
+   },
+   {
+    "when": "Thursday 18:58",
+    "day": 11,
+    "asked": "Rain and a late train at the station",
+    "result": "done",
+    "text": "Béatrice was at Rain and a late train at the station."
+   },
+   {
+    "when": "Friday 09:23",
+    "day": 12,
+    "asked": "Get to know Eva",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva works at the community kitchen, Tuesday, Thursday and Saturday, 10:00 to 14:00."
+   },
+   {
+    "when": "Friday 16:25",
+    "day": 12,
+    "asked": "Invite Eva for coffee",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva accepted: Friday at 18:00, at the Café of Two Clocks."
+   },
+   {
+    "when": "Friday 19:00",
+    "day": 12,
+    "asked": "Coffee with Eva",
+    "result": "done",
+    "text": "Eva came, and it was a good hour."
+   },
+   {
+    "when": "Saturday 10:28",
+    "day": 13,
+    "asked": "Ask Eva for advice",
+    "result": "done",
+    "text": "Eva was pleased to be asked."
+   },
+   {
+    "when": "Saturday 18:30",
+    "day": 13,
+    "asked": "Auction at the de Valence mansion",
+    "result": "done",
+    "text": "Béatrice was at Auction at the de Valence mansion."
+   },
+   {
+    "when": "Saturday 18:59",
+    "day": 13,
+    "asked": "Talk about Eva’s ambitions",
+    "result": "done",
+    "text": "Eva seemed glad of the conversation. Eva told Béatrice: “I want to apologise to Rodolfo before it becomes a story.”"
+   },
+   {
+    "when": "Sunday 10:59",
+    "day": 14,
+    "asked": "Invite Eva home",
+    "result": "done",
+    "text": "The conversation with Eva did not go well. All the same, Eva accepted: Sunday at 17:00, at the de Valence mansion."
+   },
+   {
+    "when": "Sunday 15:57",
+    "day": 14,
+    "asked": "Ask Eva about the past",
+    "result": "done",
+    "text": "The conversation with Eva did not go well."
+   },
+   {
+    "when": "Sunday 17:50",
+    "day": 14,
+    "asked": "A visit with Eva",
+    "result": "done",
+    "text": "Eva came, and it was not a good hour."
+   }
+  ]
+ }
+]

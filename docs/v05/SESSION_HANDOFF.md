@@ -18,7 +18,7 @@ Do not merge before the points of canon are decided.
 
 ## State
 
-- Done: everything in `PROGRESS.md`.
+- Done: everything in `PROGRESS.md`, including player agency (V0.5.1, `PLAYER_AGENCY.md` and `ACTION_COVERAGE.md`).
 - Not done: push, pull request, Docker build, real iPhone, any deployment.
 - Known issues: `KNOWN_LIMITATIONS.md`. What comes next: `NEXT_STEPS.md`.
 

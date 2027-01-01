@@ -1,0 +1,832 @@
+[
+ {
+  "a": "vit.nina",
+  "b": "vit.tomas",
+  "seed": 1,
+  "met": {
+   "t": 5258,
+   "day": 4,
+   "weekday": "Thursday",
+   "time": "15:38"
+  },
+  "asked": 32,
+  "results": {
+   "done": 24,
+   "refused": 5,
+   "failed": 2,
+   "missed": 1
+  },
+  "feels": {
+   "vit.nina": {
+    "affection": 0.64,
+    "trust": 0.5,
+    "attraction": 0.26,
+    "admiration": 0.06,
+    "respect": 0.13,
+    "resentment": 0.03,
+    "familiarity": 0.69
+   },
+   "vit.tomas": {
+    "affection": 0.65,
+    "trust": 0.53,
+    "attraction": 0.06,
+    "admiration": 0.08,
+    "respect": 0.17,
+    "resentment": 0.03,
+    "familiarity": 0.7
+   }
+  },
+  "memories": {
+   "vit.nina": 4,
+   "vit.tomas": 3
+  },
+  "self": {},
+  "tie": null,
+  "log": [
+   {
+    "when": "Tuesday 09:54",
+    "day": 2,
+    "asked": "Ask Vera for an introduction to Tommaso",
+    "result": "done",
+    "text": "Vera will speak to Tommaso."
+   },
+   {
+    "when": "Tuesday 20:00",
+    "day": 2,
+    "asked": "The big pot at the community kitchen",
+    "result": "done",
+    "text": "Nina was at the big pot at the community kitchen."
+   },
+   {
+    "when": "Wednesday 09:53",
+    "day": 3,
+    "asked": "Ask Vera for an introduction to Tommaso",
+    "result": "done",
+    "text": "Vera will speak to Tommaso."
+   },
+   {
+    "when": "Wednesday 20:40",
+    "day": 3,
+    "asked": "The assembly",
+    "result": "done",
+    "text": "Nina was at the assembly."
+   },
+   {
+    "when": "Thursday 10:38",
+    "day": 4,
+    "asked": "Ask Vera for an introduction to Tommaso",
+    "result": "done",
+    "text": "Vera will speak to Tommaso."
+   },
+   {
+    "when": "Thursday 17:33",
+    "day": 4,
+    "asked": "Start a conversation with Tommaso",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well."
+   },
+   {
+    "when": "Thursday 20:45",
+    "day": 4,
+    "asked": "The Lighthouse circle",
+    "result": "done",
+    "text": "Nina was at the Lighthouse circle."
+   },
+   {
+    "when": "Friday 10:01",
+    "day": 5,
+    "asked": "Arrange to meet Tommaso",
+    "result": "refused",
+    "text": "Tommaso did not want to talk just then."
+   },
+   {
+    "when": "Friday 18:43",
+    "day": 5,
+    "asked": "Ask Tommaso about interests",
+    "result": "refused",
+    "text": "Tommaso did not want to talk just then. Tommaso has to be somewhere soon."
+   },
+   {
+    "when": "Saturday 09:13",
+    "day": 6,
+    "asked": "Invite Tommaso to an event",
+    "result": "refused",
+    "text": "Tommaso seemed glad of the conversation. Tommaso declined the invitation."
+   },
+   {
+    "when": "Saturday 15:26",
+    "day": 6,
+    "asked": "Get to know Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso has no regular job."
+   },
+   {
+    "when": "Saturday 19:15",
+    "day": 6,
+    "asked": "The vigil of the Bell",
+    "result": "done",
+    "text": "Nina was at the vigil of the Bell."
+   },
+   {
+    "when": "Sunday 11:04",
+    "day": 7,
+    "asked": "Invite Tommaso for coffee",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso accepted: Sunday at 16:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Sunday 15:48",
+    "day": 7,
+    "asked": "Ask Tommaso for advice",
+    "result": "done",
+    "text": "Tommaso was pleased to be asked."
+   },
+   {
+    "when": "Sunday 17:05",
+    "day": 7,
+    "asked": "Coffee with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Monday 09:15",
+    "day": 8,
+    "asked": "Talk about Tommaso’s ambitions",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well."
+   },
+   {
+    "when": "Monday 15:25",
+    "day": 8,
+    "asked": "Invite Tommaso home",
+    "result": "refused",
+    "text": "Tommaso seemed glad of the conversation. Tommaso declined a visit."
+   },
+   {
+    "when": "Tuesday 12:39",
+    "day": 9,
+    "asked": "Ask Tommaso about the past",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso told Nina: “For eleven minutes I was the richest man in the street. Then the price refreshed.”"
+   },
+   {
+    "when": "Tuesday 16:58",
+    "day": 9,
+    "asked": "Offer Tommaso a helping hand",
+    "result": "done",
+    "text": "Tommaso was grateful for the help."
+   },
+   {
+    "when": "Wednesday 09:40",
+    "day": 10,
+    "asked": "Express attraction to Tommaso",
+    "result": "failed",
+    "text": "Tommaso turned something down or asked for space. Nina respects that until Wednesday at 18:51."
+   },
+   {
+    "when": "Wednesday 15:13",
+    "day": 10,
+    "asked": "Invite Tommaso to dinner",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso accepted: Wednesday at 19:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Wednesday 20:45",
+    "day": 10,
+    "asked": "Dinner with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Thursday 09:41",
+    "day": 11,
+    "asked": "Compliment Tommaso’s appearance",
+    "result": "failed",
+    "text": "Tommaso turned something down or asked for space. Nina respects that until Thursday at 18:49."
+   },
+   {
+    "when": "Thursday 16:18",
+    "day": 11,
+    "asked": "Start a conversation with Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation."
+   },
+   {
+    "when": "Friday 09:50",
+    "day": 12,
+    "asked": "Arrange to meet Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso accepted: Friday at 17:00, on the promenade."
+   },
+   {
+    "when": "Friday 15:57",
+    "day": 12,
+    "asked": "Ask Tommaso about interests",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso is happiest exploring or browsing online."
+   },
+   {
+    "when": "Friday 17:57",
+    "day": 12,
+    "asked": "A walk with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Saturday 09:45",
+    "day": 13,
+    "asked": "Invite Tommaso to an event",
+    "result": "refused",
+    "text": "Tommaso seemed glad of the conversation. Tommaso declined the invitation."
+   },
+   {
+    "when": "Saturday 16:26",
+    "day": 13,
+    "asked": "Get to know Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso has no regular job."
+   },
+   {
+    "when": "Sunday 09:55",
+    "day": 14,
+    "asked": "Invite Tommaso for coffee",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso accepted: Sunday at 16:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Sunday 17:06",
+    "day": 14,
+    "asked": "Ask Tommaso for advice",
+    "result": "missed",
+    "text": "Tommaso had no moment to spare. Nina waited 46 minutes."
+   },
+   {
+    "when": "Sunday 17:38",
+    "day": 14,
+    "asked": "Coffee with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   }
+  ]
+ },
+ {
+  "a": "vit.nina",
+  "b": "vit.tomas",
+  "seed": 2,
+  "met": {
+   "t": 956,
+   "day": 1,
+   "weekday": "Monday",
+   "time": "15:56"
+  },
+  "asked": 33,
+  "results": {
+   "done": 24,
+   "refused": 5,
+   "missed": 4
+  },
+  "feels": {
+   "vit.nina": {
+    "affection": 0.43,
+    "trust": 0.38,
+    "attraction": 0.4,
+    "admiration": 0.01,
+    "respect": 0.1,
+    "resentment": 0.12,
+    "familiarity": 0.63
+   },
+   "vit.tomas": {
+    "affection": 0.26,
+    "trust": 0.32,
+    "attraction": 0.46,
+    "admiration": 0.05,
+    "respect": 0.12,
+    "resentment": 0.2,
+    "familiarity": 0.57
+   }
+  },
+  "memories": {
+   "vit.nina": 5,
+   "vit.tomas": 3
+  },
+  "self": {},
+  "tie": {
+   "kind": "aproximacao",
+   "rung": 2
+  },
+  "log": [
+   {
+    "when": "Monday 09:56",
+    "day": 1,
+    "asked": "Ask Vera for an introduction to Tommaso",
+    "result": "done",
+    "text": "Vera will speak to Tommaso."
+   },
+   {
+    "when": "Monday 16:41",
+    "day": 1,
+    "asked": "Start a conversation with Tommaso",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well."
+   },
+   {
+    "when": "Tuesday 10:39",
+    "day": 2,
+    "asked": "Arrange to meet Tommaso",
+    "result": "refused",
+    "text": "The conversation with Tommaso did not go well. Tommaso declined a walk."
+   },
+   {
+    "when": "Tuesday 16:37",
+    "day": 2,
+    "asked": "Ask Tommaso about interests",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso is happiest exploring or browsing online."
+   },
+   {
+    "when": "Wednesday 10:37",
+    "day": 3,
+    "asked": "Invite Tommaso to an event",
+    "result": "refused",
+    "text": "Tommaso seemed glad of the conversation. Tommaso declined the invitation."
+   },
+   {
+    "when": "Wednesday 17:49",
+    "day": 3,
+    "asked": "Get to know Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso has no regular job."
+   },
+   {
+    "when": "Thursday 11:31",
+    "day": 4,
+    "asked": "Invite Tommaso for coffee",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well. All the same, Tommaso accepted: Thursday at 16:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Thursday 17:04",
+    "day": 4,
+    "asked": "Ask Tommaso for advice",
+    "result": "missed",
+    "text": "Tommaso had no moment to spare. Nina waited 45 minutes."
+   },
+   {
+    "when": "Thursday 17:32",
+    "day": 4,
+    "asked": "Coffee with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Friday 10:29",
+    "day": 5,
+    "asked": "Talk about Tommaso’s ambitions",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well."
+   },
+   {
+    "when": "Friday 20:08",
+    "day": 5,
+    "asked": "Invite Tommaso home",
+    "result": "refused",
+    "text": "Tommaso did not want to talk just then."
+   },
+   {
+    "when": "Saturday 12:08",
+    "day": 6,
+    "asked": "Ask Tommaso about the past",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso told Nina: “For eleven minutes I was the richest man in the street. Then the price refreshed.”"
+   },
+   {
+    "when": "Saturday 16:48",
+    "day": 6,
+    "asked": "Offer Tommaso a helping hand",
+    "result": "done",
+    "text": "Tommaso was grateful for the help."
+   },
+   {
+    "when": "Sunday 09:56",
+    "day": 7,
+    "asked": "Express attraction to Tommaso",
+    "result": "done",
+    "text": "Tommaso stayed longer than necessary."
+   },
+   {
+    "when": "Sunday 16:07",
+    "day": 7,
+    "asked": "Invite Tommaso to dinner",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso accepted: Sunday at 19:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Sunday 20:53",
+    "day": 7,
+    "asked": "Dinner with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Monday 09:27",
+    "day": 8,
+    "asked": "Compliment Tommaso’s appearance",
+    "result": "missed",
+    "text": "Tommaso was no longer free when Nina arrived."
+   },
+   {
+    "when": "Monday 15:43",
+    "day": 8,
+    "asked": "Flirt with Tommaso",
+    "result": "refused",
+    "text": "Tommaso said no."
+   },
+   {
+    "when": "Tuesday 10:38",
+    "day": 9,
+    "asked": "Start a conversation with Tommaso",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well."
+   },
+   {
+    "when": "Tuesday 16:26",
+    "day": 9,
+    "asked": "Arrange to meet Tommaso",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well. All the same, Tommaso accepted: Tuesday at 18:00, on the promenade."
+   },
+   {
+    "when": "Tuesday 18:48",
+    "day": 9,
+    "asked": "A walk with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Wednesday 10:50",
+    "day": 10,
+    "asked": "Ask Tommaso about interests",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso is happiest exploring or browsing online."
+   },
+   {
+    "when": "Wednesday 17:57",
+    "day": 10,
+    "asked": "Invite Tommaso to an event",
+    "result": "missed",
+    "text": "Tommaso did not pick up. Nina tried 6 times."
+   },
+   {
+    "when": "Thursday 10:27",
+    "day": 11,
+    "asked": "Get to know Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso has no regular job."
+   },
+   {
+    "when": "Thursday 15:49",
+    "day": 11,
+    "asked": "Invite Tommaso for coffee",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well. All the same, Tommaso accepted: Thursday at 18:00, at the Café of Two Clocks."
+   },
+   {
+    "when": "Thursday 18:57",
+    "day": 11,
+    "asked": "Coffee with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was not a good hour."
+   },
+   {
+    "when": "Friday 11:43",
+    "day": 12,
+    "asked": "Ask Tommaso for advice",
+    "result": "missed",
+    "text": "Tommaso did not pick up. Nina tried 6 times."
+   },
+   {
+    "when": "Friday 16:24",
+    "day": 12,
+    "asked": "Talk about Tommaso’s ambitions",
+    "result": "done",
+    "text": "Nina and Tommaso talked about this and that. Tommaso told Nina: “I want to find out whether Nora runs out of words too.”"
+   },
+   {
+    "when": "Saturday 09:42",
+    "day": 13,
+    "asked": "Invite Tommaso home",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso accepted: Sunday at 17:00, at the Montel house."
+   },
+   {
+    "when": "Saturday 15:44",
+    "day": 13,
+    "asked": "Ask Tommaso about the past",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso did not say much about it."
+   },
+   {
+    "when": "Sunday 09:15",
+    "day": 14,
+    "asked": "Offer Tommaso a helping hand",
+    "result": "refused",
+    "text": "Tommaso said no. Tommaso has to be somewhere soon."
+   },
+   {
+    "when": "Sunday 16:01",
+    "day": 14,
+    "asked": "Express attraction to Tommaso",
+    "result": "done",
+    "text": "Tommaso stayed longer than necessary."
+   },
+   {
+    "when": "Sunday 17:49",
+    "day": 14,
+    "asked": "A visit with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was not a good hour."
+   }
+  ]
+ },
+ {
+  "a": "vit.nina",
+  "b": "vit.tomas",
+  "seed": 3,
+  "met": {
+   "t": 3462,
+   "day": 3,
+   "weekday": "Wednesday",
+   "time": "09:42"
+  },
+  "asked": 33,
+  "results": {
+   "done": 23,
+   "missed": 5,
+   "failed": 2,
+   "interrupted": 1,
+   "refused": 2
+  },
+  "feels": {
+   "vit.nina": {
+    "affection": 0.16,
+    "trust": 0.24,
+    "attraction": 0.05,
+    "admiration": 0.04,
+    "respect": 0.12,
+    "resentment": 0.22,
+    "familiarity": 0.49
+   },
+   "vit.tomas": {
+    "affection": -0.03,
+    "trust": 0.19,
+    "attraction": 0.03,
+    "admiration": 0.0,
+    "respect": 0.13,
+    "resentment": 0.31,
+    "familiarity": 0.45
+   }
+  },
+  "memories": {
+   "vit.nina": 1,
+   "vit.tomas": 1
+  },
+  "self": {},
+  "tie": {
+   "kind": "aproximacao",
+   "rung": 2
+  },
+  "log": [
+   {
+    "when": "Tuesday 09:25",
+    "day": 2,
+    "asked": "Ask Vera for an introduction to Tommaso",
+    "result": "done",
+    "text": "Vera will speak to Tommaso."
+   },
+   {
+    "when": "Tuesday 15:34",
+    "day": 2,
+    "asked": "Ask Vera for an introduction to Tommaso",
+    "result": "done",
+    "text": "Vera will speak to Tommaso."
+   },
+   {
+    "when": "Wednesday 09:56",
+    "day": 3,
+    "asked": "Start a conversation with Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation."
+   },
+   {
+    "when": "Wednesday 17:30",
+    "day": 3,
+    "asked": "Arrange to meet Tommaso",
+    "result": "missed",
+    "text": "Tommaso did not pick up. Nina tried 6 times."
+   },
+   {
+    "when": "Thursday 09:27",
+    "day": 4,
+    "asked": "Ask Tommaso about interests",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well."
+   },
+   {
+    "when": "Thursday 15:43",
+    "day": 4,
+    "asked": "Invite Tommaso to an event",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well. All the same, Tommaso accepted: Ottavio’s table at the Café of Two Clocks, Thursday at 19:00."
+   },
+   {
+    "when": "Thursday 21:10",
+    "day": 4,
+    "asked": "Ottavio’s table at the Café of Two Clocks",
+    "result": "done",
+    "text": "Nina was at Ottavio’s table at the Café of Two Clocks."
+   },
+   {
+    "when": "Thursday 21:10",
+    "day": 4,
+    "asked": "The Lighthouse circle",
+    "result": "missed",
+    "text": "Nina could not make it in time."
+   },
+   {
+    "when": "Friday 09:57",
+    "day": 5,
+    "asked": "Get to know Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso has no regular job."
+   },
+   {
+    "when": "Friday 18:14",
+    "day": 5,
+    "asked": "Invite Tommaso for coffee",
+    "result": "missed",
+    "text": "Tommaso had no moment to spare. Nina waited 49 minutes."
+   },
+   {
+    "when": "Saturday 10:30",
+    "day": 6,
+    "asked": "Ask Tommaso for advice",
+    "result": "done",
+    "text": "Tommaso was pleased to be asked."
+   },
+   {
+    "when": "Saturday 15:55",
+    "day": 6,
+    "asked": "Talk about Tommaso’s ambitions",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. What moves Tommaso most: independence. There is a project, too: infallible plan number seven."
+   },
+   {
+    "when": "Saturday 19:15",
+    "day": 6,
+    "asked": "The vigil of the Bell",
+    "result": "done",
+    "text": "Nina was at the vigil of the Bell."
+   },
+   {
+    "when": "Sunday 09:41",
+    "day": 7,
+    "asked": "Invite Tommaso home",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso accepted: Sunday at 18:30, at the Montel house."
+   },
+   {
+    "when": "Sunday 15:57",
+    "day": 7,
+    "asked": "Ask Tommaso about the past",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. Tommaso told Nina: “For eleven minutes I was the richest man in the street. Then the price refreshed.”"
+   },
+   {
+    "when": "Sunday 19:28",
+    "day": 7,
+    "asked": "A visit with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Monday 10:19",
+    "day": 8,
+    "asked": "Offer Tommaso a helping hand",
+    "result": "missed",
+    "text": "Tommaso was no longer free when Nina arrived."
+   },
+   {
+    "when": "Monday 15:55",
+    "day": 8,
+    "asked": "Express attraction to Tommaso",
+    "result": "done",
+    "text": "Tommaso stayed longer than necessary."
+   },
+   {
+    "when": "Tuesday 12:08",
+    "day": 9,
+    "asked": "Invite Tommaso to dinner",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well. All the same, Tommaso accepted: Wednesday at 19:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Tuesday 16:06",
+    "day": 9,
+    "asked": "Compliment Tommaso’s appearance",
+    "result": "failed",
+    "text": "Tommaso turned something down or asked for space. Nina respects that until Wednesday at 01:13."
+   },
+   {
+    "when": "Wednesday 10:13",
+    "day": 10,
+    "asked": "Flirt with Tommaso",
+    "result": "failed",
+    "text": "Tommaso turned something down or asked for space. Nina respects that until Wednesday at 19:18."
+   },
+   {
+    "when": "Wednesday 16:02",
+    "day": 10,
+    "asked": "Start a conversation with Tommaso",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation."
+   },
+   {
+    "when": "Wednesday 20:43",
+    "day": 10,
+    "asked": "Dinner with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was not a good hour."
+   },
+   {
+    "when": "Thursday 10:49",
+    "day": 11,
+    "asked": "Arrange to meet Tommaso",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well. All the same, Tommaso accepted: Thursday at 17:00, on the promenade."
+   },
+   {
+    "when": "Thursday 16:25",
+    "day": 11,
+    "asked": "Ask Tommaso about interests",
+    "result": "interrupted",
+    "text": "Interrupted after 6 minutes: Nina had to leave for an appointment."
+   },
+   {
+    "when": "Thursday 17:46",
+    "day": 11,
+    "asked": "A walk with Tommaso",
+    "result": "done",
+    "text": "Tommaso came, and it was a good hour."
+   },
+   {
+    "when": "Friday 10:03",
+    "day": 12,
+    "asked": "Invite Tommaso to an event",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well. All the same, Tommaso accepted: Coffee after a hard day at the clinic, Friday at 17:30."
+   },
+   {
+    "when": "Friday 15:51",
+    "day": 12,
+    "asked": "Get to know Tommaso",
+    "result": "done",
+    "text": "The conversation with Tommaso did not go well."
+   },
+   {
+    "when": "Friday 19:00",
+    "day": 12,
+    "asked": "Coffee after a hard day at the clinic",
+    "result": "done",
+    "text": "Nina was at Coffee after a hard day at the clinic."
+   },
+   {
+    "when": "Saturday 09:14",
+    "day": 13,
+    "asked": "Invite Tommaso for coffee",
+    "result": "refused",
+    "text": "Tommaso did not want to talk just then. Tommaso is working."
+   },
+   {
+    "when": "Saturday 17:27",
+    "day": 13,
+    "asked": "Ask Tommaso for advice",
+    "result": "missed",
+    "text": "Tommaso did not pick up. Nina tried 6 times."
+   },
+   {
+    "when": "Sunday 10:18",
+    "day": 14,
+    "asked": "Talk about Tommaso’s ambitions",
+    "result": "done",
+    "text": "Tommaso seemed glad of the conversation. What moves Tommaso most: independence. There is a project, too: infallible plan number seven."
+   },
+   {
+    "when": "Sunday 17:01",
+    "day": 14,
+    "asked": "Invite Tommaso home",
+    "result": "refused",
+    "text": "Tommaso did not want to talk just then."
+   }
+  ]
+ }
+]

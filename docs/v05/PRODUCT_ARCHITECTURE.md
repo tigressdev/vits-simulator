@@ -6,6 +6,7 @@ phone ── HTTPS ── product/api/server.py        routes, session, limits, 
                     ├─ product/api/game.py     commands, consequences, week
                     ├─ product/api/views.py    what the accompanied person may know
                     ├─ product/api/author.py   the Author Lab: everything
+                    ├─ product/agency/         what the player asks for, and the queue
                     ├─ product/localisation/   English, built from structured facts
                     ├─ product/civic/          optional political economy
                     ├─ product/persistence/    SQLite: slots, revisions, daily copies
@@ -16,6 +17,7 @@ phone ── HTTPS ── product/api/server.py        routes, session, limits, 
 |---|---|
 | `product/frontend` | Plain ES modules, one stylesheet, no build step, no dependency |
 | `product/api` | HTTP and the projections of the world |
+| `product/agency` | Requests of the player, first contact, the queue, the city (`PLAYER_AGENCY.md`) |
 | `product/localisation` | Names, cards, dossiers, scenes, sentences |
 | `product/heredity` | Inheritance of appearance and the portrait generator |
 | `product/archive` | Volumes II and III of the Family Story Bible, as data |
@@ -45,8 +47,9 @@ All answers are JSON; every error is `{"error": "a sentence for the player"}`. S
 | `GET /api/catalogue`, `GET /api/archive` | Characters and houses; the Bible's archive |
 | `GET POST /api/saves` | Five places; begin a life |
 | `GET DELETE /api/saves/N` | Life screen; delete |
-| `POST /api/saves/N/commands` | `advance`, `act`, `answer`, `autonomy`, `switch`, `stop`, `onward` |
+| `POST /api/saves/N/commands` | `advance`, `intend`, `act`, `carry`, `cancel`, `reorder`, `answer`, `autonomy`, `switch`, `stop`, `onward` |
 | `GET /api/saves/N/{people,houses,relationships,gazette,republic,memories,summary}` | Screens |
+| `GET /api/saves/N/interact/ID`, `GET /api/saves/N/city` | Everything that can be asked of one person, with its state; places and events |
 | `GET /api/saves/N/days`, `POST …/rewind` | Three rolling daily copies |
 | `GET …/export`, `POST …/restore` | Backup file |
 | `GET /api/author/N/{overview,person,pair,ballot,export}` | Author Lab |

@@ -10,7 +10,11 @@
 ## The game
 
 - Ordinary meetings repeat their sentences after a few days. The 48 authored situations belong to the first week, so later weeks are quieter.
-- An order can take up to ninety minutes of game time to begin.
+- A request may wait: for the end of a shift, for a free moment of the other person (45 minutes at most), for somebody to answer the telephone.
+- Twelve people have no telephone. They are reached at home, at work or at events.
+- Not offered as requests yet: letters, friendly text messages, groups of more than two, asking somebody to leave.
+- Ordinary requests (interests, ambitions, advice) are carried by the same conversation of the engine. They differ in what is learned and in small documented changes, not in the rules of acceptance.
+- The engine's own replay of commands does not know these requests. Saved games do: they hold the whole world and the queue.
 - The summary lists what happened near a person's open question. It does not interpret.
 - There are no births, deaths or new arrivals.
 - Changing the person accompanied shows their biography and secrets at once. That is a choice of the player, not a discovery in the story.
