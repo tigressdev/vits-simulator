@@ -13,7 +13,7 @@
 | Experiments EXP-P01 to P11 | done |
 | Reports in Portuguese | done, before V0.5.1 |
 | Player agency (V0.5.1): requests, first contact, queue, city | done, `PLAYER_AGENCY.md`, `ACTION_COVERAGE.md`, pictures in `reports/v05/agency/screens` |
-| Push and pull request | refused by GitHub (403): the connected account has read access only. See `SESSION_HANDOFF.md` |
+| Push and pull request | branch pushed on 2027-01-01. The pull request is a draft with the text of `PULL_REQUEST.md`; merging is the author's decision |
 | Package | `VITS_V05_PLAYABLE_COMPLETE.zip`, made from the committed files |
 
 ## Evidence
