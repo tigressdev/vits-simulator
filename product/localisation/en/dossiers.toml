@@ -3,13 +3,13 @@
 
 ["casa.valenca"]
 number = "01"
-crest = "♜"
+crest = "♜︎"
 motto = "A crown may fall; a name must endure."
 summary = "An old aristocratic house negotiating the disappearance of royal privilege. Their ceremonial silver has found its way into the dining room of the industrialist Rodolfo Varelli. The family must decide what it is willing to trade for financial survival."
 
 ["casa.varela"]
 number = "02"
-crest = "⚙"
+crest = "⚙︎"
 motto = "We built what others inherited."
 summary = "The Varelli factories need a railway and Rodolfo wants the contract. Their wealth is new, their ambitions enormous, and their youngest adult daughter is preparing to protest the very project that might enrich them."
 
@@ -27,7 +27,7 @@ summary = "The Sorel family stands at the intersection of science, elected offic
 
 ["casa.prado"]
 number = "05"
-crest = "⚓"
+crest = "⚓︎"
 motto = "We remember every departure."
 summary = "The Del Prato household belongs to the railway and harbour world. Its members know the departures, the ceremonies, the small practical failures—and the private histories that official accounts omit."
 

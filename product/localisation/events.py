@@ -12,6 +12,12 @@ from . import English, choices, full, join, scenes, words as W
 GOOD = ("They parted in good spirits.", "Neither of them looked at the clock.", "It went better than either expected.", "There was laughter.")
 FAIR = ("", "", "Nothing was settled, nothing was broken.", "It was brief.")
 BAD = ("It did not go well.", "The silence afterwards said the rest.", "One of them left first.", "It ended badly.")
+MEETINGS = {  # what an encounter is called when it makes the page
+    "conversar": "A conversation", "telefonar": "A telephone call", "mensagem": "A message", "carta": "A letter", "discutir": "Raised voices", "confrontar": "Face to face", "debater": "The station, again", "desabafar": "Off the record", "fofocar": "News travels",
+    "ajudar": "A helping hand", "ensinar": "A lesson", "brincar": "Playing", "pedir_desculpas": "An apology", "presentear": "A gift", "oferecer_presente": "A gift", "dar_dinheiro": "Quietly settled", "pedir_emprestimo": "A loan", "cobrar": "An old debt",
+    "relembrar": "Old times", "puxar_assunto": "First words", "elogiar": "A compliment", "flertar": "Something in the air", "sair_juntos": "Out together", "convidar_cafe": "Coffee for two", "convidar_jantar": "A table for two", "declarar_se": "Said at last",
+    "falar_do_que_somos": "The question between them", "beijar": "A kiss", "noite_juntos": "Until morning", "conversa_franca": "An honest talk", "contar_a_verdade": "The truth", "pedir_espaco": "Some distance", "terminar": "The end of something", "perdoar": "Forgiven",
+}
 KINDS = {  # kind -> (section, headline when nothing better is known)
     "cena": ("society", "A scene in town"), "ausencia": ("society", "An empty chair"), "manchete": ("front", "From the front page"), "marco": ("society", "A personal milestone"), "revelacao": ("front", "Now public"),
     "assembleia": ("politics", "Town assembly"), "votacao": ("politics", "The polls are open"), "resultado": ("politics", "The result"), "campanha": ("politics", "On the campaign trail"), "protesto": ("politics", "Protest"),
@@ -59,6 +65,7 @@ def compose(en: English, w, e: dict) -> dict:
             text = opening_of(en, d["seed"])
     elif kind == "encontro":
         act = W.ACTIONS.get(d.get("act", ""))
+        head = MEETINGS.get(d.get("act", ""), head)
         q = list((d.get("q") or {}).values())
         tone = sum(q) / len(q) if q else 0.0
         text = f"{a} {act[2].format(b=b)}{' ' + where if where else ''}." if act else f"{a} and {b} met{' ' + where if where else ''}."
