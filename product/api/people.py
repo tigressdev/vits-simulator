@@ -91,6 +91,15 @@ def place(pid: str) -> str:
     return W.PLACES[pid][0] if pid in W.PLACES else "On the way"
 
 
+def there(pid: str) -> str:
+    """The name inside a sentence: the market, Royal Station."""
+    return article(place(pid))
+
+
+def article(name: str) -> str:
+    return "the " + name[4:] if name.startswith("The ") else name
+
+
 def usual(w, v) -> str:
     """Working hours are public knowledge. Anything else about somebody's whereabouts is not."""
     s = schedule.shift_on(v, w.time)

@@ -1,6 +1,7 @@
 // The screens of a running game.
 import { h, button, tap, kicker, note, ornament, portrait, medal, bar, line, stack, legend, clock, toast } from './ui.js'
 import { S, go, send, page, ask, person, autonomy } from './app.js'
+import { interact, interaction, queue, city, later, want } from './agency.js'
 
 const open = id => go(`play/${S.slot}/person/${id}`)
 const VOTE = ['Cooperative', 'Private concession', 'Postponement']
@@ -13,11 +14,15 @@ const story = e => h('article', { class: 'story' }, h('h3', {}, e.headline), h('
 const memory = m => h('li', { class: 'memory ' + m.tone }, h('p', {}, m.text), h('footer', {}, h('small', {}, `${clock(m.when)}${m.source === 'Lived' ? '' : ' · ' + m.source.toLowerCase()}${m.sure ? '' : ' · uncertain'}`), m.about.length > 0 && faces(m.about, 4)))
 
 // -- life ----------------------------------------------------------------------------------------------------------------
-function outcome() {
+export function outcome() {
   const o = S.outcome
   if (!o || !o.lines.length && !o.events.length) return null
   return h('section', { class: 'outcome', 'aria-label': 'What came of it' }, kicker('What came of it'),
     h('ul', {}, o.lines.map(x => h('li', { class: x.kind }, h('i', { 'aria-hidden': 'true' }, TONE[x.kind]), x.text))), o.events.slice(0, 3).map(story), tap({ class: 'x', 'aria-label': 'Put away', onclick: e => { S.outcome = null; e.target.closest('section').remove() } }, '×'))
+}
+function act(o) {
+  const start = now => want({ type: 'act', act: o.act, target: o.target, place: o.place }, now)
+  return h('div', { class: 'actrow' }, tap({ class: 'act', onclick: () => start(true) }, o.target && portrait(person(o.target), 'small'), h('span', {}, h('b', {}, o.label), o.where && h('small', {}, o.where))), later(o.label, () => start(false)))
 }
 function todo() {
   const m = S.game.menu, g = S.game
@@ -31,7 +36,7 @@ function todo() {
       if (!list.length) return null
       const all = S.filter[name] === 'all', some = all ? list : list.slice(0, 5)
       return h('details', { open: S.filter[name + '?'] ?? name === first, ontoggle: e => { S.filter[name + '?'] = e.target.open } }, h('summary', {}, name, h('small', {}, list.length)),
-        h('div', { class: 'acts' }, some.map(o => tap({ class: 'act', onclick: async () => { if (await send({ type: 'act', act: o.act, target: o.target, place: o.place })) window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) } }, o.target && portrait(person(o.target), 'small'), h('span', {}, h('b', {}, o.label), o.where && h('small', {}, o.where)))),
+        h('div', { class: 'acts' }, some.map(act),
           list.length > 5 && button(all ? 'Fewer' : `${list.length - 5} more`, e => { S.filter[name] = all ? '' : 'all'; e.target.closest('.todo').replaceWith(todo()) }, 'quiet')))
     }),
     m.unavailable.length > 0 && h('details', { class: 'shut' }, h('summary', {}, 'Not possible now', h('small', {}, m.unavailable.length)), h('ul', {}, m.unavailable.map(x => h('li', {}, h('b', {}, x.label), h('small', {}, x.reason))))))
@@ -44,7 +49,7 @@ async function life() {
     h('div', { class: 'two' }, h('div', {},
       h('section', { class: 'hero' }, portrait(p, 'big'), h('h1', {}, p.fullName), h('p', { class: 'epithet' }, p.epithet), h('p', { class: 'role' }, `${p.age} · ${p.role}`),
         h('p', { class: 'now' }, h('b', {}, l.where), `, ${l.doing}`, l.until && h('small', {}, ` until ${l.until}`)), h('p', { class: 'mood' }, h('b', {}, l.mood.word), ` · ${l.mood.text}`)),
-      outcome(),
+      outcome(), queue(),
       l.here.length > 0 && h('section', {}, h('h2', {}, 'In the same room'), h('div', { class: 'medals' }, l.here.map(x => medal(x, () => open(x.id), x.doing)))),
       todo()),
     h('div', {},
@@ -69,7 +74,7 @@ async function someone(id) {
   const before = k => r.before ? r.before.find(x => x.id === k).value : null
   return [h('div', { class: 'back' }, tap({ onclick: () => history.back() }, '‹ Back')),
     h('div', { class: 'two' }, h('div', {},
-      h('section', { class: 'hero' }, portrait(p, 'big'), h('h1', {}, p.fullName), h('p', { class: 'epithet' }, p.epithet), h('p', { class: 'role' }, `${p.age} · ${p.role}`), p.kin && h('p', { class: 'mood' }, `${S.game.life.person.name}’s ${p.kin}`), h('p', { class: 'now' }, h('b', {}, p.where), p.doing && `, ${p.doing}`), h('blockquote', {}, `“${p.voice}”`)),
+      h('section', { class: 'hero' }, portrait(p, 'big'), h('h1', {}, p.fullName), h('p', { class: 'epithet' }, p.epithet), h('p', { class: 'role' }, `${p.age} · ${p.role}`), r && interact(p), p.kin && h('p', { class: 'mood' }, `${S.game.life.person.name}’s ${p.kin}`), h('p', { class: 'now' }, h('b', {}, p.where), p.doing && `, ${p.doing}`), h('blockquote', {}, `“${p.voice}”`)),
       p.self && [h('p', { class: 'lead' }, p.dossier), h('p', {}, p.bio)],
       r && h('section', { class: 'paper' }, h('h2', {}, `What ${S.game.life.person.name} feels`), h('p', { class: 'words' }, r.words.join(', ')), tieLine(r.tie), r.feelings.map(f => bar(f.name, f.value, { signed: ['affection', 'trust'].includes(f.id), before: before(f.id), tone: f.id })), note(`${r.change}. The small mark shows where each feeling stood at the beginning. Only ${p.name} knows the other side.`)),
       r && button(`Accompany ${p.name}`, () => send({ type: 'switch', person: id }).then(ok => ok && (toast(`You are with ${p.name} now.`), go(`play/${S.slot}/life`))))),
@@ -151,4 +156,4 @@ async function summary(week) {
 async function switcher() {
   return [h('h1', {}, 'Accompany somebody'), note('The world, the hour and everything that happened stay as they are. You will know what they know, and nothing else.'), S.cast.houses.map(x => h('section', {}, h('h2', {}, x.name), h('div', { class: 'medals' }, S.cast.people.filter(p => p.house === x.id).map(p => medal(p, () => p.id === S.game.life.person.id ? go(`play/${S.slot}/life`) : send({ type: 'switch', person: p.id }).then(ok => ok && go(`play/${S.slot}/life`)), p.epithet)))))]
 }
-export const screens = { life, ties, person: someone, houses, house, gazette, republic, memories, summary, switch: switcher }
+export const screens = { life, ties, person: someone, houses, house, gazette, republic, memories, summary, switch: switcher, interact: interaction, city }

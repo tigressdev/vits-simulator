@@ -12,7 +12,7 @@ LINKS = {"tree", "couples", "parents", "members", "ties", "people", "about", "of
 # Words that exist in Portuguese and not in English, French or Italian names used here.
 PORTUGUESE = re.compile(r"\b(não|você|vocês|uma|umas|uns|com|para|está|estão|isso|isto|também|porque|quando|ontem|hoje|amanhã|ela|ele|eles|elas|seu|sua|meu|minha|mãe|pai|irmã|irmão|estação|dinheiro|trabalho|conversar|comer|dormir|feliz|triste|coroas|cidade|votação|assembleia|sem nome)\b|ção\b|ções\b|[ãõ]", re.I)
 INTERNAL = re.compile(r"\b(vit|casa|lugar|fato|inst|ext)\.[a-z_]+|\{[a-z]+\}|\bNone\b|\bnan\b|Traceback")
-CODES = {"id", "act", "target", "place", "about", "people", "house", "houses", "family", "couples", "parents", "section", "kind", "tone", "group", "key", "portrait", "person", "scenario", "route", "model", "autonomy", "first", "face", "digest", "suggested", "with", "from", "to_id", "type", "step_id", "town", "mood_id", "character"}
+CODES = {"id", "act", "target", "place", "about", "people", "house", "houses", "family", "couples", "parents", "section", "kind", "tone", "group", "key", "portrait", "person", "scenario", "route", "model", "autonomy", "first", "face", "digest", "suggested", "with", "from", "to_id", "type", "step_id", "town", "mood_id", "character", "via", "known"}
 
 
 IDENTIFIER = re.compile(r"(vit|casa|lugar|fato|inst|ext)\.[a-z_]+$")

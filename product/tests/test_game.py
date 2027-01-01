@@ -1,4 +1,5 @@
 """The game around the engine: commands, consequences, knowledge, autonomy and time."""
+import copy
 from functools import lru_cache
 
 import pytest
@@ -19,7 +20,6 @@ def _text(character, autonomy="hybrid", seed=42, scenario="base", auction=False,
 
 
 def snapshot_of(*a, **k):
-    import copy
     text, meta = _text(*a, **k)
     return snapshot.load(text)[0], copy.deepcopy(meta)
 
@@ -68,9 +68,12 @@ def test_orders_answer_with_a_sentence_and_change_the_world():
     w, meta = snapshot_of("vit.eva", "directed", minutes=600)
     tried = 0
     for o in X.menu(w, english(w.content))["options"]:
-        w2, m2 = snapshot.load(snapshot.to_json(w))[0], dict(meta)
+        w2, m2 = snapshot.load(snapshot.to_json(w))[0], copy.deepcopy(meta)
         out = G.command(w2, m2, {"type": "act", "act": o["act"], "target": o["target"], "place": o["place"]})
-        assert w2.time > w.time and (out["lines"] or w2.pending), o
+        busy, past = w2.acts.get(w2.vits[w2.focus].act), m2["agency"]["done"]
+        begun = busy and busy.key == o["act"] and busy.end > w2.time + 60                   # what takes hours has only begun
+        declined = past and past[-1]["result"] in ("refused", "missed")                     # a no takes no time
+        assert (w2.time > w.time or w2.pending or begun or declined) and (out["lines"] or w2.pending), o
         assert snapshot.digest(w2) != snapshot.digest(w)
         tried += 1
         if tried == 12:

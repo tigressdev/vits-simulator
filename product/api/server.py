@@ -21,6 +21,8 @@ from http import HTTPStatus
 from http.cookies import CookieError, SimpleCookie
 from pathlib import Path
 
+from .. import agency
+from ..agency import catalogue
 from ..localisation import english, words as W
 from ..persistence import Conflict, Missing, SaveError, Store, parse
 from . import author as A, game as G, views as X
@@ -206,6 +208,11 @@ class App:
             en = english(w.content)
             if name == "people" and sub in W.PEOPLE:
                 out = X.profile(w, en, sub, meta["opening"])
+            elif name == "interact" and sub in W.PEOPLE and sub != w.focus:
+                me = w.vits[w.focus]
+                out = {"person": X.who(w, me, sub), "me": X.who(w, me, me.id), "locked": w.autonomy == "autonomous", **catalogue.page(w, meta, me, w.vits[sub])}
+            elif name == "city" and not sub:
+                out = {"me": X.who(w, w.vits[w.focus], w.focus), "locked": w.autonomy == "autonomous", **agency.city(w, meta)}
             elif name == "houses":
                 if sub and sub not in W.HOUSES:
                     raise Fail(404, "No such house in Port-Lune.")
@@ -298,7 +305,7 @@ class App:
         ("GET", r"/api/catalogue", "cast", False), ("GET", r"/api/archive", "archive", False), ("GET", r"/api/saves", "saves", False), ("POST", r"/api/saves", "begin", False),
         ("GET", r"/api/saves/(\d)", "look", False), ("DELETE", r"/api/saves/(\d)", "delete", False), ("POST", r"/api/saves/(\d)/commands", "command", False),
         ("GET", r"/api/saves/(\d)/days", "copies", False), ("POST", r"/api/saves/(\d)/rewind", "rewind", False), ("GET", r"/api/saves/(\d)/export", "export", False), ("POST", r"/api/saves/(\d)/restore", "restore", False),
-        ("GET", r"/api/saves/(\d)/(people|houses|relationships|gazette|republic|memories|summary)(?:/([a-z.]{5,20}))?", "page", False),
+        ("GET", r"/api/saves/(\d)/(people|interact|city|houses|relationships|gazette|republic|memories|summary)(?:/([a-z.]{5,20}))?", "page", False),
         ("GET", r"/api/author/(\d)/(overview|export|person|pair|ballot)(?:/(vit\.[a-z]+))?(?:/(vit\.[a-z]+))?", "lab", False))]
 
     # -- WSGI --------------------------------------------------------------------------------------------------------

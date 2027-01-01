@@ -150,12 +150,81 @@ def test_every_screen(browser, house, week, size):
 def test_every_profile_and_album_in_the_browser(browser, house, week):
     app, url = house
     put(app, 1, *week)
-    p = Page(browser, url, 390, 844)
+    p = Page(browser, url, 375, 667)
     p.enter()
     for k in [*W.PEOPLE, *W.HOUSES]:
         p.open(f"#/play/1/{'person' if k.startswith('vit') else 'house'}/{k}")
         p.page.wait_for_selector(f"main h1:has-text('{W.PEOPLE.get(k) or W.HOUSES[k]}')")
         p.check("profile")
+        if k.startswith("vit") and k != "vit.eva":                  # the way to this person is there without scrolling
+            box = p.page.get_by_role("button", name=f"Interact with {W.PEOPLE[k]}", exact=True).bounding_box()
+            assert box and box["y"] >= 60 and box["y"] + box["height"] <= 667 - 62, (k, box)
+
+
+def until(page, what):
+    for _ in range(80):                        # the page forbids evaluated strings, so the waiting happens here
+        if what():
+            return
+        page.wait_for_timeout(100)
+    raise AssertionError("it did not happen")
+
+
+@pytest.mark.parametrize("size", SIZES, ids=lambda s: str(s[0]))
+def test_reaching_a_stranger_the_queue_and_the_city(browser, house, size):
+    """Béatrice and Eva have never met. From Eva's page to a request, without waiting for an event."""
+    app, url = house
+    w, meta = snapshot_of("vit.beatriz", "hybrid", minutes=600)
+    put(app, 1, w, meta)
+    p = Page(browser, url, *size)
+    page = p.page
+    p.enter()
+    p.open("#/play/1/person/vit.eva")
+    p.check("21-profile-with-interact")
+    page.get_by_role("button", name="Interact with Eva", exact=True).click()
+    page.wait_for_selector(".ways")
+    p.check("22-ways-to-meet-eva", True)
+    assert "never met" in page.inner_text(".hero") and page.locator(".menu details").count() >= 12
+    page.locator(".menu summary", has_text="Professional").click()
+    assert "Requires an introduction" in page.locator(".menu details", has_text="Professional").inner_text()
+    page.locator(".ways .option", has_text="Ask somebody").click()
+    page.wait_for_selector(".sheet .option")
+    p.check("23-who-could-introduce-them")
+    page.locator(".sheet .option").first.click()
+    page.wait_for_selector(".outcome, .letter")
+    p.check("24-first-answer", True)
+    p.open("#/play/1/city", ".map")
+    p.check("25-city", True)
+    for n in range(3):
+        page.locator(".plus").nth(n).click()
+        until(page, lambda: page.locator(".queue ol li").count() > n)
+    p.open("#/play/1/life", ".queue")
+    p.check("26-queue", True)
+    names = lambda: page.locator(".queue ol li b").all_inner_texts()
+    before = names()
+    page.locator(".tool[aria-label^=Earlier]").last.click()
+    until(page, lambda: names() != before)
+    assert sorted(names()) == sorted(before)
+    page.locator(".tool[aria-label^=Cancel]").last.click()
+    until(page, lambda: len(names()) == len(before) - 1)
+    page.get_by_role("button", name="See it through").first.click()
+    until(page, lambda: len(names()) < len(before) - 1 or page.locator(".letter").count())
+    p.check("27-queue-carried", True)
+
+
+def test_the_menu_of_somebody_known(browser, house):
+    from .test_agency import E, met
+    app, url = house
+    put(app, 1, *met())
+    p = Page(browser, url, 390, 844)
+    p.enter()
+    p.open(f"#/play/1/interact/{E}", ".menu")
+    for name in ("Social", "Romantic", "Professional"):
+        p.page.locator(".menu summary", has_text=name).click()
+        p.check(f"28-menu-{name.lower()}")
+        part = p.page.locator(".menu details", has=p.page.locator("summary", has_text=name))
+        part.scroll_into_view_if_needed()
+        assert part.locator(".state").count() > 0
+    p.check("29-menu-open", True)
 
 
 def test_play_runs_and_another_window_is_noticed(browser, house):

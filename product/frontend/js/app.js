@@ -112,6 +112,7 @@ function menu() {
   sheet('The house', [h('h2', {}, 'The house'),
     item('Accompany somebody else', `You are with ${S.game.life.person.name}. The world stays exactly as it is.`, () => go(`play/${S.slot}/switch`)),
     item(`How they live: ${S.game.settings.autonomyName}`, 'Choose how much you take part.', autonomy),
+    item('The city', 'Places, opening hours and what is announced.', () => go(`play/${S.slot}/city`)),
     item('Saved games', 'Every step is saved. Copies, backups and other games.', () => go('saves')),
     S.lab && item(S.labOn ? 'Author Lab' : 'Open the Author Lab', 'For the person who writes: hidden feelings, scores, causes. It gives away everything.', () => { S.labOn = true; keep('lab', 'on'); go(`play/${S.slot}/lab`) }),
     item('The archive', 'Volumes II and III of the Story Bible: votes, money, ideas.', () => go('archive')),
@@ -159,7 +160,7 @@ export async function draw(quiet = false) {
     if (!S.game || S.slot !== +slot) await load(+slot)
     const make = { ...pages.screens, lab: lab.labPage }[tab]
     if (!make) return go(`play/${slot}/life`)
-    show(frame(['house'].includes(tab) ? 'houses' : tab === 'person' ? 'ties' : tab, await make(...rest)), moved)
+    show(frame(['house'].includes(tab) ? 'houses' : ['person', 'interact'].includes(tab) ? 'ties' : tab === 'city' ? 'life' : tab, await make(...rest)), moved)
     if (moved && S.game.question && tab === 'life' && !quiet) ask()
   } catch (e) {
     if (mine !== turn) return

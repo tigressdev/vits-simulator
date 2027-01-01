@@ -71,17 +71,19 @@ def open_week(w, route: str, model: Model = REFERENCE) -> None:
         w.politics["civic"] = {"route": route, "records": [], "support": {}, "active": [], "gross": 0, "pay": 0, "rent": 0} | ({} if model == REFERENCE else {"model": asdict(model)})
 
 
-def run(w, until: int) -> bool:
-    """Advance the engine, settling the order every evening. Returns False when the engine waits for the player."""
+def run(w, until: int, advance=engine.advance) -> bool:
+    """Advance the engine, settling the order every evening. Returns False when the engine waits for the player.
+
+    ``advance`` is the loop that lets time pass; the player's queue brings its own, made of the same events."""
     s = w.politics.get("civic")
     while s:
         due = len(s["records"]) * clock.DAY + HOUR
         if due > until:
             break
-        if not engine.advance(w, due):
+        if not advance(w, due):
             return False
         settle(w, s)
-    return engine.advance(w, until)
+    return advance(w, until)
 
 
 def _person(w, v, m: Model, s: dict, rent: int) -> dict:
