@@ -1,0 +1,23 @@
+fato.prataria|The silver that was sold|Béatrice sold the de Valence silver, and the buyer was Rodolfo.
+fato.escritura_uso|The second deed|A second deed gives the railway workers and their families collective use of the station hall.
+fato.selo_otavio|Ottavio’s seal|The envelope with Ottavio’s seal reserves the old royal waiting room as the Restoration headquarters.
+fato.laudo|The north wing report|Yves’s report says the crack in the north wing is growing and the works cannot wait.
+fato.trem_noturno|The two-forty train|One night in three the station still receives a maintenance train without passengers.
+fato.chave|The key in the piano|An old key was hidden inside the de Valence piano.
+fato.passagem|The corridor that is not on the plans|Behind the platform there is a corridor that does not appear on the station plans.
+fato.guardanapo|The promise on the napkin|Gaspard promised Marthe, in writing and on a napkin, that he would withdraw his candidacy.
+fato.banca_por_voto|A stall for support|Gaspard offered Nina a stall in exchange for electoral support.
+fato.manifesto|The back of the manifesto|Ottavio’s monarchist manifesto was printed on the back of a communist leaflet, and one copy still exists.
+fato.segunda_bandeira|The second flag|The night the first flag went up, Lydia sewed a second one, with the strikers’ names on the inside.
+fato.fotografia|Where everyone is looking|In the photograph of the first flag the crowd is searching the ground for the key to the safe. Teodoro had lost it.
+fato.cofre|What was in the safe|The station safe held the railway workers’ contribution fund, and the ledger is still in the ticket archive.
+fato.video_eva|The end of the film|At the end of the protest footage, Eva is crying and asking to go home.
+fato.recibo|The Vitcoin receipt|Tommaso owes Nora his first Vitcoin, and she keeps the receipt.
+fato.vespera|The day-before withdrawal|Nora withdrew everything from the Bank of Port-Lune the day before the bank run.
+fato.obra_varela|What the penthouse cost|The Varelli penthouse cost twice what Rodolfo says, and one instalment is overdue.
+fato.merenda|The school lunch list|Rosalie serves school lunches to three families who are not on the official list.
+fato.carona|The lift on strike day|On the day of the strike, David accepted a lift in Rodolfo’s lorry.
+fato.baile|The last strike fund|The union’s last strike fund paid for the March ball, and the band’s invoice still exists.
+fato.escala|The volunteer rota|Of ten names on the station’s last volunteer rota, one turned up: Ada.
+fato.garantia|The Varelli deposit|The company’s bid includes a deposit: if the works run late, the city keeps the money.
+fato.clausula_nove|Clause nine|Clause nine obliges the company to hire twelve people from the city, and lets the company choose which.
