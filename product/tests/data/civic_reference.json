@@ -1,0 +1,430 @@
+[
+ {
+  "route": "base",
+  "votes": {
+   "Cooperative": 9,
+   "Private concession": 6,
+   "Postpone": 2
+  },
+  "result": "Cooperative",
+  "history": null,
+  "cash": {
+   "casa.valenca": 0,
+   "casa.varela": 298,
+   "casa.monteiro": 33,
+   "casa.salles": 88,
+   "casa.prado": 58
+  }
+ },
+ {
+  "route": "court",
+  "votes": {
+   "Cooperative": 7,
+   "Private concession": 10,
+   "Postpone": 1
+  },
+  "result": "Private concession",
+  "history": [
+   {
+    "day": 1,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     3,
+     6,
+     9,
+     7
+    ],
+    "active": 2,
+    "strike": false,
+    "output": 16.0
+   },
+   {
+    "day": 2,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     7,
+     11,
+     5
+    ],
+    "active": 2,
+    "strike": false,
+    "output": 16.0
+   },
+   {
+    "day": 3,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     7,
+     14,
+     2
+    ],
+    "active": 4,
+    "strike": false,
+    "output": 16.0
+   },
+   {
+    "day": 4,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     7,
+     14,
+     2
+    ],
+    "active": 4,
+    "strike": true,
+    "output": 8.0
+   },
+   {
+    "day": 5,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     8,
+     15,
+     0
+    ],
+    "active": 8,
+    "strike": true,
+    "output": 8.0
+   },
+   {
+    "day": 6,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     8,
+     15,
+     0
+    ],
+    "active": 5,
+    "strike": true,
+    "output": 8.0
+   },
+   {
+    "day": 7,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     3,
+     6,
+     16,
+     0
+    ],
+    "active": 6,
+    "strike": true,
+    "output": 8.0
+   }
+  ],
+  "cash": {
+   "casa.valenca": 6,
+   "casa.varela": 311,
+   "casa.monteiro": 55,
+   "casa.salles": 51,
+   "casa.prado": 72
+  }
+ },
+ {
+  "route": "private",
+  "votes": {
+   "Cooperative": 8,
+   "Private concession": 6,
+   "Postpone": 2
+  },
+  "result": "Cooperative",
+  "history": [
+   {
+    "day": 1,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     9,
+     9,
+     5
+    ],
+    "active": 2,
+    "strike": false,
+    "output": 22.0
+   },
+   {
+    "day": 2,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     10,
+     10,
+     3
+    ],
+    "active": 2,
+    "strike": false,
+    "output": 22.0
+   },
+   {
+    "day": 3,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     9,
+     13,
+     1
+    ],
+    "active": 4,
+    "strike": false,
+    "output": 22.0
+   },
+   {
+    "day": 4,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     9,
+     13,
+     1
+    ],
+    "active": 4,
+    "strike": true,
+    "output": 11.0
+   },
+   {
+    "day": 5,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     8,
+     15,
+     0
+    ],
+    "active": 8,
+    "strike": true,
+    "output": 11.0
+   },
+   {
+    "day": 6,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     8,
+     15,
+     0
+    ],
+    "active": 5,
+    "strike": true,
+    "output": 11.0
+   },
+   {
+    "day": 7,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     8,
+     15,
+     0
+    ],
+    "active": 5,
+    "strike": true,
+    "output": 11.0
+   }
+  ],
+  "cash": {
+   "casa.valenca": 0,
+   "casa.varela": 299,
+   "casa.monteiro": 61,
+   "casa.salles": 99,
+   "casa.prado": 77
+  }
+ },
+ {
+  "route": "council",
+  "votes": {
+   "Cooperative": 8,
+   "Private concession": 8,
+   "Postpone": 1
+  },
+  "result": "Postpone",
+  "history": [
+   {
+    "day": 1,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     6,
+     13,
+     4
+    ],
+    "active": 3,
+    "strike": false,
+    "output": 18.0
+   },
+   {
+    "day": 2,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     7,
+     15,
+     1
+    ],
+    "active": 2,
+    "strike": false,
+    "output": 18.0
+   },
+   {
+    "day": 3,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     7,
+     16,
+     0
+    ],
+    "active": 3,
+    "strike": false,
+    "output": 18.0
+   },
+   {
+    "day": 4,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     7,
+     16,
+     0
+    ],
+    "active": 4,
+    "strike": false,
+    "output": 18.0
+   },
+   {
+    "day": 5,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     7,
+     16,
+     0
+    ],
+    "active": 5,
+    "strike": false,
+    "output": 18.0
+   },
+   {
+    "day": 6,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     6,
+     17,
+     0
+    ],
+    "active": 3,
+    "strike": false,
+    "output": 18.0
+   },
+   {
+    "day": 7,
+    "authority": [
+     5,
+     2,
+     18
+    ],
+    "counts": [
+     2,
+     6,
+     17,
+     0
+    ],
+    "active": 6,
+    "strike": false,
+    "output": 18.0
+   }
+  ],
+  "cash": {
+   "casa.valenca": 3,
+   "casa.varela": 310,
+   "casa.monteiro": 76,
+   "casa.salles": 66,
+   "casa.prado": 86
+  }
+ }
+]

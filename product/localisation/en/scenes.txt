@@ -1,0 +1,378 @@
+## prata_jantar
+T The silver dinner
+L Rodolfo sits down at the de Valence table with an engraved fork in his pocket.
+O The soup arrives. In Rodolfo’s hand Béatrice recognises a fork with her mother’s name on it.
+A {ausente}’s chair stayed empty. Amélie had dinner served all the same.
+- Rodolfo turns the fork between his fingers. Amélie has not looked yet.
+* You will owe Rodolfo a debt. => Béatrice asked for the silver back between the soup and the rice. Rodolfo named his price: one invitation a month.
+m I asked for the silver back and owe Rodolfo a place at the table.
+m Béatrice asked me for the silver back. I asked for an invitation a month and she did not laugh.
+* The family will know. So will its reputation. => Béatrice put down her spoon and told them everything: the sale, the roof, the five forks.
+m I told the truth about the silver while the soup went cold.
+m My sister sold the canteen. I asked who else knew.
+m Mum told us about the silver. I asked whether I could still keep the spoon.
+m She told them before I could collect. I was left holding the fork.
+* It may become a joke. It may become a tradition. => Béatrice let go of her cutlery and ate with her hands: “a March tradition”. Léa was delighted. Ottavio looked for the reference.
+m At dinner everybody ate with their hands. Even Grandmother.
+m I ate with my hands in front of Rodolfo Varelli. Nobody died.
+m My sister invented a tradition in three seconds. It takes me months.
+* Nothing changes now. Rodolfo still knows. => Béatrice said nothing. Amélie offered the guest her own cutlery and ate afterwards.
+m I gave my cutlery to the guest. Béatrice saw it and lowered her eyes.
+m My mother ate after everyone else, with the kitchen fork.
+- Everyone looks at Amélie. “For how much?” she asks.
+* To admit, in front of Rodolfo, that there was no money. => “Then we have a roof,” said Amélie. And she had the pudding served in saucers.
+m Mama called the silver a roof.
+* Dinner is over. The conversation is postponed. => Amélie folded her napkin, wished each of them good night by name and went upstairs.
+m I learned about the silver in front of a guest.
+m Mama wished me good night as if I were a visitor.
+
+## prata_inventario
+T The drawer inventory
+L Ottavio decides to list the household goods and reaches the cutlery drawer.
+O “Twenty-three pieces are missing,” says Ottavio, with the tip of his pencil.
+A Ottavio counted the forks alone and made a note: check.
+- Ottavio waits, in waistcoat and clipboard.
+* One more person keeps the secret. => Béatrice told him. Ottavio crossed out the cutlery line and wrote: “under restoration”.
+m Ottavio lied in writing to protect me.
+* The lie completes another month. => “Polishing,” Béatrice repeated. Ottavio wrote the word down in quotation marks.
+m Ten months of polishing. Not even the Crown polished that much.
+
+## duas_escrituras
+T The two deeds
+L Forty minutes to the assembly, and an envelope with her father’s seal is on the table.
+O A message from David: “are you coming?” The envelope is still sealed.
+A The envelope spent the afternoon alone on the table.
+- Forty minutes. One envelope. One deed in her bag.
+* Makes the document public and defies her father. => Inès arrived at the assembly with both papers and read the second aloud without lifting her eyes from the page.
+m I read the deed aloud. My hand shook, my voice did not.
+m My daughter read the paper in front of everyone and did not warn me.
+m This time she did not let go.
+* A difficult conversation. The city still will not know. => Inès gave the envelope back to her father. “I read it.” Ottavio looked for the glasses that were on his nose.
+m I told my father I had read the envelope. He asked whether the handwriting was good.
+m Inès read it and came to tell me. She might not have come.
+* It shares the weight and hands him a choice that was hers. => Inès photographed the page and sent it to David. She watched the three little dots appear and disappear.
+m Inès trusted me with her father’s paper. Now the hurry is mine.
+m I passed the envelope on and the guilt stayed with me.
+* Somebody else may decide for you. => Inès put the envelope under the cutlery drawer and sat listening to the leak.
+m I did not go. The leak sounded like applause.
+m I kept the chair next to mine until the end.
+
+## envelope_pai
+T After the envelope
+L Ottavio waits for Inès with a full teapot and a question.
+O “You might have warned me,” says Ottavio. The tea has been cold for an hour.
+A Ottavio drank the tea alone and left the second cup on the table.
+- Inès stays on her feet, her bag still on her shoulder.
+* Swallow the hurt for one night. => Ottavio asked, Inès explained. He corrected a comma and accepted the rest.
+m My father asked what I had seen. And listened to the end.
+* Win the argument and perhaps lose the conversation. => “A de Valence does not do this.” Inès answered that one just had.
+m My father defended the family name. I thought I was defending it too.
+
+## protesto_varela
+T The protest against Varelli
+L Eva calls a protest at the door of her father’s company, at coffee time.
+O A poster with a footnote, a megaphone and eleven people. Rodolfo is watching from the window.
+A The megaphone stayed on the pavement. {ausente} did not come.
+- Her father is at the window. The megaphone is on.
+* The city hears. So does your father. => Eva read the whole of clause nine. Somebody asked for an encore of the footnote.
+n Protesters read Varelli contract aloud
+m Eva read clause nine outside her father’s company.
+* Those who came to protest may feel betrayed. => Eva handed the megaphone to a friend and took the stairs, to give herself time to think.
+* It leaves a taste of half-courage. => Eva thanked everyone and folded the poster in eight.
+m I folded the poster. The footnote stuck out.
+- The lawyer is on line two. The daughter is right here.
+* Looking weak in front of the partners. => Rodolfo hung up while the lawyer was still talking. “Clause nine. Explain it.”
+m My father hung up on his lawyer to listen to me.
+m Eva explained clause nine better than the lawyer. Cheaper, too.
+* It settles today. It repeats the birthday letter. => The lawyer greeted Eva by her full name and read the deposit clause to the entire pavement.
+m I went up to talk to my father and talked to his lawyer.
+m Eva left without slamming the door. I would rather she had slammed it.
+* It may sound like a purchase. => Rodolfo offered a job, an office and a card with her name on it. The card was already printed.
+m My father offered me a badge. It already had my photo on it.
+- Niels has four hours of footage and forty seconds he promised to delete.
+* She may say no. => Niels and Eva watched the cut on the floor of the print works. She asked him to take out eighteen seconds. He took out forty.
+m Niels deleted the end of the film in front of me, without my asking again.
+m I cut forty seconds and the film came out whole.
+* Many people will see it. So will Eva. => The film came out at six, with the tears at the end. At seven Eva stopped answering.
+n Protest film moves the city
+m Niels released what he had promised to delete.
+m It was my most watched film. She did not watch it.
+* The protest goes unrecorded. => Niels wrote “do not touch” on the label and put the card in his grandmother’s type case.
+m I kept the footage. That is also a way of not asking.
+
+## vespera_urna
+T The eve of the vote
+L Marthe has to decide what to do with a napkin.
+O The napkin is in its plastic sleeve. The date is still missing.
+A The napkin spent the afternoon in the drawer.
+- One signed napkin, two speeches ready.
+* It brings down a promise and shows how it was negotiated. => The napkin made the front page, coffee stain and all.
+n Promise on a napkin makes the front page
+m I ended up on the front page with a coffee stain.
+* A guarantee gained, an innocence lost. => Gaspard signed another napkin. This time Marthe wrote the date.
+m I traded a napkin for a clinic. With a date.
+* Nothing changes. Gaspard still does not know whether you remember. => Marthe closed the drawer with the tip of her shoe.
+
+## conta_vencida
+T The bill on the table
+L The gas bill is overdue, there is only one oven and Nina has an order for tomorrow.
+O Vera put the bill in the middle of the table, under the salt cellar. Nobody asked for salt.
+A The bill dined alone. {ausente} was missing.
+- David explains the collective use of the oven. The baking tray is in the sink.
+* The bakery plan falls behind. => Nina took the notes out of the flour tin and paid. “This is not a donation. It is an invoice.”
+m I paid the gas with the bakery’s glass door.
+* It will have to be honoured. => Nina drew up a timetable on the back of the bill. Benedetto asked for Tuesdays.
+m We divided the oven in writing, on the back of the gas bill.
+* The question everyone avoids. => “How much do you leave at the union, David?” Lydia stopped sewing.
+m Nina asked about the money in front of Grandma.
+* The bill stays under the salt cellar. => Nina switched on the oven in the middle of the meeting. The smell of bread closed the agenda.
+- Everyone looks at David. So does the baking tray.
+* Admitting that the union gets a bigger share than the house. => David rolled up his sleeves, said the figure and washed the baking tray on both sides.
+m David washed the baking tray. On both sides.
+* The dishes stay in the sink. => David spoke for eleven minutes. Lydia timed him by her thread.
+m Eleven minutes of speech. The baking tray is still there.
+
+## recibo_noa
+T The receipt folded in four
+L Nora finds Tommaso at the market, with an audience.
+O Tommaso is telling the story of the ship. Nora knows the ending.
+A Nora waited ten minutes with the receipt in her hand. {ausente} did not appear.
+- The receipt is in her wallet. The whole market is listening.
+* You collect in public what you lost in public. => Nora read out the receipt with its date, amount and signature. The market fell into market silence: nobody weighed anything.
+* The question is worth more than the receipt. => Behind the orange stall, Nora asked: “am I your accountant?”
+* You lose the money and the last excuse to call. => Nora tore the receipt in four, along the folds. Tommaso gathered the pieces before the wind did.
+m Nora tore up the receipt. I kept the four pieces.
+m I tore up the receipt. Now I have no reason to wait for a call.
+- Tommaso has a good suit, four crowns and one chance.
+* Trading charm for a date. => “You are not my accountant. And I owe you forty-two crowns.” It was the most honest sentence of the year.
+m Tommaso said what I am to him. And paid the first instalment.
+* It works on almost everybody. => Tommaso made the market laugh. Not Nora.
+m Tommaso made a joke of what he owes me. Even the girl with the oranges laughed.
+
+## banca_nina
+T A stall with a patron
+L Gaspard offers Nina a covered stall, valid until the polls close.
+O Gaspard arrives with a one-page contract and a loaf with a bite out of it.
+A The offer stayed pinned under the basket. {ausente} was missing.
+- A covered stall, near the entrance. A favour with no name in the small print.
+* Sales improve. You owe Gaspard a favour. => Nina signed standing up, with flour on the pen.
+m I accepted Gaspard’s stall. The awning is lovely. The shade is his.
+* You may lose the stall. You may win the market. => “If it is good for me, it is good for the whole row.” Gaspard put his pen away slowly.
+m I asked for the rule to apply to everyone. Gaspard smiled with half his mouth.
+* You lose the opportunity. Your brother gains ammunition. => Nina returned the contract with a hole where the signature should be and called her brother.
+m Nina turned down the stall and told me first.
+
+## laudo_grafica
+T Two proofs in the same drawer
+L Somebody left a copy of the report at the print works. Céleste reads everything that comes under the door.
+O “The Doctor, 14 millimetres,” says the label on the photograph. Céleste knows her son’s handwriting.
+A The paper spent the day under the door.
+- A report in her son’s handwriting. The press is warm.
+* The city finds out. So does your son. => It ran on the front page: “The Doctor measures 14 millimetres”. Yves read it at the bakery.
+n Report warns of danger in the north wing
+m My mother published my report with my name on it. Without a single mistake.
+m I published against my son and in favour of his roof.
+* You lose the scoop. You may gain the son. => Céleste put the report on her son’s desk: “you have until I finish my coffee”.
+* More days. The wall does not wait for an edition. => Céleste filed the copy under D, for Doctor, and called Iris.
+m Céleste called me with a question that already carried its answer.
+- His mother’s coffee is going cold. The signature is his.
+* The laboratory may close. The name remains. => Yves revised the headline, cut an adverb and had it printed.
+n Scientist stands by report and calls for immediate works
+m I signed the Doctor in twelve-point type. My mother corrected nothing.
+* The same sentence he heard from Yvonne. => “One more week,” asked Yves. Céleste replied that walls cannot read calendars.
+
+## salao_duplo
+T Two bookings for the same hall
+L Luca’s rehearsal and the community supper share one key.
+O An open piano, thirty stacked plates and a single power socket.
+A The hall stayed locked. {ausente} was missing.
+- Luca has his guitar. Rosalie has her pot.
+* Nobody gets the whole hall. => They dined to the sound of the rehearsal. Benedetto missed two notes and nobody stopped eating long enough to notice.
+m We had supper in the hall with the rehearsal playing.
+m I played and nobody stopped eating. It was perfect.
+* The supper goes out to the pavement. => The supper went out to the pavement. The rehearsal was flawless and a little sad.
+m We served on the pavement. Bianca did not look out of the window.
+* Your son will understand. Or not. => Luca played in the street and drew more people than the hall can hold.
+m They sent me out to the street and the street sang along.
+
+## chave_arquivo
+T The room everyone says is empty
+L Three children, a key and a door that is not on the plans.
+O The key goes in. Nobody had been sure it would.
+A The door waited. {ausente} was missing.
+- The lock gives a quarter of a turn.
+* Once you know, it will be hard not to tell. => Tickets up to the ceiling and a thick book with names, dates and coins added up in pencil.
+m We opened the ticket room. There was a book with names and coins.
+* It stops being a children’s secret. => Teodoro held the key the way one holds a small bird. “Forty-one years,” he said.
+m A girl gave me back the key I lost forty-one years ago.
+- The book is heavy. Everyone is waiting for Benedetto to say something.
+* Speaking in public. He would rather play. => Benedetto put the book on the table and said a single sentence: “this belongs to everybody”.
+n Children find the railway workers’ fund ledger
+m I said one sentence in front of grown-ups. I did not get it wrong.
+* One more secret in the station. => They swore on the piano, the radio, the map and the boxes.
+m We swore to keep the book secret.
+
+## programa_seis
+T The six o’clock show
+L Louise has the script, Soleil has the aerial and somebody needs to press the button.
+O The red light is a painted shirt button. Louise turns pale all the same.
+A The six o’clock show had no six o’clock. {ausente} was missing.
+- Soleil holds up three fingers. Two. One.
+* There may be nobody listening. => “Good evening, Port-Lune!” Three windows in the street turned up the volume.
+n The six o’clock show goes on the air
+m I went on the air. Lydia turned up her radio. I heard it from here.
+m The radio worked and Louise said my name.
+* It will be perfect, and kept in a drawer. => They recorded eleven versions. The best was the third, with the dog.
+
+## valsa_nina
+T The waltz without a name
+L Luca finishes the song and Nina asks what it is called.
+O The last chord hangs in the rafters. “It’s beautiful,” says Nina. “Does it have a name?”
+A Luca played to the chairs. {ausente} was missing.
+- The guitar case is open. The ring is in there too.
+* You may hear a second no. => “Nina,” said Luca, and closed the case with his knee.
+* The music stays anonymous. So does he. => “Not yet.” Nina whistled the chorus all the way to the door.
+- The waltz has her name. So will the bakery.
+* Starting again is harder than refusing. => “Slowly,” said Nina. “And put that away.” Luca put it away.
+m She said slowly. I have never found a word so beautiful.
+* He may stop playing. => “The waltz I want. The rest, no.” Luca played it again, faster.
+m She kept the waltz and gave back the rest.
+m I said no again, and this time he listened.
+
+## forma_para_lavar
+T Tins to wash
+L Nina and Carlo are alone in the kitchen with forty loaves.
+O Nina baked forty loaves in the community kitchen’s oven. Carlo is washing the tins without being asked. They both know what a tin costs.
+A The tins dried in a stack. {ausente} was held up at the market.
+- She does her sums aloud. He tops up the till from his own pocket and has never said so aloud.
+* If it goes wrong, you lose the friend and the oven. => “Half and half,” said Carlo, the tin still dripping. Nina asked half of what. “Of everything that goes wrong,” he said, “and of the rest too.”
+* You will have to sit down. You never sit down. => “I would like to have dinner with you sitting down,” said Carlo. “Me sitting. You as you please.” He blushed to the ears, which on him is a long way.
+* Nothing ventured. Nothing happens either. => Carlo asked how the Audit Committee was. Nina said the Committee was sour, but growing. They talked about the sourdough the way one talks about a difficult relative.
+- Nina has a tape measure in her pocket and the habit of measuring everything twice.
+* A contract is a form of trust with small print. => Nina wrote the agreement on the back of a flour sack. Clause one: everyone washes their own tins. Carlo signed it and washed hers.
+k I signed a partnership on a flour sack. I have already broken clause one. She saw it and did not fine me.
+* Luca will find out. The whole market will find out. => “I’ll sit here,” said Nina, and pulled up a crate. Carlo turned off the tap. It had been years since anyone heard that kitchen quiet.
+k I had dinner on a crate. Carlo sat, ate and did not get up once to stir the pot. I think it was a declaration.
+* Not now is not a date on any calendar. => “Not now,” said Nina. “That is not a polite no. It really is not now.” Carlo answered that bread has its hour too, and gave back the clean tins.
+k Nina said not now and explained the now. I took the tins back dry. If people are fighting it is because they have not eaten, and we did not even fight.
+
+## fragata
+T Frigate Two
+L Tommaso has a new plan, and it has a ship’s name.
+O Tommaso has brought a new plan, with a ship’s name and three pages of projections. Frigate One went down with her money. This one is called Frigate Two.
+A Frigate Two never left the harbour. {ausente} did not appear.
+- Nora reads the first page with her eyes and the second with her stomach.
+* If he pays, you lose an argument. => Nora wrote a contract on the back of the projections. It had an amount, interest and a clause forbidding the names of ships.
+k I lent again, with a contract. Whoever reads the contract thinks I am clever. Whoever reads the date thinks I am something else.
+* He will have to come without the three pages. => “I am not boarding the ship,” said Nora. “Dinner, I will board. No projections.” Tommaso looked for something to do with his hands now that there was no paper in them.
+* The receipt was laminated for this very occasion. => “And the first one?” asked Nora, and opened the receipt on the table. She had had it laminated. The spray from the sea splashed it and spoiled nothing.
+- Tommaso has one pocket with coins and another with phrases.
+* It is little, and it is real. => Tommaso turned out his pocket and put the coins on top of the receipt. Nearly all of it was missing. Nora deducted it, dated it and initialled it. He asked to see the initials.
+k Tommaso emptied his pocket on top of the receipt. It was the smallest instalment of my career and the only one that made me want to cry.
+* It is a good phrase. That is the trouble with it. => “It is not a debt,” said Tommaso. “It is trust with an open date.” Nora asked him to write it down. He did. She filled in the date.
+k I asked him to write the phrase down and added the date. Now I have two receipts and no money.
+* The man with the ships will have to say he is afraid of water. => “I haven’t checked the price for two weeks,” said Tommaso, looking at the water. Nora checked it for him. They stayed a while with the number, which was ugly, and with their shoulders touching, which was not.
+k I told Nora that I am afraid of a number. She opened the number and held on to my sleeve.
+
+## cola_de_cartaz
+T Poster paste
+L Eva is putting up posters. Tommaso happens to be passing.
+O Eva is pasting up posters with a footnote. Tommaso happened to pass by, for the third time, with a bucket that was not his.
+A The posters dried crooked. {ausente} did not happen to pass by.
+- The coat is good, the paste is bad, and she has not looked at either of them yet.
+* You will have to defend an opinion to the last full stop. => “Note three contradicts note one,” said Tommaso. Eva stopped with the roller in the air. He was right, and more alarmed about it than she was.
+k I found a mistake in a footnote and a girl listened to me without my having smiled. I do not know how to use this.
+* It has worked before. => “The revolution has never had such beautiful handwriting,” said Tommaso. Eva answered that the handwriting was the printer’s.
+* The coat. => Tommaso held the bucket for nine posters. At the tenth the paste got on his coat. He made no comment, which in him is a form of screaming.
+- Eva is nineteen, has a roller full of paste and a sister who has lately been receiving cheese rolls from somebody.
+* Saying it first saves explaining it later. => “Thanks for the paste,” said Eva. “Footnote: it is only paste.” Tommaso said he had read it. This time he had.
+k Eva gave me a no with a footnote. It was the best-written no I have ever received.
+* A leaflet question: short, and with intent. => “How do you know my sister?” asked Eva. “From finance,” said Tommaso. She noted the hesitation, with a margin.
+k I asked about Nora and Tommaso said finance. Nobody blushes at finance.
+* He may think he has won something. => Eva put the roller in his hand and pointed at the next wall. Tommaso pasted the poster upside down. She thought it caught the eye better that way and left it.
+
+## varanda_das_irmas
+T The sisters’ balcony
+L Two sisters, one blanket and something to say.
+O The two sisters are on the balcony with a single blanket. Eva has put together the cheese rolls, the bucket of paste and the word finance.
+A The blanket stayed on the balcony and gathered dew. {ausente} was already asleep.
+- Eva wants nothing to do with Tommaso. That does not make the sentence any simpler.
+* It will hurt your sister more than the culprit. => “He turns up where I am putting up posters,” said Eva. “Three times. With a bucket.” Nora asked what colour the bucket was. Small questions are her kind.
+* Nora knows how to answer without answering. => “Are you all right with him?” asked Eva. Nora pulled the blanket over to her side. It was the first part of the answer.
+* The moon is hiding half as well. => Eva talked about the moon, which was half full. Nora agreed about the moon. They shared the blanket equally and the subject stayed in the middle.
+k I did not tell Nora. I write posters with sources for a whole city and could not say one sentence to my sister.
+- Nora marks apologies out of ten. She has no scale for this.
+* A simple sentence that took nine years. => “You come first,” said Nora, and gave back half the blanket. Eva asked before whom. “Before all the buckets.”
+k Nora said I come before all the buckets. I am going to put that on a poster, without a source.
+* You will hear your own sentence the moment you say it. => “And what did you do?” asked Nora. They both heard the question. Nora heard it first and had no way of fetching it back.
+k I told the truth and she asked what I had done. I put up posters, Nora. I was putting up posters.
+k I blamed Eva for something that was his. Nought out of ten, and the test was mine.
+
+## caixa_plantas
+T The box of plans
+L Rodolfo has found the plans of an old footbridge.
+O Rodolfo took the box with the footbridge plans out of the cupboard and put it in the middle of the dining table. He still has his coat on.
+A The box of plans sat alone on the table until coffee time. {ausente} did not come.
+- Yvonne looks at the box and does not ask what it is doing there.
+* The number will move in with him. => “How long?” asked Rodolfo. Yvonne answered in months. He did the sum again in tenders won that year. It came to two.
+* After this the name never leaves the room. => “Yves Sorel,” said Rodolfo, in the tone in which he reads out a bounced cheque. Yvonne closed the window. They live on the top floor and she closed the window all the same.
+* She will have to guess how much he knows. => Rodolfo closed the box slowly, as carefully as one handles china. He slept on the study sofa with the light on. Yvonne turned off the light at three.
+k Rodolfo found the footbridge and did not say a word. At three I turned off the study light. He was awake and let me turn it off.
+- The box is still open. Rodolfo is waiting on his feet.
+* The whole truth has a part that is his. => Yvonne told him from the first meeting onwards. She also told him about the nights she waited for dinner to go cold so as to eat alone. Rodolfo heard the second part sitting down.
+k Yvonne told me everything. I asked about Yves and she answered about me. The two of them were in the same sentence.
+k I told him. The footbridge held twenty tonnes. So did I.
+* It is true, and it is the smaller part. => “It ended fifteen years ago,” said Yvonne. Rodolfo noticed she had not said what it was that had ended.
+k She said it ended. I was left with one word and fifteen years to fill in.
+* It would be the fourth time. She unpacked the other three. => Yvonne came back with the small suitcase and put it next to the box. There was room on the table for both. Rodolfo did not fold any blouses.
+k I packed the suitcase for the fourth time. This time nobody folded the blouses.
+
+## margem_laudo
+T Page seven
+L Yves and Yvonne go over the north wing report.
+O Yves opened the north wing report at page seven. Yvonne brought her own ruler. The room has two chairs and both of them are still standing.
+A Page seven lay open on the bench. {ausente} sent word that the site was running late.
+- The crack has opened two tenths since last month. They both saw it and neither said so.
+* It is the safest subject in the room. => They talked about millimetres for twenty minutes. Yvonne pointed out a comma. Yves thanked her for the comma with more ceremony than it required.
+* Waiting for the answer is the dangerous part. => “And you, how are you?” asked Yvonne. Yves measured the question. It had five words and no margin of error.
+k Yvonne asked how I was and put down her ruler to listen. I answered with the temperature of the room.
+* Said aloud, the agreement begins to exist. => “We both know what is on this page,” said Yvonne. The sentence fitted more than one page. Yves closed the report with his finger inside.
+k Yvonne reminded me of what we know. She said we both. She had not used that word for years, and she used it for this.
+- The instrument beeps. Yves switches off the beep and leaves his hand on the button.
+* The company will hate it. Her name goes with it. => “We both sign and we hand it in tomorrow,” said Yves. Yvonne asked for until Friday. For the first time the date had a day of the week.
+k Yves wants both names on the report. I asked for until Friday. I spent the night counting how many engineers would fit between our names.
+* The crack does not mind being used as an excuse. => “The Doctor had a difficult night,” said Yves, and showed her the graph. Yvonne knows that man: when he gives a crack a name, it is another crack he means.
+* Keeping it is one thing. Saying so is another. => “I still have the plan of the footbridge,” said Yves. “Folded wrong,” said Yvonne. She remembered the fold.
+k He kept the plan of the footbridge. I said it was folded wrong. It was only to say that I remembered too.
+
+## guarda_chuva
+T Rodolfo’s mother’s umbrella
+L Rodolfo brings Iris news of a vacant ground floor, in the rain.
+O Rodolfo came to say there is a vacant ground floor in the street by the bank. He could have sent word. It is raining outside, and Iris is looking in the cupboard for an umbrella she knows she does not have.
+A The rain stopped at six. {ausente} did not appear and the ground floor is still vacant.
+- The umbrella was his mother’s. The handle is cracked and it has never left the family.
+* One Italian shoe. => Rodolfo hung the umbrella on the back of her chair, said “it was my mother’s” and went out into the rain in Italian shoes.
+k I lent Iris my mother’s umbrella and came home soaked. I said it was a building site.
+* It is a small umbrella. => “I will walk you to the corner,” said Rodolfo. Iris looked at the umbrella, which was made for a person and a half.
+* That is what you came for. Or so you told yourself. => Rodolfo talked about floor space, deposit and terms. Iris wrote it all down. When he left the rain had stopped and neither of them had mentioned the rain.
+k Rodolfo Varelli brought a price, a floor area and no compliments. It was the first conversation with him I have enjoyed.
+- Iris counts the exits, out of habit. It is raining in all of them.
+* Tomorrow is a date. Dates make conversation. => “I will return it tomorrow,” said Iris. She wrote “Varelli” on a pharmacy label and stuck it on the handle, over the crack.
+k I took home an umbrella that was not mine. I opened it in the kitchen to dry. Mum asked whose it was and I said: the rain’s.
+* Two blocks and a wet white coat. => “I am not saying it is dangerous,” said Iris. “I am saying I prefer to get wet.” And off she went. Rodolfo stood on the step with a dry umbrella.
+k She preferred the rain. It was twenty years since anyone had refused something of mine to my face.
+* You write. He signs. Nobody owes a favour. => Iris wrote on a prescription pad: “one black umbrella, cracked handle, to be returned”. Rodolfo signed underneath and asked for a copy.
+k I signed a prescription for an umbrella. I carry the copy in my wallet, next to the insurance.
+
+## fila_do_pao
+T The bread queue
+L Lydia has heard something, and Céleste is in front of her in the queue.
+O Lydia has heard that Nina did not accept the ring. She is in the queue behind Céleste, who only asked whether it was going to rain.
+A The queue moved on without {ausente}. So did the rumour.
+- She did not see it. She heard it from someone who may have. It is a long queue.
+* Tomorrow the story comes back bigger and without the “I don’t know”. => “I am not saying anything,” said Lydia, and said it. Céleste moved one step up the queue without needing to.
+* You keep the sentence in your mouth all the way home. => “It is going to rain,” said Lydia. There was not a cloud. Céleste looked at the sky, looked at her neighbour and bought one extra loaf for whenever she felt like talking.
+k I did not repeat what I had heard. I talked about the weather. Anyone who sews knows where to stop the thread.
+- All her life Céleste has printed what other people said. She knows what a line weighs.
+* The conversation loses its fun. => “Who saw it?” asked Céleste. Lydia thought about it and found that nobody had. A no said in private has no audience. The story stayed right there, among the bread rings, with nobody to carry it.
+* You did not think so. Now you do. => “I always thought so,” said Céleste, who never had. Now there were two people who were certain and no witnesses.

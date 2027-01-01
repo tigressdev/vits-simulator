@@ -1,0 +1,14 @@
+# Railway, older format. Railway stopped accepting it for new services (cutoff 2027-01-01): use .railway/railway.ts or the dashboard.
+# Kept because it documents every setting in one place. See docs/v05/DEPLOY_RAILWAY.md
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+watchPatterns = ["/data/**", "/vits/**", "/product/**", "/deployment/**", "/Dockerfile", "/pyproject.toml"]
+
+[deploy]
+numReplicas = 1
+healthcheckPath = "/health"
+healthcheckTimeout = 60
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
+requiredMountPath = "/var/data"

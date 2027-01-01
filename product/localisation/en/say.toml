@@ -1,0 +1,16 @@
+# English counterpart of data/story_v03/narrative_templates/say.toml (the parts people remember). Same tables, same order.
+[memorias]
+descobriu = ["I found out something about {alvo}. The city stayed exactly where it was, which I thought was bad manners.", "I discovered what {alvo} had not told me. I washed a cup that was already clean.", "Now I know. I went back over the last few months in my head and {alvo} was in all of them, slightly out of place.", "I heard about {alvo}. The worst part was understanding conversations I had already forgotten."]
+confessou = ["I told {alvo} the truth. I thought I would walk out lighter. I did.", "I told {alvo} everything. The sentence had twelve words. I rehearsed forty.", "{alvo} asked and I answered. It was a long time since those two things had happened in the same conversation."]
+promessa = ["{alvo} said “soon”. I kept the word and it expired on the shelf.", "I waited for {alvo} to keep that word. I stopped waiting on a Tuesday, without ceremony.", "{alvo} promised with a hand on my shoulder. The hand went away. The shoulder remembers."]
+procurou = ["I opened one of {alvo}’s drawers. There was only a drawer. I closed it more carefully than I had opened it.", "I searched and found nothing. I put everything back tidier than it was, which is how people find out who has been searching.", "I went through {alvo}’s pockets. I found a coin, a button and my own face in the mirror."]
+carta = ["A letter came from {alvo}. I read it standing up. Then I sat down and read it.", "{alvo} wrote. The handwriting has aged less than we have.", "A letter from {alvo}. I kept the envelope too, because it was the envelope that came all this way."]
+[rastros]
+recibo = "In {nome}’s pocket there is a bill for two coffees."
+guarda_chuva = "The umbrella {nome} brought home belongs to nobody in this house."
+flor = "There is a petal on {nome}’s coat. No flowers came to this house."
+horario = "{nome} said they left at five. The doorman said four."
+perfume = "{nome}’s coat came back smelling of another house."
+telefone = "{nome}’s phone lit up, face down on the table."
+bilhete = "Inside {nome}’s book there is an unsigned note with a great many commas."
+carta = "A letter for {nome}, in the handwriting of someone who learned to write slowly."

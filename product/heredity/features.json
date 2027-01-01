@@ -1,0 +1,401 @@
+{
+  "vit.amalia": {
+    "skin": "peach",
+    "hair": "blond",
+    "eyes": "blue",
+    "texture": "wavy",
+    "face": "oval",
+    "detail": "clear",
+    "carried": [
+      "ivory",
+      "chestnut",
+      "straight",
+      "long"
+    ]
+  },
+  "vit.otavio": {
+    "skin": "ivory",
+    "hair": "blond",
+    "eyes": "grey",
+    "texture": "wavy",
+    "face": "long",
+    "detail": "clear",
+    "carried": [
+      "peach",
+      "chestnut",
+      "blue"
+    ]
+  },
+  "vit.beatriz": {
+    "skin": "peach",
+    "hair": "blond",
+    "eyes": "blue",
+    "texture": "wavy",
+    "face": "oval",
+    "detail": "clear",
+    "carried": [
+      "long"
+    ]
+  },
+  "vit.ines": {
+    "skin": "ivory",
+    "hair": "blond",
+    "eyes": "green",
+    "texture": "wavy",
+    "face": "long",
+    "detail": "clear",
+    "carried": [
+      "chestnut",
+      "blue",
+      "straight"
+    ]
+  },
+  "vit.tomas": {
+    "skin": "ivory",
+    "hair": "blond",
+    "eyes": "green",
+    "texture": "wavy",
+    "face": "long",
+    "detail": "clear",
+    "carried": [
+      "chestnut",
+      "blue",
+      "freckles"
+    ]
+  },
+  "vit.lia": {
+    "skin": "peach",
+    "hair": "blond",
+    "eyes": "blue",
+    "texture": "wavy",
+    "face": "long",
+    "detail": "clear",
+    "carried": [
+      "ivory",
+      "green"
+    ]
+  },
+  "vit.raul": {
+    "skin": "olive",
+    "hair": "espresso",
+    "eyes": "green",
+    "texture": "wavy",
+    "face": "square",
+    "detail": "clear",
+    "carried": [
+      "peach",
+      "chestnut",
+      "hazel",
+      "straight",
+      "oval"
+    ]
+  },
+  "vit.yara": {
+    "skin": "peach",
+    "hair": "espresso",
+    "eyes": "green",
+    "texture": "straight",
+    "face": "square",
+    "detail": "clear",
+    "carried": [
+      "chestnut",
+      "hazel",
+      "oval"
+    ]
+  },
+  "vit.noa": {
+    "skin": "peach",
+    "hair": "espresso",
+    "eyes": "green",
+    "texture": "wavy",
+    "face": "square",
+    "detail": "clear",
+    "carried": [
+      "olive",
+      "chestnut",
+      "hazel",
+      "straight",
+      "oval"
+    ]
+  },
+  "vit.caue": {
+    "skin": "peach",
+    "hair": "espresso",
+    "eyes": "hazel",
+    "texture": "straight",
+    "face": "oval",
+    "detail": "clear",
+    "carried": [
+      "olive",
+      "chestnut",
+      "green"
+    ]
+  },
+  "vit.eva": {
+    "skin": "peach",
+    "hair": "chestnut",
+    "eyes": "green",
+    "texture": "straight",
+    "face": "square",
+    "detail": "clear",
+    "carried": [
+      "olive",
+      "espresso",
+      "oval"
+    ]
+  },
+  "vit.sol": {
+    "skin": "olive",
+    "hair": "espresso",
+    "eyes": "hazel",
+    "texture": "straight",
+    "face": "oval",
+    "detail": "clear",
+    "carried": [
+      "peach",
+      "chestnut",
+      "brown"
+    ]
+  },
+  "vit.lidia": {
+    "skin": "peach",
+    "hair": "copper",
+    "eyes": "blue",
+    "texture": "curly",
+    "face": "oval",
+    "detail": "freckles",
+    "carried": [
+      "ivory",
+      "hazel",
+      "clear"
+    ]
+  },
+  "vit.rosa": {
+    "skin": "ivory",
+    "hair": "copper",
+    "eyes": "green",
+    "texture": "curly",
+    "face": "oval",
+    "detail": "freckles",
+    "carried": [
+      "peach",
+      "hazel",
+      "round"
+    ]
+  },
+  "vit.davi": {
+    "skin": "ivory",
+    "hair": "copper",
+    "eyes": "green",
+    "texture": "curly",
+    "face": "oval",
+    "detail": "freckles",
+    "carried": [
+      "peach",
+      "hazel",
+      "round",
+      "clear"
+    ]
+  },
+  "vit.nina": {
+    "skin": "ivory",
+    "hair": "copper",
+    "eyes": "hazel",
+    "texture": "curly",
+    "face": "round",
+    "detail": "freckles",
+    "carried": [
+      "peach",
+      "blue"
+    ]
+  },
+  "vit.bento": {
+    "skin": "peach",
+    "hair": "copper",
+    "eyes": "blue",
+    "texture": "curly",
+    "face": "oval",
+    "detail": "freckles",
+    "carried": [
+      "green",
+      "round"
+    ]
+  },
+  "vit.vera": {
+    "skin": "peach",
+    "hair": "copper",
+    "eyes": "blue",
+    "texture": "wavy",
+    "face": "oval",
+    "detail": "clear",
+    "carried": [
+      "ivory",
+      "chestnut",
+      "hazel",
+      "curly",
+      "round",
+      "freckles"
+    ]
+  },
+  "vit.celia": {
+    "skin": "ivory",
+    "hair": "chestnut",
+    "eyes": "blue",
+    "texture": "wavy",
+    "face": "long",
+    "detail": "freckles",
+    "carried": [
+      "peach",
+      "green",
+      "straight",
+      "oval"
+    ]
+  },
+  "vit.ivo": {
+    "skin": "peach",
+    "hair": "brown",
+    "eyes": "blue",
+    "texture": "straight",
+    "face": "long",
+    "detail": "freckles",
+    "carried": [
+      "ivory",
+      "chestnut",
+      "green",
+      "wavy",
+      "oval",
+      "clear"
+    ]
+  },
+  "vit.marta": {
+    "skin": "ivory",
+    "hair": "brown",
+    "eyes": "green",
+    "texture": "straight",
+    "face": "oval",
+    "detail": "freckles",
+    "carried": [
+      "chestnut",
+      "blue",
+      "long",
+      "clear"
+    ]
+  },
+  "vit.nilo": {
+    "skin": "ivory",
+    "hair": "chestnut",
+    "eyes": "blue",
+    "texture": "wavy",
+    "face": "oval",
+    "detail": "freckles",
+    "carried": [
+      "peach",
+      "green",
+      "straight",
+      "long"
+    ]
+  },
+  "vit.malu": {
+    "skin": "ivory",
+    "hair": "brown",
+    "eyes": "blue",
+    "texture": "wavy",
+    "face": "long",
+    "detail": "freckles",
+    "carried": [
+      "chestnut",
+      "green",
+      "straight",
+      "oval",
+      "clear"
+    ]
+  },
+  "vit.ada": {
+    "skin": "peach",
+    "hair": "chestnut",
+    "eyes": "green",
+    "texture": "wavy",
+    "face": "oval",
+    "detail": "freckles",
+    "carried": [
+      "blue",
+      "clear"
+    ]
+  },
+  "vit.teo": {
+    "skin": "olive",
+    "hair": "brown",
+    "eyes": "brown",
+    "texture": "curly",
+    "face": "long",
+    "detail": "clear",
+    "carried": [
+      "wavy"
+    ]
+  },
+  "vit.bia": {
+    "skin": "peach",
+    "hair": "espresso",
+    "eyes": "brown",
+    "texture": "curly",
+    "face": "long",
+    "detail": "clear",
+    "carried": [
+      "olive",
+      "brown",
+      "square"
+    ]
+  },
+  "vit.gael": {
+    "skin": "olive",
+    "hair": "brown",
+    "eyes": "brown",
+    "texture": "curly",
+    "face": "square",
+    "detail": "clear",
+    "carried": [
+      "espresso",
+      "hazel",
+      "long"
+    ]
+  },
+  "vit.iris": {
+    "skin": "olive",
+    "hair": "brown",
+    "eyes": "brown",
+    "texture": "curly",
+    "face": "long",
+    "detail": "freckles",
+    "carried": [
+      "hazel",
+      "wavy",
+      "clear"
+    ]
+  },
+  "vit.luca": {
+    "skin": "olive",
+    "hair": "brown",
+    "eyes": "brown",
+    "texture": "curly",
+    "face": "long",
+    "detail": "clear",
+    "carried": [
+      "espresso",
+      "square"
+    ]
+  },
+  "vit.lua": {
+    "skin": "olive",
+    "hair": "brown",
+    "eyes": "brown",
+    "texture": "curly",
+    "face": "square",
+    "detail": "clear",
+    "carried": [
+      "peach",
+      "hazel",
+      "long",
+      "freckles"
+    ]
+  }
+}

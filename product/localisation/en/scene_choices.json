@@ -1,0 +1,637 @@
+{
+  "prata_jantar": {
+    "title": "The family silver. Between courses, Béatrice spots her mother’s monogram on Rodolfo’s fork.",
+    "choices": {
+      "garfo": {
+        "pedir": "Ask quietly for the silver back",
+        "confessar": "Admit selling it before the whole table",
+        "improvisar": "Invent a family custom of eating by hand",
+        "passar": "Pass the rice and say nothing"
+      },
+      "reacao_amalia": {
+        "acolher": "Thank him for the roof and ask for pudding",
+        "retirar_se": "Leave the table with perfect manners"
+      }
+    }
+  },
+  "prata_inventario": {
+    "title": "The inventory. Ottavio taps his pencil. “Twenty-three pieces missing.”",
+    "choices": {
+      "conta": {
+        "contar_irmao": "Tell only her brother",
+        "despistar": "Blame the polish again"
+      }
+    }
+  },
+  "duas_escrituras": {
+    "title": "Two deeds. David asks if Inès is coming. She has yet to break the seal.",
+    "choices": {
+      "envelope": {
+        "levar": "Take both deeds to the assembly",
+        "contar_pai": "Hand them to Father and admit reading them",
+        "mostrar_davi": "Show David alone",
+        "guardar": "Stay home with the papers"
+      }
+    }
+  },
+  "envelope_pai": {
+    "title": "Cold tea. “You might have warned me,” Ottavio says.",
+    "choices": {
+      "conversa": {
+        "escutar": "Ask what she found",
+        "cobrar_lealdade": "Demand family loyalty"
+      }
+    }
+  },
+  "protesto_varela": {
+    "title": "The protest. Eva’s father is at the window. The megaphone is live.",
+    "choices": {
+      "porta": {
+        "megafone": "Read the contract aloud",
+        "subir": "Go upstairs to talk",
+        "dispersar": "Call off the protest for today"
+      },
+      "resposta": {
+        "escutar_filha": "Hang up and listen to Eva",
+        "advogado": "Put the call on speaker",
+        "propaganda": "Offer her the corporate outreach job"
+      },
+      "camera": {
+        "perguntar": "Show Eva the cut first",
+        "publicar_tudo": "Release the entire film",
+        "arquivar": "Keep it off the record"
+      }
+    }
+  },
+  "vespera_urna": {
+    "title": "The night before. The napkin is safe inside a sleeve. The date is missing.",
+    "choices": {
+      "guardanapo": {
+        "divulgar": "Send it to the press",
+        "negociar": "Trade silence for a public pledge to the clinic",
+        "engavetar": "Leave it in the drawer"
+      }
+    }
+  },
+  "conta_vencida": {
+    "title": "An overdue bill. Vera slides it under the salt cellar. Nobody reaches for salt.",
+    "choices": {
+      "forno": {
+        "pagar": "Use bakery funds",
+        "acordo": "Share oven costs and chores",
+        "cobrar_davi": "Ask David about his union dues",
+        "sair_da_mesa": "Leave to bake"
+      },
+      "louca": {
+        "lavar": "Wash the tin and name the sum",
+        "discurso": "Explain the strike fund"
+      }
+    }
+  },
+  "recibo_noa": {
+    "title": "The receipt. Tommaso tells his ship story. Nora knows the ending.",
+    "choices": {
+      "cobranca": {
+        "cobrar_publico": "Read it aloud",
+        "cobrar_canto": "Ask privately where they stand",
+        "rasgar": "Tear it up and walk away"
+      },
+      "resposta_tomas": {
+        "assumir": "Admit how he feels and offer instalments",
+        "piada": "Joke and promise Monday"
+      }
+    }
+  },
+  "banca_nina": {
+    "title": "A market stall. Gaspard arrives with a one-page agreement.",
+    "choices": {
+      "oferta": {
+        "aceitar": "Accept the stall",
+        "contrato": "Demand equal terms for all",
+        "contar_davi": "Refuse and tell David"
+      }
+    }
+  },
+  "laudo_grafica": {
+    "title": "Fourteen millimetres. Céleste sets the report beside the printing press.",
+    "choices": {
+      "publicar": {
+        "publicar_laudo": "Publish with the signature",
+        "dar_prazo": "Give Yves until tonight",
+        "verificar": "Seek a second source"
+      },
+      "ivo_assume": {
+        "assinar": "Publish under his own name",
+        "pedir_tempo": "Ask for another week"
+      }
+    }
+  },
+  "salao_duplo": {
+    "title": "Double booking. One piano, thirty plates and a single power socket.",
+    "choices": {
+      "chave": {
+        "dividir": "Serve supper with music",
+        "prioridade_sino": "Keep the bell rehearsal",
+        "ceder": "Move the musicians outside"
+      }
+    }
+  },
+  "chave_arquivo": {
+    "title": "The archive. Against all expectations the key turns.",
+    "choices": {
+      "porta": {
+        "abrir": "Go in and read",
+        "chamar_teo": "Fetch Teodoro"
+      },
+      "livro": {
+        "contar_adultos": "Bring the book to the assembly",
+        "segredo_nosso": "Keep it between the four of them"
+      }
+    }
+  },
+  "programa_seis": {
+    "title": "The six o’clock show. The red light is a painted shirt button.",
+    "choices": {
+      "botao": {
+        "ao_vivo": "Go live",
+        "gravar": "Record it for later"
+      }
+    }
+  },
+  "valsa_nina": {
+    "title": "The waltz. Nina asks what the piece is called.",
+    "choices": {
+      "nome": {
+        "dizer_nome": "Say it is called Nina",
+        "sem_nome": "Leave it unnamed"
+      },
+      "resposta_nina": {
+        "tentar": "Take it slowly, without a ring",
+        "amigos": "Choose the music and decline the proposal"
+      }
+    }
+  },
+  "bilhete_de_volta": {
+    "title": "Return ticket. Amélie asks the time of a train that no longer runs.",
+    "choices": {
+      "plataforma": {
+        "mostrar": "Show the ticket",
+        "varrer": "Brush off the bench and offer her a seat"
+      },
+      "amalia_bilhete": {
+        "ainda_vale": "Ask if the return is still valid",
+        "a_casa": "Talk about the leaking roof and Ottavio",
+        "por_que_sozinho": "Ask why he left alone"
+      }
+    }
+  },
+  "segundo_sobrenome": {
+    "title": "The second surname. Iris turns the paper face down.",
+    "choices": {
+      "papel": {
+        "regra": "Keep the relationship strictly clinical",
+        "data": "Pick a day to ask at home",
+        "carta": "Write a letter and keep it"
+      }
+    }
+  },
+  "plataforma_do_avo": {
+    "title": "Grandfather’s platform. Teodoro announces each arrival by platform number.",
+    "choices": {
+      "teo_ouve": {
+        "dizer_o_que_viu": "Tell her only what he saw",
+        "mandar_a_mae": "Refer her to her mother"
+      }
+    }
+  },
+  "nome_na_lista_do_sino": {
+    "title": "The bell register. One name stands out on the open page.",
+    "choices": {
+      "letra_p": {
+        "perguntar": "Ask why his name is there",
+        "esperar": "Close the book and offer an arm"
+      },
+      "bia_responde": {
+        "contar": "Explain the entry",
+        "pedir_tempo": "Ask for time until Sunday",
+        "defender": "Defend a mother’s decision"
+      }
+    }
+  },
+  "voz_em_la_menor": {
+    "title": "A voice in A minor. Luca rehearses the song that follows the bell.",
+    "choices": {
+      "coreto": {
+        "contar": "Reveal that Father is alive",
+        "dias_ruins": "Mention the bad days only",
+        "aplaudir": "Simply applaud"
+      },
+      "luca_ouve": {
+        "a_voz": "Ask what his voice sounds like",
+        "raiva": "Ask how long she knew",
+        "ela": "Ask how she felt"
+      }
+    }
+  },
+  "duas_saidas": {
+    "title": "Two exits. Rodolfo appears at closing time with a polished excuse.",
+    "choices": {
+      "cadeira": {
+        "frase_inteira": "Give a clear refusal",
+        "devagar": "Set the distance herself",
+        "ocupada": "Say she is busy"
+      },
+      "raul_porta": {
+        "respeitar": "Respect the answer",
+        "discutir_metragem": "Try to negotiate"
+      }
+    }
+  },
+  "a_parte_que_cabe": {
+    "title": "What can be told. Ada has spent ten minutes talking about signals.",
+    "choices": {
+      "quanto": {
+        "uma_noite": "Mention one night without details",
+        "plantao_da_semana": "Discuss the shifts"
+      },
+      "ada_ouve": {
+        "esperar": "Stay without questions",
+        "dizer_o_limite": "Stay and admit needing help"
+      }
+    }
+  },
+  "vagao_aceso": {
+    "title": "The illuminated carriage. Ada has the key to six dark compartments.",
+    "choices": {
+      "painel": {
+        "acender": "Light a carriage for Iris",
+        "manutencao": "Explain the brakes",
+        "solidao": "Admit looking forward to her visits"
+      },
+      "iris_no_vagao": {
+        "ficar": "Sit and ask when it leaves",
+        "levantar": "Go home early",
+        "pedir_calma": "Ask to go slowly"
+      }
+    }
+  },
+  "mais_um_prato": {
+    "title": "One extra plate. Iris brings Ada to dinner.",
+    "choices": {
+      "apresentar": {
+        "a_palavra": "Name the relationship",
+        "amiga": "Introduce Ada as a friend"
+      },
+      "bia_prato": {
+        "servir": "Serve Ada first",
+        "perguntas": "Ask the usual questions",
+        "reuniao": "Set a date to think it over"
+      }
+    }
+  },
+  "quinta_as_quatro": {
+    "title": "Thursday at four. Bianca has one item on her agenda.",
+    "choices": {
+      "item_unico": {
+        "convidar_as_duas": "Invite both to the bell ceremony",
+        "nao_entendo": "Admit uncertainty and promise support"
+      }
+    }
+  },
+  "duas_mesas": {
+    "title": "Two tables. Gaspard booked a secluded dinner to discuss a market stall.",
+    "choices": {
+      "vela": {
+        "separar": "Separate business and dinner",
+        "so_o_jantar": "Accept dinner alone",
+        "nenhum": "Decline both"
+      },
+      "gael_escolhe": {
+        "manter_ponto": "Guarantee the stall in writing",
+        "condicao": "Tie it to the election"
+      }
+    }
+  },
+  "forma_para_lavar": {
+    "title": "Forty loaves. Carlo is still washing Nina’s tins.",
+    "choices": {
+      "pia": {
+        "sociedade": "Propose equal partnership",
+        "convidar": "Invite her to dinner",
+        "lavar": "Ask about the yeast"
+      },
+      "nina_conta": {
+        "por_escrito": "Put the partnership in writing",
+        "sentar": "Accept and pick a chair",
+        "agora_nao": "Decline for now"
+      }
+    }
+  },
+  "caixa_do_violao": {
+    "title": "The guitar case. Nina still comes to rehearsal.",
+    "choices": {
+      "alianca": {
+        "perguntar_baixo": "Ask quietly",
+        "tocar": "Play",
+        "vender": "Sell"
+      },
+      "nina_alianca": {
+        "queria_ser_perguntada": "Ask to be consulted",
+        "cantar_junto": "Sing along",
+        "ultimo_ensaio": "Make this the last rehearsal"
+      }
+    }
+  },
+  "porta_de_vidro": {
+    "title": "The glass door. A loan agreement waits inside the bank.",
+    "choices": {
+      "contrato": {
+        "assinar_sozinha": "Sign alone",
+        "com_fiador": "Ask Rosalie to guarantee it",
+        "esperar": "Ask for a month"
+      }
+    }
+  },
+  "oitava_ponta": {
+    "title": "The eighth ray. Soleil draws a sun with seven points and asks about her father.",
+    "choices": {
+      "lapis": {
+        "uma_parte": "Tell a small truth",
+        "dez_anos": "Promise an answer at ten",
+        "parafuso": "Ask about the radio"
+      },
+      "sol_pensa": {
+        "a_lapis": "Add a ray in pencil",
+        "ele_conserta": "Ask if he fixes things"
+      }
+    }
+  },
+  "peca_do_radio": {
+    "title": "A broken radio. Gaspard came for a school photograph. Soleil needs help.",
+    "choices": {
+      "alicate": {
+        "sentar_no_chao": "Sit and hold the aerial",
+        "comprar_radio": "Buy a new radio",
+        "ir_embora": "Say he is late"
+      },
+      "sol_cobra": {
+        "cobrar": "Ask for two screws",
+        "orelha": "Ask about their matching ears"
+      }
+    }
+  },
+  "mapa_com_linha_solta": {
+    "title": "A loose line. Luna draws the family tree.",
+    "choices": {
+      "linha": {
+        "pontilhar": "Draw a dotted line",
+        "comparar": "Compare family features"
+      },
+      "sol_confere": {
+        "amigas": "Ask for a line between friends",
+        "guardar_mapa": "Fold the map away"
+      }
+    }
+  },
+  "cha_de_terca": {
+    "title": "Tuesday tea. Amélie has questions for Tommaso about Nora.",
+    "choices": {
+      "quem_e": {
+        "namorada": "Introduce his girlfriend",
+        "contadora": "Call her the accountant",
+        "acucareiro": "Knock over the sugar bowl"
+      },
+      "noa_xicara": {
+        "ficar_para_o_cha": "Stay for tea",
+        "apresentar_se": "Introduce herself",
+        "ir_embora": "Thank them and leave"
+      }
+    }
+  },
+  "fragata": {
+    "title": "The frigate. Another grand plan with a ship’s name.",
+    "choices": {
+      "projecao": {
+        "com_contrato": "Offer a small loan with a deadline",
+        "jantar_sem_plano": "Decline the plan and invite him to dinner",
+        "cobrar": "Ask about the first ship"
+      },
+      "tomas_le": {
+        "pagar_um_pouco": "Pay what he can",
+        "frase": "Call debt a form of trust",
+        "vergonha": "Admit avoiding the figures"
+      }
+    }
+  },
+  "cola_de_cartaz": {
+    "title": "The posters. Tommaso happens to walk by as Eva brushes on paste.",
+    "choices": {
+      "balde": {
+        "ler_a_nota": "Discuss the footnote",
+        "charme": "Compliment her handwriting",
+        "segurar_balde": "Hold the bucket quietly"
+      },
+      "eva_olha": {
+        "rodape_do_nao": "Make clear this is only help",
+        "perguntar_da_irma": "Ask how he knows Nora",
+        "mais_um_cartaz": "Hand him the roller"
+      }
+    }
+  },
+  "varanda_das_irmas": {
+    "title": "The balcony. Two sisters share one blanket.",
+    "choices": {
+      "manta": {
+        "contar": "Mention his chance visits",
+        "perguntar": "Ask how things are with him",
+        "calar": "Talk about the moon"
+      },
+      "noa_manta": {
+        "do_seu_lado": "Put her sister first",
+        "culpar": "Blame Eva for his visits"
+      }
+    }
+  },
+  "copo_agua": {
+    "title": "The bedside glass. Yvonne has filled it every night since the hospital.",
+    "choices": {
+      "copo": {
+        "encher": "Fill it as usual",
+        "guardar": "Put it away",
+        "sentar": "Sit with him"
+      },
+      "cabeceira": {
+        "agradecer": "Thank her for four years of water",
+        "calar": "Turn towards the wall",
+        "perguntar": "Ask when she became sad"
+      }
+    }
+  },
+  "trinta_e_cinco": {
+    "title": "Thirty-five years. The family gathers for the anniversary toast.",
+    "choices": {
+      "brinde": {
+        "nome": "Begin with her name",
+        "colar": "Give a necklace with the receipt",
+        "obra": "Tell his own success story"
+      },
+      "resposta": {
+        "versao": "Tell her side with figures",
+        "dancar": "Ask him to dance",
+        "pratos": "Clear the dishes early"
+      }
+    }
+  },
+  "caixa_plantas": {
+    "title": "The plans. Rodolfo lays the old footbridge drawings on the table.",
+    "choices": {
+      "caixa": {
+        "quanto_tempo": "Ask how long it lasted",
+        "nome_dele": "Say Yves’s name",
+        "fechar": "Sleep in the office"
+      },
+      "yara_responde": {
+        "inteira": "Tell the whole story",
+        "acabou": "Say it ended fifteen years ago",
+        "mala": "Fetch the small suitcase"
+      }
+    }
+  },
+  "margem_laudo": {
+    "title": "Page seven. Yvonne brings a ruler to Yves’s report.",
+    "choices": {
+      "regua": {
+        "milimetros": "Stick to millimetres",
+        "como_vai": "Ask how he is and wait",
+        "mesmo_silencio": "Recall their shared silence"
+      },
+      "ivo_responde": {
+        "publicar": "Propose signing together",
+        "doutora": "Return to formalities",
+        "pagina_dobrada": "Admit keeping the drawings"
+      }
+    }
+  },
+  "pauta_do_almoco": {
+    "title": "The fourth item. Marthe reads the lunch agenda.",
+    "choices": {
+      "quarto_item": {
+        "desculpa_por_extenso": "Apologise in full",
+        "levar_doutora": "Invite Marthe to measure the crack tonight",
+        "recorrer": "Appeal the decision"
+      }
+    }
+  },
+  "guarda_chuva": {
+    "title": "The umbrella. Rodolfo came to discuss a vacant property in the rain.",
+    "choices": {
+      "chuva": {
+        "emprestar": "Lend the umbrella and leave",
+        "companhia": "Offer company to the corner",
+        "aluguel": "Discuss rent alone"
+      },
+      "iris_recebe": {
+        "devolver_amanha": "Promise to return it tomorrow",
+        "chuva_mesmo": "Walk in the rain",
+        "recibo": "Accept against a receipt"
+      }
+    }
+  },
+  "terreo": {
+    "title": "Ground floor. The keys are on the table. The rent is negotiable.",
+    "choices": {
+      "chaves": {
+        "contrato_publico": "Demand a public lease",
+        "do_jeito_dele": "Take the keys and defer the price",
+        "outro_lugar": "Ask the council for the school hall"
+      }
+    }
+  },
+  "guarda_chuva_no_canto": {
+    "title": "In the corner. Yvonne recognises an umbrella in the clinic.",
+    "choices": {
+      "rachadura": {
+        "nao_dizer": "Speak only of sleep",
+        "perguntar": "Ask who owns it",
+        "levar_embora": "Take it on the way out"
+      },
+      "iris_medica": {
+        "explicar": "Explain the loan",
+        "encaminhar": "Refer her elsewhere",
+        "so_medicina": "Stick to medicine"
+      }
+    }
+  },
+  "envelope_bege": {
+    "title": "The beige envelope. Rodolfo slides it across the café table.",
+    "choices": {
+      "envelope": {
+        "devolver": "Return it and ask him to check first",
+        "com_regra": "Accept with terms and a deadline",
+        "gastar_com_outros": "Spend it on clinic supplies"
+      },
+      "raul_ouve": {
+        "convidar": "Ask what she wants",
+        "ofender_se": "Take offence",
+        "pensar_em_yara": "Remember Yvonne at home"
+      }
+    }
+  },
+  "quando_nunca_se": {
+    "title": "Someday. David tells Vera that Inès promised to speak to her father.",
+    "choices": {
+      "palavra": {
+        "contar_um_pouco": "Admit once believing in someday",
+        "conselho_seco": "Recommend a deadline",
+        "mudar_de_assunto": "Ask if he ate"
+      },
+      "davi_ouve": {
+        "confiar_em_ines": "Defend Inès",
+        "pedir_a_data": "Resolve to ask for a date"
+      }
+    }
+  },
+  "contas_antigas": {
+    "title": "Old accounts. Inès opens a box in front of Tommaso.",
+    "choices": {
+      "caixa": {
+        "mostrar_tudo": "Let him recognise the handwriting",
+        "preparar": "Ask what he remembers",
+        "guardar_mais_um_pouco": "Call them old bills"
+      },
+      "tomas_letra": {
+        "ler_com_ela": "Read together",
+        "sair": "Go for a walk",
+        "defender_o_pai": "Defend Father"
+      }
+    }
+  },
+  "sem_aspas": {
+    "title": "Without quotation marks. Inès asks why her mother left.",
+    "choices": {
+      "caderno": {
+        "a_versao": "Repeat the old account",
+        "eu_escondi": "Admit hiding the letters",
+        "retirar_se": "Excuse himself"
+      },
+      "ines_caderno": {
+        "pedir_carta": "Ask him to write to Mother",
+        "pedir_tempo": "Ask for time apart",
+        "arquivar_a_conversa": "Number the page and file it"
+      }
+    }
+  },
+  "fila_do_pao": {
+    "title": "The bread queue. Lydia heard Nina turned down the ring. Céleste merely asked about rain.",
+    "choices": {
+      "fila": {
+        "passar_adiante": "Pass on the rumour",
+        "calar": "Predict rain"
+      },
+      "celia_fila": {
+        "quem_viu": "Ask for a witness",
+        "eu_ja_achava": "Say she suspected it"
+      }
+    }
+  }
+}

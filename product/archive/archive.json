@@ -1,0 +1,873 @@
+{
+ "source": "Family Story Bible; every figure below was checked against reports/experiment_results.json and reports/v04/EXP_11_16_RESULTS.json",
+ "options": [
+  "Cooperative",
+  "Private concession",
+  "Postponement"
+ ],
+ "towns": [
+  [
+   "Deep · ordinary election",
+   [
+    94,
+    88,
+    18
+   ]
+  ],
+  [
+   "Lite · simpler decisions",
+   [
+    143,
+    44,
+    13
+   ]
+  ],
+  [
+   "Deep · influence and gossip off",
+   [
+    131,
+    48,
+    21
+   ]
+  ],
+  [
+   "Deep · all first choices at 08:00",
+   [
+    63,
+    108,
+    29
+   ]
+  ]
+ ],
+ "voters": [
+  {
+   "id": "vit.amalia",
+   "row": [
+    18,
+    100,
+    11,
+    71
+   ]
+  },
+  {
+   "id": "vit.otavio",
+   "row": [
+    22,
+    62,
+    58,
+    58
+   ]
+  },
+  {
+   "id": "vit.beatriz",
+   "row": [
+    1,
+    142,
+    0,
+    57
+   ]
+  },
+  {
+   "id": "vit.ines",
+   "row": [
+    161,
+    0,
+    7,
+    32
+   ]
+  },
+  {
+   "id": "vit.tomas",
+   "row": [
+    2,
+    79,
+    2,
+    117
+   ]
+  },
+  {
+   "id": "vit.raul",
+   "row": [
+    0,
+    173,
+    0,
+    27
+   ]
+  },
+  {
+   "id": "vit.yara",
+   "row": [
+    0,
+    160,
+    0,
+    40
+   ]
+  },
+  {
+   "id": "vit.noa",
+   "row": [
+    0,
+    147,
+    0,
+    53
+   ]
+  },
+  {
+   "id": "vit.caue",
+   "row": [
+    117,
+    5,
+    10,
+    68
+   ]
+  },
+  {
+   "id": "vit.eva",
+   "row": [
+    166,
+    0,
+    12,
+    22
+   ]
+  },
+  {
+   "id": "vit.lidia",
+   "row": [
+    148,
+    2,
+    10,
+    40
+   ]
+  },
+  {
+   "id": "vit.rosa",
+   "row": [
+    150,
+    3,
+    8,
+    39
+   ]
+  },
+  {
+   "id": "vit.davi",
+   "row": [
+    186,
+    0,
+    1,
+    13
+   ]
+  },
+  {
+   "id": "vit.nina",
+   "row": [
+    12,
+    116,
+    12,
+    60
+   ]
+  },
+  {
+   "id": "vit.vera",
+   "row": [
+    18,
+    103,
+    5,
+    74
+   ]
+  },
+  {
+   "id": "vit.celia",
+   "row": [
+    102,
+    34,
+    21,
+    43
+   ]
+  },
+  {
+   "id": "vit.ivo",
+   "row": [
+    1,
+    170,
+    0,
+    29
+   ]
+  },
+  {
+   "id": "vit.marta",
+   "row": [
+    68,
+    95,
+    13,
+    24
+   ]
+  },
+  {
+   "id": "vit.nilo",
+   "row": [
+    138,
+    6,
+    11,
+    45
+   ]
+  },
+  {
+   "id": "vit.ada",
+   "row": [
+    144,
+    5,
+    5,
+    46
+   ]
+  },
+  {
+   "id": "vit.teo",
+   "row": [
+    159,
+    3,
+    9,
+    29
+   ]
+  },
+  {
+   "id": "vit.bia",
+   "row": [
+    116,
+    14,
+    17,
+    53
+   ]
+  },
+  {
+   "id": "vit.gael",
+   "row": [
+    0,
+    177,
+    1,
+    22
+   ]
+  },
+  {
+   "id": "vit.iris",
+   "row": [
+    14,
+    132,
+    0,
+    54
+   ]
+  },
+  {
+   "id": "vit.luca",
+   "row": [
+    39,
+    22,
+    9,
+    130
+   ]
+  }
+ ],
+ "houses": [
+  {
+   "id": "casa.valenca",
+   "weekly": -4.978937,
+   "shock": 19.89
+  },
+  {
+   "id": "casa.varela",
+   "weekly": 60.119687,
+   "shock": 0.0
+  },
+  {
+   "id": "casa.monteiro",
+   "weekly": 14.829437,
+   "shock": 6.95
+  },
+  {
+   "id": "casa.salles",
+   "weekly": 9.460125,
+   "shock": 0.85
+  },
+  {
+   "id": "casa.prado",
+   "weekly": 16.204313,
+   "shock": 4.27
+  }
+ ],
+ "bills": {
+  "bills": [
+   10,
+   20,
+   40,
+   60,
+   100,
+   150,
+   200
+  ],
+  "median_days": [
+   [
+    3.0,
+    183.0,
+    183.0,
+    183.0,
+    183.0,
+    183.0,
+    183.0
+   ],
+   [
+    1.0,
+    1.0,
+    2.0,
+    3.0,
+    9.0,
+    17.0,
+    24.0
+   ],
+   [
+    1.0,
+    2.0,
+    4.0,
+    11.0,
+    30.0,
+    52.0,
+    74.0
+   ],
+   [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    32.0,
+    60.0,
+    100.0
+   ],
+   [
+    1.0,
+    2.0,
+    4.0,
+    11.0,
+    30.0,
+    51.0,
+    72.0
+   ]
+  ],
+  "never": [
+   [
+    0.1774,
+    0.5076,
+    0.8535,
+    0.95425,
+    0.99575,
+    0.99995,
+    1.0
+   ],
+   [
+    0.00035,
+    0.00045,
+    0.0011,
+    0.00135,
+    0.0029,
+    0.0076,
+    0.0114
+   ],
+   [
+    0.0,
+    5e-05,
+    0.00055,
+    0.0014,
+    0.0057,
+    0.01835,
+    0.0439
+   ],
+   [
+    0.0,
+    0.0,
+    0.0002,
+    0.0018,
+    0.0148,
+    0.0574,
+    0.1357
+   ],
+   [
+    0.0,
+    0.0,
+    0.00015,
+    0.0002,
+    0.00065,
+    0.00235,
+    0.00845
+   ]
+  ]
+ },
+ "knobs": [
+  {
+   "name": "Need weight",
+   "range": [
+    4.0,
+    10.0
+   ],
+   "margin": 0.889759,
+   "turnout": 0.387567,
+   "debt": 0.64165
+  },
+  {
+   "name": "Urgency of needs",
+   "range": [
+    1.5,
+    3.0
+   ],
+   "margin": 1.098,
+   "turnout": 0.542594,
+   "debt": 0.453301
+  },
+  {
+   "name": "Drive weight",
+   "range": [
+    4.0,
+    12.0
+   ],
+   "margin": 0.814035,
+   "turnout": 0.697621,
+   "debt": 0.563297
+  },
+  {
+   "name": "Drive contrast",
+   "range": [
+    1.0,
+    3.0
+   ],
+   "margin": 0.814035,
+   "turnout": 0.697621,
+   "debt": 0.457114
+  },
+  {
+   "name": "Drive satiation",
+   "range": [
+    0.4,
+    0.95
+   ],
+   "margin": 0.643655,
+   "turnout": 0.426324,
+   "debt": 0.689613
+  },
+  {
+   "name": "Temperament",
+   "range": [
+    1.0,
+    4.0
+   ],
+   "margin": 0.681517,
+   "turnout": 0.620108,
+   "debt": 0.530218
+  },
+  {
+   "name": "Emotion",
+   "range": [
+    0.5,
+    3.0
+   ],
+   "margin": 0.965483,
+   "turnout": 0.465081,
+   "debt": 0.658154
+  },
+  {
+   "name": "Adaptation to rewards",
+   "range": [
+    0.0,
+    1.0
+   ],
+   "margin": 1.060138,
+   "turnout": 0.426324,
+   "debt": 0.416519
+  },
+  {
+   "name": "Relationship weight",
+   "range": [
+    1.0,
+    4.0
+   ],
+   "margin": 1.173724,
+   "turnout": 0.387567,
+   "debt": 0.557901
+  },
+  {
+   "name": "Memory",
+   "range": [
+    0.0,
+    3.5
+   ],
+   "margin": 1.079069,
+   "turnout": 0.387567,
+   "debt": 0.256664
+  },
+  {
+   "name": "Impulses",
+   "range": [
+    0.0,
+    3.5
+   ],
+   "margin": 0.984414,
+   "turnout": 0.620108,
+   "debt": 0.439395
+  },
+  {
+   "name": "Habits",
+   "range": [
+    0.0,
+    2.0
+   ],
+   "margin": 0.965483,
+   "turnout": 0.465081,
+   "debt": 0.679574
+  },
+  {
+   "name": "Obligations",
+   "range": [
+    2.5,
+    6.0
+   ],
+   "margin": 0.700448,
+   "turnout": 0.465081,
+   "debt": 0.428326
+  },
+  {
+   "name": "Time cost",
+   "range": [
+    0.1,
+    0.9
+   ],
+   "margin": 1.022276,
+   "turnout": 0.465081,
+   "debt": 0.480045
+  },
+  {
+   "name": "Money cost",
+   "range": [
+    1.0,
+    5.0
+   ],
+   "margin": 0.832966,
+   "turnout": 0.581351,
+   "debt": 0.869415
+  },
+  {
+   "name": "Repetition fatigue",
+   "range": [
+    0.4,
+    2.5
+   ],
+   "margin": 0.549,
+   "turnout": 0.426324,
+   "debt": 0.454351
+  },
+  {
+   "name": "Deep choice variability",
+   "range": [
+    0.15,
+    0.9
+   ],
+   "margin": 1.173724,
+   "turnout": 0.581351,
+   "debt": 0.492607
+  },
+  {
+   "name": "Exploration",
+   "range": [
+    0.0,
+    0.12
+   ],
+   "margin": 0.965483,
+   "turnout": 0.542594,
+   "debt": 0.314756
+  },
+  {
+   "name": "Negative experiences",
+   "range": [
+    1.0,
+    3.0
+   ],
+   "margin": 1.192655,
+   "turnout": 0.581351,
+   "debt": 0.552062
+  },
+  {
+   "name": "Relationship update size",
+   "range": [
+    0.03,
+    0.15
+   ],
+   "margin": 0.870828,
+   "turnout": 0.542594,
+   "debt": 0.517582
+  },
+  {
+   "name": "Sleep recovery time",
+   "range": [
+    3.2,
+    5.4
+   ],
+   "margin": 0.946552,
+   "turnout": 0.387567,
+   "debt": 0.311515
+  },
+  {
+   "name": "Wage level",
+   "range": [
+    0.6,
+    1.4
+   ],
+   "margin": 1.098,
+   "turnout": 0.736378,
+   "debt": 2.027083
+  },
+  {
+   "name": "Household costs",
+   "range": [
+    0.6,
+    1.4
+   ],
+   "margin": 0.889759,
+   "turnout": 0.503838,
+   "debt": 1.158404
+  },
+  {
+   "name": "Material interest in voting",
+   "range": [
+    0.3,
+    2.0
+   ],
+   "margin": 0.530069,
+   "turnout": 0.581351,
+   "debt": 0.362332
+  },
+  {
+   "name": "Principles in voting",
+   "range": [
+    0.3,
+    2.0
+   ],
+   "margin": 1.45769,
+   "turnout": 1.433999,
+   "debt": 0.429707
+  },
+  {
+   "name": "Social influence in voting",
+   "range": [
+    0.0,
+    1.5
+   ],
+   "margin": 0.530069,
+   "turnout": 0.697621,
+   "debt": 0.261361
+  }
+ ],
+ "sundays": [
+  {
+   "title": "Original week",
+   "votes": [
+    9,
+    6,
+    2
+   ],
+   "result": "Cooperative",
+   "sales": null,
+   "kept": null
+  },
+  {
+   "title": "The royal trust",
+   "votes": [
+    7,
+    10,
+    1
+   ],
+   "result": "Private concession",
+   "sales": [
+    80,
+    42,
+    42
+   ],
+   "kept": -4
+  },
+  {
+   "title": "Industrial expansion",
+   "votes": [
+    8,
+    6,
+    2
+   ],
+   "result": "Cooperative",
+   "sales": [
+    110,
+    56,
+    0
+   ],
+   "kept": 54
+  },
+  {
+   "title": "The workers’ charter",
+   "votes": [
+    8,
+    8,
+    1
+   ],
+   "result": "Postponement",
+   "sales": [
+    126,
+    98,
+    0
+   ],
+   "kept": 28
+  }
+ ],
+ "essays": [
+  {
+   "tag": "Volume III · A social laboratory",
+   "title": "What survives the crown?",
+   "blocks": [
+    {
+     "h": "",
+     "p": [
+      "At breakfast, Béatrice needs money for the roof. By lunch, she may have to decide whether a Varelli lease carries a political obligation. At dinner, she can refuse the very man who made the payment possible.",
+      "That is the question behind this project. How far can a city grow from individual motives, private loyalties and the consequences of yesterday’s choices?",
+      "From one resident to a republic",
+      "Person. Start with the resident’s temperament, needs, memories, ambitions and current constraints.",
+      "Relationship. Ask whose opinion carries weight, what each person knows and how trust changes after an encounter.",
+      "Community. Follow conversations through families, workplaces, congregations and associations. A shared grievance still needs someone willing to organise.",
+      "Institution. Count the votes, collect the rent and assign the work. The resulting costs become part of the next personal decision.",
+      "The scenes below are prompts for the author. “Tested” describes a completed game experiment. “Prototype” identifies a working but exploratory rule. “Proposed” marks an experiment still to be built. The thinkers supply questions for game design. The results concern Port-Lune alone."
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "01 · Max Weber · prototype",
+   "title": "Whose orders count?",
+   "blocks": [
+    {
+     "h": "",
+     "p": [
+      "Imagine that three people issue the same evacuation order. Ottavio carries a seal once recognised by the court. David can persuade a crowd that has ignored two official letters. Yvonne has a signed inspection report. Which document, person or custom would make a shopkeeper close for the day?"
+     ]
+    },
+    {
+     "h": "Authority in the three industrial runs",
+     "p": [
+      "Custom5 of 25",
+      "Personal appeal2 of 25",
+      "Formal rules18 of 25",
+      "The same Sunday counts appeared in all three runs with seed 42. Each adult is counted once under the strongest proxy. These are computed scores. No evacuation scenario has been run.",
+      "Traditional authority. The prototype combines a drive for tradition with an existing leaning towards monarchy.",
+      "Charismatic authority. A speaker’s assertiveness interacts with a listener’s respect, trust and admiration. The current rule considers three fixed spokespeople.",
+      "Legal-rational authority. Conscientiousness and concern for justice stand in for confidence in formal rules. This proxy may explain why rules dominate all three trials.",
+      "Next test. Give identical safety evidence to each messenger in turn. Vary formal appointment and personal familiarity separately. Measure voluntary compliance, delay and whether compliance persists when the messenger leaves. Ottavio’s name, his job and his friendship with the listener should be separable."
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "02 · Marx and Weber · prototype + proposal",
+   "title": "Who owns the works? Who gets invited?",
+   "blocks": [
+    {
+     "h": "",
+     "p": [
+      "Rodolfo can pay the wages. Amélie can decide where he sits. Eva can march against her father in the afternoon and still care desperately about Béatrice’s opinion that evening.",
+      "Class and material interest"
+     ]
+    },
+    {
+     "h": "Follow the pay packet",
+     "p": [
+      "The industrial prototype reads household cash, property views and personal motives. Workers’ sympathy can lead to organising. A new payment can change tomorrow’s economic pressure.",
+      "Proposed test. Keep pay fixed and move ownership rights among the industrial family, a trust and the workforce. Track participation, coalitions and the household share of income.",
+      "Status and social closure"
+     ]
+    },
+    {
+     "h": "Follow the invitation",
+     "p": [
+      "The current game can model status, favours and admiration. A private dinner offers a way to ask how access to an exclusive group affects what someone dares to do in public.",
+      "Proposed test. Give Eva equal career opportunities with and without a public endorsement from Béatrice. Track later contact, public dissent, friendship and refusal independently.",
+      "A result worth keeping. In the older EXP-02 study, the life assigned to a character accounted for 95% of variation in earnings and temperament for 1%. In freely chosen activities, temperament accounted for 46% and assigned life for 17%. The assigned life bundled work, household and relationships. It cannot isolate ownership."
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "03 · Collective action · tested in EXP-06 and EXP-15",
+   "title": "Six neighbours, one leaking roof",
+   "blocks": [
+    {
+     "h": "",
+     "p": [
+      "Each neighbour pays one unit to work. Each contribution returns 0.45 to the worker and 2.70 to the whole group, including that worker. In a single round, a self-interested resident saves money by staying home. The street benefits most if everyone helps.",
+      "A public-goods game · Nash benchmark"
+     ]
+    },
+    {
+     "h": "What does a day of labour cost?",
+     "p": [
+      "In EXP-06 the simulated neighbours helped in 56% of rounds. When work required at least four participants, the game allowed 16 pure equilibria under the study rules. Either nobody helped or one of the fifteen groups of four did. Cost per contribution",
+      "EXP-15 · participation by willingness to cooperate, using the recorded cost grid. The full study simulated 198,000 six-person neighbourhoods over 60 rounds. The slider selects measured points.",
+      "Changing starting trust from 0.1 to 0.9 shifted participation by at most two percentage points. After the first round, neighbours could see who actually turned up. A revealing sequel would let some contributions go unseen and test whether a reliable neighbour loses credit."
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "04 · Political philosophy · proposed",
+   "title": "Would you sign before knowing your surname?",
+   "blocks": [
+    {
+     "h": "",
+     "p": [
+      "On Saturday the council drafts a charter. Each household will pay for repairs. Nobody in the room yet knows which household they will inhabit when the week starts.",
+      "Rawls · impartial choice"
+     ]
+    },
+    {
+     "h": "Behind the veil",
+     "p": [
+      "Offer a flat levy, a levy proportional to income and a guaranteed minimum after payment. Let each resident choose once with family identity visible and once with resources and status hidden. Keep information about the town’s distribution available.",
+      "Measure reversals after identities return, hardship in the least secure household and willingness to honour the original agreement.",
+      "Consequences and duties"
+     ]
+    },
+    {
+     "h": "The north wing",
+     "p": [
+      "Yvonne can close the station immediately or wait for a second inspection. Vary the expected harm, the cost of closure and the presence of a binding safety rule independently.",
+      "Compare a welfare-based policy with a duty-based policy. Track lost wages, exposure to danger, broken commitments and trust in the inspector. Record who bears each loss."
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "05 · Belonging, conscience and information · proposed",
+   "title": "Who hears the bell?",
+   "blocks": [
+    {
+     "h": "",
+     "p": [
+      "Bianca needs a room for supper. Luca needs it for rehearsal. A union and a congregation both offer to keep the kitchen open. Who will still bring food when the host belongs to another group?"
+     ]
+    },
+    {
+     "h": "Durkheim · solidarity and ritual",
+     "p": [
+      "Compare a religious supper, a secular association and an informal gathering with the same menu, costs, invitations and frequency. Keep belief, attendance and belonging separate. Measure help across household lines, isolation, repeated contact and exclusion. Rotate hosts so that generosity never belongs to a creed by default."
+     ]
+    },
+    {
+     "h": "Mill · speech, privacy and harm",
+     "p": [
+      "Niels has a recording of Eva hesitating before the protest. Test whether publication, a shortened edit or a request for permission changes the audience’s beliefs and Eva’s trust. Record who actually receives the clip. Keep the factual content separate from whether the audience likes Eva.",
+      "Compare rumour reach, false beliefs, correction time and the personal cost of a true disclosure. The narrator should distinguish what happened from what the newspaper claims.",
+      "Suggested next trial · the same lease, a different signature",
+      "Keep the contract amount, jobs, strike rules and safety report identical. Randomise whose signature appears on the lease and whether the rent reaches the de Valence household. Pair each world with the same starting seed. Track Béatrice’s opinion before the transfer, before the polls open and after the result.",
+      "If her allegiance follows the signature alone, investigate legitimacy. If it follows the transfer alone, investigate material interest. If it follows neither, look at what she actually knew and whom she spoke to. Report the quiet weeks too. Return to the experimental record"
+     ]
+    }
+   ]
+  }
+ ]
+}

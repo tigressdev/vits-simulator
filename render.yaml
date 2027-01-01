@@ -1,0 +1,21 @@
+# Render blueprint. A persistent disk needs a paid instance; nothing is created until the blueprint is applied by hand.
+services:
+  - type: web
+    name: port-lune
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    numInstances: 1
+    autoDeployTrigger: "off"
+    healthCheckPath: /health
+    disk:
+      name: port-lune-saves
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: GAME_KEY
+        sync: false
+      - key: SAVE_DIR
+        value: /var/data
+      - key: AUTHOR_LAB
+        value: "on"

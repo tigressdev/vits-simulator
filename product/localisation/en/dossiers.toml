@@ -1,0 +1,182 @@
+# Family Story Bible, volume I. Epithets, dossiers and mottos are the author's; spelling follows the British usage of the edition.
+# "question" is an editorial possibility. Nothing in the engine reads it and the game never answers it on its own.
+
+["casa.valenca"]
+number = "01"
+crest = "♜︎"
+motto = "A crown may fall; a name must endure."
+summary = "An old aristocratic house negotiating the disappearance of royal privilege. Their ceremonial silver has found its way into the dining room of the industrialist Rodolfo Varelli. The family must decide what it is willing to trade for financial survival."
+
+["casa.varela"]
+number = "02"
+crest = "⚙︎"
+motto = "We built what others inherited."
+summary = "The Varelli factories need a railway and Rodolfo wants the contract. Their wealth is new, their ambitions enormous, and their youngest adult daughter is preparing to protest the very project that might enrich them."
+
+["casa.monteiro"]
+number = "03"
+crest = "✦"
+motto = "No table is too small for the whole street."
+summary = "Three generations of the Montel household feed and organise their neighbourhood. They know the price of fuel, the power of collective action, and the fragility of solidarity when money is owed."
+
+["casa.salles"]
+number = "04"
+crest = "❦"
+motto = "Ink remembers what power denies."
+summary = "The Sorel family stands at the intersection of science, elected office, print and film. Information is their greatest asset, but every revelation has a cost and a timing."
+
+["casa.prado"]
+number = "05"
+crest = "⚓︎"
+motto = "We remember every departure."
+summary = "The Del Prato household belongs to the railway and harbour world. Its members know the departures, the ceremonies, the small practical failures—and the private histories that official accounts omit."
+
+["vit.amalia"]
+epithet = "The Matriarch"
+dossier = "Amélie insists on ritual, proper invitations and the return of the family silver. Rodolfo may enter her dining room, but he will never quite be received as an equal."
+question = "Can she defend the dignity of her house without sacrificing the people who still live in it?"
+
+["vit.otavio"]
+epithet = "The Restorationist"
+dossier = "Ottavio wants the old court’s seal to become collateral for a new arrangement with the Varelli works. He believes inherited prestige still has political and financial value, though his daughter has examined the fine print more carefully than he has."
+question = "Will his instinct for restoration save the house—or bind it to the new industrial order?"
+
+["vit.beatriz"]
+epithet = "The Appraiser"
+dossier = "Béatrice knows the worth of every fork, painting and obligation in the family collection. She can see the gap between what a thing costs and what it means, especially when Rodolfo’s silence enters the negotiation."
+question = "Can she protect her independence while serving as the family’s most perceptive negotiator?"
+
+["vit.ines"]
+epithet = "The Divided Loyalist"
+dossier = "Her father expects loyalty to the house; David expects her at the workers’ assembly. A sealed envelope holds a decision she has not yet made public."
+question = "Which obligation will she honour when private allegiance becomes a public act?"
+
+["vit.tomas"]
+epithet = "The Impulsive Heir"
+dossier = "Tommaso has yet to introduce Nora to his grandmother. Nora has kept a receipt that may make their relationship less private than he would like."
+question = "Will he learn to take responsibility before the family turns his choices into another scandal?"
+
+["vit.lia"]
+epithet = "The Keeper of Questions"
+dossier = "Léa notices what adults agree not to discuss. The one room everyone calls empty is the room the family insists on keeping locked."
+question = "What will she learn about the household when curiosity meets a family boundary?"
+
+["vit.raul"]
+epithet = "The Industrial Patriarch"
+dossier = "Rodolfo once carried sacks on the platform he now hopes to buy. His fortune has purchased royal silver, but not the recognition he believes he deserves."
+question = "Will control of the station finally buy him status, or expose what money cannot settle?"
+
+["vit.yara"]
+epithet = "The Engineer"
+dossier = "Yvonne watches the north wing develop a longer crack with each passing train. Her knowledge of structural risk makes the station dispute more than a matter of family ambition."
+question = "Will her technical judgment prevail when it conflicts with her household’s financial interests?"
+
+["vit.noa"]
+epithet = "The Creditor of Promises"
+dossier = "Nora knows how Tommaso’s story might end and possesses a receipt she could reveal or destroy. She is not obliged to let the de Valence family dictate the terms of their relationship."
+question = "Does she demand a public reckoning, negotiate privately, or walk away?"
+
+["vit.caue"]
+epithet = "The Problem Solver"
+dossier = "A shipment has arrived at the worst possible moment, and Carlo is left managing the consequences. His younger sister Eva sees a possible solution that might complicate the family’s politics."
+question = "Can he protect the family business without dismissing the people it affects?"
+
+["vit.eva"]
+epithet = "The Contradiction"
+dossier = "Eva has a packed bag, a speech, and a father seeking a lucrative station contract. Niels holds footage of her hesitation; meanwhile, the old aristocratic table still fascinates her."
+question = "Can she build a public voice that belongs to her, rather than merely opposing or imitating her family?"
+
+["vit.sol"]
+epithet = "The Young Broadcaster"
+dossier = "Soleil has worked out how to broadcast the assembly from her bedroom—provided someone leaves a microphone behind. Her curiosity could make private adult arguments unexpectedly public."
+question = "What happens when a child understands the reach of a signal before the adults do?"
+
+["vit.lidia"]
+epithet = "The Keeper of the Flags"
+dossier = "A museum has asked for the flag Lydia stitched during an earlier struggle. The complication is that she made two, and each may tell a different story about who gets to own history."
+question = "Will she allow the republic to turn living memory into an exhibit?"
+
+["vit.rosa"]
+epithet = "The Quiet Witness"
+dossier = "Someone has paid the gas bill without signing the receipt. Rosalie knows the benefactor’s identity and understands why that knowledge might matter to the family."
+question = "Will she protect the secret or use it to keep the household together?"
+
+["vit.davi"]
+epithet = "The Organiser"
+dossier = "David knows communist arguments better than the people he needs to persuade. With a station vote approaching, he must find support outside those who already agree with him."
+question = "Can conviction become coalition without turning every disagreement into betrayal?"
+
+["vit.nina"]
+epithet = "The Choice Before Sunday"
+dossier = "Gaspard’s offer expires when the polls close. Luca is waiting for a different answer, and neither man can make the decision for her."
+question = "What does Nina want when she stops treating everyone else’s timetable as her own?"
+
+["vit.bento"]
+epithet = "The Debutant"
+dossier = "Benedetto’s first performance depends on the community hall becoming available. The same building is being claimed by political meetings and adult obligations."
+question = "Will his debut be forgotten amid the republic’s first arguments—or bring the neighbourhood together?"
+
+["vit.vera"]
+epithet = "The Keeper of Terms"
+dossier = "Vera wrote the conditions of an agreement that may now apply to her own niece. Her reputation depends on whether she enforces them fairly when affection is involved."
+question = "Can she remain principled without becoming indifferent to the people she loves?"
+
+["vit.celia"]
+epithet = "The Publisher"
+dossier = "An engineering report and a film arrive at Céleste’s press on the same afternoon. She knows that the order in which they appear could shape the public’s understanding of the station crisis."
+question = "Will she publish everything, or decide that responsible journalism sometimes requires delay?"
+
+["vit.ivo"]
+epithet = "The Signatory"
+dossier = "Yves knows that if someone else leaks the report, his signature will be attached to the consequences. The facts may be sound even when the politics around them are not."
+question = "Does he speak first, or let other people define the meaning of his work?"
+
+["vit.marta"]
+epithet = "The Councillor"
+dossier = "Marthe wants a majority before the polls open, but she has not yet settled on which coalition she is prepared to lead. Her choices could decide the station’s future."
+question = "Can she build a governing majority without losing her political identity?"
+
+["vit.nilo"]
+epithet = "The Witness with a Camera"
+dossier = "Niels has footage of Eva hesitating before a protest. He could edit it, release the entire recording, or ask her what she wants the public to see."
+question = "When does telling the truth become an intrusion into someone else’s life?"
+
+["vit.malu"]
+epithet = "The Signal Maker"
+dossier = "Louise’s aerial works. All she needs is the courage to broadcast. A working transmitter makes her a participant in the republic’s new public conversation."
+question = "Will she use her voice for curiosity, solidarity, or an unforeseen revelation?"
+
+["vit.ada"]
+epithet = "The Engineer of Memory"
+dossier = "Ada knows the old locomotive can still whistle, and the anniversary is almost here. The machine is more than a relic: it could become a symbol for competing versions of the past."
+question = "Can she preserve the railway’s history without letting nostalgia decide its future?"
+
+["vit.teo"]
+epithet = "The Last Passenger"
+dossier = "Teodoro keeps a ticket valid for the next departure. No one ever promised that the trains would stop forever, and he has no intention of surrendering the possibility of leaving."
+question = "Is he waiting for a train, an apology, or the chance to begin again?"
+
+["vit.bia"]
+epithet = "The Host"
+dossier = "Bianca has booked a community supper in the same hall as her son’s rehearsal. She has to negotiate between civic duty, family pride and the practical limits of one room."
+question = "Can hospitality reconcile a neighbourhood that has begun to divide?"
+
+["vit.gael"]
+epithet = "The Man of Three Promises"
+dossier = "Gaspard has until Sunday to reconcile three commitments that may not be compatible. Nina’s decision is one part of a larger reckoning with his own reliability."
+question = "Which promise will he keep when all three can no longer coexist?"
+
+["vit.iris"]
+epithet = "The Doctor"
+dossier = "Iris wants to relocate the clinic before the festivities without alarming her patients. She understands that a public health decision can become a political signal in a fragile republic."
+question = "Can she act quickly enough to protect others while preserving their trust?"
+
+["vit.luca"]
+epithet = "The Musician"
+dossier = "Luca’s rehearsal competes with his mother’s supper for the same power socket. His private hopes involving Nina are tangled with a very public performance."
+question = "Will he find room for his own future without demanding that others make room for him?"
+
+["vit.lua"]
+epithet = "The Mapmaker"
+dossier = "Luna’s map is missing a door. She does not yet know what lies beyond it, but the adults around her may know more than they admit."
+question = "Will her curiosity change the way the family sees a familiar place?"

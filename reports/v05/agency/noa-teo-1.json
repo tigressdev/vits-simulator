@@ -1,0 +1,785 @@
+[
+ {
+  "a": "vit.noa",
+  "b": "vit.teo",
+  "seed": 1,
+  "met": {
+   "t": 2363,
+   "day": 2,
+   "weekday": "Tuesday",
+   "time": "15:23"
+  },
+  "asked": 31,
+  "results": {
+   "done": 18,
+   "missed": 8,
+   "refused": 5
+  },
+  "feels": {
+   "vit.noa": {
+    "affection": -0.44,
+    "trust": -0.21,
+    "attraction": 0.11,
+    "admiration": 0.06,
+    "respect": 0.13,
+    "resentment": 0.49,
+    "familiarity": 0.4
+   },
+   "vit.teo": {
+    "affection": 0.26,
+    "trust": 0.2,
+    "attraction": 0.06,
+    "admiration": 0.04,
+    "respect": 0.13,
+    "resentment": 0.07,
+    "familiarity": 0.46
+   }
+  },
+  "memories": {
+   "vit.noa": 3,
+   "vit.teo": 1
+  },
+  "self": {},
+  "tie": null,
+  "log": [
+   {
+    "when": "Tuesday 09:59",
+    "day": 2,
+    "asked": "Ask Gaspard for an introduction to Teodoro",
+    "result": "done",
+    "text": "Gaspard will speak to Teodoro."
+   },
+   {
+    "when": "Tuesday 16:06",
+    "day": 2,
+    "asked": "Start a conversation with Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation."
+   },
+   {
+    "when": "Wednesday 10:39",
+    "day": 3,
+    "asked": "Arrange to meet Teodoro",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Luca."
+   },
+   {
+    "when": "Wednesday 16:00",
+    "day": 3,
+    "asked": "Ask Teodoro about interests",
+    "result": "refused",
+    "text": "Teodoro did not want to talk just then."
+   },
+   {
+    "when": "Thursday 09:55",
+    "day": 4,
+    "asked": "Invite Teodoro to an event",
+    "result": "refused",
+    "text": "Teodoro seemed glad of the conversation. Teodoro declined the invitation."
+   },
+   {
+    "when": "Thursday 16:42",
+    "day": 4,
+    "asked": "Get to know Teodoro",
+    "result": "done",
+    "text": "The conversation with Teodoro did not go well."
+   },
+   {
+    "when": "Thursday 20:45",
+    "day": 4,
+    "asked": "The Lighthouse circle",
+    "result": "done",
+    "text": "Nora was at the Lighthouse circle."
+   },
+   {
+    "when": "Friday 10:30",
+    "day": 5,
+    "asked": "Invite Teodoro for coffee",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro accepted: Saturday at 16:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Friday 16:32",
+    "day": 5,
+    "asked": "Ask Teodoro for advice",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 46 minutes with Bianca."
+   },
+   {
+    "when": "Saturday 10:40",
+    "day": 6,
+    "asked": "Talk about Teodoro’s ambitions",
+    "result": "missed",
+    "text": "Teodoro had no moment to spare. Nora waited 45 minutes."
+   },
+   {
+    "when": "Saturday 16:45",
+    "day": 6,
+    "asked": "Ask Teodoro about the past",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 46 minutes with Gaspard."
+   },
+   {
+    "when": "Saturday 17:32",
+    "day": 6,
+    "asked": "Coffee with Teodoro",
+    "result": "done",
+    "text": "Teodoro came, and it was a good hour."
+   },
+   {
+    "when": "Saturday 19:15",
+    "day": 6,
+    "asked": "The vigil of the Bell",
+    "result": "done",
+    "text": "Nora was at the vigil of the Bell."
+   },
+   {
+    "when": "Sunday 10:53",
+    "day": 7,
+    "asked": "Offer Teodoro a helping hand",
+    "result": "refused",
+    "text": "Teodoro said no."
+   },
+   {
+    "when": "Sunday 16:47",
+    "day": 7,
+    "asked": "Express attraction to Teodoro",
+    "result": "done",
+    "text": "Teodoro stayed longer than necessary."
+   },
+   {
+    "when": "Monday 09:56",
+    "day": 8,
+    "asked": "Invite Teodoro to dinner",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro accepted: Monday at 19:30, at the Café of Two Clocks."
+   },
+   {
+    "when": "Monday 16:30",
+    "day": 8,
+    "asked": "Compliment Teodoro’s appearance",
+    "result": "done",
+    "text": "Teodoro did not like the remark."
+   },
+   {
+    "when": "Monday 20:42",
+    "day": 8,
+    "asked": "Dinner with Teodoro",
+    "result": "done",
+    "text": "Teodoro came, and it was a good hour."
+   },
+   {
+    "when": "Tuesday 09:46",
+    "day": 9,
+    "asked": "Flirt with Teodoro",
+    "result": "refused",
+    "text": "Teodoro said no."
+   },
+   {
+    "when": "Tuesday 16:48",
+    "day": 9,
+    "asked": "Start a conversation with Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation."
+   },
+   {
+    "when": "Wednesday 10:47",
+    "day": 10,
+    "asked": "Arrange to meet Teodoro",
+    "result": "done",
+    "text": "The conversation with Teodoro did not go well. All the same, Teodoro accepted: Wednesday at 18:00, on the promenade."
+   },
+   {
+    "when": "Wednesday 16:48",
+    "day": 10,
+    "asked": "Ask Teodoro about interests",
+    "result": "missed",
+    "text": "Teodoro had no moment to spare. Nora waited 45 minutes."
+   },
+   {
+    "when": "Wednesday 18:57",
+    "day": 10,
+    "asked": "A walk with Teodoro",
+    "result": "done",
+    "text": "Teodoro came, and it was not a good hour."
+   },
+   {
+    "when": "Thursday 10:50",
+    "day": 11,
+    "asked": "Invite Teodoro to an event",
+    "result": "missed",
+    "text": "Teodoro had no moment to spare. Nora waited 46 minutes."
+   },
+   {
+    "when": "Thursday 18:11",
+    "day": 11,
+    "asked": "Get to know Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro has no regular job."
+   },
+   {
+    "when": "Friday 10:11",
+    "day": 12,
+    "asked": "Invite Teodoro for coffee",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Luca."
+   },
+   {
+    "when": "Friday 15:56",
+    "day": 12,
+    "asked": "Ask Teodoro for advice",
+    "result": "done",
+    "text": "Teodoro was pleased to be asked."
+   },
+   {
+    "when": "Saturday 10:40",
+    "day": 13,
+    "asked": "Talk about Teodoro’s ambitions",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. What moves Teodoro most: tradition. There is a project, too: the scale model of the old line."
+   },
+   {
+    "when": "Saturday 16:14",
+    "day": 13,
+    "asked": "Compliment Teodoro’s appearance",
+    "result": "done",
+    "text": "Teodoro liked hearing it."
+   },
+   {
+    "when": "Sunday 10:12",
+    "day": 14,
+    "asked": "Flirt with Teodoro",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Bianca."
+   },
+   {
+    "when": "Sunday 15:42",
+    "day": 14,
+    "asked": "Ask Teodoro on a date",
+    "result": "refused",
+    "text": "Teodoro said no."
+   }
+  ]
+ },
+ {
+  "a": "vit.noa",
+  "b": "vit.teo",
+  "seed": 2,
+  "met": {
+   "t": 960,
+   "day": 1,
+   "weekday": "Monday",
+   "time": "16:00"
+  },
+  "asked": 29,
+  "results": {
+   "done": 14,
+   "missed": 10,
+   "refused": 4,
+   "interrupted": 1
+  },
+  "feels": {
+   "vit.noa": {
+    "affection": 0.23,
+    "trust": 0.25,
+    "attraction": 0.08,
+    "admiration": 0.03,
+    "respect": 0.16,
+    "resentment": 0.11,
+    "familiarity": 0.48
+   },
+   "vit.teo": {
+    "affection": 0.45,
+    "trust": 0.38,
+    "attraction": 0.2,
+    "admiration": 0.05,
+    "respect": 0.14,
+    "resentment": 0.03,
+    "familiarity": 0.58
+   }
+  },
+  "memories": {
+   "vit.noa": 0,
+   "vit.teo": 0
+  },
+  "self": {},
+  "tie": null,
+  "log": [
+   {
+    "when": "Monday 09:44",
+    "day": 1,
+    "asked": "Ask Gaspard for an introduction to Teodoro",
+    "result": "done",
+    "text": "Gaspard will speak to Teodoro."
+   },
+   {
+    "when": "Monday 16:50",
+    "day": 1,
+    "asked": "Start a conversation with Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation."
+   },
+   {
+    "when": "Tuesday 10:46",
+    "day": 2,
+    "asked": "Arrange to meet Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro accepted: Tuesday at 18:00, on the promenade."
+   },
+   {
+    "when": "Tuesday 16:49",
+    "day": 2,
+    "asked": "Ask Teodoro about interests",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro is happiest studying or playing music."
+   },
+   {
+    "when": "Tuesday 18:52",
+    "day": 2,
+    "asked": "A walk with Teodoro",
+    "result": "done",
+    "text": "Teodoro came, and it was a good hour."
+   },
+   {
+    "when": "Wednesday 10:19",
+    "day": 3,
+    "asked": "Invite Teodoro to an event",
+    "result": "missed",
+    "text": "Teodoro had no moment to spare. Nora waited 49 minutes."
+   },
+   {
+    "when": "Wednesday 15:54",
+    "day": 3,
+    "asked": "Get to know Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro has no regular job."
+   },
+   {
+    "when": "Thursday 10:17",
+    "day": 4,
+    "asked": "Invite Teodoro for coffee",
+    "result": "missed",
+    "text": "Teodoro left before Nora had a chance."
+   },
+   {
+    "when": "Thursday 16:02",
+    "day": 4,
+    "asked": "Ask Teodoro for advice",
+    "result": "done",
+    "text": "Teodoro found the question out of place."
+   },
+   {
+    "when": "Friday 10:09",
+    "day": 5,
+    "asked": "Talk about Teodoro’s ambitions",
+    "result": "missed",
+    "text": "Teodoro left before Nora had a chance."
+   },
+   {
+    "when": "Friday 16:10",
+    "day": 5,
+    "asked": "Invite Teodoro home",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Bianca."
+   },
+   {
+    "when": "Saturday 10:00",
+    "day": 6,
+    "asked": "Ask Teodoro about the past",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro told Nora: “When Gaspard was little he sold places in the train queue. With receipts.”"
+   },
+   {
+    "when": "Saturday 16:43",
+    "day": 6,
+    "asked": "Offer Teodoro a helping hand",
+    "result": "done",
+    "text": "Teodoro was grateful for the help."
+   },
+   {
+    "when": "Sunday 10:04",
+    "day": 7,
+    "asked": "Express attraction to Teodoro",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Bianca."
+   },
+   {
+    "when": "Sunday 15:45",
+    "day": 7,
+    "asked": "Invite Teodoro to dinner",
+    "result": "refused",
+    "text": "Teodoro did not want to talk just then."
+   },
+   {
+    "when": "Monday 10:23",
+    "day": 8,
+    "asked": "Debate the station with Teodoro",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 46 minutes with Bianca."
+   },
+   {
+    "when": "Monday 15:39",
+    "day": 8,
+    "asked": "Compliment Teodoro’s appearance",
+    "result": "refused",
+    "text": "Teodoro said no."
+   },
+   {
+    "when": "Tuesday 10:21",
+    "day": 9,
+    "asked": "Start a conversation with Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation."
+   },
+   {
+    "when": "Tuesday 16:22",
+    "day": 9,
+    "asked": "Arrange to meet Teodoro",
+    "result": "missed",
+    "text": "Teodoro had no moment to spare. Nora waited 45 minutes."
+   },
+   {
+    "when": "Wednesday 10:55",
+    "day": 10,
+    "asked": "Ask Teodoro about interests",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro is happiest studying or playing music."
+   },
+   {
+    "when": "Wednesday 16:56",
+    "day": 10,
+    "asked": "Invite Teodoro to an event",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Bianca."
+   },
+   {
+    "when": "Thursday 09:55",
+    "day": 11,
+    "asked": "Get to know Teodoro",
+    "result": "missed",
+    "text": "Teodoro was not there."
+   },
+   {
+    "when": "Thursday 17:06",
+    "day": 11,
+    "asked": "Invite Teodoro for coffee",
+    "result": "interrupted",
+    "text": "Interrupted after 12 minutes: Nora needs the bathroom."
+   },
+   {
+    "when": "Friday 09:16",
+    "day": 12,
+    "asked": "Ask Teodoro for advice",
+    "result": "missed",
+    "text": "Teodoro was not there."
+   },
+   {
+    "when": "Friday 16:08",
+    "day": 12,
+    "asked": "Talk about Teodoro’s ambitions",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro told Nora: “I want to help in the north wing before it rains again.”"
+   },
+   {
+    "when": "Saturday 10:05",
+    "day": 13,
+    "asked": "Invite Teodoro home",
+    "result": "refused",
+    "text": "Teodoro seemed glad of the conversation. Teodoro declined a visit."
+   },
+   {
+    "when": "Saturday 15:45",
+    "day": 13,
+    "asked": "Ask Teodoro about the past",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro told Nora: “Ada let me drive the last train for ten metres.”"
+   },
+   {
+    "when": "Sunday 10:53",
+    "day": 14,
+    "asked": "Offer Teodoro a helping hand",
+    "result": "refused",
+    "text": "Teodoro said no."
+   },
+   {
+    "when": "Sunday 16:29",
+    "day": 14,
+    "asked": "Express attraction to Teodoro",
+    "result": "done",
+    "text": "Teodoro stayed longer than necessary."
+   }
+  ]
+ },
+ {
+  "a": "vit.noa",
+  "b": "vit.teo",
+  "seed": 3,
+  "met": {
+   "t": 2346,
+   "day": 2,
+   "weekday": "Tuesday",
+   "time": "15:06"
+  },
+  "asked": 32,
+  "results": {
+   "done": 18,
+   "missed": 11,
+   "refused": 3
+  },
+  "feels": {
+   "vit.noa": {
+    "affection": -0.18,
+    "trust": -0.02,
+    "attraction": 0.06,
+    "admiration": 0.0,
+    "respect": 0.1,
+    "resentment": 0.3,
+    "familiarity": 0.39
+   },
+   "vit.teo": {
+    "affection": 0.52,
+    "trust": 0.42,
+    "attraction": 0.05,
+    "admiration": 0.06,
+    "respect": 0.13,
+    "resentment": 0.01,
+    "familiarity": 0.66
+   }
+  },
+  "memories": {
+   "vit.noa": 2,
+   "vit.teo": 1
+  },
+  "self": {},
+  "tie": {
+   "kind": "aproximacao",
+   "rung": 2
+  },
+  "log": [
+   {
+    "when": "Tuesday 10:06",
+    "day": 2,
+    "asked": "Ask Gaspard for an introduction to Teodoro",
+    "result": "done",
+    "text": "Gaspard will speak to Teodoro."
+   },
+   {
+    "when": "Tuesday 16:23",
+    "day": 2,
+    "asked": "Start a conversation with Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation."
+   },
+   {
+    "when": "Wednesday 10:57",
+    "day": 3,
+    "asked": "Arrange to meet Teodoro",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 49 minutes with Bianca."
+   },
+   {
+    "when": "Wednesday 16:58",
+    "day": 3,
+    "asked": "Ask Teodoro about interests",
+    "result": "missed",
+    "text": "Teodoro had no moment to spare. Nora waited 45 minutes."
+   },
+   {
+    "when": "Thursday 10:47",
+    "day": 4,
+    "asked": "Invite Teodoro to an event",
+    "result": "missed",
+    "text": "Teodoro had no moment to spare. Nora waited 46 minutes."
+   },
+   {
+    "when": "Thursday 16:45",
+    "day": 4,
+    "asked": "Get to know Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro has no regular job."
+   },
+   {
+    "when": "Thursday 20:45",
+    "day": 4,
+    "asked": "The Lighthouse circle",
+    "result": "done",
+    "text": "Nora was at the Lighthouse circle."
+   },
+   {
+    "when": "Friday 10:59",
+    "day": 5,
+    "asked": "Invite Teodoro for coffee",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 47 minutes with Bianca."
+   },
+   {
+    "when": "Friday 16:15",
+    "day": 5,
+    "asked": "Ask Teodoro for advice",
+    "result": "missed",
+    "text": "Teodoro was not there."
+   },
+   {
+    "when": "Saturday 10:37",
+    "day": 6,
+    "asked": "Talk about Teodoro’s ambitions",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. What moves Teodoro most: tradition. There is a project, too: the scale model of the old line."
+   },
+   {
+    "when": "Saturday 16:23",
+    "day": 6,
+    "asked": "Invite Teodoro home",
+    "result": "refused",
+    "text": "Teodoro seemed glad of the conversation. Teodoro declined a visit."
+   },
+   {
+    "when": "Saturday 19:15",
+    "day": 6,
+    "asked": "The vigil of the Bell",
+    "result": "done",
+    "text": "Nora was at the vigil of the Bell."
+   },
+   {
+    "when": "Sunday 10:00",
+    "day": 7,
+    "asked": "Ask Teodoro about the past",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Bianca."
+   },
+   {
+    "when": "Sunday 17:07",
+    "day": 7,
+    "asked": "Offer Teodoro a helping hand",
+    "result": "done",
+    "text": "Teodoro was grateful for the help."
+   },
+   {
+    "when": "Monday 09:18",
+    "day": 8,
+    "asked": "Express attraction to Teodoro",
+    "result": "refused",
+    "text": "Teodoro said no."
+   },
+   {
+    "when": "Monday 15:34",
+    "day": 8,
+    "asked": "Invite Teodoro to dinner",
+    "result": "refused",
+    "text": "Teodoro did not want to talk just then."
+   },
+   {
+    "when": "Tuesday 09:34",
+    "day": 9,
+    "asked": "Start a conversation with Teodoro",
+    "result": "missed",
+    "text": "Teodoro was not there."
+   },
+   {
+    "when": "Tuesday 16:23",
+    "day": 9,
+    "asked": "Arrange to meet Teodoro",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro accepted: Wednesday at 18:00, on the promenade."
+   },
+   {
+    "when": "Wednesday 10:27",
+    "day": 10,
+    "asked": "Ask Teodoro about interests",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro is happiest studying or playing music."
+   },
+   {
+    "when": "Wednesday 16:05",
+    "day": 10,
+    "asked": "Invite Teodoro to an event",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro accepted: An evening of culture at Bell Hall, Wednesday at 19:00."
+   },
+   {
+    "when": "Wednesday 18:34",
+    "day": 10,
+    "asked": "A walk with Teodoro",
+    "result": "done",
+    "text": "Teodoro came, and it was a good hour."
+   },
+   {
+    "when": "Wednesday 21:10",
+    "day": 10,
+    "asked": "An evening of culture at Bell Hall",
+    "result": "done",
+    "text": "Nora was at An evening of culture at Bell Hall."
+   },
+   {
+    "when": "Thursday 10:17",
+    "day": 11,
+    "asked": "Get to know Teodoro",
+    "result": "missed",
+    "text": "Teodoro left before Nora had a chance."
+   },
+   {
+    "when": "Thursday 16:45",
+    "day": 11,
+    "asked": "Invite Teodoro for coffee",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro accepted: Friday at 18:00, at the Café of Two Clocks."
+   },
+   {
+    "when": "Friday 10:13",
+    "day": 12,
+    "asked": "Ask Teodoro for advice",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 46 minutes with Bianca."
+   },
+   {
+    "when": "Friday 15:58",
+    "day": 12,
+    "asked": "Talk about Teodoro’s ambitions",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro told Nora: “I am nearly done with the scale model of the old line. I want to see it finished.”"
+   },
+   {
+    "when": "Friday 19:10",
+    "day": 12,
+    "asked": "Coffee with Teodoro",
+    "result": "done",
+    "text": "Teodoro came, and it was a good hour."
+   },
+   {
+    "when": "Saturday 10:57",
+    "day": 13,
+    "asked": "Invite Teodoro home",
+    "result": "done",
+    "text": "Teodoro seemed glad of the conversation. Teodoro accepted: Saturday at 15:00, at the Varelli penthouse."
+   },
+   {
+    "when": "Saturday 15:49",
+    "day": 13,
+    "asked": "A visit with Teodoro",
+    "result": "done",
+    "text": "Teodoro came, and it was a good hour."
+   },
+   {
+    "when": "Saturday 17:01",
+    "day": 13,
+    "asked": "Ask Teodoro about the past",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Luna."
+   },
+   {
+    "when": "Sunday 10:14",
+    "day": 14,
+    "asked": "Offer Teodoro a helping hand",
+    "result": "missed",
+    "text": "Teodoro was out. Nora waited 45 minutes with Gaspard."
+   },
+   {
+    "when": "Sunday 16:18",
+    "day": 14,
+    "asked": "Express attraction to Teodoro",
+    "result": "done",
+    "text": "Teodoro stayed longer than necessary."
+   }
+  ]
+ }
+]

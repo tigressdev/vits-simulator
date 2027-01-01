@@ -1,0 +1,481 @@
+# amalia
+B She was a lady-in-waiting at the last coronation. She kept the dress, not the dressmaker’s bill. For forty-one years she has received on Tuesdays with the same teapot, which has since lost its lid. She knows every market trader’s birthday by heart and sends unsigned notes when somebody falls ill.
+V Nobody goes hungry in this house. We go embarrassed, which is quieter.
+C She helps everyone in secret and takes offence when anyone tries to help her.
+A To be remembered for a full house, not for what the house has lost.
+S She sold her own wedding ring to pay for an old servant’s funeral and told the family she had lost it in the garden.
+P the overdue thank-you letters
+m Lydia mended my coronation dress and would not hear of payment.
+m Ottavio, aged eleven, asked from the window whether the new flag was ours too.
+m Béatrice said the silver was out being polished. That was nine months ago.
+m Léa fell asleep with her head in my lap while it rained inside the blue library.
+w I want to return the favour without anyone finding out I have no money.
+w I want a complete table when Rodolfo sits down.
+f being pitied
+g Thank Lydia in a way she will notice
+g Seat the whole family without a fork missing
+# otavio
+B He restores other families’ chairs while writing manifestos about his own. He wears a waistcoat even to take out the rubbish. To announce the return of the Crown he needs the press of Céleste, a republican and former communist, and hers is the only bill he pays on time.
+V The Restoration is inevitable. The glue, however, takes twenty-four hours to dry.
+C He defends hierarchy, and is the only one in the house who says “excuse me” to the neighbour’s granddaughter.
+A To see the coat of arms back on the station and be quoted without quotation marks.
+S The envelope with his seal reserves the old royal waiting room as the Restoration headquarters. One signature is missing.
+P the wooden coat of arms for the station
+m Céleste printed my manifesto on the back of a communist leaflet.
+m I watched the first flag go up from the window of the blue library. My mother drew the curtain.
+m Inès corrected one date in my manifesto and left the rest as it was.
+m The envelope with my seal left its drawer and came back, one finger further to the left.
+w I want the coat of arms back on the station.
+w I want Céleste to print me without making a joke.
+f becoming an anecdote
+f being corrected in front of his children
+g Finish the wooden coat of arms
+g Talk to Inès about the envelope without raising his voice
+# beatriz
+B She knows the price of everything in the house and tells nobody. She sold the silver to pay for the first half of the roof; the second half still drips. She is raising Léa alone and believes affection, too, is a tax to be paid on time.
+V We have served six people with five forks since March. Ottavio calls it tradition.
+C She demands candour from her nephew and niece and lies to her mother every Sunday.
+A A house that does not ask for money every time it rains.
+S The silver is not out being polished. It is in the Varelli penthouse.
+P the inventory of what can still be sold
+m At the auction Rodolfo recognised the silver I was selling in secret.
+m The roofer took his first instalment in forks and spoons.
+m Léa asked what the piano was worth. I answered before I thought.
+m My first sale was a chandelier from our own drawing room. I got more than it was worth.
+w I have to pay for the roof before it rains.
+w I want to know the price of Rodolfo’s silence.
+f losing the house
+f having to ask again
+g Pay off the roof
+g Stop lying about the silver
+# ines
+B She catalogues documents nobody asks for. In the bottom drawer, two deeds to the same hall. At home, a father who still calls her to check his commas. Her handwriting is so good that people have asked her to write their love letters; her own she files.
+V Paper does not shout. That is why people forget it answers.
+C She defends truth in public and hides from her family everything she feels for David.
+A That the truth about the station should fit into the minutes without destroying the family.
+S She opened her father’s envelope, read the first page and sealed it again.
+P the catalogue of the station deeds
+m David showed me two deeds to the same hall.
+m I held David’s hand at the first strike. My father arrived and I let go.
+m My father taught me to hold a heavy pen without smudging. I was seven.
+m Aunt Béatrice counted the forks twice and locked the drawer.
+w I want to tell the truth before my father signs.
+w I want five minutes with David and nobody watching.
+f losing her father
+g Make the collective deed public
+g Tell her father what she read
+# tomas
+B He owns one good suit and rotates it with excuses. He promises to pay everyone when Vitcoin goes up. He is kind to people who can do nothing for him, which confuses his creditors.
+V It is not a debt. It is trust with an open date.
+C He dreams of saving the house with a single bet and has never paid his own electricity bill.
+A To win the mansion back and tell the story as if it had been easy.
+S He stopped checking the price two weeks ago because he is afraid of the number.
+P infallible plan number seven
+m Nora lent me my first Vitcoin and still keeps the receipt.
+m I introduced Nora to my grandmother as my accountant. Nora poured the tea without looking at me.
+m My father sold his watch to pay for my second degree. He thought I did not know.
+m For eleven minutes I was the richest man in the street. Then the price refreshed.
+w I want to win the house back with a single bet.
+w I want Nora to laugh before she asks for the money.
+f seeming ordinary
+f being left before he can leave
+g Pay Nora back
+g Have a hundred crowns at the same time
+# lia
+B She collects buttons, lids, receipts and grown-up secrets. In the piano she found the key missing from the school photograph. Her collections live in three boxes: things, almost things, and things nobody should have thrown away.
+V I did not borrow it without asking. I catalogued it first.
+C She keeps everything so as not to be forgotten, and forgets to tell anyone where it is.
+A To open a museum of small things.
+S The key is sewn into the hem of her winter coat.
+P the Museum of Small Things
+m Benedetto found a key inside my grandmother’s piano.
+m I defended Benedetto when the key went missing. It was in my pocket.
+m Mum forgot the school show. Grandmother came, in a dress that was far too big for the chair.
+w I want to open the room everyone says is empty.
+w I want to show the key to Benedetto and nobody else.
+f being forgotten
+g Find out what the key opens
+g Finish the museum’s first display case
+# raul
+B He started out carrying sacks on the platform he now wants to buy. He talks loudly because he spent twenty years talking over a lorry. His penthouse looks down on the de Valence dining table, and that is where he looks when he thinks nobody is watching.
+V The building is ours. The balcony is still theirs.
+C He buys everything he wants and only longs for what is not for sale: an invitation.
+A To put the name Varelli on a door that needs no sign.
+S He bought the de Valence silver and dines with it alone on Tuesdays.
+P the bid for the station concession
+m Béatrice asked me to pretend I did not recognise the canteen of silver.
+m At fifteen I delivered ice to the mansion. They paid me at the back door.
+m Eva read my contract aloud outside the company, accent and all.
+m Yvonne checked my first spreadsheet and laughed. I married her.
+w I want to buy the station and be invited to dinner.
+w I want the vote of everyone with a stall.
+f being left outside
+g Be invited to the mansion again
+g See the concession approved
+# yara
+B She can work out in her head what any crowded room weighs. She knows what the penthouse cost and what the truth about the north wing would cost. She sleeps badly when it rains, because she listens to other people’s buildings.
+V Concrete gives warning. It is people who make noise.
+C She would close a lift over a noise, and did not close the station over a crack.
+A To sleep without going over her calculations.
+S She read Yves’s report, agreed with every line and asked him to keep quiet.
+P the north wing reinforcement nobody commissioned
+m Yves signed a report I did not have the courage to release.
+m I put my hand on the north wing wall and felt the train go by an hour after it had gone.
+m Carlo, when he was small, slept inside the box for the scale model while I finished a deadline.
+m The penthouse went over budget in the third month. Rodolfo asked me not to mention it at dinner.
+w I want to close the north wing without closing the market.
+w I want Yves to stop looking at me like an accomplice.
+f being wrong in public
+g Make the report public, by any road
+g Deliver the reinforcement plans
+# noa
+B She closes deals standing up. In her wallet she keeps the receipt for the first Vitcoin she ever lent, folded in four. She wants to collect from Tommaso without admitting she had wanted to be introduced as his girlfriend. She is raising Soleil with a diary, a spreadsheet and a tenderness that only comes out after nine.
+V I do not hold grudges. I hold receipts.
+C She insists on clear contracts and lets herself be called the accountant.
+A To be chosen first, and out loud.
+S She withdrew everything the day before the bank run because she had overheard her father.
+P a portfolio of her own, away from her father
+m Tommaso introduced me to his grandmother as his accountant.
+m Tommaso turned up in the rain with the receipt laminated, so that I would not lose it.
+m I withdrew everything the day before. Vera stamped it without looking up.
+m Soleil built me a microphone and said it was so I would send fewer messages.
+w I want to be paid what I am owed, in public.
+w I want a whole morning alone with Soleil.
+f being used
+f being used and called practical
+g Get back from Tommaso what the receipt says
+g Hear from Tommaso what the two of them are
+# caue
+B He puts the family’s stove at the service of the market. He learned to cook from Rosalie, in hospital, listening to the recipe of the soup she had brought. He solves nearly everything with an extra plate and almost never says what he himself wants.
+V If they are fighting, it is because they have not eaten yet.
+C He makes peace at every table except the one at home.
+A A kitchen open all year round, with Rosalie’s name on the door.
+S He tops up the kitchen’s till from his own pocket and writes it down as an anonymous donation.
+P the kitchen’s recipe book
+m Rosalie brought soup to the hospital when my father forgot my birthday.
+m I paid Rosalie’s gas bill and left the receipt blank. She knew me by the handwriting.
+m My father tasted my fish stew and asked what we could charge for it.
+m Eva and I burned the Christmas rice and served it as a family recipe.
+w I want to keep the community kitchen open.
+w I want to see Rosalie sitting down while somebody else serves.
+f letting Rosalie down
+g Finish the recipe book
+g Hear his father ask one question about his work
+# eva
+B She reads contracts aloud outside companies, her father’s included. She gave up meat at twelve and her allowance at seventeen. She wants her father to listen to her without calling the lawyer; her father wants her home for lunch.
+V If dinner is propaganda, then so am I.
+C She shouts that she does not need her family, and checks every night that the kitchen light is on.
+A To change her father’s company before the company changes her father.
+S At the end of Niels’s film she is crying and asking to go home.
+P the station dossier
+m Niels filmed me protesting against the family company.
+m My father had his lawyer answer my birthday letter.
+m Mum left a sandwich without cheese outside my bedroom door and did not knock.
+m Carlo taught me to light the market stove against the wind.
+w I want my father to listen to me without calling the lawyer.
+w I want Niels to delete the end of the film in front of me.
+f being bought
+g Be heard by her father
+g Finish the station dossier
+# sol
+B She turns scrap into machines that almost work. The radio works, and hears more than it should. She draws diagrams in the margins of her homework and signs with a seven-pointed sun, because the eighth fell off.
+V The radio is not a toy. It is a witness.
+C She wants to do everything on her own and needs somebody to tighten the last screw.
+A To invent something the grown-ups use without knowing it was hers.
+S The radio recorded a conversation about the north wing. She thinks it is a soap opera.
+P the seven-pointed radio
+m Louise taught me to build a radio with parts from the storeroom.
+m I broadcast Louise’s rehearsal because I thought the microphone was off.
+m Grandma Yvonne let me hold the plumb line and said walls lie too.
+w I want to broadcast the assembly from my bedroom.
+w I want Louise to speak on my radio.
+f losing her friend
+g Finish the seven-pointed radio
+g Put Louise on the air
+# lidia
+B She sewed the flag that went up at the station at six, and another just like it that nobody had ordered. One was for the photograph, the other for the bottom of the trunk. She knows why the crowd is looking down in that picture and has spent forty-one years waiting for somebody to ask the right question.
+V History is written by the victors. The hem is mine.
+C She says the past is old cloth and will not let anyone throw away a scrap.
+A That the city should know what is stitched on the inside.
+S There is a second flag, with the names of that year’s strikers embroidered on the back.
+P the back of the second flag
+m Amélie never knew I sewed a second flag that night.
+m Everyone in the photograph is looking down. They were looking for the key to the safe. It was not respect.
+m I mended the coronation dress before dawn. She served me tea in her own cup.
+m David put on his grandfather’s overalls and asked if they fitted. They did.
+w I want to choose which of the two goes to the museum.
+w I want to know whether Amélie remembers the dress.
+f seeing history erased
+g Tell someone about the second flag
+g Finish the back of the flag
+# rosa
+B She knows who dines without paying and who pays without dining. She opened her kitchen in the flood and closed it only when the water said excuse me. She counts plates aloud so nobody notices she is counting people.
+V Nobody owes anything here. But bring the bowl back.
+C She gives without keeping accounts and cannot sleep if somebody does her a favour.
+A To see her three children at one table without having to referee.
+S Three families who are not on the list receive school lunches. The official list is hers too.
+P the vegetable garden behind the school
+m Carlo paid the gas bill and left the receipt blank.
+m I took soup to the hospital for a boy who pretended he was not expecting anybody.
+m In the flood forty people slept in my kitchen. Bianca counted the names, I counted the plates.
+m Nina borrowed my mother’s baking tray and returned it with a business proposal.
+w I want to serve dinner without owing favours.
+w I want David and Nina to wash the same dishes.
+f owing favours
+g Get her children to make peace
+g Harvest the garden’s first cabbage
+# davi
+B He organises the workers of a train that does not run. He wants to collectivise the station, the market and, according to his sister, the oven. In the union archive he found the second deed, and took it to the only person who would know how to read it, his hand shaking more than the paper.
+V The station belongs to whoever got up early in it.
+C He talks about sharing everything and hides from his family how much of his wages goes to the union.
+A The station in the workers’ hands, and his grandmother’s name on a plaque.
+S On the day of the strike he accepted a lift in Rodolfo’s lorry, and has never told a soul.
+P the cooperative’s statutes
+m Inès held my hand at the first strike and let go when her father arrived.
+m I showed Inès the two deeds to the same hall. She read them standing up.
+m On the day of the strike I climbed into Rodolfo’s lorry. It was raining. He did not charge me and I did not thank him.
+m Nina handed me the dirty baking tray in the middle of my speech. The audience applauded.
+w I want the station in the workers’ hands.
+w I want Inès not to let go of my hand next time.
+f betraying the strike
+g See the cooperative approved
+g Finish the statutes
+# nina
+B She sells bread standing up and dreams of a glass door and a sign. She turned down a marriage proposal and accepted a four-four beat. She works out profit margins on a napkin and gives away what is left before going home.
+V My brother wants to collectivise the oven. I would like him to wash the baking tray first.
+C She wants to open the bakery without owing anybody, and the only stall available comes with a patron.
+A A bakery with her own name on it, and nobody’s surname on the lease.
+S She has already visited an empty shop next to the bank. Twice. With a tape measure.
+P the bakery plan
+m Gaspard promised me a stall in exchange for electoral support.
+m I turned down Luca’s proposal and agreed to play with him in the same breath.
+m My first batch burned. Grandma sold all of it, saying it was an old recipe.
+m David explained the value of labour while I scrubbed the oven.
+w I want to open my bakery without asking my brother’s permission.
+w I want David to wash one baking tray without making a speech.
+f depending on a patron
+g Save eighty crowns for the shop
+g Finish the bakery plan
+# bento
+B He learned the piano in the de Valence mansion, in exchange for tuning the silence of the house. He found the key between the hammer of the A and the wood. All he wants is a piano that hides nothing and a friend who does not have to lie for him.
+V I play better when nobody asks how it went.
+C He has perfect pitch and speaks so softly that nobody hears him.
+A To play one piece to the end without being interrupted.
+S He knows a passage behind the platform that is not on the plans.
+P the music for the party
+m Léa stood up for me when the key went missing.
+m I found the key stuck in the A of the piano. The note was clean afterwards.
+m At the school show I stopped on the third line. Mum clapped as if it were the end.
+m I showed Luna the passage behind the platform. She drew it without looking at the paper.
+w I want to play at the party with her.
+w I want to show Luna the passage, without any grown-ups.
+f making a mistake on stage
+g Finish the music for the party
+g Play in public
+# vera
+B She saw the bank run from behind the glass. Ever since, she has kept three months of expenses in three different places and tells nobody what the third is. She lives with her mother, her sister and a rulebook.
+V It is not you I distrust. It is Wednesday.
+C She protects the market traders’ accounts and does not trust the bank with her own money.
+A That nobody in the market should lose what they have saved.
+S She recognised the pattern of Nora’s withdrawal and never reported it.
+P the market savings handbook
+m Nora withdrew everything the day before the bank run.
+m A market trader handed me her money in a biscuit tin and asked me to smell it before I counted it.
+m Mum covered the mirror the week I lost my old job.
+m Nina showed me the bakery spreadsheet. The sums add up. I said nothing.
+w I want to protect the market traders’ accounts.
+w I want to ask Nora what she knew.
+f losing her savings
+f believing a beautiful voice again
+g Publish the market handbook
+g Have a hundred and twenty crowns put by
+# celia
+B She printed the republic, the strike, the market menu and the Crown’s manifesto, all on the same machine. She charges extra for adjectives. She keeps one proof of everything she was ever told to destroy, as a matter of historical hygiene.
+V If it was meant to be a secret, why did you order a thousand copies?
+C She preaches that nothing should be hidden and has a safe full of things she was told to destroy.
+A To print one truth that nobody can recall.
+S The last copy of Ottavio’s manifesto is framed behind the calendar.
+P the station special edition
+m Ottavio paid me twice to destroy a print run.
+m I printed the republic’s first bulletin with ink stolen from the palace.
+m Yves asked me not to sign under his name on an article. He was twelve.
+m Ada came back from the last journey with the whistle in her hand and slept in the newsroom.
+w I want to put the last copy in the window.
+w I want to hear Ottavio say please without an adjective.
+f being silenced
+g Put the station edition on the street
+g Hang the manifesto in the window
+# ivo
+B He measures the crack in the north wing every morning, as carefully as others take a temperature. He signed a report that could save the building and close the laboratory. He prays at the Bell, cites his sources in the café and has never, in twenty years, admitted to a typing error.
+V The crack has a name, a history and a footnote. All it lacks is somebody responsible.
+C He demands rigour from his interns and postpones his own conclusion.
+A To save the laboratory without selling his name.
+S The report has been ready for almost a month. There is a copy.
+P the article on the crack
+m Yvonne asked for one more week of silence about the cracks.
+m I turned down Iris’s invitation to inspect the building. She thanked me. That was worse.
+m My mother corrected my graduation speech in the middle of the speech.
+m Louise interviewed me about stones and at the end asked whether I was happy.
+w I want to save the laboratory without selling my name.
+w I want Yvonne to say out loud that she agrees with me.
+f a public retraction
+g Publish the article on the crack
+g Put his own name to the report
+# marta
+B She negotiates the vote chair by chair. She has a map of the city with coloured pins and knows which residents change their minds after lunch. She kept the napkin on which Gaspard promised to stand down, but forgot the date.
+V A vote is like a leak. You have to know where to put the bucket beforehand.
+C She defends transparency in every speech and never tells her family how she will vote.
+A To govern over one decision that outlasts her term.
+S She has already drafted both victory speeches.
+P the map of votes
+m Gaspard promised to withdraw his candidacy on a napkin.
+m I won my first election by eleven votes and a coffee spilled over my opponent.
+m With the camera running, Niels asked me what my opinion was. I answered with a bill.
+m Yves talks about the crack in his sleep.
+w I want a majority before the polls open.
+w I want to remember the date on the napkin.
+f losing her majority
+g Finish the vote with a quorum
+g Complete the map of votes
+# nilo
+B He has been filming the city since the train stopped. He has four hours of protest and forty seconds he does not know whether he may show. He would rather ask than answer, which is why everyone tells him things.
+V I only film. It is conscience that cuts.
+C He believes everything should be shown, except his own feelings.
+A To make a film nobody regrets being in.
+S He kept the end of the footage after promising to delete it.
+P the documentary about the last train
+m Eva asked me to delete the end of the footage.
+m I filmed the last arrival of the train. Aunt Ada did not look at the camera, she looked at the rail.
+m Grandma Céleste gave me a magnifying glass and said the truth fits in eight-point type.
+w I want to release the protest without losing my friend.
+w I want to record Aunt Ada’s whistle.
+f exposing a friend
+g Settle the footage with Eva
+g Finish the documentary
+# malu
+B To the mirror she presents a show that does not exist yet. It has a jingle, an imaginary sponsor and one loyal listener, aged nine, who built the station. She rehearses even her apologies.
+V Good evening, Port-Lune! It is three in the afternoon, but emotion keeps no hours.
+C She wants a crowd and only really lets go in front of Soleil.
+A To present the six o’clock show.
+S She is afraid that, once she is on the air, nobody will be listening.
+P the six o’clock show
+m Soleil broadcast my rehearsal because she thought the microphone was off.
+m A lady at the market did an impression of my jingle. She had heard it.
+m Mum left halfway through the play to take a call. She came back for the applause.
+w I want to present the six o’clock show.
+w I want Soleil to tell me whether it was any good, honestly.
+f talking to nobody
+g Go on the air
+g Finish the script for the six o’clock show
+# ada
+B She drove the last train and, without telling anyone, still drives another: the maintenance train, no passengers, one night in three. She is paid half her wages and a request for discretion. She can tell the time by the smell of the oil.
+V Trains do not vanish. Trains wait for a clear line.
+C She misses the line and is the only one who still travels it.
+A To hear the locomotive with people inside.
+S The noise at two-forty in the morning is her.
+P the locomotive’s overhaul
+m Teodoro kept the last ticket I ever stamped.
+m On the first night without passengers I lit every lamp in the carriages.
+m Mum printed a poster with my name when I got into the railway school. It came out with two mistakes.
+w I want to hear the locomotive on the city’s anniversary.
+w I want to give Teodoro back the ten metres he gave me.
+f losing her trade
+g Finish the locomotive’s overhaul
+g Tell people that the train still runs
+# teo
+B In his pocket he carries a return ticket that Ada never collected. Retired, he sweeps the platform out of good manners. He can tell an old passenger by the footstep and a late train by the silence.
+V There and back. The second half is still valid.
+C He teaches everyone to wait and is tired of waiting.
+A That the platform should stay public, and somebody should know why.
+S On the night of the photograph he was the one with the key to the safe. He lost it.
+P the scale model of the old line
+m Ada let me drive the last train for ten metres.
+m We searched the ground for the key while the flag went up. I had had it five minutes before.
+m When Gaspard was little he sold places in the train queue. With receipts.
+m Bianca rang the bell for a name nobody wanted to say.
+w I want the platform to stay public.
+w I want to show Luna the scale model.
+f being the last to remember
+g Finish the scale model
+g Tell someone who lost the key
+# bia
+B She keeps the list of names, the key to the hall and the patience of both sides. She opened the Bell to the Tide during the flood and has never managed to explain why she should close it. She scolds in a low voice, which is more serious.
+V An open door needs hinges too.
+C She reconciles two communities and cannot get her own children to the same dinner.
+A To share the hall without splitting the community.
+S One of the names the bell rings for is that of Iris and Luca’s father, who is not dead.
+P the hall’s shared calendar
+m Rosalie opened her kitchen to my community during the flood.
+m I put a living man’s name on the list. I rang softly.
+m Iris left the table the day I asked when she would pray again.
+m Luca played in the rain because the hall was full of mattresses.
+w I want to share the hall with the Tide.
+w I want both my children at one table.
+f splitting the community
+g Finish the shared calendar
+g Welcome the Tide into the hall
+# gael
+B He wants to privatise the operation without selling the land, a sentence he rehearsed until it sounded simple. He promised Nina a stall, Marthe a withdrawal and his daughter an outing, and means to keep at least one of them. He is a better father than candidate, and does not know that this would win votes.
+V I never promised. I signalled with enthusiasm.
+C He champions free enterprise and has never opened a business.
+A To win once without having to explain how.
+S The campaign owes more than he told Rodolfo.
+P the closing speech
+m Marthe kept the napkin but forgot the date.
+m I offered Nina a stall. She asked the price before she said thank you.
+m Luna drew me on a platform with nobody in front of it.
+m My father took me up into the cab when I was six and let me blow the whistle exactly once.
+w I want to win on the promise of private property.
+w I want an afternoon with Luna without mentioning votes.
+f becoming a supporting character
+f a girl he has never acknowledged knocking on his door with a question
+g See the concession approved
+g Keep one whole promise
+# iris
+B She sees patients in the old ticket office, under a wall that listens too much. She counts stretchers, exits and seconds. She stopped praying one night on duty and has not found a way of telling her mother that does not sound like a diagnosis.
+V I am not saying it will fall. I am saying where I would not stand.
+C She looks after everyone calmly and cannot stay in a room without two exits.
+A A clinic on firm ground.
+S She knows her father is alive. She treated him once, under another surname.
+P the plan to move the clinic
+m Yves turned down my invitation to inspect the building together.
+m Fine dust fell on a child’s notes. I ran my hand over it and it was wall.
+m At two in the morning Ada told me that silence keeps a timetable too.
+m Luca made me laugh in the hospital corridor on the day of my worst news.
+w I want to move the clinic before the festival.
+w I want Yves to show me the measurements.
+f arriving too late
+f losing control in front of somebody
+g Learn what the report says
+g Finish the plan for the move
+# luca
+B He proposed to Nina in public and heard no in private. He turned the refusal into a waltz the whole city whistles without knowing whose it is. He insists on rehearsing with her and swears, hand on guitar, that it is for the music.
+V She said no to the proposal. To C major she said yes.
+C He writes songs about letting go and keeps the ring in his guitar case.
+A To hear a crowd sing something of his. Or only her.
+S The waltz the city whistles is called Nina.
+P the waltz without a name
+m Nina turned down my proposal and agreed to play with me.
+m I heard a boy whistling the waltz at the market. He got the ending wrong and it was better.
+m I played in the rain the week of the flood. Mum cried with her back turned.
+m Tommaso and I sold a boat we did not own. We bought it back the next day.
+w I want to find out whether there is still room for us.
+w I want the waltz to be heard all the way through.
+f a second refusal
+g Finish the waltz without a name
+g Hear an answer from Nina, any answer
+# lua
+B She draws the city as it is, with its leaks, its holes and its people. She showed her father an empty rostrum and did not understand why he stopped laughing. She found a corridor that is not on the plans and is redrawing the plans.
+V If it is not on the map, somebody took it off.
+C She wants everything to be on the map and hides the map.
+A A map that nobody can hide.
+S The full map is behind her father’s campaign poster.
+P the map nobody can hide
+m Benedetto showed me a passage that is not on the plans.
+m I drew Dad on a rostrum with nobody there. He folded the paper in four and put it in his pocket.
+m Grandpa Teodoro taught me to tell the time from the sound of the rail.
+w I want to draw a map nobody can hide.
+w I want Dad to come and see it without his phone.
+f not being believed
+g Finish the map
+g Show the passage to a grown-up who believes her

@@ -1,0 +1,56 @@
+{
+ "measure": {
+  "machine": "Windows AMD64, Python 3.12.12",
+  "first_world_s": 0.3189456999534741,
+  "next_world_s": 0.016527900006622076,
+  "hour_s": 0.02246690000174567,
+  "day_s": 0.4674260000465438,
+  "week_s": 6.5162492999807,
+  "save_s": 0.2696258999640122,
+  "restore_s": 0.11502930009737611,
+  "snapshot_kb": 1334.494140625,
+  "save_file_kb": 431.498046875,
+  "api_ms": {
+   "advance 30 min, saved": 136.4235000219196,
+   "relationships": 9.08230000641197,
+   "gazette": 13.11519998125732,
+   "republic": 9.058500058017671,
+   "memories": 8.697599987499416,
+   "houses": 9.625300066545606,
+   "summary": 11.956800008192658,
+   "author person": 29.839100083336234
+  },
+  "interface_kb": 78.2470703125,
+  "interface_gzip_kb": 27.482421875,
+  "fonts_kb": 81.8515625,
+  "harbour_kb": 607.91796875,
+  "portrait_gzip_kb": 1.3651204427083334,
+  "peak_memory_mb": 75.4765625
+ },
+ "tests": [
+  [
+   "Motor de pesquisa, antes do produto",
+   "712 passaram, 1 pulado"
+  ],
+  [
+   "Motor de pesquisa, na versão final",
+   "712 passaram, 1 pulado"
+  ],
+  [
+   "Jogo, salvamentos, segurança, tradução",
+   "85 passaram"
+  ],
+  [
+   "Telefone e computador, no Edge",
+   "8 passaram"
+  ],
+  [
+   "Semanas simuladas",
+   "39, sem erro de contabilidade"
+  ],
+  [
+   "Salvar e continuar",
+   "Futuro idêntico em 3 de 3 sementes"
+  ]
+ ]
+}
