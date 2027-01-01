@@ -1,0 +1,101 @@
+{
+ "commit": "c739bf2cb0514ab6384f458b258449d8b63757b7",
+ "cenario": "v03:V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO",
+ "dias": 60,
+ "sementes": [
+  208
+ ],
+ "problemas": 0,
+ "vidas": 28,
+ "diffs": {
+  "motor": {
+   "208": {
+    "reabre_igual": true
+   }
+  },
+  "1-laco": {
+   "aplica": true,
+   "ja_incorporado": false,
+   "sementes": {
+    "208": {
+     "ligado_igual_ao_laboratorio": true,
+     "muda_a_vida": true,
+     "desligado_igual_ao_motor": true,
+     "reabre_igual": true
+    }
+   }
+  },
+  "2-limiar": {
+   "aplica": true,
+   "ja_incorporado": false,
+   "sementes": {
+    "208": {
+     "ligado_igual_ao_laboratorio": true,
+     "muda_a_vida": true,
+     "desligado_igual_ao_motor": true,
+     "reabre_igual": true
+    }
+   }
+  },
+  "3-porta": {
+   "aplica": true,
+   "ja_incorporado": false,
+   "sementes": {
+    "208": {
+     "ligado_igual_ao_laboratorio": true,
+     "muda_a_vida": true,
+     "desligado_igual_ao_motor": true,
+     "reabre_igual": true
+    }
+   }
+  },
+  "4-admira": {
+   "aplica": true,
+   "ja_incorporado": false,
+   "sementes": {
+    "208": {
+     "ligado_igual_ao_laboratorio": true,
+     "muda_a_vida": true,
+     "desligado_igual_ao_motor": true,
+     "reabre_igual": true
+    }
+   }
+  },
+  "5-pergunta": {
+   "aplica": true,
+   "ja_incorporado": false,
+   "sementes": {
+    "208": {
+     "ligado_igual_ao_laboratorio": true,
+     "muda_a_vida": true,
+     "desligado_igual_ao_motor": null,
+     "reabre_igual": true
+    }
+   }
+  },
+  "6-procura": {
+   "aplica": true,
+   "ja_incorporado": false,
+   "sementes": {
+    "208": {
+     "ligado_igual_ao_laboratorio": true,
+     "muda_a_vida": true,
+     "desligado_igual_ao_motor": true,
+     "reabre_igual": true
+    }
+   }
+  },
+  "7-juntos": {
+   "aplica": true,
+   "ja_incorporado": false,
+   "sementes": {
+    "208": {
+     "ligado_igual_ao_laboratorio": true,
+     "muda_a_vida": true,
+     "desligado_igual_ao_motor": null,
+     "reabre_igual": true
+    }
+   }
+  }
+ }
+}

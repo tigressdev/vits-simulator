@@ -15,7 +15,7 @@ from ..psychology import emotions
 from ..society import relations, schedule
 from ..simulation.clock import DAY
 from ..simulation.scheduler import P_IMPULSE
-from . import bonds, clocks, couples, echo, phases, plastic, secrets, standing, terms as T
+from . import bonds, chemistry, clocks, couples, echo, openness, phases, plastic, pursuit, secrets, standing, tacit, terms as T, views
 from .state import climate, climb, count, ensure, feel, log, mate, other, over, shift, tie, ties_of, years
 
 PRIVATE = frozenset(("beijar", "noite_juntos"))
@@ -163,7 +163,7 @@ def options(w, v, m, blocked: list) -> list[Option]:
 def _towards(w, v, x, m, place: str, urges: set[str], near: bool) -> list[Option]:
     S, t = w.story, tie(w, v.id, x.id)
     kinds, rung = situation(t), t["rung"] if t else (T.NOTICED if v.rel_to(x.id)[V.ATTRACTION] >= 0.3 else T.KNOWN)
-    closed = S["wait"].get(f"{v.id}>{x.id}", 0) > w.time
+    closed = S["wait"].get(f"{v.id}>{x.id}", 0) > w.time or pursuit.resting(w, v.id, x.id)
     romance = clocks.may(w, v, x)
     lite, out = w.mode == "lite", []
     for aid, s in w.content.story.moves.items():
@@ -314,6 +314,13 @@ def build(w, v, x, a, s: dict, m, t: dict | None, urges: set[str], place: str, i
     z = firmness(w, x.id, v.id, a)
     if z:
         extra.append(("fear", f"{name} já respondeu a essa pergunta", 0.8 * z))
+    if a.adult:
+        why, z = openness.asymmetry(w, v, x)
+        if z:
+            extra.append(("fear", why, z))
+        z = pursuit.tired(w, v.id, x.id)
+        if z > 0.05:
+            extra.append(("context", "Cansaço de procurar em vão", -w.p.pursuit_weight * z))
     if a.id in ("contar_boato", "confidenciar") and info:
         extra.append(("context", "Uma história que pede para ser contada", 1.1 * (secrets.urge_to_tell(w, v, x, info["fato"]) if a.id == "contar_boato" else 0.6)))
     if a.id == "contar_a_verdade":
@@ -415,7 +422,8 @@ def fidelity(w, v, to: str, breach: float) -> float:
     tr, dr = phases.mind(w, v)
     excuse = (1 - tr[5]) * (0.4 + 0.6 * dr[2]) + 0.25 * tr[6]
     k = 0.55 + 1.2 * v.traits[5] + 1.5 * feel(w, v.id, m, T.COMMITMENT) + 0.5 * max(0.0, r[V.AFFECTION]) - 1.0 * r[V.RESENTMENT] - 1.1 * clocks.retaliation(w, v, m) - 0.8 * excuse
-    return -w.p.fidelity_weight * breach * max(0.15, k) * (0.5 if t is not None and t["climate"] == T.APART else 1.0)
+    k = max(0.15, k) * (tacit.ease(w, v.id, m, to) if tacit.on(w) else 1.0)
+    return -w.p.fidelity_weight * breach * k * (0.5 if t is not None and t["climate"] == T.APART else 1.0)
 
 
 # -- the other person's answer ------------------------------------------------------------------------------------------
@@ -446,6 +454,9 @@ def answer(w, x, v, a, s: dict) -> list[tuple[str, float]]:
         why, z = haste(w, x, v, a.id, s)
         if z:
             out.append((why.lower(), 0.8 * z))
+        why, z = openness.asymmetry(w, x, v)
+        if z:
+            out.append((why.lower(), z))
     t = tie(w, x.id, v.id)
     if t is not None and a.group in ("romance", "cuidado"):
         z = {T.CONFLICT: -1.7, T.APART: -0.8, T.SUSPICIOUS: -0.8, T.DISTANT: -0.5, T.RECONCILED: 0.7}.get(t["climate"], 0.0)
@@ -483,12 +494,16 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
         w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(0.4 * DAY))
         log(w, "recusa", [v.id, x.id], "não atendeu", act=a.id, p=None, place=v.place or v.home, far=True, unanswered=True)
         count(w, "sem_resposta")
-        bonds.surprise(w, v.id, x.id, 0.25)
+        if not pursuit.on(w):
+            bonds.surprise(w, v.id, x.id, 0.25)
+        if a.adult:
+            pursuit.unheard(w, v.id, x.id)
         return
     if a.adult:
         n = w.story["count"][f"nao:{key}"] = w.story["count"].get(f"nao:{key}", 0) + 1
         phases.refused(w, v, x, a, n)
         plastic.refused(w, v, x, 1.0 - reply["p"])
+        pursuit.refused(w, v.id, x.id, 1.0 - reply["p"])
         clear = 1.0 - reply["p"]
         days = min(45.0, (0.8 + 1.1 * (n - 1)) * (0.6 + 2.2 * clear))
         w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(days * DAY))  # never shortens a limit already set
@@ -500,8 +515,11 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
     log(w, "recusa", [v.id, x.id], why, act=a.id, p=reply["p"], place=v.place or v.home, far=v.place != x.place)
     count(w, f"recusa_{a.id}")
     b = ensure(w, v.id, x.id)
-    bonds.surprise(w, v.id, x.id, 0.12)
-    if a.adult:  # some want more what was denied, others let go. Neither may insist.
+    if not (a.adult and pursuit.on(w)):           # nor something new and intriguing
+        bonds.surprise(w, v.id, x.id, 0.12)
+    if a.adult and pursuit.on(w):  # V0.4: a no is never a reason to want more
+        b[T.DESIRE] *= 1.0 - 0.20 * (1.0 - reply["p"])
+    elif a.adult:  # some want more what was denied, others let go. Neither may insist.
         pride = 0.55 * v.drives[2] + 0.35 * v.traits[8] - 0.55 * v.traits[4] - 0.10
         b[T.DESIRE] = min(1.0, max(0.0, b[T.DESIRE] + 0.22 * pride * (1 - b[T.DESIRE]) if pride > 0 else b[T.DESIRE] * (1 + 0.35 * pride)))
         if x.traits[8] > 0.6 and v.drives[2] > 0.5:  # being told no by somebody sure of themselves can also impress
@@ -519,7 +537,13 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     if s is None:
         phases.befriended(w, v, x, a, q, done)
         for me, o in ((v, x), (x, v)):
-            plastic.lived(w, me, o, q[me.id], done, INNER.get(a.id, 0.0))
+            near = INNER.get(a.id, 0.0)
+            if chemistry.on(w):
+                chemistry.meet(w, me, o, "passagem" if "remoto" in act.info else "intima" if near else "conversa", q[me.id], done)
+            plastic.lived(w, me, o, q[me.id], done, near, 0.0, a.id if w.p.cause_ledger >= 0.5 else "")
+            openness.explore(w, me, o, q[me.id], done, near)
+        if a.id in ("conversar", "desabafar", "fofocar") and done >= 0.4 and views.on(w) and q[x.id] > 0 and w.rng.uniform("contar", v.id) < 0.18:
+            views.tell(w, v, x)
         standing.lived(w, v, x, a, q, done)
         if known:
             for me, o in ((v, x), (x, v)):
@@ -561,8 +585,13 @@ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> 
     phases.awaken(w, v, x, a, s, q, done)
     if a.id not in ENDING:
         for me, o in ((v, x), (x, v)):
+            if chemistry.on(w):
+                chemistry.meet(w, me, o, "passagem" if "remoto" in act.info else "encontro" if warm >= 0.5 else "intima" if warm >= 0.2 or a.id in INNER else "conversa", q[me.id], done)
+            openness.explore(w, me, o, q[me.id], done, max(INNER.get(a.id, 0.0), 0.35 if a.adult else 0.2))
             plastic.lived(w, me, o, q[me.id], done, max(INNER.get(a.id, 0.0), warm, 0.35 if a.adult else 0.0), 0.8 if me is x and s.get("theme") in phases.ATTENTIVE else 0.0, a.id)
     standing.lived(w, v, x, a, q, done)
+    if a.adult and s.get("reach", 0) >= T.FLIRT:
+        pursuit.answered(w, v.id, x.id, q[x.id])
     remember_contact(w, v, x, a, s, q, e, act)
     couples.after_contact(w, v.id, x.id, a.id, q[x.id], act.id)
     return e
@@ -641,6 +670,7 @@ def remember_contact(w, v, x, a, s: dict, q: dict, e: dict, act) -> None:
     pool = w.content.templates["memory"].get(a.id)
     if not pool:
         return
+    did, seen = 0, [w.vits[y] for y in e["seen"]]
     for me, o, first in ((v, x, True), (x, v, False)):
         z = q[me.id]
         guilt = 0.0
@@ -656,7 +686,17 @@ def remember_contact(w, v, x, a, s: dict, q: dict, e: dict, act) -> None:
             continue
         text = lines[int(w.rng.uniform("frase", me.id) * len(lines))].format(alvo=o.name, lugar=w.loc(act.place, me) if "remoto" not in act.info else "ao telefone")
         cat = "segredo_a_dois" if guilt else {"tentar_reconciliacao": "reconciliacao", "perdoar": "perdao", "terminar": "separacao", "separar_se": "separacao", "encerrar_uniao": "separacao"}.get(a.id, "")
-        echo.keep(w, me, text, pos, neg, min(0.92, weight), (o.id,), a.tags, cat, e.get("thing", ""), a.id, [y for y in e["seen"]], event=e["id"])
+        if not views.on(w):
+            echo.keep(w, me, text, pos, neg, min(0.92, weight), (o.id,), a.tags, cat, e.get("thing", ""), a.id, [y for y in e["seen"]], event=e["id"])
+            continue
+        shut = hidden(w, v.id, x.id) or a.id in PRIVATE | ENDING or "remoto" in act.info
+        if not did:
+            did = views.deed(w, a.id, act.place, v.id, x.id, e["seen"], True, shut, e["id"])
+            views.witnesses(w, v, x, did, shut, seen, f"Vi {v.name} e {x.name} {w.loc(act.place)}.", q)
+        role = "agiu" if first else "recebeu"
+        name, pos, neg = views.read(w, me, o.id, role, pos, neg)
+        m = echo.keep(w, me, text, pos, neg, min(0.92, weight), (o.id,), a.tags, cat, e.get("thing", ""), a.id, [y for y in e["seen"]], event=e["id"])
+        views.attach(w, me, m, did, role, name, {o.id: {"role": "recipient" if first else "actor"}})
 
 
 # -- effects of specific moves -----------------------------------------------------------------------------------------------
@@ -879,6 +919,7 @@ def boundary(w, who: str, toward: str, days: float, cause: str) -> None:
     key = f"{who}>{toward}"
     w.story["wait"][key] = max(w.story["wait"].get(key, 0), w.time + round(days * DAY))
     log(w, "limite", [toward, who], cause, days=round(days, 1))
+    pursuit.limit(w, who, toward)
     from . import dates
     dates.call_off(w, toward, who)
 

@@ -1,0 +1,37 @@
+diff --git a/data/story_v03/parameters.toml b/data/story_v03/parameters.toml
+index 7e37a82..c5c7ba2 100644
+--- a/data/story_v03/parameters.toml
++++ b/data/story_v03/parameters.toml
+@@ -616,6 +616,14 @@ range = [0.05, 0.6]
+ unit = "interesse"
+ meaning = "Abaixo disto, ninguém se aproxima nem é percebido por interesse. Hipótese de desenho."
+ [[param]]
++id = "discovery_slow"
++name = "descoberta lenta com pouca química"
++group = "alcançabilidade (proposta)"
++value = 0.0
++range = [0.0, 1.0]
++unit = "chave"
++meaning = "1 troca a porta fechada abaixo de 0,35 de química por uma descoberta mais lenta. A química verdadeira continua valendo."
++[[param]]
+ id = "carry_layer"
+ name = "repercussão entre áreas da vida"
+ group = "liberdade relacional V0.4"
+diff --git a/vits/story/openness.py b/vits/story/openness.py
+index 1c9435f..2d99729 100644
+--- a/vits/story/openness.py
++++ b/vits/story/openness.py
+@@ -66,8 +66,11 @@ def explore(w, me, o, q: float, done: float, near: float) -> None:
+     if not relations.can_romance(w, me, o):
+         return
+     c = chemistry.click(w, me.id, o.id)
+-    if c < 0.35:                                   # no spark, nothing to find out
+-        return
++    if c < 0.35:                                   # little spark: nothing to find out, or a slower way to it
++        q = q * c / 0.35
++        if w.p.discovery_slow < 0.5 or q <= 0.1:
++            return
++        c = 0.35
+     r = me.rel_to(o.id)
+     x = w.story.setdefault("self", {}).setdefault(me.id, {}).setdefault(g, {"felt": 0.0, "known": False, "t": w.time, "by": ""})
+     warm = 0.4 * max(0.0, r[V.TRUST]) + 0.4 * max(0.0, r[V.AFFECTION]) + 0.4 * feel(w, me.id, o.id, T.DISCLOSURE)

@@ -1,0 +1,2349 @@
+{
+ "arms": {
+  "V031": {
+   "label": "V0.3.1",
+   "branches": "V31-P+V31-N+V31-M+V31-S",
+   "lives": 16,
+   "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "days": 90,
+   "problems": 0,
+   "tests": {
+    "mentoria": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "mentora_sem_desejo": [
+     0.062,
+     0.011,
+     0.283,
+     1
+    ],
+    "afeto_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_sem_vinculo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "ele_admira_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_com_decepcao": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "duas_pessoas": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "os_dois": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_respeitado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_quebrado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "prestigio_sem_volta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "confianca_e_porta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "porta_recusada": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "sem_porta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "reviu": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "so_o_projeto": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "outros_circulos": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "irmaos_discordam": [
+     0.938,
+     0.717,
+     0.989,
+     15
+    ],
+    "todos_por_eva": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ]
+   },
+   "numbers": {
+    "atracao_eva_beatriz": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_beatriz_eva": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_eva_otavio": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_otavio_eva": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "admiracao_beatriz": [
+     0.0098,
+     0.0,
+     0.0255
+    ],
+    "admiracao_otavio": [
+     0.0096,
+     0.0,
+     0.0206
+    ],
+    "confianca_beatriz": [
+     0.0034,
+     -0.0194,
+     0.0242
+    ],
+    "confianca_otavio": [
+     -0.0798,
+     -0.1086,
+     -0.0483
+    ],
+    "conversas_beatriz": [
+     2.5625,
+     1.75,
+     3.375
+    ],
+    "conversas_otavio": [
+     4.9375,
+     4.0625,
+     5.75
+    ],
+    "conversas_entre_os_dois": [
+     126.125,
+     115.0,
+     135.8125
+    ],
+    "atraidos_por_eva": [
+     1.1875,
+     1.0,
+     1.375
+    ],
+    "atraidos_por_outra_pessoa": [
+     14.375,
+     14.0,
+     14.75
+    ],
+    "confianca_em_si": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "confianca_maxima": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sessoes": [
+     127.0625,
+     119.5,
+     134.9375
+    ],
+    "portas_aceitas": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "portas_recusadas": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "portas_na_cidade": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "roads": {
+    "vinculo": 0,
+    "desejo": 0,
+    "mentoria": 2,
+    "decepcao": 0,
+    "autonomia": 16,
+    "outros": 14,
+    "nada": 1
+   },
+   "mixes": {
+    "autonomia+outros": 12,
+    "mentoria+autonomia+outros": 2,
+    "autonomia+nada": 1,
+    "autonomia": 1
+   }
+  },
+  "V04": {
+   "label": "V0.4",
+   "branches": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+   "lives": 16,
+   "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "days": 90,
+   "problems": 0,
+   "tests": {
+    "mentoria": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "mentora_sem_desejo": [
+     0.188,
+     0.066,
+     0.43,
+     3
+    ],
+    "afeto_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_sem_vinculo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "ele_admira_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_com_decepcao": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "duas_pessoas": [
+     0.75,
+     0.505,
+     0.898,
+     12
+    ],
+    "os_dois": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_respeitado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_quebrado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "prestigio_sem_volta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "confianca_e_porta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "porta_recusada": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "sem_porta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "reviu": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "so_o_projeto": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "outros_circulos": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "irmaos_discordam": [
+     0.938,
+     0.717,
+     0.989,
+     15
+    ],
+    "todos_por_eva": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ]
+   },
+   "numbers": {
+    "atracao_eva_beatriz": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_beatriz_eva": [
+     0.0023,
+     0.0,
+     0.0069
+    ],
+    "atracao_eva_otavio": [
+     0.0134,
+     0.0065,
+     0.0216
+    ],
+    "atracao_otavio_eva": [
+     0.0151,
+     0.0091,
+     0.0217
+    ],
+    "admiracao_beatriz": [
+     0.0258,
+     0.0081,
+     0.0479
+    ],
+    "admiracao_otavio": [
+     0.01,
+     0.0,
+     0.0271
+    ],
+    "confianca_beatriz": [
+     0.0566,
+     0.0333,
+     0.0796
+    ],
+    "confianca_otavio": [
+     -0.0408,
+     -0.0821,
+     -0.0032
+    ],
+    "conversas_beatriz": [
+     4.6875,
+     3.6875,
+     6.3125
+    ],
+    "conversas_otavio": [
+     5.6875,
+     4.25,
+     7.4375
+    ],
+    "conversas_entre_os_dois": [
+     127.6875,
+     114.0,
+     137.0625
+    ],
+    "atraidos_por_eva": [
+     2.375,
+     2.0625,
+     2.6875
+    ],
+    "atraidos_por_outra_pessoa": [
+     15.0625,
+     14.5,
+     15.5
+    ],
+    "confianca_em_si": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "confianca_maxima": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sessoes": [
+     127.375,
+     119.9375,
+     134.8125
+    ],
+    "portas_aceitas": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "portas_recusadas": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "portas_na_cidade": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "roads": {
+    "vinculo": 0,
+    "desejo": 0,
+    "mentoria": 4,
+    "decepcao": 0,
+    "autonomia": 16,
+    "outros": 16,
+    "nada": 0
+   },
+   "mixes": {
+    "autonomia+outros": 12,
+    "mentoria+autonomia+outros": 4
+   }
+  },
+  "R": {
+   "label": "V0.4 com repercussão",
+   "branches": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R",
+   "lives": 16,
+   "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "days": 90,
+   "problems": 0,
+   "tests": {
+    "mentoria": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "mentora_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "afeto_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_sem_vinculo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "ele_admira_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_com_decepcao": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "duas_pessoas": [
+     0.875,
+     0.64,
+     0.965,
+     14
+    ],
+    "os_dois": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_respeitado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_quebrado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "prestigio_sem_volta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "confianca_e_porta": [
+     0.625,
+     0.386,
+     0.815,
+     10
+    ],
+    "porta_recusada": [
+     0.25,
+     0.102,
+     0.495,
+     4
+    ],
+    "sem_porta": [
+     0.25,
+     0.102,
+     0.495,
+     4
+    ],
+    "reviu": [
+     0.688,
+     0.444,
+     0.858,
+     11
+    ],
+    "so_o_projeto": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "outros_circulos": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "irmaos_discordam": [
+     0.812,
+     0.57,
+     0.934,
+     13
+    ],
+    "todos_por_eva": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ]
+   },
+   "numbers": {
+    "atracao_eva_beatriz": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_beatriz_eva": [
+     0.0016,
+     0.0,
+     0.004
+    ],
+    "atracao_eva_otavio": [
+     0.0132,
+     0.0076,
+     0.0189
+    ],
+    "atracao_otavio_eva": [
+     0.0171,
+     0.0111,
+     0.0238
+    ],
+    "admiracao_beatriz": [
+     0.0051,
+     0.0,
+     0.0154
+    ],
+    "admiracao_otavio": [
+     0.0116,
+     0.0027,
+     0.0211
+    ],
+    "confianca_beatriz": [
+     0.0518,
+     0.0115,
+     0.0904
+    ],
+    "confianca_otavio": [
+     -0.0711,
+     -0.1154,
+     -0.0303
+    ],
+    "conversas_beatriz": [
+     4.625,
+     3.75,
+     5.4375
+    ],
+    "conversas_otavio": [
+     5.625,
+     3.625,
+     8.25
+    ],
+    "conversas_entre_os_dois": [
+     112.375,
+     93.9375,
+     128.5
+    ],
+    "atraidos_por_eva": [
+     2.5,
+     2.25,
+     2.75
+    ],
+    "atraidos_por_outra_pessoa": [
+     15.1875,
+     14.75,
+     15.5625
+    ],
+    "confianca_em_si": [
+     0.2707,
+     0.2588,
+     0.2816
+    ],
+    "confianca_maxima": [
+     0.2793,
+     0.2673,
+     0.29
+    ],
+    "sessoes": [
+     132.625,
+     126.3125,
+     139.375
+    ],
+    "portas_aceitas": [
+     0.625,
+     0.375,
+     0.875
+    ],
+    "portas_recusadas": [
+     0.25,
+     0.0625,
+     0.4375
+    ],
+    "portas_na_cidade": [
+     27.75,
+     26.4375,
+     29.125
+    ]
+   },
+   "roads": {
+    "vinculo": 0,
+    "desejo": 0,
+    "mentoria": 0,
+    "decepcao": 0,
+    "autonomia": 16,
+    "outros": 16,
+    "nada": 0
+   },
+   "mixes": {
+    "autonomia+outros": 16
+   }
+  },
+  "TUDO": {
+   "label": "Eva do jogo, com ocasiões",
+   "branches": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA",
+   "lives": 16,
+   "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "days": 90,
+   "problems": 0,
+   "tests": {
+    "mentoria": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "mentora_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "afeto_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_sem_vinculo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "ele_admira_sem_desejo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "desejo_com_decepcao": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "duas_pessoas": [
+     0.75,
+     0.505,
+     0.898,
+     12
+    ],
+    "os_dois": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_respeitado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_quebrado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "prestigio_sem_volta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "confianca_e_porta": [
+     0.375,
+     0.185,
+     0.614,
+     6
+    ],
+    "porta_recusada": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "sem_porta": [
+     0.438,
+     0.231,
+     0.668,
+     7
+    ],
+    "reviu": [
+     0.688,
+     0.444,
+     0.858,
+     11
+    ],
+    "so_o_projeto": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "outros_circulos": [
+     0.938,
+     0.717,
+     0.989,
+     15
+    ],
+    "irmaos_discordam": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "todos_por_eva": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ]
+   },
+   "numbers": {
+    "atracao_eva_beatriz": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_beatriz_eva": [
+     0.0047,
+     0.0,
+     0.0132
+    ],
+    "atracao_eva_otavio": [
+     0.0132,
+     0.0081,
+     0.0187
+    ],
+    "atracao_otavio_eva": [
+     0.0206,
+     0.0146,
+     0.0262
+    ],
+    "admiracao_beatriz": [
+     0.0027,
+     0.0,
+     0.0081
+    ],
+    "admiracao_otavio": [
+     0.0098,
+     0.0,
+     0.0214
+    ],
+    "confianca_beatriz": [
+     0.0656,
+     0.0182,
+     0.1198
+    ],
+    "confianca_otavio": [
+     -0.0559,
+     -0.0809,
+     -0.0296
+    ],
+    "conversas_beatriz": [
+     9.875,
+     6.5,
+     15.0
+    ],
+    "conversas_otavio": [
+     5.9375,
+     4.6875,
+     7.5
+    ],
+    "conversas_entre_os_dois": [
+     123.875,
+     111.4375,
+     134.4375
+    ],
+    "atraidos_por_eva": [
+     2.375,
+     2.0625,
+     2.6875
+    ],
+    "atraidos_por_outra_pessoa": [
+     15.0625,
+     14.625,
+     15.5
+    ],
+    "confianca_em_si": [
+     0.2692,
+     0.261,
+     0.2772
+    ],
+    "confianca_maxima": [
+     0.28,
+     0.2714,
+     0.2883
+    ],
+    "sessoes": [
+     129.875,
+     123.375,
+     136.5
+    ],
+    "portas_aceitas": [
+     0.5625,
+     0.3125,
+     0.8125
+    ],
+    "portas_recusadas": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "portas_na_cidade": [
+     27.3125,
+     25.3125,
+     29.1875
+    ]
+   },
+   "roads": {
+    "vinculo": 0,
+    "desejo": 0,
+    "mentoria": 1,
+    "decepcao": 0,
+    "autonomia": 16,
+    "outros": 15,
+    "nada": 0
+   },
+   "mixes": {
+    "autonomia+outros": 14,
+    "mentoria+autonomia+outros": 1,
+    "autonomia": 1
+   }
+  },
+  "DOSSIE": {
+   "label": "Eva do dossiê, com ocasiões",
+   "branches": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO",
+   "lives": 16,
+   "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "days": 90,
+   "problems": 0,
+   "tests": {
+    "mentoria": [
+     0.5,
+     0.28,
+     0.72,
+     8
+    ],
+    "mentora_sem_desejo": [
+     0.375,
+     0.185,
+     0.614,
+     6
+    ],
+    "afeto_sem_desejo": [
+     0.625,
+     0.386,
+     0.815,
+     10
+    ],
+    "desejo_sem_vinculo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "ele_admira_sem_desejo": [
+     0.812,
+     0.57,
+     0.934,
+     13
+    ],
+    "desejo_com_decepcao": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "duas_pessoas": [
+     0.75,
+     0.505,
+     0.898,
+     12
+    ],
+    "os_dois": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_respeitado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_quebrado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "prestigio_sem_volta": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "confianca_e_porta": [
+     0.938,
+     0.717,
+     0.989,
+     15
+    ],
+    "porta_recusada": [
+     0.5,
+     0.28,
+     0.72,
+     8
+    ],
+    "sem_porta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "reviu": [
+     0.625,
+     0.386,
+     0.815,
+     10
+    ],
+    "so_o_projeto": [
+     0.875,
+     0.64,
+     0.965,
+     14
+    ],
+    "outros_circulos": [
+     0.062,
+     0.011,
+     0.283,
+     1
+    ],
+    "irmaos_discordam": [
+     0.812,
+     0.57,
+     0.934,
+     13
+    ],
+    "todos_por_eva": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ]
+   },
+   "numbers": {
+    "atracao_eva_beatriz": [
+     0.003,
+     0.0,
+     0.009
+    ],
+    "atracao_beatriz_eva": [
+     0.0301,
+     0.0015,
+     0.0717
+    ],
+    "atracao_eva_otavio": [
+     0.0521,
+     0.0317,
+     0.078
+    ],
+    "atracao_otavio_eva": [
+     0.0457,
+     0.0292,
+     0.0647
+    ],
+    "admiracao_beatriz": [
+     0.5677,
+     0.5346,
+     0.6026
+    ],
+    "admiracao_otavio": [
+     0.4196,
+     0.4016,
+     0.4386
+    ],
+    "confianca_beatriz": [
+     0.3314,
+     0.1684,
+     0.4692
+    ],
+    "confianca_otavio": [
+     0.0127,
+     -0.0567,
+     0.0852
+    ],
+    "conversas_beatriz": [
+     44.125,
+     33.8125,
+     54.4375
+    ],
+    "conversas_otavio": [
+     14.9375,
+     12.3125,
+     17.5625
+    ],
+    "conversas_entre_os_dois": [
+     123.1875,
+     108.25,
+     136.375
+    ],
+    "atraidos_por_eva": [
+     2.5,
+     2.1875,
+     2.8125
+    ],
+    "atraidos_por_outra_pessoa": [
+     15.0625,
+     14.5625,
+     15.5625
+    ],
+    "confianca_em_si": [
+     0.2881,
+     0.2676,
+     0.3085
+    ],
+    "confianca_maxima": [
+     0.3073,
+     0.2936,
+     0.3221
+    ],
+    "sessoes": [
+     130.3125,
+     123.5,
+     136.1875
+    ],
+    "portas_aceitas": [
+     1.125,
+     0.875,
+     1.375
+    ],
+    "portas_recusadas": [
+     0.625,
+     0.3125,
+     1.0
+    ],
+    "portas_na_cidade": [
+     28.625,
+     26.75,
+     30.6875
+    ]
+   },
+   "roads": {
+    "vinculo": 0,
+    "desejo": 0,
+    "mentoria": 9,
+    "decepcao": 1,
+    "autonomia": 16,
+    "outros": 16,
+    "nada": 0
+   },
+   "mixes": {
+    "mentoria+autonomia+outros": 9,
+    "autonomia+outros": 6,
+    "decepcao+autonomia+outros": 1
+   }
+  },
+  "DILEMA": {
+   "label": "Eva do dossiê, com o dilema",
+   "branches": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO+P4-LOTE",
+   "lives": 16,
+   "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "days": 90,
+   "problems": 0,
+   "tests": {
+    "mentoria": [
+     0.062,
+     0.011,
+     0.283,
+     1
+    ],
+    "mentora_sem_desejo": [
+     0.062,
+     0.011,
+     0.283,
+     1
+    ],
+    "afeto_sem_desejo": [
+     0.375,
+     0.185,
+     0.614,
+     6
+    ],
+    "desejo_sem_vinculo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "ele_admira_sem_desejo": [
+     0.875,
+     0.64,
+     0.965,
+     14
+    ],
+    "desejo_com_decepcao": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "duas_pessoas": [
+     0.625,
+     0.386,
+     0.815,
+     10
+    ],
+    "os_dois": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_respeitado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_quebrado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "prestigio_sem_volta": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "confianca_e_porta": [
+     0.812,
+     0.57,
+     0.934,
+     13
+    ],
+    "porta_recusada": [
+     0.5,
+     0.28,
+     0.72,
+     8
+    ],
+    "sem_porta": [
+     0.125,
+     0.035,
+     0.36,
+     2
+    ],
+    "reviu": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "so_o_projeto": [
+     0.938,
+     0.717,
+     0.989,
+     15
+    ],
+    "outros_circulos": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "irmaos_discordam": [
+     0.688,
+     0.444,
+     0.858,
+     11
+    ],
+    "todos_por_eva": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ]
+   },
+   "numbers": {
+    "atracao_eva_beatriz": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_beatriz_eva": [
+     0.0107,
+     0.0,
+     0.0309
+    ],
+    "atracao_eva_otavio": [
+     0.0581,
+     0.0356,
+     0.0842
+    ],
+    "atracao_otavio_eva": [
+     0.0505,
+     0.0301,
+     0.0771
+    ],
+    "admiracao_beatriz": [
+     0.4631,
+     0.4381,
+     0.4972
+    ],
+    "admiracao_otavio": [
+     0.4362,
+     0.409,
+     0.4697
+    ],
+    "confianca_beatriz": [
+     0.1898,
+     0.1422,
+     0.2417
+    ],
+    "confianca_otavio": [
+     0.0513,
+     -0.0092,
+     0.1226
+    ],
+    "conversas_beatriz": [
+     35.5625,
+     29.125,
+     42.625
+    ],
+    "conversas_otavio": [
+     15.0625,
+     12.0625,
+     18.5625
+    ],
+    "conversas_entre_os_dois": [
+     109.125,
+     92.5625,
+     125.4375
+    ],
+    "atraidos_por_eva": [
+     2.5,
+     2.25,
+     2.75
+    ],
+    "atraidos_por_outra_pessoa": [
+     15.375,
+     15.0,
+     15.6875
+    ],
+    "confianca_em_si": [
+     0.2735,
+     0.2594,
+     0.2874
+    ],
+    "confianca_maxima": [
+     0.2913,
+     0.2793,
+     0.3042
+    ],
+    "sessoes": [
+     126.6875,
+     119.8125,
+     133.5
+    ],
+    "portas_aceitas": [
+     0.875,
+     0.4375,
+     1.375
+    ],
+    "portas_recusadas": [
+     0.5625,
+     0.25,
+     0.875
+    ],
+    "portas_na_cidade": [
+     30.0,
+     28.6875,
+     31.1875
+    ]
+   },
+   "roads": {
+    "vinculo": 0,
+    "desejo": 0,
+    "mentoria": 5,
+    "decepcao": 0,
+    "autonomia": 16,
+    "outros": 15,
+    "nada": 0
+   },
+   "mixes": {
+    "autonomia+outros": 10,
+    "mentoria+autonomia+outros": 5,
+    "autonomia": 1
+   }
+  },
+  "SEM-R": {
+   "label": "Eva do dossiê, sem repercussão",
+   "branches": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO",
+   "lives": 16,
+   "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+   ],
+   "days": 90,
+   "problems": 0,
+   "tests": {
+    "mentoria": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "mentora_sem_desejo": [
+     0.25,
+     0.102,
+     0.495,
+     4
+    ],
+    "afeto_sem_desejo": [
+     0.625,
+     0.386,
+     0.815,
+     10
+    ],
+    "desejo_sem_vinculo": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "ele_admira_sem_desejo": [
+     0.875,
+     0.64,
+     0.965,
+     14
+    ],
+    "desejo_com_decepcao": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "duas_pessoas": [
+     0.875,
+     0.64,
+     0.965,
+     14
+    ],
+    "os_dois": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_respeitado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "limite_quebrado": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "prestigio_sem_volta": [
+     1.0,
+     0.806,
+     1.0,
+     16
+    ],
+    "confianca_e_porta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "porta_recusada": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "sem_porta": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "reviu": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ],
+    "so_o_projeto": [
+     0.938,
+     0.717,
+     0.989,
+     15
+    ],
+    "outros_circulos": [
+     0.062,
+     0.011,
+     0.283,
+     1
+    ],
+    "irmaos_discordam": [
+     0.812,
+     0.57,
+     0.934,
+     13
+    ],
+    "todos_por_eva": [
+     0.0,
+     0.0,
+     0.194,
+     0
+    ]
+   },
+   "numbers": {
+    "atracao_eva_beatriz": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "atracao_beatriz_eva": [
+     0.0266,
+     0.0,
+     0.0664
+    ],
+    "atracao_eva_otavio": [
+     0.055,
+     0.0343,
+     0.0818
+    ],
+    "atracao_otavio_eva": [
+     0.0429,
+     0.0283,
+     0.0598
+    ],
+    "admiracao_beatriz": [
+     0.5579,
+     0.5223,
+     0.5975
+    ],
+    "admiracao_otavio": [
+     0.42,
+     0.4071,
+     0.4336
+    ],
+    "confianca_beatriz": [
+     0.3419,
+     0.2405,
+     0.4346
+    ],
+    "confianca_otavio": [
+     0.0488,
+     0.0074,
+     0.0861
+    ],
+    "conversas_beatriz": [
+     39.0,
+     30.9375,
+     48.5625
+    ],
+    "conversas_otavio": [
+     15.0625,
+     12.125,
+     18.4375
+    ],
+    "conversas_entre_os_dois": [
+     115.8125,
+     95.875,
+     132.9375
+    ],
+    "atraidos_por_eva": [
+     2.4375,
+     2.0625,
+     2.75
+    ],
+    "atraidos_por_outra_pessoa": [
+     15.25,
+     14.9375,
+     15.5
+    ],
+    "confianca_em_si": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "confianca_maxima": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sessoes": [
+     122.5625,
+     114.5625,
+     131.3125
+    ],
+    "portas_aceitas": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "portas_recusadas": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "portas_na_cidade": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "roads": {
+    "vinculo": 0,
+    "desejo": 0,
+    "mentoria": 7,
+    "decepcao": 0,
+    "autonomia": 16,
+    "outros": 16,
+    "nada": 0
+   },
+   "mixes": {
+    "autonomia+outros": 9,
+    "mentoria+autonomia+outros": 7
+   }
+  }
+ },
+ "against": {
+  "V04 - V031": {
+   "atracao_eva_beatriz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "atracao_beatriz_eva": [
+    0.0023,
+    0.0,
+    0.0069
+   ],
+   "atracao_eva_otavio": [
+    0.0134,
+    0.0065,
+    0.0216
+   ],
+   "atracao_otavio_eva": [
+    0.0151,
+    0.0091,
+    0.0217
+   ],
+   "admiracao_beatriz": [
+    0.016,
+    0.0002,
+    0.0335
+   ],
+   "admiracao_otavio": [
+    0.0004,
+    -0.0164,
+    0.0212
+   ],
+   "confianca_beatriz": [
+    0.0531,
+    0.0272,
+    0.0801
+   ],
+   "confianca_otavio": [
+    0.039,
+    0.0068,
+    0.071
+   ],
+   "conversas_beatriz": [
+    2.125,
+    0.75,
+    4.0625
+   ],
+   "conversas_otavio": [
+    0.75,
+    -0.9375,
+    2.875
+   ],
+   "conversas_entre_os_dois": [
+    1.5625,
+    -14.0,
+    16.4375
+   ],
+   "atraidos_por_eva": [
+    1.1875,
+    0.75,
+    1.625
+   ],
+   "atraidos_por_outra_pessoa": [
+    0.6875,
+    0.0625,
+    1.25
+   ],
+   "confianca_em_si": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "confianca_maxima": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sessoes": [
+    0.3125,
+    -4.375,
+    5.0
+   ],
+   "portas_aceitas": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "portas_recusadas": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "portas_na_cidade": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "R - V04": {
+   "atracao_eva_beatriz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "atracao_beatriz_eva": [
+    -0.0007,
+    -0.0047,
+    0.0026
+   ],
+   "atracao_eva_otavio": [
+    -0.0001,
+    -0.0075,
+    0.0073
+   ],
+   "atracao_otavio_eva": [
+    0.002,
+    -0.0042,
+    0.0092
+   ],
+   "admiracao_beatriz": [
+    -0.0207,
+    -0.0454,
+    0.0017
+   ],
+   "admiracao_otavio": [
+    0.0016,
+    -0.0166,
+    0.0164
+   ],
+   "confianca_beatriz": [
+    -0.0048,
+    -0.0496,
+    0.0396
+   ],
+   "confianca_otavio": [
+    -0.0303,
+    -0.099,
+    0.0366
+   ],
+   "conversas_beatriz": [
+    -0.0625,
+    -1.6875,
+    1.1875
+   ],
+   "conversas_otavio": [
+    -0.0625,
+    -1.6875,
+    1.8125
+   ],
+   "conversas_entre_os_dois": [
+    -15.3125,
+    -30.0625,
+    -1.5625
+   ],
+   "atraidos_por_eva": [
+    0.125,
+    -0.125,
+    0.4375
+   ],
+   "atraidos_por_outra_pessoa": [
+    0.125,
+    -0.1875,
+    0.5
+   ],
+   "confianca_em_si": [
+    0.2707,
+    0.2588,
+    0.2816
+   ],
+   "confianca_maxima": [
+    0.2793,
+    0.2673,
+    0.29
+   ],
+   "sessoes": [
+    5.25,
+    1.4375,
+    8.75
+   ],
+   "portas_aceitas": [
+    0.625,
+    0.375,
+    0.875
+   ],
+   "portas_recusadas": [
+    0.25,
+    0.0625,
+    0.4375
+   ],
+   "portas_na_cidade": [
+    27.75,
+    26.4375,
+    29.125
+   ]
+  },
+  "TUDO - R": {
+   "atracao_eva_beatriz": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "atracao_beatriz_eva": [
+    0.0031,
+    0.0,
+    0.0092
+   ],
+   "atracao_eva_otavio": [
+    -0.0001,
+    -0.0043,
+    0.0037
+   ],
+   "atracao_otavio_eva": [
+    0.0034,
+    -0.0016,
+    0.0091
+   ],
+   "admiracao_beatriz": [
+    -0.0024,
+    -0.0154,
+    0.0081
+   ],
+   "admiracao_otavio": [
+    -0.0018,
+    -0.0141,
+    0.0121
+   ],
+   "confianca_beatriz": [
+    0.0138,
+    -0.0551,
+    0.0807
+   ],
+   "confianca_otavio": [
+    0.0151,
+    -0.0331,
+    0.0626
+   ],
+   "conversas_beatriz": [
+    5.25,
+    1.8125,
+    10.3125
+   ],
+   "conversas_otavio": [
+    0.3125,
+    -1.4375,
+    2.0
+   ],
+   "conversas_entre_os_dois": [
+    11.5,
+    -5.0,
+    29.3125
+   ],
+   "atraidos_por_eva": [
+    -0.125,
+    -0.375,
+    0.125
+   ],
+   "atraidos_por_outra_pessoa": [
+    -0.125,
+    -0.5625,
+    0.25
+   ],
+   "confianca_em_si": [
+    -0.0015,
+    -0.0174,
+    0.0151
+   ],
+   "confianca_maxima": [
+    0.0007,
+    -0.0124,
+    0.0144
+   ],
+   "sessoes": [
+    -2.75,
+    -6.875,
+    1.3125
+   ],
+   "portas_aceitas": [
+    -0.0625,
+    -0.375,
+    0.25
+   ],
+   "portas_recusadas": [
+    -0.25,
+    -0.4375,
+    -0.0625
+   ],
+   "portas_na_cidade": [
+    -0.4375,
+    -2.8125,
+    1.875
+   ]
+  },
+  "DOSSIE - TUDO": {
+   "atracao_eva_beatriz": [
+    0.003,
+    0.0,
+    0.009
+   ],
+   "atracao_beatriz_eva": [
+    0.0253,
+    0.0005,
+    0.0634
+   ],
+   "atracao_eva_otavio": [
+    0.0389,
+    0.0205,
+    0.0624
+   ],
+   "atracao_otavio_eva": [
+    0.0252,
+    0.011,
+    0.0414
+   ],
+   "admiracao_beatriz": [
+    0.565,
+    0.5321,
+    0.5992
+   ],
+   "admiracao_otavio": [
+    0.4098,
+    0.3902,
+    0.4285
+   ],
+   "confianca_beatriz": [
+    0.2657,
+    0.0899,
+    0.4191
+   ],
+   "confianca_otavio": [
+    0.0686,
+    -0.0101,
+    0.1538
+   ],
+   "conversas_beatriz": [
+    34.25,
+    21.8125,
+    45.9375
+   ],
+   "conversas_otavio": [
+    9.0,
+    6.875,
+    11.4375
+   ],
+   "conversas_entre_os_dois": [
+    -0.6875,
+    -21.75,
+    19.25
+   ],
+   "atraidos_por_eva": [
+    0.125,
+    -0.125,
+    0.375
+   ],
+   "atraidos_por_outra_pessoa": [
+    0.0,
+    -0.6875,
+    0.6875
+   ],
+   "confianca_em_si": [
+    0.0189,
+    -0.0036,
+    0.0411
+   ],
+   "confianca_maxima": [
+    0.0273,
+    0.0107,
+    0.0446
+   ],
+   "sessoes": [
+    0.4375,
+    -4.375,
+    5.125
+   ],
+   "portas_aceitas": [
+    0.5625,
+    0.25,
+    0.875
+   ],
+   "portas_recusadas": [
+    0.625,
+    0.3125,
+    1.0
+   ],
+   "portas_na_cidade": [
+    1.3125,
+    -1.625,
+    4.125
+   ]
+  },
+  "DILEMA - DOSSIE": {
+   "atracao_eva_beatriz": [
+    -0.003,
+    -0.009,
+    0.0
+   ],
+   "atracao_beatriz_eva": [
+    -0.0194,
+    -0.0567,
+    0.0022
+   ],
+   "atracao_eva_otavio": [
+    0.006,
+    -0.0198,
+    0.0328
+   ],
+   "atracao_otavio_eva": [
+    0.0047,
+    -0.0043,
+    0.0152
+   ],
+   "admiracao_beatriz": [
+    -0.1046,
+    -0.1319,
+    -0.0787
+   ],
+   "admiracao_otavio": [
+    0.0166,
+    -0.0207,
+    0.0569
+   ],
+   "confianca_beatriz": [
+    -0.1416,
+    -0.2673,
+    0.0111
+   ],
+   "confianca_otavio": [
+    0.0386,
+    -0.048,
+    0.1575
+   ],
+   "conversas_beatriz": [
+    -8.5625,
+    -17.1875,
+    -0.5
+   ],
+   "conversas_otavio": [
+    0.125,
+    -3.0,
+    3.1875
+   ],
+   "conversas_entre_os_dois": [
+    -14.0625,
+    -29.25,
+    -1.625
+   ],
+   "atraidos_por_eva": [
+    0.0,
+    -0.3125,
+    0.3125
+   ],
+   "atraidos_por_outra_pessoa": [
+    0.3125,
+    -0.25,
+    0.8125
+   ],
+   "confianca_em_si": [
+    -0.0146,
+    -0.0391,
+    0.0136
+   ],
+   "confianca_maxima": [
+    -0.016,
+    -0.0299,
+    -0.0017
+   ],
+   "sessoes": [
+    -3.625,
+    -10.25,
+    3.8125
+   ],
+   "portas_aceitas": [
+    -0.25,
+    -0.75,
+    0.3125
+   ],
+   "portas_recusadas": [
+    -0.0625,
+    -0.5,
+    0.375
+   ],
+   "portas_na_cidade": [
+    1.375,
+    -0.75,
+    3.375
+   ]
+  },
+  "DOSSIE - SEM-R": {
+   "atracao_eva_beatriz": [
+    0.003,
+    0.0,
+    0.009
+   ],
+   "atracao_beatriz_eva": [
+    0.0035,
+    -0.0306,
+    0.0485
+   ],
+   "atracao_eva_otavio": [
+    -0.0029,
+    -0.0246,
+    0.0217
+   ],
+   "atracao_otavio_eva": [
+    0.0028,
+    -0.0074,
+    0.0119
+   ],
+   "admiracao_beatriz": [
+    0.0098,
+    -0.0323,
+    0.0477
+   ],
+   "admiracao_otavio": [
+    -0.0004,
+    -0.0222,
+    0.0212
+   ],
+   "confianca_beatriz": [
+    -0.0105,
+    -0.1783,
+    0.1411
+   ],
+   "confianca_otavio": [
+    -0.0361,
+    -0.111,
+    0.043
+   ],
+   "conversas_beatriz": [
+    5.125,
+    -5.625,
+    16.75
+   ],
+   "conversas_otavio": [
+    -0.125,
+    -4.125,
+    3.625
+   ],
+   "conversas_entre_os_dois": [
+    7.375,
+    -5.8125,
+    22.375
+   ],
+   "atraidos_por_eva": [
+    0.0625,
+    -0.3125,
+    0.4375
+   ],
+   "atraidos_por_outra_pessoa": [
+    -0.1875,
+    -0.625,
+    0.25
+   ],
+   "confianca_em_si": [
+    0.2881,
+    0.2676,
+    0.3085
+   ],
+   "confianca_maxima": [
+    0.3073,
+    0.2936,
+    0.3221
+   ],
+   "sessoes": [
+    7.75,
+    -1.0,
+    15.5
+   ],
+   "portas_aceitas": [
+    1.125,
+    0.875,
+    1.375
+   ],
+   "portas_recusadas": [
+    0.625,
+    0.3125,
+    1.0
+   ],
+   "portas_na_cidade": [
+    28.625,
+    26.75,
+    30.6875
+   ]
+  }
+ }
+}

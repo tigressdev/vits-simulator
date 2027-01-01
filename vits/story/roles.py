@@ -26,6 +26,8 @@ def of(w, v, m: dict, who: str) -> dict | None:
     """Written role of somebody in a memory of v, or None: then the whole memory is about them."""
     if len(m["about"]) < 2:
         return None
+    if "of" in m:                               # memories of V0.4 carry the roles of the deed they point at
+        return m["of"].get(who)
     k = w.content.story.roles.get(key(v.id, m["text"]))
     return k["of"].get(who) if k else None
 

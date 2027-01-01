@@ -1,0 +1,33 @@
+diff --git a/data/story_v03/relationships/moves.toml b/data/story_v03/relationships/moves.toml
+index 0999bfe..4c968b6 100644
+--- a/data/story_v03/relationships/moves.toml
++++ b/data/story_v03/relationships/moves.toml
+@@ -327,10 +327,10 @@ accept = { base = 0.0, trust = 1.8, affection = 0.8, resentment = -1.6 }
+ good = { trust = 1.0, familiarity = 1.0, affection = 0.5 }
+ bad = { trust = -0.4, resentment = 0.3 }
+ cooldown_h = 200
+-adult = true
++adult = false
+ with = ["novo", "caso", "casal"]
+-step = 3
+-reach = 3
++step = 0
++reach = 0
+ pull = { hope = 0.6, jealousy = 0.8, novelty = 0.4 }
+ answer = { disclosure = 1.0, scar = -0.6 }
+ theme = "passado"
+diff --git a/vits/story/moves.py b/vits/story/moves.py
+index 495d85a..56d4351 100644
+--- a/vits/story/moves.py
++++ b/vits/story/moves.py
+@@ -137,7 +137,9 @@ def circle(w, v, here: list[str], urged: dict[str, str]) -> dict[str, set[str]]:
+     near = sorted((o for o in here if o not in out and v.rel_to(o)[V.ATTRACTION] >= 0.3), key=lambda o: (-v.rel_to(o)[V.ATTRACTION], o))
+     for o in near[:2]:
+         out[o] = set()
+-    return {k: out[k] for k in sorted(out)[:MAX_PEOPLE]}
++    out = {k: out[k] for k in sorted(out)[:MAX_PEOPLE]}
++    fond = sorted((o for o in here if o not in out and v.rel_to(o)[V.AFFECTION] >= 0.20 and w.vits[o].adult), key=lambda o: (-v.rel_to(o)[V.AFFECTION], o))
++    return {**out, **{o: set() for o in fond[:1]}}
+ 
+ 
+ def options(w, v, m, blocked: list) -> list[Option]:

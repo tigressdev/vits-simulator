@@ -1,0 +1,105 @@
+diff --git a/data/story_v03/parameters.toml b/data/story_v03/parameters.toml
+index 7e37a82..2519367 100644
+--- a/data/story_v03/parameters.toml
++++ b/data/story_v03/parameters.toml
+@@ -616,6 +616,14 @@ range = [0.05, 0.6]
+ unit = "interesse"
+ meaning = "Abaixo disto, ninguém se aproxima nem é percebido por interesse. Hipótese de desenho."
+ [[param]]
++id = "admire_pull"
++name = "admirar também aproxima"
++group = "alcançabilidade (proposta)"
++value = 0.0
++range = [0.0, 1.0]
++unit = "chave"
++meaning = "1 deixa que a admiração conte no interesse por alguém e na vontade de conversar. Hoje ela não conta em nenhum dos dois."
++[[param]]
+ id = "carry_layer"
+ name = "repercussão entre áreas da vida"
+ group = "liberdade relacional V0.4"
+diff --git a/vits/behavior/options.py b/vits/behavior/options.py
+index 779bb7b..293c4a1 100644
+--- a/vits/behavior/options.py
++++ b/vits/behavior/options.py
+@@ -10,7 +10,7 @@ from ..economy import household, market
+ from ..psychology import memory
+ from ..psychology.memory import DAY
+ from ..society import relations, schedule
+-from ..vocab import (AFFECTION, ATTRACTION, BLADDER, ENERGY, FAMILIARITY, HUNGER, RESENTMENT, TRUST)
++from ..vocab import (ADMIRATION, AFFECTION, ATTRACTION, BLADDER, ENERGY, FAMILIARITY, HUNGER, RESENTMENT, TRUST)
+ 
+ # Activities that another person may politely interrupt.
+ SOFT = frozenset(("a_toa", "ver_tv", "ler", "descansar", "navegar", "musica", "projeto", "estudar", "cuidar_da_casa", "trabalhar",
+@@ -408,14 +408,15 @@ def needs_a_hand(w, x) -> bool:
+     return read(x, w.time, w.p)[ENERGY] < 30
+ 
+ 
+-def interest(v, m, other: str) -> float:
++def interest(v, m, other: str, admire: float = 0.0) -> float:
+     r = v.rel.get(other)
+     if r is None:
+         return 0.02
+     x = 0.8 * r[AFFECTION] + 0.7 * r[ATTRACTION] + 0.35 * r[FAMILIARITY] + 0.35 * r[RESENTMENT]
+     if other in m.wanted:
+         x += 0.6
+-    return x + 0.4 * m.person.get(other, 0.0)
++    x += 0.4 * m.person.get(other, 0.0)
++    return x + 0.45 * admire * r[ADMIRATION] if admire else x
+ 
+ 
+ def guilt_towards(w, v) -> dict[str, float]:
+@@ -509,7 +510,7 @@ def social(w, v, m, blocked: list) -> list[Option]:
+     if m.in_shift and m.t - v.last.get("~pausa", -BREAK) < BREAK:
+         return []  # back to work: one break at a time
+     here = [x for x in w.at[place] if x != v.id] if v.place else []
+-    ranked = sorted(here, key=lambda x: (-interest(v, m, x), x))[:3 if lite else 5]
++    ranked = sorted(here, key=lambda x: (-interest(v, m, x, w.p.admire_pull), x))[:3 if lite else 5]
+     out: list[Option] = []
+     for tid in ranked:
+         x = w.vits[tid]
+@@ -519,12 +520,12 @@ def social(w, v, m, blocked: list) -> list[Option]:
+     if 7.5 <= m.hour <= 21.5 and not m.in_shift:
+         gone = w.story["away"] if w.story is not None else ()
+         absent = [x for x, r in v.rel.items() if x not in here and r[FAMILIARITY] >= 0.22 and w.vits[x].home != v.home and x not in gone]
+-        absent.sort(key=lambda x: (-interest(v, m, x), x))
++        absent.sort(key=lambda x: (-interest(v, m, x, w.p.admire_pull), x))
+         for tid in absent[:1 if lite else 4]:
+             out += _at_distance(w, v, w.vits[tid], m, lite)
+         away = [x for x, r in v.rel.items() if x not in here and w.vits[x].home == v.home and w.vits[x].phone and x not in gone]
+         if v.phone and away and not lite:
+-            out += _calls(w, v, w.vits[max(away, key=lambda x: (interest(v, m, x), x))], m)
++            out += _calls(w, v, w.vits[max(away, key=lambda x: (interest(v, m, x, w.p.admire_pull), x))], m)
+     return out
+ 
+ 
+diff --git a/vits/behavior/utility.py b/vits/behavior/utility.py
+index 20dc7f1..2b40602 100644
+--- a/vits/behavior/utility.py
++++ b/vits/behavior/utility.py
+@@ -16,7 +16,7 @@ from ..biology import sleep
+ from ..biology.body import WEIGHT, discomfort
+ from ..psychology import emotions, memory
+ from ..society import relations
+-from ..vocab import AFFECTION, BLADDER, ENERGY, RESENTMENT, TRUST
++from ..vocab import ADMIRATION, AFFECTION, BLADDER, ENERGY, RESENTMENT, TRUST
+ 
+ PARTS = ("needs", "drives", "personality", "emotion", "relation", "memory", "duty", "impulse", "habit", "want", "fear", "context",
+          "time", "money", "effort", "repeat", "overlap", "commitment")
+@@ -151,6 +151,8 @@ def score(w, v, m, o) -> tuple[float, list[float]]:
+         s = 0.0
+         for i, load in a.bond:
+             s += load * r[i]
++        if p.admire_pull and a.id == "conversar":
++            s += 0.6 * p.admire_pull * r[ADMIRATION]
+         x[4] = 0.5 * p.relation_weight * s
+         pull = m.person.get(o.target, 0.0) if m.person and o.story is None else 0.0
+         if a.grudge:
+@@ -241,6 +243,8 @@ def explain(w, v, m, o, parts: list[float], full: bool = True) -> list[dict]:
+         r, name = v.rel_to(o.target), w.vits[o.target].name
+         for i, x in a.bond:
+             add("relation", f"{V.pt(V.RELATION[i])} por {name}" if i != TRUST else f"Confiança em {name}", 0.5 * p.relation_weight * x * r[i])
++    if o.target and p.admire_pull and a.id == "conversar":
++        add("relation", f"{V.pt('admiration')} por {w.vits[o.target].name}", 0.3 * p.relation_weight * p.admire_pull * v.rel_to(o.target)[ADMIRATION])
+     given = {}  # parts that arrive with their own label and are listed one by one further down
+     for part, _, value in o.extra:
+         given[part] = given.get(part, 0.0) + value

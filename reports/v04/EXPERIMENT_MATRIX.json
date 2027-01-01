@@ -1,0 +1,218 @@
+[
+ {
+  "braco": "V03",
+  "descricao": "V0.3, tudo desligado",
+  "ramos": "nenhum",
+  "parametros": "{}"
+ },
+ {
+  "braco": "V031",
+  "descricao": "V0.3.1 completa",
+  "ramos": "V31-P+V31-N+V31-M+V31-S",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-L",
+  "descricao": "V0.3.1 e causas específicas",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-C",
+  "descricao": "V0.3.1 e consolidação",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-C",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-Q",
+  "descricao": "V0.3.1 e química física",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-Q",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-E",
+  "descricao": "V0.3.1 e ocasiões",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-E",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-I",
+  "descricao": "V0.3.1 e iniciativa e cansaço",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-I",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-M",
+  "descricao": "V0.3.1 e memória subjetiva",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-M",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-A",
+  "descricao": "V0.3.1 e sem teto de idade",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-A",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-O",
+  "descricao": "V0.3.1 e orientação em descoberta (com química)",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-O+V4-Q",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-S",
+  "descricao": "V0.3.1 e status com limiares",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-S",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-T",
+  "descricao": "V0.3.1 e entendimento tácito",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-T",
+  "parametros": "{}"
+ },
+ {
+  "braco": "so-F",
+  "descricao": "V0.3.1 e fichas aprovadas (com química)",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-F+V4-Q",
+  "parametros": "{}"
+ },
+ {
+  "braco": "convivio",
+  "descricao": "V0.3.1, causas, consolidação, química e ocasiões",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E",
+  "parametros": "{}"
+ },
+ {
+  "braco": "TUDO",
+  "descricao": "V0.4 completa",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-C",
+  "descricao": "V0.4 sem consolidação",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-Q",
+  "descricao": "V0.4 sem química física",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-E",
+  "descricao": "V0.4 sem ocasiões",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-I",
+  "descricao": "V0.4 sem iniciativa e cansaço",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-M",
+  "descricao": "V0.4 sem memória subjetiva",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-A",
+  "descricao": "V0.4 sem sem teto de idade",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-O",
+  "descricao": "V0.4 sem orientação em descoberta",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-S",
+  "descricao": "V0.4 sem status com limiares",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-T",
+  "descricao": "V0.4 sem entendimento tácito",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "sem-F",
+  "descricao": "V0.4 sem fichas aprovadas",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T",
+  "parametros": "{}"
+ },
+ {
+  "braco": "N5",
+  "descricao": "V0.4 com drive_independence em 0,5",
+  "ramos": "V31-P+V31-M+V31-S+V4-N5+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "P-JANTAR",
+  "descricao": "V0.4 e a proposta: jantar de Íris e Raul",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-JANTAR",
+  "parametros": "{}"
+ },
+ {
+  "braco": "P-LUCA",
+  "descricao": "V0.4 e a proposta: Luca em descoberta",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-LUCA",
+  "parametros": "{}"
+ },
+ {
+  "braco": "P-EVABEA",
+  "descricao": "V0.4 e a proposta: Eva e Beatriz no leilão",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-EVABEA",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-V031",
+  "descricao": "Laboratório de Eva: V0.3.1",
+  "ramos": "V31-P+V31-N+V31-M+V31-S",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-V04",
+  "descricao": "Laboratório de Eva: V0.4",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-R",
+  "descricao": "Laboratório de Eva: V0.4 com repercussão",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-TUDO",
+  "descricao": "Laboratório de Eva: Eva do jogo, com ocasiões",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-DOSSIE",
+  "descricao": "Laboratório de Eva: Eva do dossiê, com ocasiões",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-DILEMA",
+  "descricao": "Laboratório de Eva: Eva do dossiê, com o dilema",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+V4-R+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO+P4-LOTE",
+  "parametros": "{}"
+ },
+ {
+  "braco": "EVA-SEM-R",
+  "descricao": "Laboratório de Eva: Eva do dossiê, sem repercussão",
+  "ramos": "V31-P+V31-N+V31-M+V31-S+V4-L+V4-C+V4-Q+V4-E+V4-I+V4-M+V4-A+V4-O+V4-S+V4-T+V4-F+P4-MENTORIA+P4-MOSTRA+P4-PERFIL+P4-ENCANTO",
+  "parametros": "{}"
+ }
+]

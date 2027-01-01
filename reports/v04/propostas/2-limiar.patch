@@ -1,0 +1,32 @@
+diff --git a/data/story_v03/parameters.toml b/data/story_v03/parameters.toml
+index 7e37a82..b30c66b 100644
+--- a/data/story_v03/parameters.toml
++++ b/data/story_v03/parameters.toml
+@@ -616,6 +616,14 @@ range = [0.05, 0.6]
+ unit = "interesse"
+ meaning = "Abaixo disto, ninguém se aproxima nem é percebido por interesse. Hipótese de desenho."
+ [[param]]
++id = "prospect_line"
++name = "atração a partir da qual alguém vira possibilidade"
++group = "alcançabilidade (proposta)"
++value = 0.30
++range = [0.1, 0.6]
++unit = "atração"
++meaning = "Abaixo disto, o relógio da corte não considera a pessoa."
++[[param]]
+ id = "carry_layer"
+ name = "repercussão entre áreas da vida"
+ group = "liberdade relacional V0.4"
+diff --git a/vits/story/clocks.py b/vits/story/clocks.py
+index 9acd024..a2a3d91 100644
+--- a/vits/story/clocks.py
++++ b/vits/story/clocks.py
+@@ -68,7 +68,7 @@ def prospects(w, v) -> list[str]:
+     for o in sorted(v.rel):
+         t = tie(w, v.id, o)
+         close = t is not None and t["kind"] in (T.AFFAIR, T.COURTSHIP, T.DATING) and t["climate"] != T.ENDED
+-        if o != m and (v.rel[o][V.ATTRACTION] >= 0.30 or close) and possible(w, v, w.vits[o]):
++        if o != m and (v.rel[o][V.ATTRACTION] >= w.p.prospect_line or close) and possible(w, v, w.vits[o]):
+             if (t is None or t["climate"] != T.ENDED) and not pursuit.resting(w, v.id, o):
+                 out.append(o)
+     return out

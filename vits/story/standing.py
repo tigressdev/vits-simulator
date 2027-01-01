@@ -37,6 +37,11 @@ def on(w) -> bool:
     return w.story is not None and w.p.status_layer >= 0.5
 
 
+def calm(w) -> bool:
+    """V0.4: small favours are forgotten soon and an interest has to be strong, and fresh, to be noticed."""
+    return w.p.status_calibration >= 0.5
+
+
 def book(w) -> dict:
     return w.story.setdefault("stand", {"owes": {}, "eye": {}, "got": []})
 
@@ -123,6 +128,8 @@ def benefit(w, giver: str, a: str, amount: float, kind: str, strings: float = 0.
     norm = 0.5 * v.traits[5] + 0.5 * v.traits[3]                        # honesty and agreeableness: the norm of giving back
     k, back = f"{a}>{giver}", f"{giver}>{a}"
     x = S["owes"].get(k, 0.0)
+    if calm(w) and x == 0.0 and size * (0.35 + 0.65 * norm) * (0.5 + strings) < w.p.favour_floor:
+        return                                                         # a hand with the shopping is not a debt
     S["owes"][k] = x + (1 - x) * min(1.0, size * (0.35 + 0.65 * norm) * (0.5 + strings))
     if back in S["owes"]:                                              # giving is also the way to stop owing
         S["owes"][back] *= 1.0 - min(0.8, size + 0.10)
@@ -134,7 +141,7 @@ def approach(w, v, b: str, act: str) -> tuple[str, str, float] | None:
         return None
     z, kind = interest(w, v, b)
     world = fascination(w, v, b)
-    if z < 0.05 and not world:
+    if z < (w.p.interest_floor if calm(w) else 0.05) and not world:
         return None
     if world > z:
         return "want", f"Curiosidade pelo mundo da casa de {w.vits[b].name}", w.p.status_weight * world
@@ -161,14 +168,19 @@ def lived(w, v, x, a, q: dict, done: float) -> None:
         return
     z, kind = interest(w, v, x.id)
     hidden = z * (1.0 - v.traits[5]) * (1.0 - max(0.0, v.rel_to(x.id)[V.AFFECTION]))   # honest or fond people are not hiding anything
-    if hidden < 0.05:
-        return
+    if calm(w):                         # having something to gain is not coming for it: what else brings v here is taken away first
+        r = v.rel_to(x.id)
+        hidden *= max(0.0, 1.0 - max(1.2 * r[V.ATTRACTION], r[V.AFFECTION], 0.8 * r[V.TRUST]) / max(z, 0.05))
     S, k = book(w), f"{x.id}>{v.id}"
+    if hidden < 0.05 or calm(w) and (z < w.p.interest_floor or w.time - S.setdefault("seen", {}).get(k, -10 ** 9) < 60 * DAY):
+        return
     from . import echo
     wary = 0.35 + 0.35 * (1.0 - x.traits[3]) + 0.30 * echo.recall(w, x, v.id, "dinheiro").neg   # a past exploitation by v makes x wary of v, not of everybody
     S["eye"][k] = S["eye"].get(k, 0.0) + 1.6 * hidden * wary * done
     if S["eye"][k] > 0.6:
         S["eye"][k] = 0.0
+        if calm(w):
+            S["seen"][k] = w.time
         relations.change(w, x, v.id, ((V.TRUST, -1.0), (V.RESPECT, -0.5), (V.AFFECTION, -0.3)), 0.10)
         log(w, "interesse_percebido", [x.id, v.id], f"{w.vits[x.id].name} percebeu que o assunto era outro: {kind}", what=kind)
 
@@ -180,7 +192,7 @@ def daily(w) -> None:
     for name, days in (("owes", OWE_DAYS), ("eye", EYE_DAYS)):
         keep = math.exp(-1 / days)
         for k in sorted(S[name]):
-            S[name][k] *= keep
+            S[name][k] *= keep if name == "eye" or not calm(w) or S[name][k] >= 0.12 else math.exp(-1 / 20)
             if S[name][k] < 0.01:
                 del S[name][k]
 

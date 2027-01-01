@@ -1,0 +1,202 @@
+# Condições experimentais da V0.4. V4-*: liga uma peça. P4-*: cena ou possibilidade proposta, à espera da autora.
+# Nada aqui é cânone e nada entra em jogo sem ser escolhido por nome.
+[[branch]]
+id = "V4-L"
+line = "H"
+title = "Causas específicas"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave cause_ledger e a correção echo_exact, para que uma vida salva continue igual."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V31-P"]
+params = { cause_ledger = 1.0, echo_exact = 1.0 }
+[[branch]]
+id = "V4-C"
+line = "H"
+title = "Atração que se consolida"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a consolidação da atração aprendida."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V31-P"]
+params = { pull_consolidation = 0.03 }
+[[branch]]
+id = "V4-Q"
+line = "H"
+title = "Química física"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave chemistry_layer."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V31-P"]
+params = { chemistry_layer = 1.0 }
+[[branch]]
+id = "V4-E"
+line = "H"
+title = "Ocasiões de convivência"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave chance_layer."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+params = { chance_layer = 1.0 }
+[[branch]]
+id = "V4-I"
+line = "H"
+title = "Iniciativa e cansaço"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave pursuit_layer."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+params = { pursuit_layer = 1.0 }
+[[branch]]
+id = "V4-M"
+line = "H"
+title = "Um fato, várias lembranças"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave private_memory."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V31-M"]
+params = { private_memory = 1.0 }
+[[branch]]
+id = "V4-A"
+line = "H"
+title = "Sem teto de idade entre adultos"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave adult_ages."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+params = { adult_ages = 1.0 }
+[[branch]]
+id = "V4-O"
+line = "H"
+title = "Orientação em descoberta"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave openness_layer."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+params = { openness_layer = 1.0 }
+[[branch]]
+id = "V4-S"
+line = "H"
+title = "Status com limiares"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave status_calibration."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V31-S"]
+params = { status_calibration = 1.0 }
+[[branch]]
+id = "V4-T"
+line = "H"
+title = "Entendimento tácito"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Liga a chave tacit_layer."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+params = { tacit_layer = 1.0 }
+[[branch]]
+id = "V4-N5"
+line = "H"
+title = "Ambição com meia supressão"
+kind = "controle"
+question = "O que muda quando só esta peça do modelo muda?"
+changes = "Põe drive_independence em 0,5."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+excludes = ["V31-N"]
+params = { drive_independence = 0.5 }
+[[branch]]
+id = "V4-F"
+line = "H"
+title = "Presença e temperamento afetivo"
+kind = "contrafactual"
+question = "O que mudam as direções que a autora aprovou para dez pessoas?"
+changes = "Presença, facilidade de se encantar e fôlego para insistir. Nenhum par é citado."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+manner = [
+  { who = "vit.raul", allure = { voz = 0.80, humor = 0.80, presenca = 0.70 }, basis = "Kit V0.4, decisões autorais: naturalmente charmoso, boa lábia" },
+  { who = "vit.eva", allure = { aparencia = 0.85, presenca = 0.80 }, spark = 0.62, basis = "Kit V0.4, decisões autorais: beleza e presença notáveis, curiosidade" },
+  { who = "vit.otavio", allure = { presenca = 0.75, voz = 0.70, humor = 0.65 }, spark = 0.55, basis = "Kit V0.4, decisões autorais: charme, elegância, aprecia o flerte" },
+  { who = "vit.tomas", allure = { aparencia = 0.75, humor = 0.75, proximidade = 0.65 }, spark = 0.80, stay = 0.42, basis = "Kit V0.4, decisões autorais: carisma, paixões impulsivas, não persegue sem fim" },
+  { who = "vit.beatriz", allure = { presenca = 0.80, voz = 0.65 }, basis = "Kit V0.4, decisões autorais: presença e experiência, não reprimida" },
+  { who = "vit.iris", spark = 0.66, basis = "Kit V0.4, decisões autorais: mais propensa a perceber química, nunca obrigada" },
+  { who = "vit.luca", allure = { voz = 0.70 }, spark = 0.76, stay = 0.30, basis = "Kit V0.4, decisões autorais: paixões intensas e passageiras, não orbita Nina" },
+  { who = "vit.nilo", stay = 0.34, basis = "Kit V0.4, decisões autorais: pode cansar de uma iniciativa só dele" },
+  { who = "vit.nina", spark = 0.48, basis = "Kit V0.4, decisões autorais: menos ousada, busca elogio" },
+  { who = "vit.caue", spark = 0.28, stay = 0.40, basis = "Kit V0.4, decisões autorais: estável e seletivo, não imune" },
+]
+[[branch]]
+id = "P4-JANTAR"
+line = "H"
+title = "Jantar depois do ambulatório"
+kind = "contrafactual"
+question = "Um jantar sem plano entre Íris e Raul muda alguma coisa?"
+changes = "Uma ocasião a mais: os dois podem ser chamados para jantar depois de um dia difícil. Ir, ficar e o que sentir continuam sendo de cada um."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V4-E"]
+occasion = [ { id = "p4.jantar", title = "Jantar depois de um dia difícil", place = "lugar.cafe", weekdays = [0, 1, 2, 3, 4], hour = 19.0, minutes = 110, chance = 0.10, size = 2, guests = ["vit.iris", "vit.raul"], drives = { affection = 0.5 }, near = 1.2, private = 0.45, pull = 1.0, basis = "Kit V0.4, cena P: jantar de Íris e Raul" } ]
+[[branch]]
+id = "P4-LUCA"
+line = "H"
+title = "Luca descobre mais uma possibilidade"
+kind = "contrafactual"
+question = "O que muda se Luca também puder se atrair por homens?"
+changes = "Abre a descoberta para Luca. A orientação dele segue sem definição da autora."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V4-O"]
+horizon = [ { who = "vit.luca", open = { m = 0.50 }, named = "em aberto", shown = "privado", canon = "provisional", basis = "Kit V0.4, hipótese P: orientação de Luca ainda em aberto" } ]
+[[branch]]
+id = "P4-EVABEA"
+line = "H"
+title = "Eva e Beatriz no leilão"
+kind = "contrafactual"
+question = "A convivência nos leilões aproxima as duas? De que jeito?"
+changes = "Uma ocasião a mais: conferir o catálogo juntas. Amizade, interesse, distância ou nada."
+drivers = "O mesmo elenco."
+clash = "Nenhuma: é condição experimental, fora do cânone."
+chance = "não avaliado"
+sameness = "não avaliado"
+requires = ["V4-E"]
+occasion = [ { id = "p4.catalogo", title = "Conferir o catálogo do leilão", place = "casa.valenca", weekdays = [2, 4], hour = 16.5, minutes = 100, chance = 0.18, size = 2, guests = ["vit.eva", "vit.beatriz"], drives = { knowledge = 0.3, recognition = 0.4 }, near = 1.0, private = 0.35, pull = 1.0, basis = "Kit V0.4, cena P: Eva e Beatriz" } ]

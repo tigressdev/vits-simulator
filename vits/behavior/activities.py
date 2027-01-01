@@ -25,7 +25,7 @@ ALARM = {BLADDER: 5.0, HUNGER: 3.0, ENERGY: 2.5}
 SURVIVAL = frozenset(("dormir", "cochilar", "usar_banheiro", "comer_em_casa", "lanchar", "comer_fora", "refeicao_comunitaria",
                       "almoco_no_trabalho", "refeicao_em_familia", "esperar"))
 MORNING = 42  # minutes between the alarm and the moment of leaving
-FIXED = frozenset(("trabalhar", "escola", "ritual", "assembleia", "cena", "turno_estacao", "dormir", "esperar", "usar_banheiro", "encontro"))
+FIXED = frozenset(("trabalhar", "escola", "ritual", "assembleia", "cena", "turno_estacao", "dormir", "esperar", "usar_banheiro", "encontro", "convivio"))
 
 
 def free(w, v) -> None:
@@ -455,8 +455,12 @@ def _progressed(w, v, act, a, done, reward):
     pr = v.project
     if done < 0.35 or pr["progress"] >= 1:
         return reward
+    before = pr["progress"]
     pr["progress"] = round(min(1.0, pr["progress"] + 0.055 * done * (0.6 + 0.5 * v.traits[1] + 0.3 * reward)), 4)
     pr["sessions"] += 1
+    if w.story is not None and w.p.carry_layer >= 0.5:
+        from ..story import carry
+        carry.progressed(w, v, before, pr["progress"])
     if pr["progress"] >= 1:
         note(w, v, "projeto_pronto", 0.9, 0.82, ("orgulho",), projeto=pr["name"])
         emotions.feel(w, v, {"satisfaction": 0.5, "confidence": 0.35, "hope": 0.2})
@@ -590,7 +594,7 @@ def _enter_booth(w, v, a, info):
 
 
 START = {"comer_em_casa": _take_portion, "lanchar": _nibble, "cozinhar": _check_pantry, "refeicao_comunitaria": _public_meal,
-         "ritual": _join_gathering, "assembleia": _join_gathering, "cena": _join_gathering, "encontro": _join_gathering, "consertar": _pick_repair,
+         "ritual": _join_gathering, "assembleia": _join_gathering, "cena": _join_gathering, "encontro": _join_gathering, "convivio": _join_gathering, "consertar": _pick_repair,
          "votar": _enter_booth, "turno_estacao": lambda w, v, a, info: schedule.drop(v, info.get("appt"))}
 
 

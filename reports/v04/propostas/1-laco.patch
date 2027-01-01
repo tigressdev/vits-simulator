@@ -1,0 +1,34 @@
+diff --git a/data/story_v03/parameters.toml b/data/story_v03/parameters.toml
+index 7e37a82..d3ce6bc 100644
+--- a/data/story_v03/parameters.toml
++++ b/data/story_v03/parameters.toml
+@@ -616,6 +616,14 @@ range = [0.05, 0.6]
+ unit = "interesse"
+ meaning = "Abaixo disto, ninguém se aproxima nem é percebido por interesse. Hipótese de desenho."
+ [[param]]
++id = "friend_bonds"
++name = "amizades também deixam laço"
++group = "alcançabilidade (proposta)"
++value = 0.0
++range = [0.0, 1.0]
++unit = "chave"
++meaning = "1 abre o registro de apego e confidência depois de cinco boas conversas entre adultos, mesmo sem laço escrito na ficha."
++[[param]]
+ id = "carry_layer"
+ name = "repercussão entre áreas da vida"
+ group = "liberdade relacional V0.4"
+diff --git a/vits/story/moves.py b/vits/story/moves.py
+index 495d85a..d71e1bd 100644
+--- a/vits/story/moves.py
++++ b/vits/story/moves.py
+@@ -533,6 +533,10 @@ def declined(w, v, x, a, s: dict, reply: dict | None) -> None:
+ def after(w, act, a, s: dict | None, v, x, q: dict, done: float, seen: list) -> dict | None:
+     """Consequences of any contact in story mode. Returns the log entry of a story move, or None."""
+     warm = (s or {}).get("heat", 0.0)
++    if w.p.friend_bonds >= 0.5 and s is None and done >= 0.4 and v.adult and x.adult and min(q.values()) > 0.15:
++        for me, o in ((v, x), (x, v)):            # five good hours: a friendship may start to leave attachment and confidences
++            if (me.met.get(o.id) or (0, 0))[1] >= 5:
++                ensure(w, me.id, o.id)
+     known = tie(w, v.id, x.id) is not None or f"{v.id}>{x.id}" in w.story["bond"] or f"{x.id}>{v.id}" in w.story["bond"]
+     if s is None:
+         phases.befriended(w, v, x, a, q, done)

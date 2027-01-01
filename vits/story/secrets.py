@@ -182,6 +182,14 @@ def react(w, vid: str, fid: str, how: str, source: str) -> None:
     f, v = fact(w, fid), w.vits[vid]
     harm = f.get("hurts", {}).get(vid, 0.0)
     guilty = [u for u in f.get("pair", f.get("blame", ())) if u != vid and u in w.vits]
+    if w.p.carry_layer >= 0.5:
+        from . import carry
+        for u in guilty:                         # what it did to somebody else, seen by whoever admired u
+            others = {o: z for o, z in f.get("hurts", {}).items() if o not in (vid, u) and o in w.vits}
+            if others:
+                o = max(sorted(others), key=lambda z: others[z])
+                near = 0.5 + 0.5 * max(0.0, v.rel_to(o)[V.AFFECTION])
+                carry.revise(w, v, u, others[o] * near * (0.5 if kind(f) in GUILTY else 1.0), f"soube o que aquilo fez a {w.vits[o].name}")
     old = f.get("years_ago", 0) > 1 and not f.get("ongoing", False)
     if kind(f) in GUILTY:
         for u in guilty:

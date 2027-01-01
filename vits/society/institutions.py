@@ -159,4 +159,10 @@ def close_date(w, g: dict, here: list) -> None:
     close(w, g, here)
 
 
-CLOSE = {"ritual": close_rite, "assembleia": close_assembly, "turno_estacao": close_shift, "cena": close_scene, "encontro": close_date}
+def close_evening(w, g: dict, here: list) -> None:
+    """An occasion of V0.4: some people talked to some people."""
+    from ..story.chances import close
+    close(w, g, here)
+
+
+CLOSE = {"convivio": close_evening, "ritual": close_rite, "assembleia": close_assembly, "turno_estacao": close_shift, "cena": close_scene, "encontro": close_date}

@@ -1,0 +1,562 @@
+{
+ "commit": "d786de2",
+ "sementes": [
+  100,
+  139
+ ],
+ "dias": 60,
+ "medidas": {
+  "casais_novos": "Pares que chegaram ao beijo e não existiam no começo, por vida",
+  "pares_que_conversam": "Pares de casas diferentes que conversaram, por vida",
+  "concentracao": "Parte das conversas que fica com os 10 pares mais frequentes",
+  "insistencia": "Avanços depois de três recusas, entre pessoas que não são um casal, por vida",
+  "maior_busca": "Maior número de avanços sem um sim na mesma direção",
+  "desistencias": "Vezes em que alguém parou de procurar, por vida",
+  "retornos": "Vezes em que quem era procurado veio por vontade própria",
+  "interesses_percebidos": "Vezes em que alguém percebeu interesse por dinheiro ou nome",
+  "obrigacoes": "Dívidas de favor acima de 0,10 no último dia",
+  "viradas": "Mudanças de sentido na atração aprendida",
+  "quedas": "Quedas bruscas de atração por mágoa grave",
+  "atracoes_que_cruzam": "Direções que passaram de 0,30 sem ter começado lá",
+  "atracoes_que_somem": "Direções que começaram acima de 0,30 e terminaram abaixo",
+  "versoes_diferentes": "Parte dos fatos lembrados por duas pessoas ou mais em que as leituras diferem",
+  "casamentos_em_crise": "Casamentos que passaram por separação, por vida",
+  "satisfacao_dos_casamentos": "Menor satisfação entre os dois, média dos casamentos",
+  "agentes": "Adultos que fizeram ao menos um avanço romântico, por vida",
+  "segundos": "Tempo de cálculo por vida"
+ },
+ "V0.4 corrigida": {
+  "vidas": 40,
+  "dias": 60,
+  "sementes": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139
+  ],
+  "medidas": {
+   "casais_novos": [
+    1.65,
+    1.4,
+    1.9
+   ],
+   "pares_que_conversam": [
+    231.925,
+    230.4,
+    233.45
+   ],
+   "concentracao": [
+    0.4144,
+    0.4037,
+    0.4247
+   ],
+   "insistencia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maior_busca": [
+    0.775,
+    0.5,
+    1.075
+   ],
+   "desistencias": [
+    2.65,
+    2.275,
+    3.025
+   ],
+   "retornos": [
+    0.675,
+    0.475,
+    0.9
+   ],
+   "interesses_percebidos": [
+    6.3,
+    5.85,
+    6.75
+   ],
+   "obrigacoes": [
+    16.0,
+    15.025,
+    16.95
+   ],
+   "viradas": [
+    0.05,
+    0.0,
+    0.15
+   ],
+   "quedas": [
+    11.95,
+    10.8,
+    13.1
+   ],
+   "atracoes_que_cruzam": [
+    4.9,
+    4.45,
+    5.4
+   ],
+   "atracoes_que_somem": [
+    1.175,
+    0.825,
+    1.55
+   ],
+   "versoes_diferentes": [
+    0.4923,
+    0.4611,
+    0.5243
+   ],
+   "casamentos_em_crise": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "satisfacao_dos_casamentos": [
+    0.5752,
+    0.5517,
+    0.596
+   ],
+   "agentes": [
+    13.675,
+    13.4,
+    13.925
+   ],
+   "segundos": [
+    49.1125,
+    48.8233,
+    49.3952
+   ]
+  },
+  "pares": {
+   "vit.ada|vit.iris": {
+    "beijo": [
+     0.925,
+     0.801,
+     0.974
+    ],
+    "atracao": [
+     0.5602,
+     0.5883
+    ]
+   },
+   "vit.iris|vit.raul": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.2027,
+     0.7423
+    ]
+   },
+   "vit.raul|vit.yara": {
+    "beijo": [
+     1.0,
+     0.912,
+     1.0
+    ],
+    "atracao": [
+     0.4456,
+     0.4446
+    ]
+   },
+   "vit.eva|vit.nilo": {
+    "beijo": [
+     0.825,
+     0.68,
+     0.913
+    ],
+    "atracao": [
+     0.5425,
+     0.6851
+    ]
+   },
+   "vit.noa|vit.tomas": {
+    "beijo": [
+     1.0,
+     0.912,
+     1.0
+    ],
+    "atracao": [
+     0.3769,
+     0.5192
+    ]
+   },
+   "vit.eva|vit.tomas": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.141,
+     0.4701
+    ]
+   },
+   "vit.luca|vit.nina": {
+    "beijo": [
+     0.25,
+     0.142,
+     0.402
+    ],
+    "atracao": [
+     0.8107,
+     0.5105
+    ]
+   },
+   "vit.caue|vit.nina": {
+    "beijo": [
+     0.625,
+     0.47,
+     0.758
+    ],
+    "atracao": [
+     0.5764,
+     0.5134
+    ]
+   },
+   "vit.gael|vit.nina": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.2928,
+     0.172
+    ]
+   },
+   "vit.eva|vit.otavio": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.0,
+     0.0
+    ]
+   },
+   "vit.beatriz|vit.raul": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.0107,
+     0.0616
+    ]
+   },
+   "vit.beatriz|vit.eva": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.0,
+     0.0
+    ]
+   },
+   "vit.caue|vit.rosa": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.5281,
+     0.0
+    ]
+   },
+   "vit.nina|vit.tomas": {
+    "beijo": [
+     0.0,
+     0.0,
+     0.088
+    ],
+    "atracao": [
+     0.015,
+     0.0239
+    ]
+   }
+  },
+  "novos": {
+   "vit.eva|vit.nilo": 33,
+   "vit.caue|vit.nina": 25,
+   "vit.davi|vit.eva": 8
+  },
+  "casais_diferentes": 3,
+  "conjuntos_diferentes": 6,
+  "ausencia": {
+   "alivio": 42,
+   "saudade": 43,
+   "nada": 21,
+   "atencao": 1
+  },
+  "causas": {
+   "admiracao": 371,
+   "hora:conversar": 347,
+   "hora:ajudar": 207,
+   "intimidade": 187,
+   "confianca": 174,
+   "recusa": 166,
+   "hora:telefonar": 165,
+   "magoa": 161,
+   "respeito": 153,
+   "hora:elogiar": 133,
+   "quimica:humor": 114,
+   "quimica:presenca": 113,
+   "abalo": 107,
+   "quimica:aparencia": 100,
+   "quimica:proximidade": 98,
+   "quimica:voz": 95,
+   "hora:ensinar": 65,
+   "prestigio": 42,
+   "hora:convivio": 35,
+   "hora:relembrar": 21,
+   "hora:desabafar": 12,
+   "novidade": 12,
+   "hora:confrontar": 11,
+   "hora:encontro": 10,
+   "atencao": 10,
+   "hora:debater": 8,
+   "hora:discutir": 7,
+   "hora:mensagem": 6,
+   "hora:fofocar": 5,
+   "hora:beijar": 4,
+   "hora:cuidar_do_outro": 2,
+   "hora:convidar_cafe": 1,
+   "hora:cobrar": 1,
+   "hora:puxar_assunto": 1
+  },
+  "descobertas": {
+   "vit.beatriz:f": 6
+  },
+  "entendimentos": {},
+  "problemas": 0,
+  "vazamentos": 0,
+  "barrados": 0
+ },
+ "V0.4 corrigida menos V0.3.1": {
+  "casais_novos": [
+   0.15,
+   -0.15,
+   0.45
+  ],
+  "pares_que_conversam": [
+   50.9,
+   48.625,
+   53.3
+  ],
+  "concentracao": [
+   -0.0712,
+   -0.0845,
+   -0.0583
+  ],
+  "insistencia": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "maior_busca": [
+   -0.175,
+   -0.625,
+   0.275
+  ],
+  "desistencias": [
+   2.65,
+   2.275,
+   3.025
+  ],
+  "retornos": [
+   0.675,
+   0.475,
+   0.9
+  ],
+  "interesses_percebidos": [
+   -34.875,
+   -37.25,
+   -32.525
+  ],
+  "obrigacoes": [
+   -19.375,
+   -20.75,
+   -18.05
+  ],
+  "viradas": [
+   -0.025,
+   -0.175,
+   0.1
+  ],
+  "quedas": [
+   1.4,
+   0.025,
+   2.775
+  ],
+  "atracoes_que_cruzam": [
+   3.25,
+   2.7,
+   3.825
+  ],
+  "atracoes_que_somem": [
+   -0.25,
+   -0.85,
+   0.35
+  ],
+  "versoes_diferentes": [
+   null,
+   null,
+   null
+  ],
+  "casamentos_em_crise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "satisfacao_dos_casamentos": [
+   0.0144,
+   -0.0065,
+   0.0348
+  ],
+  "agentes": [
+   -0.225,
+   -0.55,
+   0.125
+  ],
+  "segundos": [
+   0.942,
+   0.5708,
+   1.3093
+  ]
+ },
+ "V0.4 corrigida menos V0.4 da confirmação": {
+  "casais_novos": [
+   0.025,
+   0.0,
+   0.075
+  ],
+  "pares_que_conversam": [
+   -0.375,
+   -1.175,
+   0.275
+  ],
+  "concentracao": [
+   0.0042,
+   0.0009,
+   0.0089
+  ],
+  "insistencia": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "maior_busca": [
+   0.1,
+   -0.05,
+   0.3
+  ],
+  "desistencias": [
+   -0.1,
+   -0.25,
+   0.0
+  ],
+  "retornos": [
+   -0.075,
+   -0.175,
+   0.025
+  ],
+  "interesses_percebidos": [
+   -0.25,
+   -0.55,
+   0.075
+  ],
+  "obrigacoes": [
+   0.25,
+   -0.125,
+   0.7
+  ],
+  "viradas": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "quedas": [
+   -0.225,
+   -0.65,
+   0.075
+  ],
+  "atracoes_que_cruzam": [
+   0.05,
+   -0.1,
+   0.225
+  ],
+  "atracoes_que_somem": [
+   -0.075,
+   -0.225,
+   0.05
+  ],
+  "versoes_diferentes": [
+   -0.0076,
+   -0.0263,
+   0.0087
+  ],
+  "casamentos_em_crise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "satisfacao_dos_casamentos": [
+   0.0011,
+   -0.0032,
+   0.0063
+  ],
+  "agentes": [
+   0.0,
+   -0.1,
+   0.1
+  ],
+  "segundos": [
+   -0.4442,
+   -0.8195,
+   -0.0675
+  ]
+ }
+}
