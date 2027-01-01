@@ -82,7 +82,7 @@ class Page:
         assert self.errors == [], (name, self.errors)
         if SHOTS:
             Path(SHOTS).mkdir(parents=True, exist_ok=True)
-            page.screenshot(path=f"{SHOTS}/{name}-{'mobile' if self.width < 700 else 'desktop'}.png", full_page=full)
+            page.screenshot(path=f"{SHOTS}/{name}-{'mobile' if self.width < 700 else 'desktop'}.jpg", type="jpeg", quality=74, full_page=full)
 
 
 SIZES = [(375, 667), (390, 844), (1280, 860)]
